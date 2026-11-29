@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-11-29T03:11:07Z (freshness of sources is judged at this time)
+- Generated at: 2026-11-29T14:35:59Z (freshness of sources is judged at this time)
 - Baseline version: 17 (APPROVED)
 - Accepted engineering progress: 100.0% (244/244 weight (WAIVED, FAIL, stale, gated or missing earn no credit))
 - Execution reported complete: 60/60 tasks (repo-reported; not acceptance)
@@ -33,18 +33,18 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-11-29T03:11:07Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-11-29T14:35:59Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | FRESH | 2026-11-28T12:29:23Z (14h ago) | b584199 | fc448ec | 2 commit(s) | STATUS_ONLY |
-| COMMUNITY | FRESH | 2026-11-28T12:29:23Z (14h ago) | f3c2af3 | 94cb0ac | 12 commit(s) | OTHER FILES (review): ARCHITECTURE.md, CONTRIBUTING.md, README.md, planning/README.md, planning/TASKS.md |
-| CORE | FRESH | 2026-11-28T12:29:23Z (14h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | FRESH | 2026-11-28T12:29:23Z (14h ago) | 8ee12b1 | dfabe33 | 4 commit(s) | STATUS_ONLY |
-| MOTION | FRESH | 2026-11-28T12:29:23Z (14h ago) | 1b39e1d | c68d6bb | 2 commit(s) | STATUS_ONLY |
-| SDK | FRESH | 2026-11-28T12:29:23Z (14h ago) | 3fe0205 | 6191dcb | 2 commit(s) | STATUS_ONLY |
-| SENSE | FRESH | 2026-11-28T12:29:23Z (14h ago) | ceb79d0 | f33b67b | 2 commit(s) | STATUS_ONLY |
-| SKILL | FRESH | 2026-11-28T12:29:23Z (14h ago) | 4914d16 | 3d38e45 | 2 commit(s) | STATUS_ONLY |
+| CI_DEV_INFRA | WARN | 2026-11-28T12:29:23Z (26h ago) | b584199 | fc448ec | 2 commit(s) | STATUS_ONLY |
+| COMMUNITY | WARN | 2026-11-28T12:29:23Z (26h ago) | f3c2af3 | 94cb0ac | 12 commit(s) | OTHER FILES (review): ARCHITECTURE.md, CONTRIBUTING.md, README.md, planning/README.md, planning/TASKS.md |
+| CORE | WARN | 2026-11-28T12:29:23Z (26h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | WARN | 2026-11-28T12:29:23Z (26h ago) | 8ee12b1 | dfabe33 | 4 commit(s) | STATUS_ONLY |
+| MOTION | WARN | 2026-11-28T12:29:23Z (26h ago) | 1b39e1d | c68d6bb | 2 commit(s) | STATUS_ONLY |
+| SDK | WARN | 2026-11-28T12:29:23Z (26h ago) | 3fe0205 | 6191dcb | 2 commit(s) | STATUS_ONLY |
+| SENSE | WARN | 2026-11-28T12:29:23Z (26h ago) | ceb79d0 | f33b67b | 2 commit(s) | STATUS_ONLY |
+| SKILL | WARN | 2026-11-28T12:29:23Z (26h ago) | 4914d16 | 3d38e45 | 2 commit(s) | STATUS_ONLY |
 
 ## Workstreams
 
@@ -460,6 +460,6 @@ Order only. Start and end dates, durations and percent complete are TBD in [v2/R
 | Warnings | 18 |
 | Workstreams registered / baselined | 26 / 8 |
 | Workstreams with no status source (UNVERIFIED) | 18 |
-| Source freshness | FRESH 8 |
+| Source freshness | WARN 8 |
 
 No status source, so no evidence and no credit (not zero progress): ACTUATION_CONTROLS, ACT_EMB, ACT_INT, ACT_L, ACT_M, ACT_S, CONNECT, CONTROL_PLANE, CONTROL_PLANE_API, DEVICE_ENDPOINT, EDUCATION_APPLICATIONS, ELECTRICAL_POWER, INTEGRATION_SOFTWARE_VALIDATION, MANUFACTURING_FLEET, MECHANICAL, NEXUS_EDGE, SIM, STUDIO.
