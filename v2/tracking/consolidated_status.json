@@ -384,7 +384,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-11-29T14:55:35Z",
+  "generated_at": "2026-11-29T16:42:33Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 60,
@@ -2151,7 +2151,7 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 26,
+        "age_hours": 28,
         "ahead_by": 2,
         "changed_files": [
           "status/README.md",
@@ -2169,7 +2169,7 @@
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 26,
+        "age_hours": 28,
         "ahead_by": 12,
         "changed_files": [
           "ARCHITECTURE.md",
@@ -2191,7 +2191,7 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 26,
+        "age_hours": 28,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2208,7 +2208,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 26,
+        "age_hours": 28,
         "ahead_by": 4,
         "changed_files": [
           "status/README.md",
@@ -2228,7 +2228,7 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 26,
+        "age_hours": 28,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2245,7 +2245,7 @@
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 26,
+        "age_hours": 28,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2262,7 +2262,7 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 26,
+        "age_hours": 28,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2279,7 +2279,7 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 26,
+        "age_hours": 28,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
