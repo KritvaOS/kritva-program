@@ -587,6 +587,45 @@
           "status_authority": "SDK owner (Dinesh); not a program approval"
         }
       ]
+    },
+    {
+      "repository": "KritvaOS/kritva-studio",
+      "workstream_id": "STUDIO",
+      "mapping_status": "REGISTERED",
+      "classification": "PLANNING_ONLY",
+      "credit_eligible": false,
+      "source": {
+        "repo": "KritvaOS/kritva-studio",
+        "commit": "67318cdec3f49dd5f2f216546289cf7ee440d4c8",
+        "path": "planning/TASKS.md",
+        "sha256": "9084fa4518d73aa47a8b111b700863424a2245f373fc4968f2c63649d5ec3a77"
+      },
+      "tasks": [
+        {
+          "task_id": "KOS-STUDIO-001",
+          "title": "Studio scope and architecture",
+          "recorded_status": "NOT_RECORDED",
+          "status_authority": "Studio owner (Dinesh); the source labels the task PROPOSED; not a program approval"
+        },
+        {
+          "task_id": "KOS-STUDIO-002",
+          "title": "Workspace and project lifecycle",
+          "recorded_status": "NOT_RECORDED",
+          "status_authority": "Studio owner (Dinesh); the source labels the task PROPOSED; not a program approval"
+        },
+        {
+          "task_id": "KOS-STUDIO-003",
+          "title": "Capability discovery and integration",
+          "recorded_status": "NOT_RECORDED",
+          "status_authority": "Studio owner (Dinesh); the source labels the task PROPOSED; not a program approval"
+        },
+        {
+          "task_id": "KOS-STUDIO-004",
+          "title": "Developer workflows and documentation",
+          "recorded_status": "NOT_RECORDED",
+          "status_authority": "Studio owner (Dinesh); the source labels the task PROPOSED; not a program approval"
+        }
+      ]
     }
   ]
 }

@@ -384,7 +384,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-11-29T03:09:37Z",
+  "generated_at": "2026-11-29T03:11:07Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 60,
@@ -1987,6 +1987,11 @@
       "repository": "KritvaOS/kritva-connect",
       "tasks": 10,
       "workstream_id": "CONNECT"
+    },
+    {
+      "repository": "KritvaOS/kritva-studio",
+      "tasks": 4,
+      "workstream_id": "STUDIO"
     }
   ],
   "require_run_verification": true,
