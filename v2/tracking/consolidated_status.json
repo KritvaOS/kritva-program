@@ -384,7 +384,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-11-29T03:11:07Z",
+  "generated_at": "2026-11-29T14:35:59Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 60,
@@ -2102,7 +2102,7 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 14,
+        "age_hours": 26,
         "ahead_by": 2,
         "changed_files": [
           "status/README.md",
@@ -2111,7 +2111,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-11-28T12:29:23Z",
         "fetched_head": "b58419935461c6bd72d7ebf8f12b6981347d3876",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-program",
@@ -2120,7 +2120,7 @@
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 14,
+        "age_hours": 26,
         "ahead_by": 12,
         "changed_files": [
           "ARCHITECTURE.md",
@@ -2133,7 +2133,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-11-28T12:29:23Z",
         "fetched_head": "f3c2af33f823ed75ee650532727fd6ae0c78d7c8",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "OTHER_FILES",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritvaos-community",
@@ -2142,7 +2142,7 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 14,
+        "age_hours": 26,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2150,7 +2150,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-11-28T12:29:23Z",
         "fetched_head": "42253f9d9a81dd0823d383895d3c3f34d9a236bd",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-core",
@@ -2159,7 +2159,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 14,
+        "age_hours": 26,
         "ahead_by": 4,
         "changed_files": [
           "status/README.md",
@@ -2170,7 +2170,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-11-28T12:29:23Z",
         "fetched_head": "8ee12b130333d7db0d3a8fddb3e6a97f4eb96802",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-mind",
@@ -2179,7 +2179,7 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 14,
+        "age_hours": 26,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2187,7 +2187,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-11-28T12:29:23Z",
         "fetched_head": "1b39e1dbc452bfced16fcb18e0ed260acafab424",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-motion",
@@ -2196,7 +2196,7 @@
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 14,
+        "age_hours": 26,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2204,7 +2204,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-11-28T12:29:23Z",
         "fetched_head": "3fe0205ac0a385cc1c34f712f9d2108a338f0a45",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-sdk",
@@ -2213,7 +2213,7 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 14,
+        "age_hours": 26,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2221,7 +2221,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-11-28T12:29:23Z",
         "fetched_head": "ceb79d043d5d7ddeada866ebcd2fdfe74557a462",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-sense",
@@ -2230,7 +2230,7 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 14,
+        "age_hours": 26,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2238,7 +2238,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-11-28T12:29:23Z",
         "fetched_head": "4914d1620c40375748970085c6130320de985af9",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-skill",

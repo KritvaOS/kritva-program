@@ -575,6 +575,39 @@
       "supersedes": [],
       "approval_ref": "D-168",
       "source": "Claude and ChatGPT review 2026-11-29 (advisory)"
+    },
+    {
+      "record_id": "PD-026",
+      "record_type": "DECISION",
+      "title": "Re-home the two Community Studio planning rows to kritva-studio and map them to KOS-STUDIO-004",
+      "status": "ACCEPTED",
+      "created_at": "2026-11-29",
+      "owner": null,
+      "decision_authority": "Dinesh",
+      "scope": {
+        "phase_ids": [
+          "V2-M1",
+          "V2-M4"
+        ],
+        "repo_ids": [
+          "kritvaos-community",
+          "kritva-studio"
+        ]
+      },
+      "required_action": "Resolved by D-169: PROPOSED-NEW-COMMUNITY-011-01 and 011-02 (9 weight of 446) are re-homed in principle to kritva-studio keeping their identities and weight, 011-01 is anchored on KOS-STUDIO-004, 011-02 uses KOS-STUDIO-004 only for the specified sample-project workflow and its demonstration stays conditional, and no credit is duplicated. The register edit, the D-144 register re-plan, milestone allocation for KOS-STUDIO-002 to 004 and Community record updates are separate changes. No baseline, weight, approval or credit change.",
+      "blocking": false,
+      "blocks": [],
+      "evidence_refs": [
+        "D-109",
+        "D-144",
+        "D-151",
+        "D-152",
+        "D-166",
+        "D-168"
+      ],
+      "supersedes": [],
+      "approval_ref": "D-169",
+      "source": "Claude and ChatGPT review 2026-11-29 (advisory)"
     }
   ]
 }

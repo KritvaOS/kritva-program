@@ -2,7 +2,7 @@
 
 # Kritva Program Status (generated)
 
-Snapshot generated 2026-11-29T03:11:07Z from committed data. Baseline v17 (APPROVED). Validation: 0 error(s), 18 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
+Snapshot generated 2026-11-29T14:35:59Z from committed data. Baseline v17 (APPROVED). Validation: 0 error(s), 18 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
 
 Views are snapshots of the records, not approvals, schedule commitments or forecasts. Progress is one weight-based figure; estimated effort and repository readiness are reported separately and are not mixed into it.
 
@@ -120,6 +120,6 @@ Community I3/I4 software implementation credit is included in Foundation (PRE_V2
 |---|---|
 | Validation errors | 0 |
 | Warnings | 18 (18 workstreams with no status source) |
-| Source freshness | FRESH 8 |
+| Source freshness | WARN 8 |
 
 Details: [STATUS_DETAIL.md](STATUS_DETAIL.md).
