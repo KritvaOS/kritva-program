@@ -642,6 +642,35 @@
       "supersedes": [],
       "approval_ref": "D-170",
       "source": "Claude and ChatGPT review 2026-11-29 (advisory)"
+    },
+    {
+      "record_id": "PD-028",
+      "record_type": "DECISION",
+      "title": "Approve the KOS-STUDIO-001 plan and architecture direction and adopt the Studio default decisions",
+      "status": "ACCEPTED",
+      "created_at": "2026-11-29",
+      "owner": null,
+      "decision_authority": "Dinesh",
+      "scope": {
+        "phase_ids": [
+          "V2-M1"
+        ],
+        "repo_ids": [
+          "kritva-studio"
+        ]
+      },
+      "required_action": "Resolved by D-171: KOS-STUDIO-001 is APPROVED_PLAN (not complete, accepted or baselined; no credit; no implementation authorised); OD-02, OD-03, OD-04, OD-05, OD-14, OD-15 and OD-16 are decided by adopting their proposed defaults; OD-01 and the other Studio open decisions stay open; KOS-STUDIO-002 to 004 stay PROPOSED; the STUDIO planning-inventory pin moves to kritva-studio bfe264ee385eae953f55710765945b0d7861a037. No baseline, milestone allocation, weight or credit change.",
+      "blocking": false,
+      "blocks": [],
+      "evidence_refs": [
+        "D-166",
+        "D-168",
+        "D-169",
+        "D-170"
+      ],
+      "supersedes": [],
+      "approval_ref": "D-171",
+      "source": "Claude and ChatGPT review 2026-11-29 (advisory)"
     }
   ]
 }
