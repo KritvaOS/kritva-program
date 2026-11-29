@@ -551,6 +551,30 @@
       "supersedes": [],
       "approval_ref": "D-167",
       "source": "Claude and ChatGPT review 2026-11-29 (advisory)"
+    },
+    {
+      "record_id": "PD-025",
+      "record_type": "DECISION",
+      "title": "Register the Studio tasks KOS-STUDIO-001 to 004 in the planning inventory",
+      "status": "ACCEPTED",
+      "created_at": "2026-11-29",
+      "owner": null,
+      "decision_authority": "Dinesh",
+      "scope": {
+        "phase_ids": [
+          "V2-M1"
+        ],
+        "repo_ids": [
+          "kritva-studio"
+        ]
+      },
+      "required_action": "Resolved by D-168: KOS-STUDIO-001 to 004 are registered as PLANNING_ONLY under STUDIO, pinned to kritva-studio planning/TASKS.md at 67318cdec3f49dd5f2f216546289cf7ee440d4c8. The re-homing of the Community Studio planning rows PROPOSED-NEW-COMMUNITY-011-01 and 011-02 and the D-144 register re-plan remain separate owner decisions. No baseline, weight, approval or credit change.",
+      "blocking": false,
+      "blocks": [],
+      "evidence_refs": [],
+      "supersedes": [],
+      "approval_ref": "D-168",
+      "source": "Claude and ChatGPT review 2026-11-29 (advisory)"
     }
   ]
 }
