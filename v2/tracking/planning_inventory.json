@@ -596,9 +596,9 @@
       "credit_eligible": false,
       "source": {
         "repo": "KritvaOS/kritva-studio",
-        "commit": "bfe264ee385eae953f55710765945b0d7861a037",
+        "commit": "d56c899585047d16c48cb4a74192ac49d2214127",
         "path": "planning/TASKS.md",
-        "sha256": "b586c8c1acbbc1fe0dd38b8f6d27793ee9e6c0f8bee699fbd4281cf5a2fea9aa"
+        "sha256": "1c0d15a453e086b83c09ae49a5a7089d041ebd8802fcaf8b1cea3598b6404aff"
       },
       "tasks": [
         {

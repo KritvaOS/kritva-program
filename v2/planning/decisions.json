@@ -762,6 +762,34 @@
       "supersedes": [],
       "approval_ref": "D-174",
       "source": "Claude and ChatGPT review 2026-11-29 (advisory)"
+    },
+    {
+      "record_id": "PD-032",
+      "record_type": "DECISION",
+      "title": "Re-pin the STUDIO planning-inventory source after the D-174 mapping",
+      "status": "ACCEPTED",
+      "created_at": "2026-11-29",
+      "owner": null,
+      "decision_authority": "Dinesh",
+      "scope": {
+        "phase_ids": [
+          "V2-M1"
+        ],
+        "repo_ids": [
+          "kritva-studio"
+        ]
+      },
+      "required_action": "Resolved by D-175: the STUDIO group in planning_inventory.json is pinned to kritva-studio d56c899585047d16c48cb4a74192ac49d2214127 (planning/TASKS.md sha256 1c0d15a4...). No task, milestone, baseline, weight or credit change.",
+      "blocking": false,
+      "blocks": [],
+      "evidence_refs": [
+        "D-168",
+        "D-171",
+        "D-174"
+      ],
+      "supersedes": [],
+      "approval_ref": "D-175",
+      "source": "Claude review 2026-11-29 (advisory)"
     }
   ]
 }
