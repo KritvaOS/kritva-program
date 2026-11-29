@@ -58,7 +58,7 @@
     {
       "id": "STUDIO",
       "name": "Studio",
-      "repo": null
+      "repo": "KritvaOS/kritva-studio"
     },
     {
       "id": "CONTROL_PLANE",

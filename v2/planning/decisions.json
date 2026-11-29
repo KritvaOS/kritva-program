@@ -503,6 +503,30 @@
       "supersedes": [],
       "approval_ref": "D-160",
       "source": "V2-M1 schedule withdrawal and dependency-aware reforecast required by D-159"
+    },
+    {
+      "record_id": "PD-023",
+      "record_type": "DECISION",
+      "title": "Place Studio in its own repository kritva-studio (supersedes D-144 for Studio placement)",
+      "status": "ACCEPTED",
+      "created_at": "2026-11-29",
+      "owner": null,
+      "decision_authority": "Dinesh",
+      "scope": {
+        "phase_ids": [
+          "V2-M1"
+        ],
+        "repo_ids": [
+          "kritva-studio"
+        ]
+      },
+      "required_action": "Resolved by D-166: the owner created KritvaOS/kritva-studio; STUDIO is registered with that repository and D-144 is superseded for Studio placement only. The repo-pipeline entry, the V2-M1-STUDIO-001 repository milestone, task registration and the register re-plan are separate changes. No baseline, weight, approval or credit change.",
+      "blocking": false,
+      "blocks": [],
+      "evidence_refs": [],
+      "supersedes": [],
+      "approval_ref": "D-166",
+      "source": "Claude and ChatGPT review 2026-11-29 (advisory)"
     }
   ]
 }

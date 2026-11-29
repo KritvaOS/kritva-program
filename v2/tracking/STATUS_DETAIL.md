@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-11-28T12:45:02Z (freshness of sources is judged at this time)
+- Generated at: 2026-11-29T02:54:23Z (freshness of sources is judged at this time)
 - Baseline version: 17 (APPROVED)
 - Accepted engineering progress: 100.0% (244/244 weight (WAIVED, FAIL, stale, gated or missing earn no credit))
 - Execution reported complete: 60/60 tasks (repo-reported; not acceptance)
@@ -33,18 +33,18 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-11-28T12:45:02Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-11-29T02:54:23Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | FRESH | 2026-11-28T12:29:23Z (0h ago) | b584199 | fc448ec | 2 commit(s) | STATUS_ONLY |
-| COMMUNITY | FRESH | 2026-11-28T12:29:23Z (0h ago) | f3c2af3 | 94cb0ac | 12 commit(s) | OTHER FILES (review): ARCHITECTURE.md, CONTRIBUTING.md, README.md, planning/README.md, planning/TASKS.md |
-| CORE | FRESH | 2026-11-28T12:29:23Z (0h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | FRESH | 2026-11-28T12:29:23Z (0h ago) | 8ee12b1 | dfabe33 | 4 commit(s) | STATUS_ONLY |
-| MOTION | FRESH | 2026-11-28T12:29:23Z (0h ago) | 1b39e1d | c68d6bb | 2 commit(s) | STATUS_ONLY |
-| SDK | FRESH | 2026-11-28T12:29:23Z (0h ago) | 3fe0205 | 6191dcb | 2 commit(s) | STATUS_ONLY |
-| SENSE | FRESH | 2026-11-28T12:29:23Z (0h ago) | ceb79d0 | f33b67b | 2 commit(s) | STATUS_ONLY |
-| SKILL | FRESH | 2026-11-28T12:29:23Z (0h ago) | 4914d16 | 3d38e45 | 2 commit(s) | STATUS_ONLY |
+| CI_DEV_INFRA | FRESH | 2026-11-28T12:29:23Z (14h ago) | b584199 | fc448ec | 2 commit(s) | STATUS_ONLY |
+| COMMUNITY | FRESH | 2026-11-28T12:29:23Z (14h ago) | f3c2af3 | 94cb0ac | 12 commit(s) | OTHER FILES (review): ARCHITECTURE.md, CONTRIBUTING.md, README.md, planning/README.md, planning/TASKS.md |
+| CORE | FRESH | 2026-11-28T12:29:23Z (14h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | FRESH | 2026-11-28T12:29:23Z (14h ago) | 8ee12b1 | dfabe33 | 4 commit(s) | STATUS_ONLY |
+| MOTION | FRESH | 2026-11-28T12:29:23Z (14h ago) | 1b39e1d | c68d6bb | 2 commit(s) | STATUS_ONLY |
+| SDK | FRESH | 2026-11-28T12:29:23Z (14h ago) | 3fe0205 | 6191dcb | 2 commit(s) | STATUS_ONLY |
+| SENSE | FRESH | 2026-11-28T12:29:23Z (14h ago) | ceb79d0 | f33b67b | 2 commit(s) | STATUS_ONLY |
+| SKILL | FRESH | 2026-11-28T12:29:23Z (14h ago) | 4914d16 | 3d38e45 | 2 commit(s) | STATUS_ONLY |
 
 ## Workstreams
 
@@ -77,7 +77,7 @@ BASELINED means approved baseline tasks exist. NOT BASELINED is neither zero pro
 | SENSE | KritvaOS/kritva-sense | BASELINED (11 tasks) | OK | 11 | f33b67b |
 | SIM | UNVERIFIED | NOT BASELINED | UNVERIFIED | 0 | ------- |
 | SKILL | KritvaOS/kritva-skill | BASELINED (1 tasks) | OK | 1 | 3d38e45 |
-| STUDIO | UNVERIFIED | NOT BASELINED | UNVERIFIED | 0 | ------- |
+| STUDIO | KritvaOS/kritva-studio | NOT BASELINED | UNVERIFIED | 0 | ------- |
 
 ## Rollup by phase (P0-P8)
 
