@@ -70,7 +70,7 @@ Checker: `python3 scripts/security/check_commit_format.py --range origin/main..H
 
 ### PR description
 
-Every repository carries `.github/PULL_REQUEST_TEMPLATE.md`, the template in [templates/PULL_REQUEST_TEMPLATE.md](templates/PULL_REQUEST_TEMPLATE.md). It combines a README list (summary, scope and exclusions, commits, task and test table, validation, what is pending) with the ten BRANCHING_STRATEGY headings. A heading that does not apply says "Not applicable". The body is not checked by the gate.
+Every repository carries `.github/PULL_REQUEST_TEMPLATE.md`, the template in [templates/PULL_REQUEST_TEMPLATE.md](templates/PULL_REQUEST_TEMPLATE.md). It combines a README list (summary, scope and exclusions, commits, task and test table, validation, what is pending) with the ten BRANCHING_STRATEGY headings. A heading that does not apply says "Not applicable". The body is not checked by the gate. Every push instruction carries its pull-request title and body (a `gh pr create --draft ... --body-file -` block that follows this template) so the body is never written after the fact; no push command is given without it.
 
 ## 5. Git tags
 
