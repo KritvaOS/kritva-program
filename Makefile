@@ -34,6 +34,7 @@ REPOS := \
 	kritva-skill \
 	kritva-sdk \
 	kritva-control-plane-api \
+	kritva-studio \
 	kritva-actuator \
 	kritva-actuator-embedded \
 	kritva-actuator-s \

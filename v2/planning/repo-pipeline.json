@@ -586,6 +586,55 @@
       }
     },
     {
+      "repo_id": "kritva-studio",
+      "code": "STUDIO",
+      "github_repo": "KritvaOS/kritva-studio",
+      "sequence": 75,
+      "depends_on": [
+        "kritva-sdk"
+      ],
+      "workstream_id": "STUDIO",
+      "task_prefix": "KOS-STUDIO",
+      "kind": "application",
+      "baselined": false,
+      "required_approvals": [
+        "REPO_CODE_OWNER",
+        "ARCHITECTURE_REVIEWER"
+      ],
+      "required_github_checks": [
+        "secret-scan",
+        "commit-message-check",
+        "readme-check"
+      ],
+      "local_gates": [
+        "make check"
+      ],
+      "release_policy": {
+        "tag_format": "vMAJOR.MINOR.PATCH",
+        "annotated": true,
+        "requires_completion_record": true
+      },
+      "phase_milestones": [
+        "V2-M1"
+      ],
+      "on_hold": false,
+      "protected_paths": [
+        ".github/",
+        "SECURITY.md",
+        "LICENSE",
+        "Makefile",
+        "scripts/security/"
+      ],
+      "task_registry": {
+        "type": "repo-tasks-md",
+        "path": "planning/TASKS.md"
+      },
+      "commit_standard": {
+        "adopted": true,
+        "basis": "D-044 format; the commit-message checker is installed in kritva-studio (pull request 1, merge commit 67318cdec3f49dd5f2f216546289cf7ee440d4c8)"
+      }
+    },
+    {
       "repo_id": "kritva-actuator",
       "code": "ACTUATOR",
       "github_repo": "KritvaOS/kritva-actuator",

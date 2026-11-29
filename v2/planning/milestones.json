@@ -523,6 +523,14 @@
       "tasks": []
     },
     {
+      "id": "V2-M1-STUDIO-001",
+      "milestone_id": "V2-M1",
+      "repo_code": "STUDIO",
+      "outcome": "Studio scope, architecture and capability integration boundaries are defined in KritvaOS/kritva-studio; the initial Studio implementation plan and its project and workspace contracts are reviewed and approved.",
+      "status": "PROPOSED",
+      "tasks": []
+    },
+    {
       "id": "V2-M2-SDK-001",
       "milestone_id": "V2-M2",
       "repo_code": "SDK",

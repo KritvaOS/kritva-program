@@ -60,6 +60,7 @@ Exit conditions:
 | V2-M1-SKILL-001 | kritva-skill | PROPOSED | Skill manifest and execution contract (task 001) reviewed and tagged v0.1.0. |
 | V2-M1-COMMUNITY-001 | kritvaos-community | PROPOSED | Public architecture description matches the approved capability contracts. |
 | V2-M1-SDK-001 | kritva-sdk | PROPOSED | Python-first contract-first SDK architecture and public API reviewed; first-release scope limited to approved contracts (Sense 0.1.0). |
+| V2-M1-STUDIO-001 | kritva-studio | PROPOSED | Studio scope, architecture and capability integration boundaries are defined in KritvaOS/kritva-studio; the initial Studio implementation plan and its project and workspace contracts are reviewed and approved. |
 
 ### V2-M2 P2 BUILD & ARTIFACT
 
