@@ -11527,6 +11527,966 @@
         "https://github.com/KritvaOS/kritva-sdk/actions/runs/46100977556"
       ],
       "rationale": "Owner acceptance under D-161 (interim D-047, not independent): software acceptance of KOS-SDK-005 on evidence commit 3505859 (gates run 46100977556, all seven workflows green). The manual criteria AC-003, AC-006 and AC-014 were reviewed (Claude and an external AI reviewer, advisory) and decided PASS by the owner. Two stale historical statements in API.md and ARCHITECTURE.md were corrected by a wording-only documentation PR (docs/sdk-005-stale-wording); it changes no implementation, contract support or gate result, and must be merged before release closure"
+    },
+    {
+      "approval_id": "A725",
+      "task_id": "I2-001",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "8256ba331f4e09472fa6afc09dadef5ddabdc032",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/38158709895"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A665"
+    },
+    {
+      "approval_id": "A726",
+      "task_id": "I2-002",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "8256ba331f4e09472fa6afc09dadef5ddabdc032",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/38158709895"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A666"
+    },
+    {
+      "approval_id": "A727",
+      "task_id": "I2-003",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "8256ba331f4e09472fa6afc09dadef5ddabdc032",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/38158709895"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A667"
+    },
+    {
+      "approval_id": "A728",
+      "task_id": "I2-004",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "8256ba331f4e09472fa6afc09dadef5ddabdc032",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/38158709895"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A668"
+    },
+    {
+      "approval_id": "A729",
+      "task_id": "I2-005",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "8256ba331f4e09472fa6afc09dadef5ddabdc032",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/38158709895"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A669"
+    },
+    {
+      "approval_id": "A730",
+      "task_id": "I2-006",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "8256ba331f4e09472fa6afc09dadef5ddabdc032",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/38158709895"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A670"
+    },
+    {
+      "approval_id": "A731",
+      "task_id": "I3-001",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "8256ba331f4e09472fa6afc09dadef5ddabdc032",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/38158709895"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A671"
+    },
+    {
+      "approval_id": "A732",
+      "task_id": "I3-002",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "8256ba331f4e09472fa6afc09dadef5ddabdc032",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/38158709895"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A672"
+    },
+    {
+      "approval_id": "A733",
+      "task_id": "I3-003",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "8256ba331f4e09472fa6afc09dadef5ddabdc032",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/38158709895"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A673"
+    },
+    {
+      "approval_id": "A734",
+      "task_id": "I3-004",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "8256ba331f4e09472fa6afc09dadef5ddabdc032",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/38158709895"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A674"
+    },
+    {
+      "approval_id": "A735",
+      "task_id": "I3-005",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "8256ba331f4e09472fa6afc09dadef5ddabdc032",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/38158709895"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A675"
+    },
+    {
+      "approval_id": "A736",
+      "task_id": "I3-006",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "8256ba331f4e09472fa6afc09dadef5ddabdc032",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/38158709895"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A676"
+    },
+    {
+      "approval_id": "A737",
+      "task_id": "I3-007",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "8256ba331f4e09472fa6afc09dadef5ddabdc032",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/38158709895"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A677"
+    },
+    {
+      "approval_id": "A738",
+      "task_id": "I4-001",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "d2f893622db2479efe37ca8bbbdcab37d8f151c3",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/37253855540"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A678"
+    },
+    {
+      "approval_id": "A739",
+      "task_id": "I4-002",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "52218f484f29ea58813b848008d187aeab98a0bf",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/37256868535"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A679"
+    },
+    {
+      "approval_id": "A740",
+      "task_id": "I4-003",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "c40fbb23afacab27341c5e8f0d35e3523ebbaf4a",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/37347653023"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A680"
+    },
+    {
+      "approval_id": "A741",
+      "task_id": "I4-004",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "3c535b64ebae626065032e7315e679e474f6853b",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/37405212290"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A681"
+    },
+    {
+      "approval_id": "A742",
+      "task_id": "I4-005",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "a6905207441abdc13ec6238272e7681093c50180",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/37407633177"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A682"
+    },
+    {
+      "approval_id": "A743",
+      "task_id": "I4-006",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "94aa01d8ed99561acf77020257e6c517b15a369d",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/37497496804"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A683"
+    },
+    {
+      "approval_id": "A744",
+      "task_id": "I4-007",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "cd51be85152ef6014796d1856fb0e7e962e28ccf",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/37507901354"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A684"
+    },
+    {
+      "approval_id": "A745",
+      "task_id": "I4-008",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "79f4daff61ec661ace40a3c7ea0304c68f1b7ce9",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/37561636952"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A685"
+    },
+    {
+      "approval_id": "A746",
+      "task_id": "KF-CORE-R10-001",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-core",
+      "source_commit": "4acce3b60833abfe33168c4766405ab86ea73edc",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-core/actions/runs/37192914607"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A686"
+    },
+    {
+      "approval_id": "A747",
+      "task_id": "KF-CORE-R10-002",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-core",
+      "source_commit": "4acce3b60833abfe33168c4766405ab86ea73edc",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-core/actions/runs/37192914607"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A687"
+    },
+    {
+      "approval_id": "A748",
+      "task_id": "KF-CORE-R10-003",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-core",
+      "source_commit": "4acce3b60833abfe33168c4766405ab86ea73edc",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-core/actions/runs/37192914607"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A688"
+    },
+    {
+      "approval_id": "A749",
+      "task_id": "KF-CORE-R10-004",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-core",
+      "source_commit": "4acce3b60833abfe33168c4766405ab86ea73edc",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-core/actions/runs/37192914607"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A689"
+    },
+    {
+      "approval_id": "A750",
+      "task_id": "KF-CORE-R10-005",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-core",
+      "source_commit": "4acce3b60833abfe33168c4766405ab86ea73edc",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-core/actions/runs/37192914607"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A690"
+    },
+    {
+      "approval_id": "A751",
+      "task_id": "KF-CORE-R10-006",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-core",
+      "source_commit": "4acce3b60833abfe33168c4766405ab86ea73edc",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-core/actions/runs/37192914607"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A691"
+    },
+    {
+      "approval_id": "A752",
+      "task_id": "KF-CORE-R10-007",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-core",
+      "source_commit": "4acce3b60833abfe33168c4766405ab86ea73edc",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-core/actions/runs/37192914607"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A692"
+    },
+    {
+      "approval_id": "A753",
+      "task_id": "KF-CORE-R10-008",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-core",
+      "source_commit": "4acce3b60833abfe33168c4766405ab86ea73edc",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-core/actions/runs/37192914607"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A693"
+    },
+    {
+      "approval_id": "A754",
+      "task_id": "KF-CORE-R10-009",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-core",
+      "source_commit": "4acce3b60833abfe33168c4766405ab86ea73edc",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-core/actions/runs/37192914607"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A694"
+    },
+    {
+      "approval_id": "A755",
+      "task_id": "KOS-MOTION-001",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-motion",
+      "source_commit": "3b9e12b7c8f2e752968d4d80e3b5efb73f28fb27",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-motion/actions/runs/41876610087"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A695"
+    },
+    {
+      "approval_id": "A756",
+      "task_id": "KOS-MOTION-002",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-motion",
+      "source_commit": "77319b460d01436c7c70a40af8163bde287dfeb7",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-motion/actions/runs/42252338541"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A696"
+    },
+    {
+      "approval_id": "A757",
+      "task_id": "KOS-SENSE-001",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-sense",
+      "source_commit": "e949b9f9eeb3e67eb1278b5069f999aea4eb36af",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sense/actions/runs/40994325092"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A697"
+    },
+    {
+      "approval_id": "A758",
+      "task_id": "KOS-SENSE-002",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-sense",
+      "source_commit": "e949b9f9eeb3e67eb1278b5069f999aea4eb36af",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sense/actions/runs/40994325092"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A698"
+    },
+    {
+      "approval_id": "A759",
+      "task_id": "KOS-SENSE-003",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-sense",
+      "source_commit": "c92e841523f5d194de25a9a890e365c13bfc3f59",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sense/actions/runs/41267842700"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A699"
+    },
+    {
+      "approval_id": "A760",
+      "task_id": "KOS-SENSE-004",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-sense",
+      "source_commit": "82b3174523a70372b5673e94a81e8ef20bf4430e",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sense/actions/runs/41275942226"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A700"
+    },
+    {
+      "approval_id": "A761",
+      "task_id": "KOS-SENSE-005",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-sense",
+      "source_commit": "0bee5ed15dcbedbe4810e836adfc042cf99de97c",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sense/actions/runs/41278515695"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A701"
+    },
+    {
+      "approval_id": "A762",
+      "task_id": "KOS-SENSE-006",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-sense",
+      "source_commit": "67590bcbcc925d9dee58f5dc04bf51345cd000e2",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sense/actions/runs/41289421496"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A702"
+    },
+    {
+      "approval_id": "A763",
+      "task_id": "KOS-SENSE-007",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-sense",
+      "source_commit": "5f1aa7a34c5aec9e0c12fc66add6d3bc6efaa7bc",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sense/actions/runs/41292919590"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A703"
+    },
+    {
+      "approval_id": "A764",
+      "task_id": "KOS-SENSE-008",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-sense",
+      "source_commit": "a8dfb5a7827e9888a5bfae0bbcea1598727bd400",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sense/actions/runs/41298259048"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A704"
+    },
+    {
+      "approval_id": "A765",
+      "task_id": "KOS-SENSE-009",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-sense",
+      "source_commit": "55191ab4a57f3fad2e7011fbb4ad68eb8bb6dbc2",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sense/actions/runs/41761323273"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A705"
+    },
+    {
+      "approval_id": "A766",
+      "task_id": "KOS-SENSE-M0-001",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-sense",
+      "source_commit": "ddf95185341656bea5f26b2f9196838321853852",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sense/actions/runs/42329065787"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A706"
+    },
+    {
+      "approval_id": "A767",
+      "task_id": "KOS-MIND-M0-001",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-mind",
+      "source_commit": "564c4e002c19b09309093a47aab1c7a7eda12825",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-mind/actions/runs/42385456931"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A707"
+    },
+    {
+      "approval_id": "A768",
+      "task_id": "KOS-MOTION-M0-001",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-motion",
+      "source_commit": "44b733d5284d36895b1fff7e1cecedb69ca1720c",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-motion/actions/runs/42385668725"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A708"
+    },
+    {
+      "approval_id": "A769",
+      "task_id": "KOS-SKILL-M0-001",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-skill",
+      "source_commit": "c17192001f6c672819589857e8644ad21573d8d8",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-skill/actions/runs/41598873743"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A709"
+    },
+    {
+      "approval_id": "A770",
+      "task_id": "KF-CORE-M0-001",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-core",
+      "source_commit": "0b30a998ef701864cb0e5133be3330cb230e5118",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-core/actions/runs/42398261494"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A710"
+    },
+    {
+      "approval_id": "A771",
+      "task_id": "KRP-M0-001",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-program",
+      "source_commit": "f4ec001447d90cb2988421526fc5819bad05a713",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-program/actions/runs/42461232903"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A711"
+    },
+    {
+      "approval_id": "A772",
+      "task_id": "KRP-M0-002",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-program",
+      "source_commit": "f4ec001447d90cb2988421526fc5819bad05a713",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-program/actions/runs/42461232903"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A712"
+    },
+    {
+      "approval_id": "A773",
+      "task_id": "KRP-M0-003",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-program",
+      "source_commit": "f4ec001447d90cb2988421526fc5819bad05a713",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-program/actions/runs/42461232903"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A713"
+    },
+    {
+      "approval_id": "A774",
+      "task_id": "KRP-M0-004",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-program",
+      "source_commit": "f4ec001447d90cb2988421526fc5819bad05a713",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-program/actions/runs/42461232736"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A714"
+    },
+    {
+      "approval_id": "A775",
+      "task_id": "KRP-ENG-001",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-program",
+      "source_commit": "0b0f18004de12820a5440f3bedfd2b031d3d6acd",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-program/actions/runs/42479226279"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A715"
+    },
+    {
+      "approval_id": "A776",
+      "task_id": "KOS-MOTION-003",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-motion",
+      "source_commit": "1acb437abc1a9c0934a0626d7b39a163947b325c",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-motion/actions/runs/42605983509"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A716"
+    },
+    {
+      "approval_id": "A777",
+      "task_id": "KOS-MIND-001",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-mind",
+      "source_commit": "8cc33291919ce5599d60351d0cf181ea19cdf0ff",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-mind/actions/runs/42219290884"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A717"
+    },
+    {
+      "approval_id": "A778",
+      "task_id": "KOS-SENSE-010",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-sense",
+      "source_commit": "a072cee8c52bc9e5f3d6d1774bb919d572108074",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sense/actions/runs/43139244187"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A718"
+    },
+    {
+      "approval_id": "A779",
+      "task_id": "KOS-MOTION-005",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-motion",
+      "source_commit": "1d4f433fa83ef05db6c14e92bd23903a5bac7dfd",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-motion/actions/runs/43695411353"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A719"
+    },
+    {
+      "approval_id": "A780",
+      "task_id": "KOS-MOTION-004",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-motion",
+      "source_commit": "6824bc853dd974f292ddba5e1c813d44b46d70de",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-motion/actions/runs/43742271912"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A720"
+    },
+    {
+      "approval_id": "A781",
+      "task_id": "KOS-SDK-001",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-sdk",
+      "source_commit": "645f984b23bca9c5e515869362693dba61cd4fec",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sdk/actions/runs/45928403191"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A721"
+    },
+    {
+      "approval_id": "A782",
+      "task_id": "KOS-SDK-002",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-sdk",
+      "source_commit": "645f984b23bca9c5e515869362693dba61cd4fec",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sdk/actions/runs/45928403191"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A722"
+    },
+    {
+      "approval_id": "A783",
+      "task_id": "KOS-SDK-003",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-sdk",
+      "source_commit": "645f984b23bca9c5e515869362693dba61cd4fec",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sdk/actions/runs/45928403191"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A723"
+    },
+    {
+      "approval_id": "A784",
+      "task_id": "KOS-SDK-005",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-sdk",
+      "source_commit": "35058598f01f03af7ee064bd22be15822d9bbceb",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-29T17:47:17Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sdk/actions/runs/46100977556"
+      ],
+      "rationale": "Carry approvals onto baseline v18; no new judgement",
+      "supersedes": "A724"
     }
   ]
 }
