@@ -539,10 +539,26 @@
       "tasks": []
     },
     {
+      "id": "V2-M2-STUDIO-001",
+      "milestone_id": "V2-M2",
+      "repo_code": "STUDIO",
+      "outcome": "Studio project and workspace contract, lifecycle model, versioning and migration rules are defined in KritvaOS/kritva-studio; any implementation that depends on the SDK is conditional on a compatible released SDK. A planning allocation at risk, not a delivery commitment.",
+      "status": "PROPOSED",
+      "tasks": []
+    },
+    {
       "id": "V2-M3-SDK-001",
       "milestone_id": "V2-M3",
       "repo_code": "SDK",
       "outcome": "Control Plane and capability adapters, conditional on an approved Control Plane API and approved upstream contracts; not implied to exist.",
+      "status": "PROPOSED",
+      "tasks": []
+    },
+    {
+      "id": "V2-M3-STUDIO-001",
+      "milestone_id": "V2-M3",
+      "repo_code": "STUDIO",
+      "outcome": "Studio capability discovery and integration contract over approved contracts (Sense 0.1.0) and the SDK boundary; draft, proposed or unavailable capabilities are shown as such and not relied on. Conditional on its upstream contracts; a planning allocation, not a delivery commitment.",
       "status": "PROPOSED",
       "tasks": []
     },

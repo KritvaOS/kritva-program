@@ -615,7 +615,9 @@
         "requires_completion_record": true
       },
       "phase_milestones": [
-        "V2-M1"
+        "V2-M1",
+        "V2-M2",
+        "V2-M3"
       ],
       "on_hold": false,
       "protected_paths": [

@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-11-29T16:55:07Z (freshness of sources is judged at this time)
+- Generated at: 2026-11-29T17:01:25Z (freshness of sources is judged at this time)
 - Baseline version: 17 (APPROVED)
 - Accepted engineering progress: 100.0% (244/244 weight (WAIVED, FAIL, stale, gated or missing earn no credit))
 - Execution reported complete: 60/60 tasks (repo-reported; not acceptance)
@@ -33,7 +33,7 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-11-29T16:55:07Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-11-29T17:01:25Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
@@ -134,7 +134,7 @@ No approved task-to-phase mapping exists (baseline tasks have no phase), so ever
 
 Joins the baseline milestones to the V2 planning layer (v2/planning/milestones.json). It is a read-only report: it adds no credit and changes no weight. Task counts and baseline weights are shown side by side; there is no per-milestone percentage. A repository milestone has no closure field, so the closure column shows the closure record of its program milestone (none until an approved COMPLETION_RECORD.md). PRE_V2 and V2_FOUNDATION are planning classifications of historical baseline milestones (D-094, D-095); a PRE_V2 milestone has no program milestone and its weight is not part of any V2 milestone. V2_REPO rows with no baselined tasks are planned repository milestones (planning only).
 
-Rows: PRE_V2 5, V2_REPO 48.
+Rows: PRE_V2 5, V2_REPO 50.
 
 | Milestone | Class | Program milestone | Workstream | Repo milestone status | Baselined tasks | Credited | Baseline weight | Accepted weight | Closure record |
 |---|---|---|---|---|---|---|---|---|---|
@@ -170,8 +170,10 @@ Rows: PRE_V2 5, V2_REPO 48.
 | V2-M2-CORE-001 | V2_REPO | V2-M2 | CORE | PROPOSED | 0 | 0 | - | - | none |
 | V2-M2-MIND-001 | V2_REPO | V2-M2 | MIND | PROPOSED | 0 | 0 | - | - | none |
 | V2-M2-SKILL-001 | V2_REPO | V2-M2 | SKILL | PROPOSED | 0 | 0 | - | - | none |
+| V2-M2-STUDIO-001 | V2_REPO | V2-M2 | STUDIO | PROPOSED | 0 | 0 | - | - | none |
 | V2-M3-COMMUNITY-001 | V2_REPO | V2-M3 | COMMUNITY | PROPOSED | 0 | 0 | - | - | none |
 | V2-M3-SKILL-001 | V2_REPO | V2-M3 | SKILL | PROPOSED | 0 | 0 | - | - | none |
+| V2-M3-STUDIO-001 | V2_REPO | V2-M3 | STUDIO | PROPOSED | 0 | 0 | - | - | none |
 | V2-M5-ACTUATOR-001 | V2_REPO | V2-M5 | ACT_INT | PROPOSED | 0 | 0 | - | - | none |
 | V2-M5-MIND-001 | V2_REPO | V2-M5 | MIND | PROPOSED | 0 | 0 | - | - | none |
 | V2-M5-MOTION-001 | V2_REPO | V2-M5 | MOTION | PROPOSED | 0 | 0 | - | - | none |
@@ -370,11 +372,11 @@ Open items derived from the program records. Owners and due dates appear only wh
 
 ## What changed
 
-Compared with the snapshot generated 2026-11-28T06:26:49Z (recorded 2026-11-28T07:00:05Z). The record is replaced only when a tracked fact changes.
+Compared with the snapshot generated 2026-11-29T17:01:02Z (recorded 2026-11-29T17:01:25Z). The record is replaced only when a tracked fact changes.
 
-- Accepted progress: 218/244 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 244/244 weight (WAIVED, FAIL, stale, gated or missing earn no credit)
-- Credited tasks: added KOS-MIND-001, KOS-MIND-M0-001, KRP-ENG-001, KRP-M0-001, KRP-M0-002, KRP-M0-003, KRP-M0-004
-- Warnings: 27 -> 18
+- Validation errors: 2 -> 0
+- Pending decisions: None -> 2
+- Pending reviews: None -> 0
 
 ## Approved plan by milestone and repository (owner-approved; no credit; not the baseline)
 

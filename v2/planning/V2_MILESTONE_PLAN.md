@@ -83,6 +83,7 @@ Exit conditions:
 | V2-M2-SKILL-001 | kritva-skill | PROPOSED | Manifest validation and lifecycle conformance tests pass; gates implemented. |
 | V2-M2-CORE-001 | kritva-core | PROPOSED | Artifact and compatibility contract published as a versioned release. |
 | V2-M2-SDK-001 | kritva-sdk | PROPOSED | Python package foundation, reproducible build, configuration, contract compatibility and Sense models over vendored pinned schemas. |
+| V2-M2-STUDIO-001 | kritva-studio | PROPOSED | Studio project and workspace contract, lifecycle model, versioning and migration rules are defined in KritvaOS/kritva-studio; any implementation that depends on the SDK is conditional on a compatible released SDK. A planning allocation at risk, not a delivery commitment. |
 
 ### V2-M3 P3 CONTROL PLANE
 
@@ -99,6 +100,7 @@ Exit conditions:
 | V2-M3-SKILL-001 | kritva-skill | PROPOSED | Skill execution exposed through the control-plane contract. |
 | V2-M3-COMMUNITY-001 | kritvaos-community | PROPOSED | Public integration guide matches the control-plane contract. |
 | V2-M3-SDK-001 | kritva-sdk | PROPOSED | Control Plane and capability adapters, conditional on an approved Control Plane API and approved upstream contracts; not implied to exist. |
+| V2-M3-STUDIO-001 | kritva-studio | PROPOSED | Studio capability discovery and integration contract over approved contracts (Sense 0.1.0) and the SDK boundary; draft, proposed or unavailable capabilities are shown as such and not relied on. Conditional on its upstream contracts; a planning allocation, not a delivery commitment. |
 
 ### V2-M4 P4 BOOKING & COMMERCIAL
 
