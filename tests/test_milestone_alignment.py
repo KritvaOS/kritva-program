@@ -103,7 +103,7 @@ class Committed(unittest.TestCase):
         r = {x["milestone"]: x for x in self.c["milestone_alignment"]}
         got = {k: (r[k]["class"], r[k]["tasks"], r[k]["weight"]) for k in ("KF-CORE-R10", "KOS-I2", "KOS-I3", "KOS-I4", "KRP-ENG")}
         self.assertEqual(got, {"KF-CORE-R10": ("PRE_V2", 9, 30), "KOS-I2": ("PRE_V2", 6, 18), "KOS-I3": ("PRE_V2", 7, 23),
-                               "KOS-I4": ("PRE_V2", 8, 30), "KRP-ENG": ("PRE_V2", 1, 3)})
+                               "KOS-I4": ("PRE_V2", 8, 30), "KRP-ENG": ("PRE_V2", 2, 8)})
 
     def _v2_repo_weight(self, suffix):
         return sum(x["weight"] or 0 for x in self.c["milestone_alignment"]

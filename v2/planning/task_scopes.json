@@ -1,7 +1,7 @@
 {
   "_note": "Task scope registry (D-164). UNREVIEWED entries are unclassifiable and fail closed. Validate with: python3 tools/task_scopes.py --check",
   "schema_version": "1.0",
-  "baseline_version": 17,
+  "baseline_version": 18,
   "repos": {
     "CORE": {
       "review": "REVIEWED",
@@ -880,6 +880,17 @@
         "tests/data/",
         "planning/milestones/V2-M3-SDK-001/MILESTONE.md",
         "planning/milestones/V2-M3-SDK-001/tasks/KOS-SDK-005/"
+      ]
+    },
+    "KRP-ENG-002": {
+      "workstream_id": "CI_DEV_INFRA",
+      "review": "REVIEWED",
+      "paths": [
+        "tools/demo_register.py",
+        "tools/consolidate_status.py",
+        "tests/test_demo_register.py",
+        "v2/tracking/demo_register.json",
+        "v2/demos/"
       ]
     }
   }

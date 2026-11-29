@@ -153,5 +153,14 @@
     "canonical_commit": "310dc5ecf40d9cb803b47e8ab1c361ce2ef244a3",
     "reason": "Baseline v17 (D-161): KOS-SDK-005 (weight 5, from PROPOSED-NEW-SDK-005) added under V2-M3-SDK-001; 59 weights unchanged; no credit changes",
     "baseline_sha256": "c7568108fe9f59d287c9bc442372bac8aca160f15bf87fb4974adb59d4d0011a"
+  },
+  {
+    "from_version": 17,
+    "to_version": 18,
+    "approver": "Dinesh",
+    "approved_at": "2026-11-29T17:47:17Z",
+    "canonical_commit": "6607a2163e722c997c5b5e0ad67df97159c461fe",
+    "reason": "Baseline v18 (D-178): KRP-ENG-002 (weight 5) added under KRP-ENG; 60 weights unchanged; no credit changes",
+    "baseline_sha256": "5289fb74a48dc7947d78a27fa6f95ffb2c31ad166746781ea28ae95b6474f1dc"
   }
 ]
