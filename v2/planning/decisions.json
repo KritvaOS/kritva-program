@@ -671,6 +671,34 @@
       "supersedes": [],
       "approval_ref": "D-171",
       "source": "Claude and ChatGPT review 2026-11-29 (advisory)"
+    },
+    {
+      "record_id": "PD-029",
+      "record_type": "DECISION",
+      "title": "Record kritva-studio as a PUBLIC repository (Studio OD-01)",
+      "status": "ACCEPTED",
+      "created_at": "2026-11-29",
+      "owner": null,
+      "decision_authority": "Dinesh",
+      "scope": {
+        "phase_ids": [
+          "V2-M1"
+        ],
+        "repo_ids": [
+          "kritva-studio"
+        ]
+      },
+      "required_action": "Resolved by D-172: the visibility class of kritva-studio is PUBLIC by owner decision (GitHub setting owner-attested, not independently verified). Not a release review, and Studio distribution, packaging and licensing plans (OD-13) stay open. No baseline, weight, approval or credit change.",
+      "blocking": false,
+      "blocks": [],
+      "evidence_refs": [
+        "D-149",
+        "D-166",
+        "D-171"
+      ],
+      "supersedes": [],
+      "approval_ref": "D-172",
+      "source": "Claude review 2026-11-29 (advisory)"
     }
   ]
 }
