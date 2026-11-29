@@ -384,7 +384,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-11-29T14:35:59Z",
+  "generated_at": "2026-11-29T14:55:35Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 60,
@@ -1091,26 +1091,26 @@
       "M1": {
         "accepted": 19,
         "baseline": 19,
-        "high": 21,
-        "low": 13,
-        "point": 17,
-        "rows": 4
+        "high": 26,
+        "low": 16,
+        "point": 21,
+        "rows": 5
       },
       "M2": {
         "accepted": 59,
         "baseline": 59,
-        "high": 58,
-        "low": 38,
-        "point": 48,
-        "rows": 10
+        "high": 65,
+        "low": 42,
+        "point": 53,
+        "rows": 11
       },
       "M3": {
         "accepted": 5,
         "baseline": 5,
-        "high": 76,
-        "low": 44,
-        "point": 59,
-        "rows": 12
+        "high": 83,
+        "low": 48,
+        "point": 64,
+        "rows": 13
       },
       "M4": {
         "accepted": 0,
@@ -1151,10 +1151,10 @@
         "accepted_tasks": 0,
         "baseline": 0,
         "baseline_tasks": 0,
-        "high": 135,
-        "low": 87,
-        "point": 111,
-        "rows": 24
+        "high": 124,
+        "low": 80,
+        "point": 102,
+        "rows": 22
       },
       "Core": {
         "accepted": 5,
@@ -1225,11 +1225,21 @@
         "low": 20,
         "point": 26,
         "rows": 5
+      },
+      "Studio": {
+        "accepted": 0,
+        "accepted_tasks": 0,
+        "baseline": 0,
+        "baseline_tasks": 0,
+        "high": 30,
+        "low": 18,
+        "point": 23,
+        "rows": 5
       }
     },
     "file": "v2/planning/SEVEN_REPO_PLAN_REGISTER.md",
-    "high": 311,
-    "low": 197,
+    "high": 330,
+    "low": 208,
     "matrix": {
       "Community": {
         "M1": {
@@ -1249,12 +1259,6 @@
           "baseline": 0,
           "point": 43,
           "rows": 9
-        },
-        "M4": {
-          "accepted": 0,
-          "baseline": 0,
-          "point": 9,
-          "rows": 2
         },
         "M5": {
           "accepted": 0,
@@ -1492,11 +1496,37 @@
           "point": 6,
           "rows": 1
         }
+      },
+      "Studio": {
+        "M1": {
+          "accepted": 0,
+          "baseline": 0,
+          "point": 4,
+          "rows": 1
+        },
+        "M2": {
+          "accepted": 0,
+          "baseline": 0,
+          "point": 5,
+          "rows": 1
+        },
+        "M3": {
+          "accepted": 0,
+          "baseline": 0,
+          "point": 5,
+          "rows": 1
+        },
+        "M4": {
+          "accepted": 0,
+          "baseline": 0,
+          "point": 9,
+          "rows": 2
+        }
       }
     },
-    "point": 253,
+    "point": 267,
     "retired_parents": 14,
-    "rows": 51,
+    "rows": 54,
     "tasks": [
       {
         "id": "PROPOSED-NEW-PROGRAM-002",
@@ -1773,7 +1803,7 @@
       {
         "id": "PROPOSED-NEW-COMMUNITY-011-01",
         "milestone": "M4",
-        "repo": "Community",
+        "repo": "Studio",
         "status": "NOT_STARTED",
         "title": "Studio workflow model",
         "weight": 5
@@ -1781,7 +1811,7 @@
       {
         "id": "PROPOSED-NEW-COMMUNITY-011-02",
         "milestone": "M4",
-        "repo": "Community",
+        "repo": "Studio",
         "status": "NOT_STARTED",
         "title": "Demonstrable Studio sample-project workflow",
         "weight": 4
@@ -1905,6 +1935,30 @@
         "status": "NOT_STARTED",
         "title": "Security, compatibility and release readiness",
         "weight": 6
+      },
+      {
+        "id": "PROPOSED-NEW-STUDIO-001",
+        "milestone": "M1",
+        "repo": "Studio",
+        "status": "NOT_STARTED",
+        "title": "Studio scope and architecture",
+        "weight": 4
+      },
+      {
+        "id": "PROPOSED-NEW-STUDIO-002",
+        "milestone": "M2",
+        "repo": "Studio",
+        "status": "NOT_STARTED",
+        "title": "Workspace and project lifecycle",
+        "weight": 5
+      },
+      {
+        "id": "PROPOSED-NEW-STUDIO-003",
+        "milestone": "M3",
+        "repo": "Studio",
+        "status": "NOT_STARTED",
+        "title": "Capability discovery and integration (conditional on approved contracts and the SDK boundary; unapproved capabilities stay blocked or deferred)",
+        "weight": 5
       }
     ],
     "titles": {
@@ -1987,11 +2041,6 @@
       "repository": "KritvaOS/kritva-connect",
       "tasks": 10,
       "workstream_id": "CONNECT"
-    },
-    {
-      "repository": "KritvaOS/kritva-studio",
-      "tasks": 4,
-      "workstream_id": "STUDIO"
     }
   ],
   "require_run_verification": true,
