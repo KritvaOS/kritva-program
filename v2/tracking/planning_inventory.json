@@ -596,9 +596,9 @@
       "credit_eligible": false,
       "source": {
         "repo": "KritvaOS/kritva-studio",
-        "commit": "d56c899585047d16c48cb4a74192ac49d2214127",
+        "commit": "f285e13bad396be2bd7b35b6ce221d4866962ec0",
         "path": "planning/TASKS.md",
-        "sha256": "1c0d15a453e086b83c09ae49a5a7089d041ebd8802fcaf8b1cea3598b6404aff"
+        "sha256": "89974fb15087a26216b6a4e4448cb3712404ac5edf4a8fadc83500c278ad9727"
       },
       "tasks": [
         {
@@ -611,13 +611,13 @@
           "task_id": "KOS-STUDIO-002",
           "title": "Workspace and project lifecycle",
           "recorded_status": "NOT_RECORDED",
-          "status_authority": "Studio owner (Dinesh); the source labels the task PROPOSED; not a program approval"
+          "status_authority": "Studio owner (Dinesh); the source labels the task APPROVED_PLAN for Part A only (owner approval of the specification, 2026-11-29, D-176); not a program acceptance"
         },
         {
           "task_id": "KOS-STUDIO-003",
           "title": "Capability discovery and integration",
           "recorded_status": "NOT_RECORDED",
-          "status_authority": "Studio owner (Dinesh); the source labels the task PROPOSED; not a program approval"
+          "status_authority": "Studio owner (Dinesh); the source labels the task APPROVED_PLAN for Part A only (owner approval of the specification, 2026-11-29, D-176); not a program acceptance"
         },
         {
           "task_id": "KOS-STUDIO-004",
