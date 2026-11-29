@@ -384,7 +384,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-11-29T02:54:23Z",
+  "generated_at": "2026-11-29T03:09:37Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 60,
@@ -738,6 +738,18 @@
       "tasks": 0,
       "weight": null,
       "workstream": "SKILL"
+    },
+    {
+      "accepted_weight": null,
+      "class": "V2_REPO",
+      "closure": "none",
+      "credited": 0,
+      "milestone": "V2-M1-STUDIO-001",
+      "program_milestone": "V2-M1",
+      "status": "PROPOSED",
+      "tasks": 0,
+      "weight": null,
+      "workstream": "STUDIO"
     },
     {
       "accepted_weight": null,
@@ -4125,7 +4137,7 @@
     "pending_reviews": 0,
     "plan_status": "PROPOSED",
     "program_start": "2026-09-14",
-    "repositories": 14
+    "repositories": 15
   },
   "warnings": [
     "ACTUATION_CONTROLS: no status source (UNVERIFIED)",

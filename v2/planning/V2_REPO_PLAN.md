@@ -29,11 +29,12 @@ Merge method: **merge** (decision PD-010 is pending). Releases use annotated Sem
 | 7 | kritva-skill | capability | kritva-core, kritva-mind, kritva-motion | REPO_CODE_OWNER, ARCHITECTURE_REVIEWER | secret-scan, commit-message-check, pr-acceptance-gate, readme-check | make check, make test-unit, make test-integration, make test-regression, make docs-check | V2-M0, V2-M1, V2-M2, V2-M3, V2-M5, V2-M8 |
 | 8 | kritva-control-plane-api | contract | kritva-program | REPO_CODE_OWNER, ARCHITECTURE_REVIEWER | secret-scan, commit-message-check, readme-check | make check, make docs-check |  |
 | 9 | kritva-sdk | library | kritva-sense | REPO_CODE_OWNER, ARCHITECTURE_REVIEWER | secret-scan, commit-message-check, pr-acceptance-gate, readme-check | make check, make test-unit, make test-integration, make test-regression, make docs-check | V2-M1, V2-M2, V2-M3, V2-M5, V2-M7, V2-M8 |
-| 10 | kritva-actuator | hardware-interface | kritva-core, kritva-motion | REPO_CODE_OWNER, ARCHITECTURE_REVIEWER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make test-unit, make test-regression, make docs-check | V2-M5, V2-M6 |
-| 11 | kritva-actuator-embedded (HOLD) | firmware | kritva-actuator | REPO_CODE_OWNER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make test-unit, make test-regression | V2-M6 |
-| 12 | kritva-actuator-l (HOLD) | mechanical | kritva-actuator | REPO_CODE_OWNER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make docs-check | V2-M6 |
-| 13 | kritva-actuator-m (HOLD) | mechanical | kritva-actuator | REPO_CODE_OWNER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make docs-check | V2-M6 |
-| 14 | kritva-actuator-s (HOLD) | mechanical | kritva-actuator | REPO_CODE_OWNER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make docs-check | V2-M6 |
+| 10 | kritva-studio | application | kritva-sdk | REPO_CODE_OWNER, ARCHITECTURE_REVIEWER | secret-scan, commit-message-check, readme-check | make check | V2-M1 |
+| 11 | kritva-actuator | hardware-interface | kritva-core, kritva-motion | REPO_CODE_OWNER, ARCHITECTURE_REVIEWER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make test-unit, make test-regression, make docs-check | V2-M5, V2-M6 |
+| 12 | kritva-actuator-embedded (HOLD) | firmware | kritva-actuator | REPO_CODE_OWNER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make test-unit, make test-regression | V2-M6 |
+| 13 | kritva-actuator-l (HOLD) | mechanical | kritva-actuator | REPO_CODE_OWNER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make docs-check | V2-M6 |
+| 14 | kritva-actuator-m (HOLD) | mechanical | kritva-actuator | REPO_CODE_OWNER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make docs-check | V2-M6 |
+| 15 | kritva-actuator-s (HOLD) | mechanical | kritva-actuator | REPO_CODE_OWNER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make docs-check | V2-M6 |
 
 ## Repository registry
 
@@ -48,6 +49,7 @@ Merge method: **merge** (decision PD-010 is pending). Releases use annotated Sem
 | kritva-skill | SKILL | SKILL | KOS-SKILL | no (planning only) |
 | kritva-control-plane-api | CPAPI | CONTROL_PLANE_API | KOS-CPAPI | no (planning only) |
 | kritva-sdk | SDK | SDK | KOS-SDK | no (planning only) |
+| kritva-studio | STUDIO | STUDIO | KOS-STUDIO | no (planning only) |
 | kritva-actuator | ACTUATOR | ACT_INT | ACT-INT | no (planning only) |
 | kritva-actuator-embedded | EMBEDDED | ACT_EMB | ACT-EMB | no (planning only) |
 | kritva-actuator-l | ACTL | ACT_L | ACT-L | no (planning only) |
@@ -123,6 +125,10 @@ Merge method: **merge** (decision PD-010 is pending). Releases use annotated Sem
 - V2-M5-SDK-001 (2027-07-16, PROPOSED): Simulation adapter and reproducible examples, conditional on an approved simulation interface; evidence labelled simulation.
 - V2-M7-SDK-001 (2027-09-15, PROPOSED): Telemetry, event and result interfaces where approved upstream contracts define them (software scope).
 - V2-M8-SDK-001 (2027-10-14, PROPOSED): Security, compatibility and release readiness review complete.
+
+### kritva-studio
+
+- V2-M1-STUDIO-001 (2026-12-31, PROPOSED): Studio scope, architecture and capability integration boundaries are defined in KritvaOS/kritva-studio; the initial Studio implementation plan and its project and workspace contracts are reviewed and approved.
 
 ### kritva-actuator
 
