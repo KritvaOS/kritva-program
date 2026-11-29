@@ -728,6 +728,40 @@
       "supersedes": [],
       "approval_ref": "D-173",
       "source": "Claude review 2026-11-29 (advisory)"
+    },
+    {
+      "record_id": "PD-031",
+      "record_type": "DECISION",
+      "title": "Allocate program milestones for the Studio tasks (Studio OD-12)",
+      "status": "ACCEPTED",
+      "created_at": "2026-11-29",
+      "owner": null,
+      "decision_authority": "Dinesh",
+      "scope": {
+        "phase_ids": [
+          "V2-M1",
+          "V2-M2",
+          "V2-M3",
+          "V2-M4"
+        ],
+        "repo_ids": [
+          "kritva-studio"
+        ]
+      },
+      "required_action": "Resolved by D-174: KOS-STUDIO-002 to V2-M2 (V2-M2-STUDIO-001, at risk because no SDK release exists) and KOS-STUDIO-003 to V2-M3 (V2-M3-STUDIO-001, limited to approved contracts and the SDK boundary) as planning allocations; KOS-STUDIO-001 stays under V2-M1-STUDIO-001; KOS-STUDIO-004 stays unallocated until the D-144 re-plan resolves the M4 scope. KOS-STUDIO-002 and 003 stay PROPOSED. No task approval, baseline, weight or credit change.",
+      "blocking": false,
+      "blocks": [],
+      "evidence_refs": [
+        "D-144",
+        "D-160",
+        "D-167",
+        "D-170",
+        "D-171",
+        "D-173"
+      ],
+      "supersedes": [],
+      "approval_ref": "D-174",
+      "source": "Claude and ChatGPT review 2026-11-29 (advisory)"
     }
   ]
 }

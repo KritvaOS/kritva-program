@@ -29,7 +29,7 @@ Merge method: **merge** (decision PD-010 is pending). Releases use annotated Sem
 | 7 | kritva-skill | capability | kritva-core, kritva-mind, kritva-motion | REPO_CODE_OWNER, ARCHITECTURE_REVIEWER | secret-scan, commit-message-check, pr-acceptance-gate, readme-check | make check, make test-unit, make test-integration, make test-regression, make docs-check | V2-M0, V2-M1, V2-M2, V2-M3, V2-M5, V2-M8 |
 | 8 | kritva-control-plane-api | contract | kritva-program | REPO_CODE_OWNER, ARCHITECTURE_REVIEWER | secret-scan, commit-message-check, readme-check | make check, make docs-check |  |
 | 9 | kritva-sdk | library | kritva-sense | REPO_CODE_OWNER, ARCHITECTURE_REVIEWER | secret-scan, commit-message-check, pr-acceptance-gate, readme-check | make check, make test-unit, make test-integration, make test-regression, make docs-check | V2-M1, V2-M2, V2-M3, V2-M5, V2-M7, V2-M8 |
-| 10 | kritva-studio | application | kritva-sdk | REPO_CODE_OWNER, ARCHITECTURE_REVIEWER | secret-scan, commit-message-check, readme-check | make check | V2-M1 |
+| 10 | kritva-studio | application | kritva-sdk | REPO_CODE_OWNER, ARCHITECTURE_REVIEWER | secret-scan, commit-message-check, readme-check | make check | V2-M1, V2-M2, V2-M3 |
 | 11 | kritva-actuator | hardware-interface | kritva-core, kritva-motion | REPO_CODE_OWNER, ARCHITECTURE_REVIEWER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make test-unit, make test-regression, make docs-check | V2-M5, V2-M6 |
 | 12 | kritva-actuator-embedded (HOLD) | firmware | kritva-actuator | REPO_CODE_OWNER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make test-unit, make test-regression | V2-M6 |
 | 13 | kritva-actuator-l (HOLD) | mechanical | kritva-actuator | REPO_CODE_OWNER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make docs-check | V2-M6 |
@@ -129,6 +129,8 @@ Merge method: **merge** (decision PD-010 is pending). Releases use annotated Sem
 ### kritva-studio
 
 - V2-M1-STUDIO-001 (2026-12-31, PROPOSED): Studio scope, architecture and capability integration boundaries are defined in KritvaOS/kritva-studio; the initial Studio implementation plan and its project and workspace contracts are reviewed and approved.
+- V2-M2-STUDIO-001 (2027-02-15, PROPOSED): Studio project and workspace contract, lifecycle model, versioning and migration rules are defined in KritvaOS/kritva-studio; any implementation that depends on the SDK is conditional on a compatible released SDK. A planning allocation at risk, not a delivery commitment.
+- V2-M3-STUDIO-001 (2027-04-15, PROPOSED): Studio capability discovery and integration contract over approved contracts (Sense 0.1.0) and the SDK boundary; draft, proposed or unavailable capabilities are shown as such and not relied on. Conditional on its upstream contracts; a planning allocation, not a delivery commitment.
 
 ### kritva-actuator
 
