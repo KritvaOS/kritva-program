@@ -32,9 +32,10 @@ REPOS = {
     "Motion": ("KritvaOS/kritva-motion", "kritva-motion", "MOTION"),
     "Skill": ("KritvaOS/kritva-skill", "kritva-skill", "SKILL"),
     "SDK": ("KritvaOS/kritva-sdk", "kritva-sdk", "SDK"),
+    "Studio": ("KritvaOS/kritva-studio", "kritva-studio", "STUDIO"),
 }
 _NOTE_KEY = {"Core": r"CORE", "Community": r"COMMUNITY|KOS-I\d", "Sense": r"SENSE", "Mind": r"MIND",
-             "Motion": r"MOTION", "Skill": r"SKILL", "SDK": r"SDK", "Program": r"KRP"}
+             "Motion": r"MOTION", "Skill": r"SKILL", "SDK": r"SDK", "Studio": r"STUDIO", "Program": r"KRP"}
 
 
 def _titles(c):

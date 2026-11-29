@@ -68,9 +68,9 @@ class RegisterTests(unittest.TestCase):
     def test_counts_and_totals(self):
         planned = [r for r in self.rows if r["record_type"] == "PLANNING_TASK"]
         retired = [r for r in self.rows if r["record_type"] == "RETIRED_PARENT"]
-        self.assertEqual(len(planned), 51)
+        self.assertEqual(len(planned), 54)
         self.assertEqual(len(retired), 14)
-        self.assertEqual((sum(int(r["weight_point"]) for r in planned), sum(int(r["low"]) for r in planned), sum(int(r["high"]) for r in planned)), (253, 197, 311))
+        self.assertEqual((sum(int(r["weight_point"]) for r in planned), sum(int(r["low"]) for r in planned), sum(int(r["high"]) for r in planned)), (267, 208, 330))
 
     def test_summary_matches_baseline_split(self):
         base = {"by_milestone": {"V2-M1-SENSE-001": {"weight": 5, "accepted_weight": 5, "weighted": True},
@@ -78,9 +78,9 @@ class RegisterTests(unittest.TestCase):
                                  "KOS-I2": {"weight": 18, "accepted_weight": 18, "weighted": True}}}
         s = plan_register.summary(self.rows, base)
         self.assertEqual((s["v2_baseline_weight"], s["v2_accepted_weight"]), (24, 19))
-        self.assertEqual(s["point"], 253)
+        self.assertEqual(s["point"], 267)
         self.assertEqual(s["by_milestone"]["M2"]["baseline"], 19)
-        self.assertEqual(sum(v["point"] for v in s["by_repo"].values()), 253)
+        self.assertEqual(sum(v["point"] for v in s["by_repo"].values()), 267)
 
     def test_sdk_rows_are_registered_with_planning_only_weight(self):
         sdk = [r for r in self.rows if r["record_type"] == "PLANNING_TASK" and r["repo"] == "SDK"]
@@ -92,6 +92,17 @@ class RegisterTests(unittest.TestCase):
         self.assertEqual(sum(int(r["weight_point"]) for r in sdk if r["id"] in six), 18)
         s = plan_register.summary(self.rows, {"by_milestone": {}})
         self.assertEqual(s["by_repo"]["SDK"]["point"], 43)
+
+    def test_studio_rows_are_registered_with_planning_only_weight(self):
+        studio = [r for r in self.rows if r["record_type"] == "PLANNING_TASK" and r["repo"] == "Studio"]
+        self.assertEqual({r["id"] for r in studio}, {"PROPOSED-NEW-STUDIO-001", "PROPOSED-NEW-STUDIO-002", "PROPOSED-NEW-STUDIO-003",
+                                                      "PROPOSED-NEW-COMMUNITY-011-01", "PROPOSED-NEW-COMMUNITY-011-02"})
+        self.assertEqual((sum(int(r["weight_point"]) for r in studio), sum(int(r["low"]) for r in studio), sum(int(r["high"]) for r in studio)), (23, 18, 30))
+        self.assertTrue(all(r["credit"] == "0" and r["plan_state"] == "APPROVED_PLAN" for r in studio))
+        community = [r for r in self.rows if r["record_type"] == "PLANNING_TASK" and r["repo"] == "Community"]
+        self.assertFalse([r for r in community if r["id"].startswith("PROPOSED-NEW-COMMUNITY-011")])
+        s = plan_register.summary(self.rows, {"by_milestone": {}})
+        self.assertEqual(s["by_repo"]["Studio"]["point"], 23)
 
     def test_view_lines_state_no_credit(self):
         base = {"by_milestone": {"V2-M1-SENSE-001": {"weight": 5, "accepted_weight": 5, "weighted": True}}}

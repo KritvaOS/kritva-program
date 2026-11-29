@@ -15,7 +15,7 @@ from pathlib import Path
 FILE = "v2/planning/SEVEN_REPO_PLAN_REGISTER.md"
 COLS = ["record_type", "id", "repo", "milestone", "title", "parent_id", "weight_point", "low", "high",
         "plan_state", "execution_status", "credit", "counted", "dependencies"]
-REPOS = ["Program", "Core", "Community", "Sense", "Mind", "Motion", "Skill", "SDK"]
+REPOS = ["Program", "Core", "Community", "Sense", "Mind", "Motion", "Skill", "SDK", "Studio"]
 V2_MILESTONE = re.compile(r"^V2-(M\d+)-")
 
 

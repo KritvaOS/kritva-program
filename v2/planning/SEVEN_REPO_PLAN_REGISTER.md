@@ -27,7 +27,7 @@ Out of scope, aligned separately: kritva-enterprise_program, kritva-raas, all me
 
 Source commits when this was prepared (local main, equal to GitHub main): kritva-program 4a35519870b44e83c5cffb4e53e630f11434ec51; kritva-core 9fe6aa65303cae1bfe8a9d428f0dc0b32e649073; kritvaos-community a4d4fbfaaddb684bae971f2081f5ca5f678d9be5; kritva-sense ddf95185341656bea5f26b2f9196838321853852; kritva-motion cc4503f0b43a3c4e43ed69daf8b557806c28d377; kritva-mind 8cc33291919ce5599d60351d0cf181ea19cdf0ff; kritva-skill c17192001f6c672819589857e8644ad21573d8d8.
 
-D-151 re-homed six D-109 SDK rows from Community to the SDK repository (IDs and weights unchanged) and D-153 added eight SDK planning rows (40 weight) and authorized this register change; the register therefore now covers eight repositories (kritva-sdk added). The seven-repository title is historical.
+D-151 re-homed six D-109 SDK rows from Community to the SDK repository (IDs and weights unchanged) and D-153 added eight SDK planning rows (40 weight) and authorized this register change; the register therefore covered eight repositories (kritva-sdk added). D-170 re-homes the two D-109 Studio rows to the Studio repository (IDs and weights unchanged) and adds three Studio planning rows (14 weight), so the register now covers nine repositories (kritva-studio added). The seven-repository title is historical.
 
 ## 1. Reconciliation totals
 
@@ -36,7 +36,8 @@ D-151 re-homed six D-109 SDK rows from Community to the SDK repository (IDs and 
 | Original planning rows | 20 | 107 | 84 | 131 |
 | Approved child rows | 26 | 121 | 95 | 147 |
 | New SDK planning rows (D-153) | 5 | 25 | 18 | 33 |
-| Counted planning register | 51 | 253 | 197 | 311 |
+| New Studio planning rows (D-170) | 3 | 14 | 11 | 19 |
+| Counted planning register | 54 | 267 | 208 | 330 |
 | Retired parents (not counted) | 14 | - | - | - |
 | Moved to the baseline in v11 (D-117, not counted) | 10 | 34 | 24 | 44 |
 | Of those, descoped and removed from baseline v12 (D-119, not counted) | 1 | 2 | 1 | 3 |
@@ -51,14 +52,14 @@ V2 baseline (v11, once frozen) is separate: 101 V2 weight, 54 accepted, 23 task 
 | Milestone | Rows | Point | Low | High | V2 baseline | Accepted |
 |---|---:|---:|---:|---:|---:|---:|
 | M0 | 0 | 0 | 0 | 0 | 32 | 0 |
-| M1 | 4 | 17 | 13 | 21 | 19 | 10 |
-| M2 | 10 | 48 | 38 | 58 | 46 | 19 |
-| M3 | 12 | 59 | 44 | 76 | 5 | 0 |
+| M1 | 5 | 21 | 16 | 26 | 19 | 10 |
+| M2 | 11 | 53 | 42 | 65 | 46 | 19 |
+| M3 | 13 | 64 | 48 | 83 | 5 | 0 |
 | M4 | 4 | 18 | 14 | 22 | 0 | 0 |
 | M5 | 10 | 53 | 41 | 65 | 5 | 5 |
 | M7 | 4 | 17 | 13 | 21 | 9 | 9 |
 | M8 | 7 | 41 | 34 | 48 | 11 | 11 |
-| Total | 51 | 253 | 197 | 311 | 127 | 54 |
+| Total | 54 | 267 | 208 | 330 | 127 | 54 |
 
 M6 is excluded (HOLD). M4 reuses the ID as Developer Experience and Ecosystem.
 
@@ -82,13 +83,14 @@ Milestone titles used by this plan (status views show these titles). Booking and
 |---|---:|---:|---:|---:|
 | Program | 1 | 5 | 4 | 6 |
 | Core | 2 | 11 | 9 | 13 |
-| Community | 24 | 111 | 87 | 135 |
+| Community | 22 | 102 | 80 | 124 |
 | Sense | 0 | 0 | 0 | 0 |
 | Mind | 8 | 45 | 35 | 55 |
 | Motion | 2 | 12 | 10 | 14 |
 | Skill | 5 | 26 | 20 | 33 |
 | SDK | 9 | 43 | 32 | 55 |
-| Total | 51 | 253 | 197 | 311 |
+| Studio | 5 | 23 | 18 | 30 |
+| Total | 54 | 267 | 208 | 330 |
 
 ## 4. Column definitions
 
@@ -139,8 +141,8 @@ Titles and execution statuses are register-friendly summaries. Before relying on
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-009-02 | Community | M3 | Authorization allow/deny conformance tests | PROPOSED-NEW-COMMUNITY-009 | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-009-01 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-010-01 | Community | M3 | Control Plane service conformance harness and traceability | PROPOSED-NEW-COMMUNITY-010 | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-009-02 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-010-02 | Community | M3 | API, lifecycle and authorization integration tests | PROPOSED-NEW-COMMUNITY-010 | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-010-01 |
-| PLANNING_TASK | PROPOSED-NEW-COMMUNITY-011-01 | Community | M4 | Studio workflow model | PROPOSED-NEW-COMMUNITY-011 | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-010-02 |
-| PLANNING_TASK | PROPOSED-NEW-COMMUNITY-011-02 | Community | M4 | Demonstrable Studio sample-project workflow | PROPOSED-NEW-COMMUNITY-011 | 4 | 3 | 5 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-011-01 |
+| PLANNING_TASK | PROPOSED-NEW-COMMUNITY-011-01 | Studio | M4 | Studio workflow model | PROPOSED-NEW-COMMUNITY-011 | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-010-02 |
+| PLANNING_TASK | PROPOSED-NEW-COMMUNITY-011-02 | Studio | M4 | Demonstrable Studio sample-project workflow | PROPOSED-NEW-COMMUNITY-011 | 4 | 3 | 5 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-011-01 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-012-01 | SDK | M4 | SDK developer API and CLI | PROPOSED-NEW-COMMUNITY-012 | 4 | 3 | 5 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-011-02 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-012-02 | SDK | M4 | SDK examples, documentation and clean-environment tests | PROPOSED-NEW-COMMUNITY-012 | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-012-01 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-013-01 | Community | M5 | Simulator job execution orchestration | PROPOSED-NEW-COMMUNITY-013 | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-012-02 |
@@ -236,3 +238,13 @@ One planning row was removed from the counted register when baseline v17 added t
 | Baseline task | Former register row | Repo | Baseline milestone | Weight | Range |
 |---|---|---|---|---:|---|
 | KOS-SDK-005 | PROPOSED-NEW-SDK-005 | SDK | V2-M3-SDK-001 | 5 | 4-6 |
+
+## 14. New Studio planning rows (D-170)
+
+Three planning rows added by D-170 for the kritva-studio tasks KOS-STUDIO-001, 002 and 003, each with the register ID PROPOSED-NEW-STUDIO-nnn for the task KOS-STUDIO-nnn of the same number (registers and inventory stay separate records). 14 weight [11-19] is new; the owner approves it when he merges the D-170 pull request. The two D-109 Studio rows PROPOSED-NEW-COMMUNITY-011-01 and 011-02 (9 weight) moved from Community to Studio with their IDs, weights and M4 milestone unchanged; they are not new weight and no Community total counts them any more. KOS-STUDIO-004 has no row of its own: its scope is carried by those two rows (D-169), so no acceptance criterion is weighted twice. Each new row is APPROVED_PLAN with credit 0 and is a planning anchor: the M1, M2 and M3 values are register milestone columns, not approved allocations of KOS-STUDIO-002 or 003 to a repository milestone, and APPROVED_PLAN is a register state that does not approve the repository task, which stays PROPOSED in kritva-studio until the owner approves it. Row 003 is conditional: it may be completed against available, approved interfaces (the Sense contract and the SDK boundary); integration with a capability whose contract is not approved stays blocked or deferred.
+
+| record_type | id | repo | milestone | title | parent_id | weight_point | low | high | plan_state | execution_status | credit | counted | dependencies |
+|---|---|---|---|---|---|---:|---:|---:|---|---|---:|---|---|
+| PLANNING_TASK | PROPOSED-NEW-STUDIO-001 | Studio | M1 | Studio scope and architecture |  | 4 | 3 | 5 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: none |
+| PLANNING_TASK | PROPOSED-NEW-STUDIO-002 | Studio | M2 | Workspace and project lifecycle |  | 5 | 4 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-STUDIO-001 |
+| PLANNING_TASK | PROPOSED-NEW-STUDIO-003 | Studio | M3 | Capability discovery and integration (conditional on approved contracts and the SDK boundary; unapproved capabilities stay blocked or deferred) |  | 5 | 4 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-STUDIO-001 |

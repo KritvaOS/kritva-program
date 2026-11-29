@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-11-29T14:35:59Z (freshness of sources is judged at this time)
+- Generated at: 2026-11-29T14:55:35Z (freshness of sources is judged at this time)
 - Baseline version: 17 (APPROVED)
 - Accepted engineering progress: 100.0% (244/244 weight (WAIVED, FAIL, stale, gated or missing earn no credit))
 - Execution reported complete: 60/60 tasks (repo-reported; not acceptance)
@@ -33,7 +33,7 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-11-29T14:35:59Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-11-29T14:55:35Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
@@ -309,6 +309,7 @@ Approved plan rows (no credit). Weights are planning estimates. Status is the ex
 | M1 | Community | PROPOSED-NEW-COMMUNITY-018-01 | Capability contract inventory and compatibility matrix | 4 | NOT_STARTED |
 | M1 | Community | PROPOSED-NEW-COMMUNITY-018-02 | Automated version and pin compatibility checks | 4 | NOT_STARTED |
 | M1 | Skill | KOS-SKILL-001 | Skill foundational contract and capability integration | 5 | IN_PROGRESS |
+| M1 | Studio | PROPOSED-NEW-STUDIO-001 | Studio scope and architecture | 4 | NOT_STARTED |
 | M2 | Core | PROPOSED-NEW-CORE-002 | Core build and artifact integration | 5 | NOT_STARTED |
 | M2 | Community | PROPOSED-NEW-COMMUNITY-003-01 | Build artifact handoff specification and metadata | 4 | NOT_STARTED |
 | M2 | Community | PROPOSED-NEW-COMMUNITY-003-02 | Reproducible integration build and artifact hash | 5 | NOT_STARTED |
@@ -319,6 +320,7 @@ Approved plan rows (no credit). Weights are planning estimates. Status is the ex
 | M2 | Mind | PROPOSED-NEW-MIND-003-01 | Context lifecycle model | 5 | NOT_STARTED |
 | M2 | Mind | PROPOSED-NEW-MIND-003-02 | Edge and Hybrid context conformance fixtures | 5 | NOT_STARTED |
 | M2 | Skill | PROPOSED-NEW-SKILL-002 | Skill build and package integration | 4 | NOT_STARTED |
+| M2 | Studio | PROPOSED-NEW-STUDIO-002 | Workspace and project lifecycle | 5 | NOT_STARTED |
 | M3 | Community | PROPOSED-NEW-COMMUNITY-006 | Control Plane service conformance | 5 | NOT_STARTED |
 | M3 | Community | PROPOSED-NEW-COMMUNITY-007-01 | Control Plane API resource model and versioning | 5 | NOT_STARTED |
 | M3 | Community | PROPOSED-NEW-COMMUNITY-007-02 | API schema validation and compatibility fixtures | 4 | NOT_STARTED |
@@ -331,10 +333,11 @@ Approved plan rows (no credit). Weights are planning estimates. Status is the ex
 | M3 | Skill | PROPOSED-NEW-SKILL-003 | Skill Control Plane registration and consumption | 5 | NOT_STARTED |
 | M3 | SDK | PROPOSED-NEW-SDK-004 | Control Plane client and transport foundation (excludes job operations; conditional on an approved Control Plane API) | 5 | NOT_STARTED |
 | M3 | SDK | PROPOSED-NEW-SDK-009 | Motion, Mind and Skill adapters (conditional on approved, tagged component contracts) | 6 | NOT_STARTED |
-| M4 | Community | PROPOSED-NEW-COMMUNITY-011-01 | Studio workflow model | 5 | NOT_STARTED |
-| M4 | Community | PROPOSED-NEW-COMMUNITY-011-02 | Demonstrable Studio sample-project workflow | 4 | NOT_STARTED |
+| M3 | Studio | PROPOSED-NEW-STUDIO-003 | Capability discovery and integration (conditional on approved contracts and the SDK boundary; unapproved capabilities stay blocked or deferred) | 5 | NOT_STARTED |
 | M4 | SDK | PROPOSED-NEW-COMMUNITY-012-01 | SDK developer API and CLI | 4 | NOT_STARTED |
 | M4 | SDK | PROPOSED-NEW-COMMUNITY-012-02 | SDK examples, documentation and clean-environment tests | 5 | NOT_STARTED |
+| M4 | Studio | PROPOSED-NEW-COMMUNITY-011-01 | Studio workflow model | 5 | NOT_STARTED |
+| M4 | Studio | PROPOSED-NEW-COMMUNITY-011-02 | Demonstrable Studio sample-project workflow | 4 | NOT_STARTED |
 | M5 | Community | PROPOSED-NEW-COMMUNITY-013-01 | Simulator job execution orchestration | 5 | NOT_STARTED |
 | M5 | Community | PROPOSED-NEW-COMMUNITY-013-02 | Deterministic execution and result handoff | 5 | NOT_STARTED |
 | M5 | Mind | KOS-MIND-005 | Mind execution and runtime integration | 6 | NOT_STARTED |
@@ -377,31 +380,32 @@ Compared with the snapshot generated 2026-11-28T06:26:49Z (recorded 2026-11-28T0
 
 Source: [SEVEN_REPO_PLAN_REGISTER.md](../planning/SEVEN_REPO_PLAN_REGISTER.md), recorded as an owner-approved planning record in D-109. Planning weights are estimates, not baseline weights: they earn no credit and are not part of the 155/171 figure above. Each row below keeps the V2 baseline and the approved plan in separate columns.
 
-V2 baseline weight 140 (140 accepted). Approved plan 51 rows, 253 [197-311] (14 retired parents not counted). Total V2 plan weight 393 [337-451]; provisional accepted share 140/393 = 35.6% [31.0%-41.5%].
+V2 baseline weight 140 (140 accepted). Approved plan 54 rows, 267 [208-330] (14 retired parents not counted). Total V2 plan weight 407 [348-470]; provisional accepted share 140/407 = 34.4% [29.8%-40.2%].
 
 | Milestone | V2 baseline weight | Accepted weight | Plan rows | Plan weight [low-high] | Total plan weight |
 |---|---|---|---|---|---|
 | M0 | 32 | 32 | 0 | 0 [0-0] | 32 |
-| M1 | 19 | 19 | 4 | 17 [13-21] | 36 |
-| M2 | 59 | 59 | 10 | 48 [38-58] | 107 |
-| M3 | 5 | 5 | 12 | 59 [44-76] | 64 |
+| M1 | 19 | 19 | 5 | 21 [16-26] | 40 |
+| M2 | 59 | 59 | 11 | 53 [42-65] | 112 |
+| M3 | 5 | 5 | 13 | 64 [48-83] | 69 |
 | M4 | 0 | 0 | 4 | 18 [14-22] | 18 |
 | M5 | 5 | 5 | 10 | 53 [41-65] | 58 |
 | M7 | 9 | 9 | 4 | 17 [13-21] | 26 |
 | M8 | 11 | 11 | 7 | 41 [34-48] | 52 |
-| Total | 140 | 140 | 51 | 253 [197-311] | 393 |
+| Total | 140 | 140 | 54 | 267 [208-330] | 407 |
 
 | Repository | Plan rows | Plan weight [low-high] |
 |---|---|---|
 | Program | 1 | 5 [4-6] |
 | Core | 2 | 11 [9-13] |
-| Community | 24 | 111 [87-135] |
+| Community | 22 | 102 [80-124] |
 | Sense | 0 | 0 [0-0] |
 | Mind | 8 | 45 [35-55] |
 | Motion | 2 | 12 [10-14] |
 | Skill | 5 | 26 [20-33] |
 | SDK | 9 | 43 [32-55] |
-| Total | 51 | 253 [197-311] |
+| Studio | 5 | 23 [18-30] |
+| Total | 54 | 267 [208-330] |
 
 V2-M6 (physical validation) is on HOLD and excluded. Mechanical, actuator, kritva-enterprise_program and kritva-raas work are outside this plan.
 
