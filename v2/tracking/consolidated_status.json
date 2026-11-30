@@ -36,7 +36,7 @@
     },
     "KRP-ENG": {
       "accepted_weight": 3,
-      "complete": 1,
+      "complete": 2,
       "credited": 1,
       "tasks": 2,
       "weight": 8,
@@ -206,7 +206,7 @@
   "by_phase": {
     "UNMAPPED": {
       "accepted_weight": 244,
-      "complete": 60,
+      "complete": 61,
       "credited": 60,
       "tasks": 61,
       "weight": 249,
@@ -216,7 +216,7 @@
   "by_workstream": {
     "CI_DEV_INFRA": {
       "accepted_weight": 18,
-      "complete": 5,
+      "complete": 6,
       "credited": 5,
       "tasks": 6,
       "weight": 23,
@@ -281,11 +281,10 @@
   },
   "changes": {
     "items": [
-      "Accepted progress: 244/244 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 244/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
-      "Warnings: 18 -> 19"
+      "Warnings: 19 -> 18"
     ],
-    "recorded_at": "2026-11-29T17:47:17Z",
-    "since": "2026-11-29T17:29:29Z"
+    "recorded_at": "2026-11-30T10:05:16Z",
+    "since": "2026-11-30T02:57:17Z"
   },
   "currency_impact": {
     "rule": "commit-gap",
@@ -515,8 +514,8 @@
         "state": "CURRENT"
       },
       "KRP-ENG-002": {
-        "reason": "the owning workstream's report does not list this task",
-        "state": "NOT_IN_REPORT"
+        "reason": "nothing in the task's scope changed since the report",
+        "state": "CURRENT"
       },
       "KRP-M0-001": {
         "reason": "nothing in the task's scope changed since the report",
@@ -738,7 +737,7 @@
   },
   "errors": [],
   "evidence_health": [
-    "KRP-ENG-002: no current report from the owning workstream"
+    "KRP-ENG-002: evidence reported (OWN, run 46344219194 at de8264f; run confirmed against GitHub) but no central approval is recorded, so zero credit until approved"
   ],
   "gates": [
     {
@@ -833,7 +832,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-11-30T02:57:17Z",
+  "generated_at": "2026-11-30T10:05:17Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 61,
@@ -842,7 +841,7 @@
     },
     "execution_complete": {
       "note": "reported by repos; not acceptance",
-      "tasks_complete": 60,
+      "tasks_complete": 61,
       "tasks_total": 61
     },
     "release_readiness": {
@@ -2624,38 +2623,45 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 38,
+        "age_hours": 0,
         "ahead_by": 2,
         "changed_files": [
           "status/README.md",
-          "status/status.json"
+          "status/status.json",
+          "v2/tracking/evidence_map_proposal.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-11-28T12:29:23Z",
-        "fetched_head": "b58419935461c6bd72d7ebf8f12b6981347d3876",
-        "freshness": "WARN",
-        "gap_kind": "STATUS_ONLY",
+        "fetched_at": "2026-11-30T10:04:51Z",
+        "fetched_head": "c2326e6b5147ea39909492f7d6c0f178a408b969",
+        "freshness": "FRESH",
+        "gap_kind": "OTHER_FILES",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-program",
-        "report_source_commit": "fc448ec7713d8275c5849aa4120640993d3f746c",
-        "status_only": true,
+        "report_source_commit": "de8264f3c459ff620584908f1e2faa4eeca57880",
+        "status_only": false,
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 38,
-        "ahead_by": 12,
+        "age_hours": 0,
+        "ahead_by": 20,
         "changed_files": [
+          "AGENTS.md",
           "ARCHITECTURE.md",
           "CONTRIBUTING.md",
           "README.md",
+          "planning/AGENT_RULES.md",
+          "planning/GIT_COMMIT_STEP.md",
           "planning/README.md",
           "planning/TASKS.md",
+          "planning/milestones/KOS-I4/GIT_COMMIT_STEP.md",
+          "status/STATUS.md",
+          "status/program_snapshot.json",
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-11-28T12:29:23Z",
-        "fetched_head": "f3c2af33f823ed75ee650532727fd6ae0c78d7c8",
-        "freshness": "WARN",
+        "fetched_at": "2026-11-30T10:04:51Z",
+        "fetched_head": "6ab0403f7bd848497f926e82f03b2218f3b70018",
+        "freshness": "FRESH",
         "gap_kind": "OTHER_FILES",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritvaos-community",
@@ -2664,15 +2670,15 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 38,
+        "age_hours": 0,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-11-28T12:29:23Z",
+        "fetched_at": "2026-11-30T10:04:51Z",
         "fetched_head": "42253f9d9a81dd0823d383895d3c3f34d9a236bd",
-        "freshness": "WARN",
+        "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-core",
@@ -2681,8 +2687,8 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 38,
-        "ahead_by": 4,
+        "age_hours": 0,
+        "ahead_by": 6,
         "changed_files": [
           "status/README.md",
           "status/STATUS.md",
@@ -2690,9 +2696,9 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-11-28T12:29:23Z",
-        "fetched_head": "8ee12b130333d7db0d3a8fddb3e6a97f4eb96802",
-        "freshness": "WARN",
+        "fetched_at": "2026-11-30T10:04:51Z",
+        "fetched_head": "f7160641b1096f4eb529b4f850ff2ad2bd1c132e",
+        "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-mind",
@@ -2701,15 +2707,15 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 38,
+        "age_hours": 0,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-11-28T12:29:23Z",
+        "fetched_at": "2026-11-30T10:04:51Z",
         "fetched_head": "1b39e1dbc452bfced16fcb18e0ed260acafab424",
-        "freshness": "WARN",
+        "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-motion",
@@ -2718,15 +2724,16 @@
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 38,
-        "ahead_by": 2,
+        "age_hours": 0,
+        "ahead_by": 4,
         "changed_files": [
+          "status/README.md",
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-11-28T12:29:23Z",
-        "fetched_head": "3fe0205ac0a385cc1c34f712f9d2108a338f0a45",
-        "freshness": "WARN",
+        "fetched_at": "2026-11-30T10:04:51Z",
+        "fetched_head": "25d034c0c00a494bba889c82357d0811eb6b63d7",
+        "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-sdk",
@@ -2735,15 +2742,15 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 38,
+        "age_hours": 0,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-11-28T12:29:23Z",
+        "fetched_at": "2026-11-30T10:04:51Z",
         "fetched_head": "ceb79d043d5d7ddeada866ebcd2fdfe74557a462",
-        "freshness": "WARN",
+        "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-sense",
@@ -2752,15 +2759,16 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 38,
-        "ahead_by": 2,
+        "age_hours": 0,
+        "ahead_by": 4,
         "changed_files": [
+          "status/README.md",
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-11-28T12:29:23Z",
-        "fetched_head": "4914d1620c40375748970085c6130320de985af9",
-        "freshness": "WARN",
+        "fetched_at": "2026-11-30T10:04:51Z",
+        "fetched_head": "6c2e04d4ae5d7769740e9f79f127b178693c8f25",
+        "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-skill",
@@ -2848,7 +2856,7 @@
     "progress": "244/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
     "progress_pct": 97.99,
     "readiness": {},
-    "warnings": 19
+    "warnings": 18
   },
   "tasks": [
     {
@@ -4479,17 +4487,23 @@
       "acceptance": "NOT_RUN",
       "blocked_by": [],
       "credit": false,
-      "credit_reason": "no current report from the owning workstream",
+      "credit_reason": "no central approval recorded",
       "evidence_class": null,
       "evidence_run": null,
-      "evidence_state": "NO_REPORT",
+      "evidence_state": "REPORTED_AWAITING_APPROVAL",
       "evidence_verified": false,
-      "execution": null,
-      "git_sync": null,
+      "execution": "COMPLETE",
+      "git_sync": "SYNCED",
       "milestone_id": "KRP-ENG",
       "phase": null,
-      "readiness": null,
-      "reported_evidence": null,
+      "readiness": "IMPLEMENTABLE",
+      "reported_evidence": {
+        "class": "OWN",
+        "commit": "de8264f3c459ff620584908f1e2faa4eeca57880",
+        "github_verified": true,
+        "run": "46344219194",
+        "task_commit": "82a6b93b0e304ada1b9d28eb5d45b9ad5edda81c"
+      },
       "run_verified": null,
       "task_commit": null,
       "task_id": "KRP-ENG-002",
@@ -4703,7 +4717,6 @@
     "EDUCATION_APPLICATIONS: no status source (UNVERIFIED)",
     "ELECTRICAL_POWER: no status source (UNVERIFIED)",
     "INTEGRATION_SOFTWARE_VALIDATION: no status source (UNVERIFIED)",
-    "KRP-ENG-002: not reported by CI_DEV_INFRA (no credit)",
     "MANUFACTURING_FLEET: no status source (UNVERIFIED)",
     "MECHANICAL: no status source (UNVERIFIED)",
     "NEXUS_EDGE: no status source (UNVERIFIED)",
@@ -4754,11 +4767,11 @@
       "tasks_reported": 0
     },
     {
-      "commit": "fc448ec7713d8275c5849aa4120640993d3f746c",
+      "commit": "de8264f3c459ff620584908f1e2faa4eeca57880",
       "id": "CI_DEV_INFRA",
       "repo": "KritvaOS/kritva-program",
       "source_state": "OK",
-      "tasks_reported": 5
+      "tasks_reported": 6
     },
     {
       "commit": "94cb0ac08b92bb69def00bc7f73f8f8cd5805760",

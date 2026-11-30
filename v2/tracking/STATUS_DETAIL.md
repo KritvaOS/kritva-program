@@ -6,10 +6,10 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-11-30T02:57:17Z (freshness of sources is judged at this time)
+- Generated at: 2026-11-30T10:05:17Z (freshness of sources is judged at this time)
 - Baseline version: 18 (APPROVED)
 - Accepted engineering progress: 97.99% (244/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit))
-- Execution reported complete: 60/61 tasks (repo-reported; not acceptance)
+- Execution reported complete: 61/61 tasks (repo-reported; not acceptance)
 - Credited tasks: 60/61; blocked by open gates: 0 (none)
 - Evidence coverage: 60/61 tasks with approved, verified evidence; 60 with the CI run confirmed against GitHub (policy: required for credit)
 - Release readiness: NOT_READY (open release gates: none; uncredited tasks: 1)
@@ -33,18 +33,18 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-11-30T02:57:17Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-11-30T10:05:17Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | WARN | 2026-11-28T12:29:23Z (38h ago) | b584199 | fc448ec | 2 commit(s) | STATUS_ONLY |
-| COMMUNITY | WARN | 2026-11-28T12:29:23Z (38h ago) | f3c2af3 | 94cb0ac | 12 commit(s) | OTHER FILES (review): ARCHITECTURE.md, CONTRIBUTING.md, README.md, planning/README.md, planning/TASKS.md |
-| CORE | WARN | 2026-11-28T12:29:23Z (38h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | WARN | 2026-11-28T12:29:23Z (38h ago) | 8ee12b1 | dfabe33 | 4 commit(s) | STATUS_ONLY |
-| MOTION | WARN | 2026-11-28T12:29:23Z (38h ago) | 1b39e1d | c68d6bb | 2 commit(s) | STATUS_ONLY |
-| SDK | WARN | 2026-11-28T12:29:23Z (38h ago) | 3fe0205 | 6191dcb | 2 commit(s) | STATUS_ONLY |
-| SENSE | WARN | 2026-11-28T12:29:23Z (38h ago) | ceb79d0 | f33b67b | 2 commit(s) | STATUS_ONLY |
-| SKILL | WARN | 2026-11-28T12:29:23Z (38h ago) | 4914d16 | 3d38e45 | 2 commit(s) | STATUS_ONLY |
+| CI_DEV_INFRA | FRESH | 2026-11-30T10:04:51Z (0h ago) | c2326e6 | de8264f | 2 commit(s) | OTHER FILES (review): status/README.md, status/status.json, v2/tracking/evidence_map_proposal.json |
+| COMMUNITY | FRESH | 2026-11-30T10:04:51Z (0h ago) | 6ab0403 | 94cb0ac | 20 commit(s) | OTHER FILES (review): AGENTS.md, ARCHITECTURE.md, CONTRIBUTING.md, README.md, planning/AGENT_RULES.md |
+| CORE | FRESH | 2026-11-30T10:04:51Z (0h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | FRESH | 2026-11-30T10:04:51Z (0h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
+| MOTION | FRESH | 2026-11-30T10:04:51Z (0h ago) | 1b39e1d | c68d6bb | 2 commit(s) | STATUS_ONLY |
+| SDK | FRESH | 2026-11-30T10:04:51Z (0h ago) | 25d034c | 6191dcb | 4 commit(s) | STATUS_ONLY |
+| SENSE | FRESH | 2026-11-30T10:04:51Z (0h ago) | ceb79d0 | f33b67b | 2 commit(s) | STATUS_ONLY |
+| SKILL | FRESH | 2026-11-30T10:04:51Z (0h ago) | 6c2e04d | 3d38e45 | 4 commit(s) | STATUS_ONLY |
 
 ## Workstreams
 
@@ -58,7 +58,7 @@ BASELINED means approved baseline tasks exist. NOT BASELINED is neither zero pro
 | ACT_L | KritvaOS/kritva-actuator-l | NOT BASELINED | UNVERIFIED | 0 | ------- |
 | ACT_M | KritvaOS/kritva-actuator-m | NOT BASELINED | UNVERIFIED | 0 | ------- |
 | ACT_S | KritvaOS/kritva-actuator-s | NOT BASELINED | UNVERIFIED | 0 | ------- |
-| CI_DEV_INFRA | KritvaOS/kritva-program | BASELINED (6 tasks) | OK | 5 | fc448ec |
+| CI_DEV_INFRA | KritvaOS/kritva-program | BASELINED (6 tasks) | OK | 6 | de8264f |
 | COMMUNITY | KritvaOS/kritvaos-community | BASELINED (21 tasks) | OK | 21 | 94cb0ac |
 | CONNECT | KritvaOS/kritva-connect | NOT BASELINED | UNVERIFIED | 0 | ------- |
 | CONTROL_PLANE | UNVERIFIED | NOT BASELINED | UNVERIFIED | 0 | ------- |
@@ -85,13 +85,13 @@ No approved task-to-phase mapping exists (baseline tasks have no phase), so ever
 
 | Group | Tasks | Execution complete | Credited | Weight | Accepted weight |
 |---|---|---|---|---|---|
-| UNMAPPED | 61 | 60 | 60 | 249 | 244 |
+| UNMAPPED | 61 | 61 | 60 | 249 | 244 |
 
 ## Rollup by workstream
 
 | Group | Tasks | Execution complete | Credited | Weight | Accepted weight |
 |---|---|---|---|---|---|
-| CI_DEV_INFRA | 6 | 5 | 5 | 23 | 18 |
+| CI_DEV_INFRA | 6 | 6 | 5 | 23 | 18 |
 | COMMUNITY | 21 | 21 | 21 | 71 | 71 |
 | CORE | 10 | 10 | 10 | 35 | 35 |
 | MIND | 2 | 2 | 2 | 8 | 8 |
@@ -108,7 +108,7 @@ No approved task-to-phase mapping exists (baseline tasks have no phase), so ever
 | KOS-I2 | 6 | 6 | 6 | 18 | 18 |
 | KOS-I3 | 7 | 7 | 7 | 23 | 23 |
 | KOS-I4 | 8 | 8 | 8 | 30 | 30 |
-| KRP-ENG | 2 | 1 | 1 | 8 | 3 |
+| KRP-ENG | 2 | 2 | 1 | 8 | 3 |
 | V2-M0-CORE-001 | 1 | 1 | 1 | 5 | 5 |
 | V2-M0-MIND-001 | 1 | 1 | 1 | 3 | 3 |
 | V2-M0-MOTION-001 | 1 | 1 | 1 | 3 | 3 |
@@ -254,7 +254,7 @@ Rows: PRE_V2 5, V2_REPO 50.
 | KOS-SENSE-M0-001 | SENSE | 3 | COMPLETE | PASS | yes | MILESTONE: ddf9518 (task ddf9518), run 42329065787 | yes | weight 3 x approval A766 (PASS, APPROVED) on commit ddf9518 with PASS evidence |
 | KOS-SKILL-M0-001 | SKILL | 3 | COMPLETE | PASS | yes | MILESTONE: c171920 (task c171920), run 41598873743 | yes | weight 3 x approval A769 (PASS, APPROVED) on commit c171920 with PASS evidence |
 | KRP-ENG-001 | CI_DEV_INFRA | 3 | COMPLETE | PASS | yes | OWN: 0b0f180 (task befdc8d), run 42479226279 | yes | weight 3 x approval A775 (PASS, APPROVED) on commit 0b0f180 with PASS evidence |
-| KRP-ENG-002 | CI_DEV_INFRA | 5 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
+| KRP-ENG-002 | CI_DEV_INFRA | 5 | COMPLETE | NOT_RUN | no | REPORTED, not approved: OWN de8264f (task 82a6b93), run 46344219194 | yes | no central approval recorded |
 | KRP-M0-001 | CI_DEV_INFRA | 5 | COMPLETE | PASS | yes | OWN: f4ec001 (task f4ec001), run 42461232903 | yes | weight 5 x approval A771 (PASS, APPROVED) on commit f4ec001 with PASS evidence |
 | KRP-M0-002 | CI_DEV_INFRA | 4 | COMPLETE | PASS | yes | OWN: f4ec001 (task dc24f6a), run 42461232903 | yes | weight 4 x approval A772 (PASS, APPROVED) on commit f4ec001 with PASS evidence |
 | KRP-M0-003 | CI_DEV_INFRA | 3 | COMPLETE | PASS | yes | OWN: f4ec001 (task dc24f6a), run 42461232903 | yes | weight 3 x approval A773 (PASS, APPROVED) on commit f4ec001 with PASS evidence |
@@ -275,7 +275,7 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 
 ## Evidence health
 
-- KRP-ENG-002: no current report from the owning workstream
+- KRP-ENG-002: evidence reported (OWN, run 46344219194 at de8264f; run confirmed against GitHub) but no central approval is recorded, so zero credit until approved
 
 ## Warnings
 
@@ -292,7 +292,6 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 - EDUCATION_APPLICATIONS: no status source (UNVERIFIED)
 - ELECTRICAL_POWER: no status source (UNVERIFIED)
 - INTEGRATION_SOFTWARE_VALIDATION: no status source (UNVERIFIED)
-- KRP-ENG-002: not reported by CI_DEV_INFRA (no credit)
 - MANUFACTURING_FLEET: no status source (UNVERIFIED)
 - MECHANICAL: no status source (UNVERIFIED)
 - NEXUS_EDGE: no status source (UNVERIFIED)
@@ -375,13 +374,13 @@ Open items derived from the program records. Owners and due dates appear only wh
 | # | Item | Why it matters | Recorded owner | Record |
 |---|---|---|---|---|
 | 1 | PD-002: Define P6 LAB & ROBOT reopening criteria | Say who can reopen mechanical work, what safety and mechanical readiness evidence is required, and whether P7 and P8 physical acceptance depend on V2-M6. | Dinesh | v2/planning/PENDING_DECISIONS.md |
+| 2 | 1 task(s) have reported CI evidence awaiting central approval | Zero credit until an approval is recorded: KRP-ENG-002 | not recorded | v2/tracking/approvals.json |
 
 ## What changed
 
-Compared with the snapshot generated 2026-11-29T17:29:29Z (recorded 2026-11-29T17:47:17Z). The record is replaced only when a tracked fact changes.
+Compared with the snapshot generated 2026-11-30T02:57:17Z (recorded 2026-11-30T10:05:16Z). The record is replaced only when a tracked fact changes.
 
-- Accepted progress: 244/244 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 244/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)
-- Warnings: 18 -> 19
+- Warnings: 19 -> 18
 
 ## Approved plan by milestone and repository (owner-approved; no credit; not the baseline)
 
@@ -468,16 +467,12 @@ Order only. Start and end dates, durations and percent complete are TBD in [v2/R
 | Measure | Value |
 |---|---|
 | Validation errors | 0 |
-| Warnings | 19 |
+| Warnings | 18 |
 | Workstreams registered / baselined | 26 / 8 |
 | Workstreams with no status source (UNVERIFIED) | 18 |
-| Source freshness | WARN 8 |
+| Source freshness | FRESH 8 |
 
 No status source, so no evidence and no credit (not zero progress): ACTUATION_CONTROLS, ACT_EMB, ACT_INT, ACT_L, ACT_M, ACT_S, CONNECT, CONTROL_PLANE, CONTROL_PLANE_API, DEVICE_ENDPOINT, EDUCATION_APPLICATIONS, ELECTRICAL_POWER, INTEGRATION_SOFTWARE_VALIDATION, MANUFACTURING_FLEET, MECHANICAL, NEXUS_EDGE, SIM, STUDIO.
-
-Other warnings:
-
-- KRP-ENG-002: not reported by CI_DEV_INFRA (no credit)
 
 ## Demo register (generated)
 
