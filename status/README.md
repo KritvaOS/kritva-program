@@ -10,4 +10,4 @@ KRP-ENG-001 is reported COMPLETE with CI evidence on main commit 0b0f180 (status
 
 KRP-ENG-002 (demo tracking in the status pipeline, D-178) is reported COMPLETE with CI evidence on main commit de8264f (unit-tests and status runs). It earns credit only with the owner's approval record.
 
-This report was refreshed on 2026-11-30 against main de8264f. The program does not expire a report on age (D-165): a task keeps its credit until the repository changes inside that task's scope or the repository's shared material after `source.commit` (see `v2/planning/task_scopes.json`), so refresh `source.commit` and `updated_at` when those files change. A report older than 60 days only raises a warning.
+This report was refreshed on 2026-11-30 against main 979d712. The program does not expire a report on age (D-165): a task keeps its credit until the repository changes inside that task's scope or the repository's shared material after `source.commit` (see `v2/planning/task_scopes.json`), so refresh `source.commit` and `updated_at` when those files change. A report older than 60 days only raises a warning.
