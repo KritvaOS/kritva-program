@@ -12487,6 +12487,21 @@
       ],
       "rationale": "Carry approvals onto baseline v18; no new judgement",
       "supersedes": "A724"
+    },
+    {
+      "approval_id": "A785",
+      "task_id": "KRP-ENG-002",
+      "baseline_version": 18,
+      "source_repo": "KritvaOS/kritva-program",
+      "source_commit": "de8264f3c459ff620584908f1e2faa4eeca57880",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-11-30T10:30:45Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-program/actions/runs/46344219194"
+      ],
+      "rationale": "Acceptance criteria 1-5 of D-178 checked: PRs 195-198 merged, pilot mappings D-180/D-181, tests and regeneration green on de8264f (runs 46344219194, 46344219169); interim D-047 review, not independent"
     }
   ]
 }
