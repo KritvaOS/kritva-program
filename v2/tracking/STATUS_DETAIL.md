@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-11-30T02:25:22Z (freshness of sources is judged at this time)
+- Generated at: 2026-11-30T02:51:16Z (freshness of sources is judged at this time)
 - Baseline version: 18 (APPROVED)
 - Accepted engineering progress: 97.99% (244/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit))
 - Execution reported complete: 60/61 tasks (repo-reported; not acceptance)
@@ -33,18 +33,18 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-11-30T02:25:22Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-11-30T02:51:16Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | WARN | 2026-11-28T12:29:23Z (37h ago) | b584199 | fc448ec | 2 commit(s) | STATUS_ONLY |
-| COMMUNITY | WARN | 2026-11-28T12:29:23Z (37h ago) | f3c2af3 | 94cb0ac | 12 commit(s) | OTHER FILES (review): ARCHITECTURE.md, CONTRIBUTING.md, README.md, planning/README.md, planning/TASKS.md |
-| CORE | WARN | 2026-11-28T12:29:23Z (37h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | WARN | 2026-11-28T12:29:23Z (37h ago) | 8ee12b1 | dfabe33 | 4 commit(s) | STATUS_ONLY |
-| MOTION | WARN | 2026-11-28T12:29:23Z (37h ago) | 1b39e1d | c68d6bb | 2 commit(s) | STATUS_ONLY |
-| SDK | WARN | 2026-11-28T12:29:23Z (37h ago) | 3fe0205 | 6191dcb | 2 commit(s) | STATUS_ONLY |
-| SENSE | WARN | 2026-11-28T12:29:23Z (37h ago) | ceb79d0 | f33b67b | 2 commit(s) | STATUS_ONLY |
-| SKILL | WARN | 2026-11-28T12:29:23Z (37h ago) | 4914d16 | 3d38e45 | 2 commit(s) | STATUS_ONLY |
+| CI_DEV_INFRA | WARN | 2026-11-28T12:29:23Z (38h ago) | b584199 | fc448ec | 2 commit(s) | STATUS_ONLY |
+| COMMUNITY | WARN | 2026-11-28T12:29:23Z (38h ago) | f3c2af3 | 94cb0ac | 12 commit(s) | OTHER FILES (review): ARCHITECTURE.md, CONTRIBUTING.md, README.md, planning/README.md, planning/TASKS.md |
+| CORE | WARN | 2026-11-28T12:29:23Z (38h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | WARN | 2026-11-28T12:29:23Z (38h ago) | 8ee12b1 | dfabe33 | 4 commit(s) | STATUS_ONLY |
+| MOTION | WARN | 2026-11-28T12:29:23Z (38h ago) | 1b39e1d | c68d6bb | 2 commit(s) | STATUS_ONLY |
+| SDK | WARN | 2026-11-28T12:29:23Z (38h ago) | 3fe0205 | 6191dcb | 2 commit(s) | STATUS_ONLY |
+| SENSE | WARN | 2026-11-28T12:29:23Z (38h ago) | ceb79d0 | f33b67b | 2 commit(s) | STATUS_ONLY |
+| SKILL | WARN | 2026-11-28T12:29:23Z (38h ago) | 4914d16 | 3d38e45 | 2 commit(s) | STATUS_ONLY |
 
 ## Workstreams
 
@@ -482,3 +482,31 @@ Other warnings:
 ## Demo register (generated)
 
 Source: v2/tracking/demo_register.json. Each mapping is an owner-approved record bound to a canonical hash quoted in the approving decision. A task counts once per demo. Planning tasks never count toward progress. INVALID is a register problem, not a BLOCKED demo.
+
+### SW-DEMO-05 Robotics Runtime (software)
+
+- Dependency progress: 100.0% (86/86 weight)
+- Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
+- Execution: NOT_STARTED
+- Note: Pilot mapping (Sense + Motion). Accepted tasks are candidate evidence, not demo acceptance.
+- Mapping: version 1, target V2-M5, upstream V2-M3, approved by D-180, hash 87d6c172bca2b5bbffbbeb34598007d65cc01061ee7b05d2aae44e8f0e3744eb
+
+| Task | Weight | Credit | Currency (commit-gap) |
+|---|---|---|---|
+| KOS-MOTION-001 | 5 | yes | CURRENT |
+| KOS-MOTION-002 | 5 | yes | CURRENT |
+| KOS-MOTION-003 | 8 | yes | CURRENT |
+| KOS-MOTION-004 | 7 | yes | CURRENT |
+| KOS-MOTION-005 | 6 | yes | CURRENT |
+| KOS-MOTION-M0-001 | 3 | yes | CURRENT |
+| KOS-SENSE-001 | 5 | yes | CURRENT |
+| KOS-SENSE-002 | 4 | yes | CURRENT |
+| KOS-SENSE-003 | 5 | yes | CURRENT |
+| KOS-SENSE-004 | 4 | yes | CURRENT |
+| KOS-SENSE-005 | 4 | yes | CURRENT |
+| KOS-SENSE-006 | 5 | yes | CURRENT |
+| KOS-SENSE-007 | 5 | yes | CURRENT |
+| KOS-SENSE-008 | 6 | yes | CURRENT |
+| KOS-SENSE-009 | 6 | yes | CURRENT |
+| KOS-SENSE-010 | 5 | yes | CURRENT |
+| KOS-SENSE-M0-001 | 3 | yes | CURRENT |
