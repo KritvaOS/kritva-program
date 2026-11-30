@@ -8,8 +8,8 @@
 | Item | Value |
 |---|---|
 | Current phase | P1 STUDIO (P0 closed, D-118; later milestones started under recorded waivers; P6 on HOLD) |
-| Repository state | Baseline v17 approved; status views are generated into STATUS_VIEW.md and STATUS_DETAIL.md |
-| Accepted progress | 49.1% of total V2 weight (244/497) on 2026-11-28; engineering baseline 100.0% (244/244); see STATUS_VIEW.md |
+| Repository state | Baseline v18 approved; status views are generated into STATUS_VIEW.md and STATUS_DETAIL.md |
+| Accepted progress | see STATUS_VIEW.md (figures are generated there and deliberately not copied here, so they cannot drift) |
 | Schedule | Owner-approved planning dates per milestone (reforecast D-160, horizon 2027-10-14); not commitments |
 | Mechanical | HOLD |
 
@@ -26,8 +26,8 @@ V2-M4 has no accepted weight yet and V2-M6 is on HOLD (excluded). Milestone-leve
 ## Completed since the last update (2026-10-09)
 
 - V2-M0 closed through a completion record (D-118); closure is not credit.
-- Baseline advanced to v17 (approved); every counted task has a non-zero weight.
-- Status is generated from committed data; accepted engineering progress is 100.0% (244/244) after the CI_DEV_INFRA and MIND reports were refreshed on 2026-11-28.
+- Baseline advanced to v18 (approved); every counted task has a non-zero weight.
+- Status is generated from committed data; accepted engineering progress is reported in STATUS_VIEW.md after the CI_DEV_INFRA and MIND reports were refreshed on 2026-11-28.
 
 ## Blockers / open items
 
