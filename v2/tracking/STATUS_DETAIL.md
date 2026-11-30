@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-11-29T17:47:17Z (freshness of sources is judged at this time)
+- Generated at: 2026-11-30T02:25:22Z (freshness of sources is judged at this time)
 - Baseline version: 18 (APPROVED)
 - Accepted engineering progress: 97.99% (244/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit))
 - Execution reported complete: 60/61 tasks (repo-reported; not acceptance)
@@ -33,18 +33,18 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-11-29T17:47:17Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-11-30T02:25:22Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | WARN | 2026-11-28T12:29:23Z (29h ago) | b584199 | fc448ec | 2 commit(s) | STATUS_ONLY |
-| COMMUNITY | WARN | 2026-11-28T12:29:23Z (29h ago) | f3c2af3 | 94cb0ac | 12 commit(s) | OTHER FILES (review): ARCHITECTURE.md, CONTRIBUTING.md, README.md, planning/README.md, planning/TASKS.md |
-| CORE | WARN | 2026-11-28T12:29:23Z (29h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | WARN | 2026-11-28T12:29:23Z (29h ago) | 8ee12b1 | dfabe33 | 4 commit(s) | STATUS_ONLY |
-| MOTION | WARN | 2026-11-28T12:29:23Z (29h ago) | 1b39e1d | c68d6bb | 2 commit(s) | STATUS_ONLY |
-| SDK | WARN | 2026-11-28T12:29:23Z (29h ago) | 3fe0205 | 6191dcb | 2 commit(s) | STATUS_ONLY |
-| SENSE | WARN | 2026-11-28T12:29:23Z (29h ago) | ceb79d0 | f33b67b | 2 commit(s) | STATUS_ONLY |
-| SKILL | WARN | 2026-11-28T12:29:23Z (29h ago) | 4914d16 | 3d38e45 | 2 commit(s) | STATUS_ONLY |
+| CI_DEV_INFRA | WARN | 2026-11-28T12:29:23Z (37h ago) | b584199 | fc448ec | 2 commit(s) | STATUS_ONLY |
+| COMMUNITY | WARN | 2026-11-28T12:29:23Z (37h ago) | f3c2af3 | 94cb0ac | 12 commit(s) | OTHER FILES (review): ARCHITECTURE.md, CONTRIBUTING.md, README.md, planning/README.md, planning/TASKS.md |
+| CORE | WARN | 2026-11-28T12:29:23Z (37h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | WARN | 2026-11-28T12:29:23Z (37h ago) | 8ee12b1 | dfabe33 | 4 commit(s) | STATUS_ONLY |
+| MOTION | WARN | 2026-11-28T12:29:23Z (37h ago) | 1b39e1d | c68d6bb | 2 commit(s) | STATUS_ONLY |
+| SDK | WARN | 2026-11-28T12:29:23Z (37h ago) | 3fe0205 | 6191dcb | 2 commit(s) | STATUS_ONLY |
+| SENSE | WARN | 2026-11-28T12:29:23Z (37h ago) | ceb79d0 | f33b67b | 2 commit(s) | STATUS_ONLY |
+| SKILL | WARN | 2026-11-28T12:29:23Z (37h ago) | 4914d16 | 3d38e45 | 2 commit(s) | STATUS_ONLY |
 
 ## Workstreams
 
@@ -478,3 +478,7 @@ No status source, so no evidence and no credit (not zero progress): ACTUATION_CO
 Other warnings:
 
 - KRP-ENG-002: not reported by CI_DEV_INFRA (no credit)
+
+## Demo register (generated)
+
+Source: v2/tracking/demo_register.json. Each mapping is an owner-approved record bound to a canonical hash quoted in the approving decision. A task counts once per demo. Planning tasks never count toward progress. INVALID is a register problem, not a BLOCKED demo.

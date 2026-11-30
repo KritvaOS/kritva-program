@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Demo register: loader, canonical mapping hash and validator (display only; KRP-ENG-002, D-177 and D-178).
+"""Demo register: loader, canonical mapping hash, validator and display summary (display only; KRP-ENG-002, D-177, D-178).
 
-v2/tracking/demo_register.json is the single machine-readable list of demos. This module only validates it.
-It never feeds credit, the baseline, approvals or gates, and nothing in tools/consolidate_status.py reads it
-yet (the reporting pull request adds that). It uses the standard library only.
+v2/tracking/demo_register.json is the single machine-readable list of demos. This module validates it and
+turns it into the Software Demo and Hardware Demo sections of STATUS_VIEW.md and STATUS_DETAIL.md.
+tools/consolidate_status.py calls summarize() AFTER compute(); compute() never reads the register, so the
+register cannot change credit, the baseline, approvals, gates or the program percentage. Standard library only.
 
 Register shape (schema_version 1):
 
@@ -33,7 +34,12 @@ Checks (every problem is reported; none is fatal to the others):
   * structure, enums, unique IDs, ID prefix matches kind;
   * a mapping has a valid hash, an existing approving decision that quotes the hash, and known task IDs;
   * READY and CONDITIONAL need a mapping; READY is blocked while any required task is not baselined.
-    (Whether a required task has credit is a reporting check and arrives with the reporting pull request.)
+
+Reporting (summarize): dependency progress is accepted baseline weight over mapped baseline weight, or NOT_MAPPED
+(never 0%). Readiness is owner-declared; the tool may block READY (READY_BLOCKED) when a required task is unbaselined
+or has no credit, or when an upstream milestone is open without a waiver for that exact milestone/predecessor pair.
+It never promotes a readiness value. A demo with structural problems is INVALID (not BLOCKED) and shows no figures;
+those problems are reported separately from the program errors.
 
 Usage: python3 tools/demo_register.py --check [--root DIR]    exit 0 = valid, 1 = problems
 """
@@ -180,6 +186,170 @@ def _validate_mapping(tag, d, m, baseline_ids, plan_ids, decision_texts):
     return errs
 
 
+# ---- display summary ---------------------------------------------------------------------------------
+
+NO_CREDIT_STATES = ("AFFECTED", "SOURCE_EXCLUDED")
+
+
+def _pct(accepted, total):
+    return None if not total else round(100.0 * accepted / total, 1)
+
+
+def _task_row(tid, tasks, impact):
+    t = tasks[tid]
+    st = (impact.get("tasks") or {}).get(tid, {}).get("state")
+    return {"id": tid, "weight": t.get("weight"), "credit": bool(t.get("credit")), "currency": st}
+
+
+def summarize(data, c, baseline_ids, plan_rows, decision_texts, waivers, impact, approved_ids):
+    """Display summary of the register. Pure: reads its inputs, writes nothing, never touches credit.
+
+    c: the consolidated status (needs c["tasks"]; uses c["v2_plan"] milestones when present).
+    plan_rows: {planning task ID: {"weight": int}} (estimated weight only; never counted).
+    waivers: {(milestone, predecessor): waiver} from tools/sequence_check.load_waivers.
+    impact: c["currency_impact"] ({} under the age rule). approved_ids: task IDs with an approval record.
+    Returns {"demos": [...], "problems": [...]}.
+    """
+    problems = validate(data, baseline_ids, frozenset(plan_rows), decision_texts)
+    if not isinstance(data, dict) or not isinstance(data.get("demos"), list):
+        return {"demos": [], "problems": problems}
+    tasks = {t["task_id"]: t for t in c.get("tasks", [])}
+    closed = {m["id"]: bool(m.get("closed")) for m in (c.get("v2_plan") or {}).get("milestones", [])}
+    rows = []
+    for d in data["demos"]:
+        if not isinstance(d, dict):
+            continue
+        did = d.get("id") if isinstance(d.get("id"), str) else "?"
+        mine = [p for p in problems if p.startswith(f"{did}:")]
+        m = d.get("mapping") if isinstance(d.get("mapping"), dict) else None
+        if m is not None and closed and not mine:
+            for mid in [m.get("target_milestone")] + list(m.get("upstream_milestones") or []):
+                if mid not in closed:
+                    mine.append(f"{did}: milestone {mid} is not in the V2 milestone plan")
+            problems.extend(p for p in mine if p not in problems)
+        row = {"id": did, "title": d.get("title"), "kind": d.get("kind"), "execution": d.get("execution"),
+               "readiness_declared": d.get("readiness"), "readiness_effective": d.get("readiness"),
+               "note": d.get("note"), "mapping_state": "NOT_MAPPED", "mapping": None, "progress": None,
+               "planning_tasks": [], "planning_est_weight": 0, "tasks": [], "credit_withheld_by_commit_gap": [],
+               "ready_blockers": [], "problems": mine}
+        if mine:
+            row.update(mapping_state="INVALID", readiness_effective="INVALID")
+            rows.append(row)
+            continue
+        if m is None:
+            rows.append(row)
+            continue
+        base_t = [t for t in m["required_tasks"] if t in tasks]
+        plan_t = [t for t in m["required_tasks"] if t not in tasks]
+        trows = [_task_row(t, tasks, impact) for t in base_t]
+        total = sum(t["weight"] or 0 for t in trows)
+        acc = sum(t["weight"] or 0 for t in trows if t["credit"])
+        withheld = [t["id"] for t in trows if not t["credit"] and t["currency"] in NO_CREDIT_STATES and t["id"] in approved_ids]
+        blockers = [f"{t} is not baselined" for t in plan_t]
+        for t in trows:
+            if not t["credit"]:
+                why = "its credit is withheld by the commit-gap rule" if t["id"] in withheld else "it has no credit"
+                blockers.append(f"{t['id']}: {why}")
+        for up in m["upstream_milestones"]:
+            if closed and not closed.get(up, False) and (m["target_milestone"], up) not in waivers:
+                blockers.append(f"{up} is not closed and no waiver covers {m['target_milestone']} after {up}")
+        row.update(mapping_state="MAPPED",
+                   mapping={"mapping_version": m["mapping_version"], "target_milestone": m["target_milestone"],
+                            "upstream_milestones": list(m["upstream_milestones"]), "mapping_hash": m["mapping_hash"],
+                            "approved_by_decision": m["approved_by_decision"]},
+                   progress={"pct": _pct(acc, total), "accepted_weight": acc, "mapped_weight": total,
+                             "baselined_tasks": len(base_t), "credited_tasks": sum(1 for t in trows if t["credit"]),
+                             "scope": "baselined" if plan_t else "all"},
+                   planning_tasks=sorted(plan_t),
+                   planning_est_weight=sum(int((plan_rows.get(t) or {}).get("weight") or 0) for t in plan_t),
+                   tasks=trows, credit_withheld_by_commit_gap=sorted(withheld), ready_blockers=blockers)
+        if d.get("readiness") == "READY" and blockers:
+            row["readiness_effective"] = "READY_BLOCKED"
+        rows.append(row)
+    return {"demos": rows, "problems": sorted(problems)}
+
+
+def _progress_cell(r):
+    if r["mapping_state"] == "NOT_MAPPED":
+        return "NOT_MAPPED"
+    if r["mapping_state"] == "INVALID":
+        return "INVALID (see problems)"
+    p = r["progress"]
+    if p["pct"] is None:
+        cell = f"no baselined weight yet ({p['baselined_tasks']} baselined tasks)"
+    else:
+        cell = f"{p['pct']}% ({p['accepted_weight']}/{p['mapped_weight']} weight)"
+        if p["scope"] == "baselined":
+            cell = cell.replace("%", "% of baselined scope", 1)
+    if r["planning_tasks"]:
+        cell += (f"; {len(r['planning_tasks'])} required planning tasks, not counted "
+                 f"(est. weight {r['planning_est_weight']})")
+    if r["credit_withheld_by_commit_gap"]:
+        cell += f"; credit withheld by commit-gap: {len(r['credit_withheld_by_commit_gap'])} task(s)"
+    return cell
+
+
+def view_lines(c):
+    """Software Demo and Hardware Demo sections (empty when the register is absent)."""
+    dr = c.get("demo_register")
+    if dr is None:
+        return []
+    L = ["", "## Demos", "",
+         "Display only (D-177). Dependency progress is accepted baseline task weight over mapped baseline task weight; it never "
+         "changes the V2 program percentage. NOT_MAPPED means no approved mapping exists and is not 0%. Readiness is declared by "
+         "the owner; the tool can only block READY. Detail: STATUS_DETAIL.md."]
+    if not dr["demos"] and not dr["problems"]:
+        return L + ["", "No demos are registered in v2/tracking/demo_register.json."]
+    for kind, title in (("software", "Software demos"), ("hardware", "Hardware demos")):
+        rows = [r for r in dr["demos"] if r["kind"] == kind]
+        L += ["", f"### {title}", ""]
+        if not rows:
+            L.append("None registered.")
+            continue
+        L += ["| Demo | Dependency progress | Readiness | Execution |", "|---|---|---|---|"]
+        for r in rows:
+            rd = r["readiness_effective"]
+            if rd == "READY_BLOCKED":
+                rd = f"READY_BLOCKED ({len(r['ready_blockers'])} blocker(s))"
+            L.append(f"| {r['id']} {r['title']} | {_progress_cell(r)} | {rd} | {r['execution']} |")
+    if dr["problems"]:
+        L += ["", f"Demo register: {len(dr['problems'])} problem(s), shown in STATUS_DETAIL.md."]
+    return L
+
+
+def detail_lines(c):
+    dr = c.get("demo_register")
+    if dr is None:
+        return []
+    L = ["", "## Demo register (generated)", "",
+         "Source: v2/tracking/demo_register.json. Each mapping is an owner-approved record bound to a canonical hash quoted in the "
+         "approving decision. A task counts once per demo. Planning tasks never count toward progress. INVALID is a register "
+         "problem, not a BLOCKED demo."]
+    for r in dr["demos"]:
+        L += ["", f"### {r['id']} {r['title']} ({r['kind']})", "",
+              f"- Dependency progress: {_progress_cell(r)}",
+              f"- Readiness: declared {r['readiness_declared']}, effective {r['readiness_effective']}",
+              f"- Execution: {r['execution']}"]
+        if r["note"]:
+            L.append(f"- Note: {r['note']}")
+        if r["mapping"]:
+            mp = r["mapping"]
+            L.append(f"- Mapping: version {mp['mapping_version']}, target {mp['target_milestone']}, upstream "
+                     f"{', '.join(mp['upstream_milestones']) or 'none'}, approved by {mp['approved_by_decision']}, hash {mp['mapping_hash']}")
+        for b in r["ready_blockers"]:
+            L.append(f"- READY blocker: {b}")
+        for p in r["problems"]:
+            L.append(f"- Problem: {p}")
+        if r["tasks"] or r["planning_tasks"]:
+            L += ["", "| Task | Weight | Credit | Currency (commit-gap) |", "|---|---|---|---|"]
+            L += [f"| {t['id']} | {t['weight']} | {'yes' if t['credit'] else 'no'} | {t['currency'] or 'n/a'} |" for t in r["tasks"]]
+            L += [f"| {t} | planning, not counted | no | n/a |" for t in r["planning_tasks"]]
+    other = [p for p in dr["problems"] if not any(p in r["problems"] for r in dr["demos"])]
+    if other:
+        L += ["", "### Register problems", ""] + [f"- {p}" for p in other]
+    return L
+
+
 def load_register(root):
     return json.loads((Path(root) / REGISTER).read_text(encoding="utf-8"))
 
@@ -199,8 +369,20 @@ def decision_rows(root):
     return out
 
 
-def check(root, plan_task_ids=frozenset()):
+def plan_ids(root):
+    """IDs of the planning tasks in the plan register (valid but not baselined)."""
+    try:
+        import plan_register
+        rows, _text, _errs = plan_register.load(Path(root))
+    except Exception:  # missing or unreadable plan data: no planning IDs are known
+        return frozenset()
+    return frozenset(r["id"] for r in (rows or []) if r.get("record_type") == "PLANNING_TASK")
+
+
+def check(root, plan_task_ids=None):
     """Validate the committed register against the committed baseline and decisions. Returns problems."""
+    if plan_task_ids is None:
+        plan_task_ids = plan_ids(root)
     try:
         data = load_register(root)
     except FileNotFoundError:
