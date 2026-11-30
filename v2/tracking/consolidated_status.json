@@ -831,7 +831,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-11-30T13:08:11Z",
+  "generated_at": "2026-11-30T13:19:01Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 61,
