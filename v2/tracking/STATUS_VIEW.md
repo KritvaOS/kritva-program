@@ -2,7 +2,7 @@
 
 # Kritva Program Status (generated)
 
-Snapshot generated 2026-11-30T02:51:16Z from committed data. Baseline v18 (APPROVED). Validation: 0 error(s), 19 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
+Snapshot generated 2026-11-30T02:57:17Z from committed data. Baseline v18 (APPROVED). Validation: 0 error(s), 19 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
 
 Views are snapshots of the records, not approvals, schedule commitments or forecasts. Progress is one weight-based figure; estimated effort and repository readiness are reported separately and are not mixed into it.
 
@@ -135,6 +135,7 @@ Display only (D-177). Dependency progress is accepted baseline task weight over 
 
 | Demo | Dependency progress | Readiness | Execution |
 |---|---|---|---|
+| SW-DEMO-02 SDK / Build | 100.0% (23/23 weight) | NOT_ASSESSED | NOT_STARTED |
 | SW-DEMO-05 Robotics Runtime | 100.0% (86/86 weight) | NOT_ASSESSED | NOT_STARTED |
 
 ### Hardware demos

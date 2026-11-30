@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-11-30T02:51:16Z (freshness of sources is judged at this time)
+- Generated at: 2026-11-30T02:57:17Z (freshness of sources is judged at this time)
 - Baseline version: 18 (APPROVED)
 - Accepted engineering progress: 97.99% (244/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit))
 - Execution reported complete: 60/61 tasks (repo-reported; not acceptance)
@@ -33,7 +33,7 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-11-30T02:51:16Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-11-30T02:57:17Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
@@ -482,6 +482,21 @@ Other warnings:
 ## Demo register (generated)
 
 Source: v2/tracking/demo_register.json. Each mapping is an owner-approved record bound to a canonical hash quoted in the approving decision. A task counts once per demo. Planning tasks never count toward progress. INVALID is a register problem, not a BLOCKED demo.
+
+### SW-DEMO-02 SDK / Build (software)
+
+- Dependency progress: 100.0% (23/23 weight)
+- Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
+- Execution: NOT_STARTED
+- Note: Pilot mapping (SDK / Build). Accepted tasks are candidate evidence, not demo acceptance.
+- Mapping: version 1, target V2-M2, upstream V2-M1, approved by D-181, hash b0fb71acff2f11e407fa780f7c3007e6d7f080b9adde8848869be95dd380241c
+
+| Task | Weight | Credit | Currency (commit-gap) |
+|---|---|---|---|
+| KOS-SDK-001 | 4 | yes | CURRENT |
+| KOS-SDK-002 | 8 | yes | CURRENT |
+| KOS-SDK-003 | 6 | yes | CURRENT |
+| KOS-SDK-005 | 5 | yes | CURRENT |
 
 ### SW-DEMO-05 Robotics Runtime (software)
 
