@@ -542,6 +542,64 @@
       {
         "credit_withheld_by_commit_gap": [],
         "execution": "NOT_STARTED",
+        "id": "SW-DEMO-02",
+        "kind": "software",
+        "mapping": {
+          "approved_by_decision": "D-181",
+          "mapping_hash": "b0fb71acff2f11e407fa780f7c3007e6d7f080b9adde8848869be95dd380241c",
+          "mapping_version": 1,
+          "target_milestone": "V2-M2",
+          "upstream_milestones": [
+            "V2-M1"
+          ]
+        },
+        "mapping_state": "MAPPED",
+        "note": "Pilot mapping (SDK / Build). Accepted tasks are candidate evidence, not demo acceptance.",
+        "planning_est_weight": 0,
+        "planning_tasks": [],
+        "problems": [],
+        "progress": {
+          "accepted_weight": 23,
+          "baselined_tasks": 4,
+          "credited_tasks": 4,
+          "mapped_weight": 23,
+          "pct": 100.0,
+          "scope": "all"
+        },
+        "readiness_declared": "NOT_ASSESSED",
+        "readiness_effective": "NOT_ASSESSED",
+        "ready_blockers": [],
+        "tasks": [
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-SDK-001",
+            "weight": 4
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-SDK-002",
+            "weight": 8
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-SDK-003",
+            "weight": 6
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-SDK-005",
+            "weight": 5
+          }
+        ],
+        "title": "SDK / Build"
+      },
+      {
+        "credit_withheld_by_commit_gap": [],
+        "execution": "NOT_STARTED",
         "id": "SW-DEMO-05",
         "kind": "software",
         "mapping": {
@@ -775,7 +833,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-11-30T02:51:16Z",
+  "generated_at": "2026-11-30T02:57:17Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 61,
