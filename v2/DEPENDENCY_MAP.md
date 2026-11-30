@@ -7,7 +7,7 @@
 
 | ID | Consumer | Provider / prerequisite | Type | Condition | Status |
 |---|---|---|---|---|---|
-| DEP-001 | P1 STUDIO detailed planning | P0 FOUNDATION reviewed | Phase | P0 exit gate passed | Open |
+| DEP-001 | P1 STUDIO detailed planning | P0 FOUNDATION reviewed | Phase | P0 exit gate passed | Satisfied (owner statement D-182; V2-M0 closed under D-118) |
 | DEP-002 | P0 non-mechanical package | Repository reconciliation | Work | REPOSITORY_BASELINE complete | Open |
 | DEP-003 | P6 LAB & ROBOT | Mechanical HOLD reopened (design, actuators, BOM, fabrication) | Scope | Recorded decision in DECISIONS.md | Blocked (HOLD) |
 | DEP-004 | P6 LAB & ROBOT physical acceptance | P5 EXECUTION simulated results | Evidence | Simulated acceptance does **not** substitute for physical safety | Open |

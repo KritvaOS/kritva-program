@@ -6,15 +6,15 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-11-30T10:05:17Z (freshness of sources is judged at this time)
+- Generated at: 2026-11-30T13:08:11Z (freshness of sources is judged at this time)
 - Baseline version: 18 (APPROVED)
-- Accepted engineering progress: 97.99% (244/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit))
+- Accepted engineering progress: 100.0% (249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit))
 - Execution reported complete: 61/61 tasks (repo-reported; not acceptance)
-- Credited tasks: 60/61; blocked by open gates: 0 (none)
-- Evidence coverage: 60/61 tasks with approved, verified evidence; 60 with the CI run confirmed against GitHub (policy: required for credit)
-- Release readiness: NOT_READY (open release gates: none; uncredited tasks: 1)
+- Credited tasks: 61/61; blocked by open gates: 0 (none)
+- Evidence coverage: 61/61 tasks with approved, verified evidence; 61 with the CI run confirmed against GitHub (policy: required for credit)
+- Release readiness: READY (open release gates: none; uncredited tasks: 0)
 - Schedule: NOT TRACKED here. Effort and capability are owner estimates in their own section, separate from progress
-- Evidence classes of credited tasks: MILESTONE 40, OWN 19, RERUN 1
+- Evidence classes of credited tasks: MILESTONE 40, OWN 20, RERUN 1
 - Evidence qualification: MILESTONE-class tasks were validated by a CI run on a LATER commit ("accepted as of" that commit), not by a run on the task's own commit; the tested commit is shown per task. UNSPECIFIED means the evidence class is not recorded. Open safety gates keep gated tasks at zero credit and release readiness NOT_READY. Credit reflects approval and CI evidence, not physical validation or safety sign-off.
 
 ## Program phase status (manual; separate scope from the engineering baseline)
@@ -33,18 +33,18 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-11-30T10:05:17Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-11-30T13:08:11Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | FRESH | 2026-11-30T10:04:51Z (0h ago) | c2326e6 | de8264f | 2 commit(s) | OTHER FILES (review): status/README.md, status/status.json, v2/tracking/evidence_map_proposal.json |
-| COMMUNITY | FRESH | 2026-11-30T10:04:51Z (0h ago) | 6ab0403 | 94cb0ac | 20 commit(s) | OTHER FILES (review): AGENTS.md, ARCHITECTURE.md, CONTRIBUTING.md, README.md, planning/AGENT_RULES.md |
-| CORE | FRESH | 2026-11-30T10:04:51Z (0h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | FRESH | 2026-11-30T10:04:51Z (0h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
-| MOTION | FRESH | 2026-11-30T10:04:51Z (0h ago) | 1b39e1d | c68d6bb | 2 commit(s) | STATUS_ONLY |
-| SDK | FRESH | 2026-11-30T10:04:51Z (0h ago) | 25d034c | 6191dcb | 4 commit(s) | STATUS_ONLY |
-| SENSE | FRESH | 2026-11-30T10:04:51Z (0h ago) | ceb79d0 | f33b67b | 2 commit(s) | STATUS_ONLY |
-| SKILL | FRESH | 2026-11-30T10:04:51Z (0h ago) | 6c2e04d | 3d38e45 | 4 commit(s) | STATUS_ONLY |
+| CI_DEV_INFRA | FRESH | 2026-11-30T10:04:51Z (3h ago) | c2326e6 | de8264f | 2 commit(s) | OTHER FILES (review): status/README.md, status/status.json, v2/tracking/evidence_map_proposal.json |
+| COMMUNITY | FRESH | 2026-11-30T10:04:51Z (3h ago) | 6ab0403 | 94cb0ac | 20 commit(s) | OTHER FILES (review): AGENTS.md, ARCHITECTURE.md, CONTRIBUTING.md, README.md, planning/AGENT_RULES.md |
+| CORE | FRESH | 2026-11-30T10:04:51Z (3h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | FRESH | 2026-11-30T10:04:51Z (3h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
+| MOTION | FRESH | 2026-11-30T10:04:51Z (3h ago) | 1b39e1d | c68d6bb | 2 commit(s) | STATUS_ONLY |
+| SDK | FRESH | 2026-11-30T10:04:51Z (3h ago) | 25d034c | 6191dcb | 4 commit(s) | STATUS_ONLY |
+| SENSE | FRESH | 2026-11-30T10:04:51Z (3h ago) | ceb79d0 | f33b67b | 2 commit(s) | STATUS_ONLY |
+| SKILL | FRESH | 2026-11-30T10:04:51Z (3h ago) | 6c2e04d | 3d38e45 | 4 commit(s) | STATUS_ONLY |
 
 ## Workstreams
 
@@ -85,13 +85,13 @@ No approved task-to-phase mapping exists (baseline tasks have no phase), so ever
 
 | Group | Tasks | Execution complete | Credited | Weight | Accepted weight |
 |---|---|---|---|---|---|
-| UNMAPPED | 61 | 61 | 60 | 249 | 244 |
+| UNMAPPED | 61 | 61 | 61 | 249 | 249 |
 
 ## Rollup by workstream
 
 | Group | Tasks | Execution complete | Credited | Weight | Accepted weight |
 |---|---|---|---|---|---|
-| CI_DEV_INFRA | 6 | 6 | 5 | 23 | 18 |
+| CI_DEV_INFRA | 6 | 6 | 6 | 23 | 23 |
 | COMMUNITY | 21 | 21 | 21 | 71 | 71 |
 | CORE | 10 | 10 | 10 | 35 | 35 |
 | MIND | 2 | 2 | 2 | 8 | 8 |
@@ -108,7 +108,7 @@ No approved task-to-phase mapping exists (baseline tasks have no phase), so ever
 | KOS-I2 | 6 | 6 | 6 | 18 | 18 |
 | KOS-I3 | 7 | 7 | 7 | 23 | 23 |
 | KOS-I4 | 8 | 8 | 8 | 30 | 30 |
-| KRP-ENG | 2 | 2 | 1 | 8 | 3 |
+| KRP-ENG | 2 | 2 | 2 | 8 | 8 |
 | V2-M0-CORE-001 | 1 | 1 | 1 | 5 | 5 |
 | V2-M0-MIND-001 | 1 | 1 | 1 | 3 | 3 |
 | V2-M0-MOTION-001 | 1 | 1 | 1 | 3 | 3 |
@@ -142,7 +142,7 @@ Rows: PRE_V2 5, V2_REPO 50.
 | KOS-I2 | PRE_V2 | - | COMMUNITY | - | 6 | 6 | 18 | 18 | - |
 | KOS-I3 | PRE_V2 | - | COMMUNITY | - | 7 | 7 | 23 | 23 | - |
 | KOS-I4 | PRE_V2 | - | COMMUNITY | - | 8 | 8 | 30 | 30 | - |
-| KRP-ENG | PRE_V2 | - | CI_DEV_INFRA | - | 2 | 1 | 8 | 3 | - |
+| KRP-ENG | PRE_V2 | - | CI_DEV_INFRA | - | 2 | 2 | 8 | 8 | - |
 | V2-M0-CORE-001 | V2_REPO | V2-M0 | CORE | PROPOSED | 1 | 1 | 5 | 5 | v2/milestones/V2-M0/COMPLETION_RECORD.md |
 | V2-M0-MIND-001 | V2_REPO | V2-M0 | MIND | PROPOSED | 1 | 1 | 3 | 3 | v2/milestones/V2-M0/COMPLETION_RECORD.md |
 | V2-M0-MOTION-001 | V2_REPO | V2-M0 | MOTION | PROPOSED | 1 | 1 | 3 | 3 | v2/milestones/V2-M0/COMPLETION_RECORD.md |
@@ -254,7 +254,7 @@ Rows: PRE_V2 5, V2_REPO 50.
 | KOS-SENSE-M0-001 | SENSE | 3 | COMPLETE | PASS | yes | MILESTONE: ddf9518 (task ddf9518), run 42329065787 | yes | weight 3 x approval A766 (PASS, APPROVED) on commit ddf9518 with PASS evidence |
 | KOS-SKILL-M0-001 | SKILL | 3 | COMPLETE | PASS | yes | MILESTONE: c171920 (task c171920), run 41598873743 | yes | weight 3 x approval A769 (PASS, APPROVED) on commit c171920 with PASS evidence |
 | KRP-ENG-001 | CI_DEV_INFRA | 3 | COMPLETE | PASS | yes | OWN: 0b0f180 (task befdc8d), run 42479226279 | yes | weight 3 x approval A775 (PASS, APPROVED) on commit 0b0f180 with PASS evidence |
-| KRP-ENG-002 | CI_DEV_INFRA | 5 | COMPLETE | NOT_RUN | no | REPORTED, not approved: OWN de8264f (task 82a6b93), run 46344219194 | yes | no central approval recorded |
+| KRP-ENG-002 | CI_DEV_INFRA | 5 | COMPLETE | PASS | yes | OWN: de8264f (task 82a6b93), run 46344219194 | yes | weight 5 x approval A785 (PASS, APPROVED) on commit de8264f with PASS evidence |
 | KRP-M0-001 | CI_DEV_INFRA | 5 | COMPLETE | PASS | yes | OWN: f4ec001 (task f4ec001), run 42461232903 | yes | weight 5 x approval A771 (PASS, APPROVED) on commit f4ec001 with PASS evidence |
 | KRP-M0-002 | CI_DEV_INFRA | 4 | COMPLETE | PASS | yes | OWN: f4ec001 (task dc24f6a), run 42461232903 | yes | weight 4 x approval A772 (PASS, APPROVED) on commit f4ec001 with PASS evidence |
 | KRP-M0-003 | CI_DEV_INFRA | 3 | COMPLETE | PASS | yes | OWN: f4ec001 (task dc24f6a), run 42461232903 | yes | weight 3 x approval A773 (PASS, APPROVED) on commit f4ec001 with PASS evidence |
@@ -272,10 +272,6 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 - C014 limitations: Claude did not perform or verify the review. Closure rests on the owner's statement in chat on 2026-11-20. The reviewed commit is as stated by the owner and was not verified by Claude. Reviewer independence from the implementation is not stated. The review covers the software contract only: only mock devices and a simulated transport exist, and no physical actuator was involved. CI results are supporting evidence only.
 - C015 limitations: Claude did not perform or verify the review. Closure rests on the owner's statement in chat on 2026-11-20. The reviewed commit is as stated by the owner and was not verified by Claude. Reviewer independence from the implementation is not stated. The review covers the software contract only: only mock devices and a simulated transport exist, and no physical actuator was involved. CI results are supporting evidence only.
 - C011 limitations: Claude checked job conclusions only, not logs, sanitizer settings or test coverage. Reviewer independence from the implementation is not stated. Closure rests on the owner's approval stated in chat on 2026-10-26.
-
-## Evidence health
-
-- KRP-ENG-002: evidence reported (OWN, run 46344219194 at de8264f; run confirmed against GitHub) but no central approval is recorded, so zero credit until approved
 
 ## Warnings
 
@@ -302,7 +298,7 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 
 | Measure | Value | Scope and basis |
 |---|---|---|
-| Accepted engineering progress | 97.99% (244/249 weight) | Frozen baseline v18: only the 61 baselined tasks (Core R1.0 and Community I2-I4). Approval- and CI-evidence-credited. Baselined tasks only; the whole-program figure including approved plan scope is in STATUS_VIEW.md |
+| Accepted engineering progress | 100.0% (249/249 weight) | Frozen baseline v18: only the 61 baselined tasks (Core R1.0 and Community I2-I4). Approval- and CI-evidence-credited. Baselined tasks only; the whole-program figure including approved plan scope is in STATUS_VIEW.md |
 | Program phase (P0-P8) | P1 STUDIO (P0 closed, D-118; later milestones started under recorded waivers; P6 on HOLD) | Manual status in v2/tracking/STATUS.md, as of 2026-11-28; it may lag this report and is not derived from the engineering baseline |
 
 
@@ -374,13 +370,13 @@ Open items derived from the program records. Owners and due dates appear only wh
 | # | Item | Why it matters | Recorded owner | Record |
 |---|---|---|---|---|
 | 1 | PD-002: Define P6 LAB & ROBOT reopening criteria | Say who can reopen mechanical work, what safety and mechanical readiness evidence is required, and whether P7 and P8 physical acceptance depend on V2-M6. | Dinesh | v2/planning/PENDING_DECISIONS.md |
-| 2 | 1 task(s) have reported CI evidence awaiting central approval | Zero credit until an approval is recorded: KRP-ENG-002 | not recorded | v2/tracking/approvals.json |
 
 ## What changed
 
-Compared with the snapshot generated 2026-11-30T02:57:17Z (recorded 2026-11-30T10:05:16Z). The record is replaced only when a tracked fact changes.
+Compared with the snapshot generated 2026-11-30T10:05:17Z (recorded 2026-11-30T10:30:45Z). The record is replaced only when a tracked fact changes.
 
-- Warnings: 19 -> 18
+- Accepted progress: 244/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)
+- Credited tasks: added KRP-ENG-002
 
 ## Approved plan by milestone and repository (owner-approved; no credit; not the baseline)
 
@@ -418,7 +414,7 @@ V2-M6 (physical validation) is on HOLD and excluded. Mechanical, actuator, kritv
 ## Accepted engineering progress by workstream
 
 ```text
-244/249 weight  █████████████████████████████░  97.99%
+249/249 weight  ██████████████████████████████  100.0%
 ```
 
 | Workstream | Accepted / baseline weight | Share | Tasks credited / baselined |
@@ -427,7 +423,7 @@ V2-M6 (physical validation) is on HOLD and excluded. Mechanical, actuator, kritv
 | SENSE | 52/52 | 100.0% | 11/11 |
 | CORE | 35/35 | 100.0% | 10/10 |
 | MOTION | 34/34 | 100.0% | 6/6 |
-| CI_DEV_INFRA | 18/23 | 78.3% | 5/6 |
+| CI_DEV_INFRA | 23/23 | 100.0% | 6/6 |
 | SDK | 23/23 | 100.0% | 4/4 |
 | MIND | 8/8 | 100.0% | 2/2 |
 | SKILL | 3/3 | 100.0% | 1/1 |

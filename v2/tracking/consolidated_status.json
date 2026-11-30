@@ -35,9 +35,9 @@
       "weighted": true
     },
     "KRP-ENG": {
-      "accepted_weight": 3,
+      "accepted_weight": 8,
       "complete": 2,
-      "credited": 1,
+      "credited": 2,
       "tasks": 2,
       "weight": 8,
       "weighted": true
@@ -205,9 +205,9 @@
   },
   "by_phase": {
     "UNMAPPED": {
-      "accepted_weight": 244,
+      "accepted_weight": 249,
       "complete": 61,
-      "credited": 60,
+      "credited": 61,
       "tasks": 61,
       "weight": 249,
       "weighted": true
@@ -215,9 +215,9 @@
   },
   "by_workstream": {
     "CI_DEV_INFRA": {
-      "accepted_weight": 18,
+      "accepted_weight": 23,
       "complete": 6,
-      "credited": 5,
+      "credited": 6,
       "tasks": 6,
       "weight": 23,
       "weighted": true
@@ -281,10 +281,11 @@
   },
   "changes": {
     "items": [
-      "Warnings: 19 -> 18"
+      "Accepted progress: 244/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
+      "Credited tasks: added KRP-ENG-002"
     ],
-    "recorded_at": "2026-11-30T10:05:16Z",
-    "since": "2026-11-30T02:57:17Z"
+    "recorded_at": "2026-11-30T10:30:45Z",
+    "since": "2026-11-30T10:05:17Z"
   },
   "currency_impact": {
     "rule": "commit-gap",
@@ -736,9 +737,7 @@
     "problems": []
   },
   "errors": [],
-  "evidence_health": [
-    "KRP-ENG-002: evidence reported (OWN, run 46344219194 at de8264f; run confirmed against GitHub) but no central approval is recorded, so zero credit until approved"
-  ],
+  "evidence_health": [],
   "gates": [
     {
       "approval_required": true,
@@ -832,12 +831,12 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-11-30T10:05:17Z",
+  "generated_at": "2026-11-30T13:08:11Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 61,
-      "tasks_with_github_verified_run": 60,
-      "tasks_with_verified_evidence": 60
+      "tasks_with_github_verified_run": 61,
+      "tasks_with_verified_evidence": 61
     },
     "execution_complete": {
       "note": "reported by repos; not acceptance",
@@ -846,8 +845,8 @@
     },
     "release_readiness": {
       "open_release_gates": [],
-      "state": "NOT_READY",
-      "uncredited_tasks": 1
+      "state": "READY",
+      "uncredited_tasks": 0
     }
   },
   "milestone_alignment": [
@@ -900,10 +899,10 @@
       "workstream": "COMMUNITY"
     },
     {
-      "accepted_weight": 3,
+      "accepted_weight": 8,
       "class": "PRE_V2",
       "closure": "-",
-      "credited": 1,
+      "credited": 2,
       "milestone": "KRP-ENG",
       "program_milestone": "-",
       "status": "-",
@@ -2480,8 +2479,8 @@
     "source": "v2/tracking/STATUS.md"
   },
   "progress": {
-    "accepted_progress_pct": 97.99,
-    "basis": "244/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)"
+    "accepted_progress_pct": 100.0,
+    "basis": "249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)"
   },
   "registered_no_weight": [
     {
@@ -2623,7 +2622,7 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 0,
+        "age_hours": 3,
         "ahead_by": 2,
         "changed_files": [
           "status/README.md",
@@ -2642,7 +2641,7 @@
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 0,
+        "age_hours": 3,
         "ahead_by": 20,
         "changed_files": [
           "AGENTS.md",
@@ -2670,7 +2669,7 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 0,
+        "age_hours": 3,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2687,7 +2686,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 0,
+        "age_hours": 3,
         "ahead_by": 6,
         "changed_files": [
           "status/README.md",
@@ -2707,7 +2706,7 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 0,
+        "age_hours": 3,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2724,7 +2723,7 @@
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 0,
+        "age_hours": 3,
         "ahead_by": 4,
         "changed_files": [
           "status/README.md",
@@ -2742,7 +2741,7 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 0,
+        "age_hours": 3,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2759,7 +2758,7 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 0,
+        "age_hours": 3,
         "ahead_by": 4,
         "changed_files": [
           "status/README.md",
@@ -2838,6 +2837,7 @@
       "KOS-SENSE-M0-001",
       "KOS-SKILL-M0-001",
       "KRP-ENG-001",
+      "KRP-ENG-002",
       "KRP-M0-001",
       "KRP-M0-002",
       "KRP-M0-003",
@@ -2853,8 +2853,8 @@
     },
     "pending_decisions": 2,
     "pending_reviews": 0,
-    "progress": "244/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
-    "progress_pct": 97.99,
+    "progress": "249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
+    "progress_pct": 100.0,
     "readiness": {},
     "warnings": 18
   },
@@ -4484,14 +4484,14 @@
       "workstream_id": "CI_DEV_INFRA"
     },
     {
-      "acceptance": "NOT_RUN",
+      "acceptance": "PASS",
       "blocked_by": [],
-      "credit": false,
-      "credit_reason": "no central approval recorded",
-      "evidence_class": null,
-      "evidence_run": null,
-      "evidence_state": "REPORTED_AWAITING_APPROVAL",
-      "evidence_verified": false,
+      "credit": true,
+      "credit_reason": "weight 5 x approval A785 (PASS, APPROVED) on commit de8264f with PASS evidence",
+      "evidence_class": "OWN",
+      "evidence_run": "46344219194",
+      "evidence_state": "VERIFIED",
+      "evidence_verified": true,
       "execution": "COMPLETE",
       "git_sync": "SYNCED",
       "milestone_id": "KRP-ENG",
@@ -4504,10 +4504,10 @@
         "run": "46344219194",
         "task_commit": "82a6b93b0e304ada1b9d28eb5d45b9ad5edda81c"
       },
-      "run_verified": null,
-      "task_commit": null,
+      "run_verified": true,
+      "task_commit": "82a6b93b0e304ada1b9d28eb5d45b9ad5edda81c",
       "task_id": "KRP-ENG-002",
-      "tested_commit": null,
+      "tested_commit": "de8264f3c459ff620584908f1e2faa4eeca57880",
       "title": "Demo tracking in the status pipeline",
       "weight": 5,
       "workstream_id": "CI_DEV_INFRA"
