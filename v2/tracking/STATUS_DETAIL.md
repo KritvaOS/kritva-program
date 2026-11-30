@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-11-30T16:57:19Z (freshness of sources is judged at this time)
+- Generated at: 2026-11-30T17:37:36Z (freshness of sources is judged at this time)
 - Baseline version: 18 (APPROVED)
 - Accepted engineering progress: 100.0% (249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit))
 - Execution reported complete: 61/61 tasks (repo-reported; not acceptance)
@@ -19,7 +19,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Program phase status (manual; separate scope from the engineering baseline)
 
-Source v2/tracking/STATUS.md, as of 2026-11-28. Accepted progress there: 49.1% of total V2 weight (244/497) on 2026-11-28; engineering baseline 100.0% (244/244); see STATUS_VIEW.md. The engineering baseline (Core R1.0, Community I2-I4) is historical engineering work; it does not by itself complete any program phase. Phase completion is recorded in the phase status source above.
+Source v2/tracking/STATUS.md, as of 2026-11-28. Accepted progress there: see STATUS_VIEW.md (figures are generated there and deliberately not copied here, so they cannot drift). The engineering baseline (Core R1.0, Community I2-I4) is historical engineering work; it does not by itself complete any program phase. Phase completion is recorded in the phase status source above.
 
 | Phase | Name | Execution | Review | Acceptance | Accepted progress |
 |---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-11-30T16:57:19Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-11-30T17:37:36Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
