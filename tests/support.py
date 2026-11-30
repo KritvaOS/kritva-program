@@ -35,6 +35,8 @@ def make_root(d, approve=True, real=False):
     (r / "v2/tracking/gate_closures.json").unlink(missing_ok=True)  # tests start with every gate as frozen (OPEN)
     # tests start from an EMPTY approval ledger, whatever the real one holds
     (r / "v2/tracking/approvals.json").write_text(json.dumps({"authorized_approvers": ["Dinesh"], "approvals": []}))
+    # fixtures use their own baseline, so the repo's demo mappings (which name real baseline tasks) must not apply
+    (r / "v2/tracking/demo_register.json").write_text(json.dumps({"schema_version": 1, "demos": []}))
     bdir, v0 = r / "v2/tracking/baselines", r / "v2/tracking/baselines/baseline_v0.json"
     if v0.exists():
         shutil.copy(v0, r / "v2/tracking/baseline.json")

@@ -538,7 +538,144 @@
   },
   "currency_rule": "commit-gap",
   "demo_register": {
-    "demos": [],
+    "demos": [
+      {
+        "credit_withheld_by_commit_gap": [],
+        "execution": "NOT_STARTED",
+        "id": "SW-DEMO-05",
+        "kind": "software",
+        "mapping": {
+          "approved_by_decision": "D-180",
+          "mapping_hash": "87d6c172bca2b5bbffbbeb34598007d65cc01061ee7b05d2aae44e8f0e3744eb",
+          "mapping_version": 1,
+          "target_milestone": "V2-M5",
+          "upstream_milestones": [
+            "V2-M3"
+          ]
+        },
+        "mapping_state": "MAPPED",
+        "note": "Pilot mapping (Sense + Motion). Accepted tasks are candidate evidence, not demo acceptance.",
+        "planning_est_weight": 0,
+        "planning_tasks": [],
+        "problems": [],
+        "progress": {
+          "accepted_weight": 86,
+          "baselined_tasks": 17,
+          "credited_tasks": 17,
+          "mapped_weight": 86,
+          "pct": 100.0,
+          "scope": "all"
+        },
+        "readiness_declared": "NOT_ASSESSED",
+        "readiness_effective": "NOT_ASSESSED",
+        "ready_blockers": [],
+        "tasks": [
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-MOTION-001",
+            "weight": 5
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-MOTION-002",
+            "weight": 5
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-MOTION-003",
+            "weight": 8
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-MOTION-004",
+            "weight": 7
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-MOTION-005",
+            "weight": 6
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-MOTION-M0-001",
+            "weight": 3
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-SENSE-001",
+            "weight": 5
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-SENSE-002",
+            "weight": 4
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-SENSE-003",
+            "weight": 5
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-SENSE-004",
+            "weight": 4
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-SENSE-005",
+            "weight": 4
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-SENSE-006",
+            "weight": 5
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-SENSE-007",
+            "weight": 5
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-SENSE-008",
+            "weight": 6
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-SENSE-009",
+            "weight": 6
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-SENSE-010",
+            "weight": 5
+          },
+          {
+            "credit": true,
+            "currency": "CURRENT",
+            "id": "KOS-SENSE-M0-001",
+            "weight": 3
+          }
+        ],
+        "title": "Robotics Runtime"
+      }
+    ],
     "problems": []
   },
   "errors": [],
@@ -638,7 +775,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-11-30T02:25:22Z",
+  "generated_at": "2026-11-30T02:51:16Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 61,
@@ -2429,7 +2566,7 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 37,
+        "age_hours": 38,
         "ahead_by": 2,
         "changed_files": [
           "status/README.md",
@@ -2447,7 +2584,7 @@
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 37,
+        "age_hours": 38,
         "ahead_by": 12,
         "changed_files": [
           "ARCHITECTURE.md",
@@ -2469,7 +2606,7 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 37,
+        "age_hours": 38,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2486,7 +2623,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 37,
+        "age_hours": 38,
         "ahead_by": 4,
         "changed_files": [
           "status/README.md",
@@ -2506,7 +2643,7 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 37,
+        "age_hours": 38,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2523,7 +2660,7 @@
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 37,
+        "age_hours": 38,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2540,7 +2677,7 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 37,
+        "age_hours": 38,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2557,7 +2694,7 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 37,
+        "age_hours": 38,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"

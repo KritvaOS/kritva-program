@@ -1,4 +1,41 @@
 {
   "schema_version": 1,
-  "demos": []
+  "demos": [
+    {
+      "id": "SW-DEMO-05",
+      "title": "Robotics Runtime",
+      "kind": "software",
+      "readiness": "NOT_ASSESSED",
+      "execution": "NOT_STARTED",
+      "note": "Pilot mapping (Sense + Motion). Accepted tasks are candidate evidence, not demo acceptance.",
+      "mapping": {
+        "mapping_version": 1,
+        "target_milestone": "V2-M5",
+        "required_tasks": [
+          "KOS-MOTION-001",
+          "KOS-MOTION-002",
+          "KOS-MOTION-003",
+          "KOS-MOTION-004",
+          "KOS-MOTION-005",
+          "KOS-MOTION-M0-001",
+          "KOS-SENSE-001",
+          "KOS-SENSE-002",
+          "KOS-SENSE-003",
+          "KOS-SENSE-004",
+          "KOS-SENSE-005",
+          "KOS-SENSE-006",
+          "KOS-SENSE-007",
+          "KOS-SENSE-008",
+          "KOS-SENSE-009",
+          "KOS-SENSE-010",
+          "KOS-SENSE-M0-001"
+        ],
+        "upstream_milestones": [
+          "V2-M3"
+        ],
+        "approved_by_decision": "D-180",
+        "mapping_hash": "87d6c172bca2b5bbffbbeb34598007d65cc01061ee7b05d2aae44e8f0e3744eb"
+      }
+    }
+  ]
 }
