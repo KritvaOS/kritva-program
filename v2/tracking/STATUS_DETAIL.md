@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-11-30T13:19:01Z (freshness of sources is judged at this time)
+- Generated at: 2026-11-30T16:57:19Z (freshness of sources is judged at this time)
 - Baseline version: 18 (APPROVED)
 - Accepted engineering progress: 100.0% (249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit))
 - Execution reported complete: 61/61 tasks (repo-reported; not acceptance)
@@ -33,18 +33,18 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-11-30T13:19:01Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-11-30T16:57:19Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | FRESH | 2026-11-30T10:04:51Z (3h ago) | c2326e6 | de8264f | 2 commit(s) | OTHER FILES (review): status/README.md, status/status.json, v2/tracking/evidence_map_proposal.json |
-| COMMUNITY | FRESH | 2026-11-30T10:04:51Z (3h ago) | 6ab0403 | 94cb0ac | 20 commit(s) | OTHER FILES (review): AGENTS.md, ARCHITECTURE.md, CONTRIBUTING.md, README.md, planning/AGENT_RULES.md |
-| CORE | FRESH | 2026-11-30T10:04:51Z (3h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | FRESH | 2026-11-30T10:04:51Z (3h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
-| MOTION | FRESH | 2026-11-30T10:04:51Z (3h ago) | 1b39e1d | c68d6bb | 2 commit(s) | STATUS_ONLY |
-| SDK | FRESH | 2026-11-30T10:04:51Z (3h ago) | 25d034c | 6191dcb | 4 commit(s) | STATUS_ONLY |
-| SENSE | FRESH | 2026-11-30T10:04:51Z (3h ago) | ceb79d0 | f33b67b | 2 commit(s) | STATUS_ONLY |
-| SKILL | FRESH | 2026-11-30T10:04:51Z (3h ago) | 6c2e04d | 3d38e45 | 4 commit(s) | STATUS_ONLY |
+| CI_DEV_INFRA | FRESH | 2026-11-30T16:56:52Z (0h ago) | 2a3cb19 | 979d712 | 2 commit(s) | STATUS_ONLY |
+| COMMUNITY | FRESH | 2026-11-30T16:56:52Z (0h ago) | 6ab0403 | 94cb0ac | 20 commit(s) | OTHER FILES (review): AGENTS.md, ARCHITECTURE.md, CONTRIBUTING.md, README.md, planning/AGENT_RULES.md |
+| CORE | FRESH | 2026-11-30T16:56:52Z (0h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | FRESH | 2026-11-30T16:56:52Z (0h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
+| MOTION | FRESH | 2026-11-30T16:56:52Z (0h ago) | 1b39e1d | c68d6bb | 2 commit(s) | STATUS_ONLY |
+| SDK | FRESH | 2026-11-30T16:56:52Z (0h ago) | 25d034c | 6191dcb | 4 commit(s) | STATUS_ONLY |
+| SENSE | FRESH | 2026-11-30T16:56:52Z (0h ago) | ceb79d0 | f33b67b | 2 commit(s) | STATUS_ONLY |
+| SKILL | FRESH | 2026-11-30T16:56:52Z (0h ago) | 690c666 | 3d38e45 | 8 commit(s) | OTHER FILES (review): README.md, docs/architecture/README.md, planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md |
 
 ## Workstreams
 
@@ -58,7 +58,7 @@ BASELINED means approved baseline tasks exist. NOT BASELINED is neither zero pro
 | ACT_L | KritvaOS/kritva-actuator-l | NOT BASELINED | UNVERIFIED | 0 | ------- |
 | ACT_M | KritvaOS/kritva-actuator-m | NOT BASELINED | UNVERIFIED | 0 | ------- |
 | ACT_S | KritvaOS/kritva-actuator-s | NOT BASELINED | UNVERIFIED | 0 | ------- |
-| CI_DEV_INFRA | KritvaOS/kritva-program | BASELINED (6 tasks) | OK | 6 | de8264f |
+| CI_DEV_INFRA | KritvaOS/kritva-program | BASELINED (6 tasks) | OK | 6 | 979d712 |
 | COMMUNITY | KritvaOS/kritvaos-community | BASELINED (21 tasks) | OK | 21 | 94cb0ac |
 | CONNECT | KritvaOS/kritva-connect | NOT BASELINED | UNVERIFIED | 0 | ------- |
 | CONTROL_PLANE | UNVERIFIED | NOT BASELINED | UNVERIFIED | 0 | ------- |
