@@ -1383,6 +1383,23 @@
       "review_flags": []
     },
     {
+      "task_id": "KRP-ENG-002",
+      "workstream_id": "CI_DEV_INFRA",
+      "task_commit": "82a6b93b0e304ada1b9d28eb5d45b9ad5edda81c",
+      "task_subject": "demo tracking in the status pipeline: register and validator, display-only reporting, two pilot mappings (four pull requests)",
+      "mode": "OWN",
+      "evidence": {
+        "commit": "de8264f3c459ff620584908f1e2faa4eeca57880",
+        "ci_run": 46344219194,
+        "result": "PASS",
+        "kind": "CI_RUN",
+        "url": "https://github.com/KritvaOS/kritva-program/actions/runs/46344219194",
+        "workflow": "unit-tests"
+      },
+      "task_files_changed_after": null,
+      "review_flags": []
+    },
+    {
       "task_id": "KOS-SENSE-010",
       "workstream_id": "SENSE",
       "task_commit": "d775dd6213e9886253480c1bac26e053bc37e3c9",
