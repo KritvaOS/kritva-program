@@ -831,7 +831,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-11-30T13:19:01Z",
+  "generated_at": "2026-11-30T16:57:19Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 61,
@@ -2622,26 +2622,25 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 3,
+        "age_hours": 0,
         "ahead_by": 2,
         "changed_files": [
           "status/README.md",
-          "status/status.json",
-          "v2/tracking/evidence_map_proposal.json"
+          "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-11-30T10:04:51Z",
-        "fetched_head": "c2326e6b5147ea39909492f7d6c0f178a408b969",
+        "fetched_at": "2026-11-30T16:56:52Z",
+        "fetched_head": "2a3cb19bfa523f305b8bbe6ead3b9dfeee385a7e",
         "freshness": "FRESH",
-        "gap_kind": "OTHER_FILES",
+        "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-program",
-        "report_source_commit": "de8264f3c459ff620584908f1e2faa4eeca57880",
-        "status_only": false,
+        "report_source_commit": "979d712cc48a2a000f3e15a2b44855e9a552a7f6",
+        "status_only": true,
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 3,
+        "age_hours": 0,
         "ahead_by": 20,
         "changed_files": [
           "AGENTS.md",
@@ -2658,7 +2657,7 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-11-30T10:04:51Z",
+        "fetched_at": "2026-11-30T16:56:52Z",
         "fetched_head": "6ab0403f7bd848497f926e82f03b2218f3b70018",
         "freshness": "FRESH",
         "gap_kind": "OTHER_FILES",
@@ -2669,13 +2668,13 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 3,
+        "age_hours": 0,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-11-30T10:04:51Z",
+        "fetched_at": "2026-11-30T16:56:52Z",
         "fetched_head": "42253f9d9a81dd0823d383895d3c3f34d9a236bd",
         "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
@@ -2686,7 +2685,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 3,
+        "age_hours": 0,
         "ahead_by": 6,
         "changed_files": [
           "status/README.md",
@@ -2695,7 +2694,7 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-11-30T10:04:51Z",
+        "fetched_at": "2026-11-30T16:56:52Z",
         "fetched_head": "f7160641b1096f4eb529b4f850ff2ad2bd1c132e",
         "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
@@ -2706,13 +2705,13 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 3,
+        "age_hours": 0,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-11-30T10:04:51Z",
+        "fetched_at": "2026-11-30T16:56:52Z",
         "fetched_head": "1b39e1dbc452bfced16fcb18e0ed260acafab424",
         "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
@@ -2723,14 +2722,14 @@
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 3,
+        "age_hours": 0,
         "ahead_by": 4,
         "changed_files": [
           "status/README.md",
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-11-30T10:04:51Z",
+        "fetched_at": "2026-11-30T16:56:52Z",
         "fetched_head": "25d034c0c00a494bba889c82357d0811eb6b63d7",
         "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
@@ -2741,13 +2740,13 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 3,
+        "age_hours": 0,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-11-30T10:04:51Z",
+        "fetched_at": "2026-11-30T16:56:52Z",
         "fetched_head": "ceb79d043d5d7ddeada866ebcd2fdfe74557a462",
         "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
@@ -2758,21 +2757,27 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 3,
-        "ahead_by": 4,
+        "age_hours": 0,
+        "ahead_by": 8,
         "changed_files": [
+          "README.md",
+          "docs/architecture/README.md",
+          "planning/CHANGELOG.md",
+          "planning/MILESTONE.md",
+          "planning/MILESTONE_STATUS.md",
           "status/README.md",
-          "status/status.json"
+          "status/status.json",
+          "tasks/KOS-SKILL-001/TASK.md"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-11-30T10:04:51Z",
-        "fetched_head": "6c2e04d4ae5d7769740e9f79f127b178693c8f25",
+        "fetched_at": "2026-11-30T16:56:52Z",
+        "fetched_head": "690c6664060d05e45542f56616cfef155e922553",
         "freshness": "FRESH",
-        "gap_kind": "STATUS_ONLY",
+        "gap_kind": "OTHER_FILES",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-skill",
         "report_source_commit": "3d38e45567c04881e0ac569ab4e577ee1f37d0aa",
-        "status_only": true,
+        "status_only": false,
         "workstream_id": "SKILL"
       }
     ],
@@ -4767,7 +4772,7 @@
       "tasks_reported": 0
     },
     {
-      "commit": "de8264f3c459ff620584908f1e2faa4eeca57880",
+      "commit": "979d712cc48a2a000f3e15a2b44855e9a552a7f6",
       "id": "CI_DEV_INFRA",
       "repo": "KritvaOS/kritva-program",
       "source_state": "OK",
