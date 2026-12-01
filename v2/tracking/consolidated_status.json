@@ -837,7 +837,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-12-01T02:10:29Z",
+  "generated_at": "2026-12-01T02:39:04Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 61,
@@ -4874,9 +4874,19 @@
         "target_date": "2027-04-15"
       },
       {
+        "canonical_id": "kritva-program::V2-M4",
         "closed": false,
         "id": "V2-M4",
+        "intentionally_differs_from": {
+          "canonical_id": "kritva-enterprise-program::V2-M4",
+          "decision": "D-186",
+          "title": "BOOKING & COMMERCIAL"
+        },
         "phase": "P4 BOOKING & COMMERCIAL",
+        "plan_date_confirmation": "Dinesh, chat, 2026-12-01: 2027-05-31 accepted for the developer-experience scope",
+        "plan_scope_note": "In kritva-program, M4 is developer experience and ecosystem (Studio workflow and SDK work). Booking and commercial work is outside this program; it is tracked as M4 in kritva-enterprise-program, which is a separate milestone with its own scope, dependencies and waivers. Do not copy either definition into the other program.",
+        "plan_title": "DEVELOPER EXPERIENCE & ECOSYSTEM",
+        "program": "kritva-program",
         "schedule_status": "APPROVED",
         "target_date": "2027-05-31"
       },
