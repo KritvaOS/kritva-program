@@ -287,6 +287,12 @@
     "recorded_at": "2026-11-30T10:30:45Z",
     "since": "2026-11-30T10:05:17Z"
   },
+  "consolidated_facts": {
+    "accepted": 249,
+    "tasks_accepted": 61,
+    "tasks_total": 115,
+    "total": 516
+  },
   "currency_impact": {
     "rule": "commit-gap",
     "tasks": {
@@ -831,7 +837,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-11-30T17:37:36Z",
+  "generated_at": "2026-12-01T02:10:29Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 61,
@@ -1511,6 +1517,17 @@
       "workstream": "SKILL"
     }
   ],
+  "period": {
+    "from": null,
+    "recorded_at": "2026-12-01T02:10:29Z",
+    "since": null,
+    "to": {
+      "accepted": 249,
+      "tasks_accepted": 61,
+      "tasks_total": 115,
+      "total": 516
+    }
+  },
   "phase_sequence": [
     [
       "P0",
@@ -2515,6 +2532,196 @@
     }
   ],
   "require_run_verification": true,
+  "schedule": {
+    "as_of": "2026-12-01",
+    "milestones": [
+      {
+        "accepted": 32,
+        "blocking_decisions": [],
+        "days_left": -23,
+        "execution": "CLOSED",
+        "health": "GREEN",
+        "milestone": "M0",
+        "open_predecessors": [],
+        "reasons": [
+          "closed"
+        ],
+        "sequence": "OK",
+        "share": 100.0,
+        "target_date": "2026-11-08",
+        "title": "FOUNDATION",
+        "total": 32,
+        "waiver": []
+      },
+      {
+        "accepted": 19,
+        "blocking_decisions": [],
+        "days_left": 30,
+        "execution": "IN_PROGRESS",
+        "health": "AMBER",
+        "milestone": "M1",
+        "open_predecessors": [],
+        "reasons": [
+          "30 day(s) to target, 47.5% complete (under 75%)"
+        ],
+        "sequence": "OK",
+        "share": 47.5,
+        "target_date": "2026-12-31",
+        "title": "STUDIO",
+        "total": 40,
+        "waiver": []
+      },
+      {
+        "accepted": 59,
+        "blocking_decisions": [],
+        "days_left": 76,
+        "execution": "IN_PROGRESS",
+        "health": "GREEN",
+        "milestone": "M2",
+        "open_predecessors": [
+          "M1"
+        ],
+        "reasons": [],
+        "sequence": "WAIVED",
+        "share": 52.67857142857143,
+        "target_date": "2027-02-15",
+        "title": "BUILD & ARTIFACT",
+        "total": 112,
+        "waiver": [
+          "D-112"
+        ]
+      },
+      {
+        "accepted": 5,
+        "blocking_decisions": [],
+        "days_left": 135,
+        "execution": "IN_PROGRESS",
+        "health": "GREEN",
+        "milestone": "M3",
+        "open_predecessors": [
+          "M2"
+        ],
+        "reasons": [],
+        "sequence": "WAIVED",
+        "share": 7.246376811594203,
+        "target_date": "2027-04-15",
+        "title": "CONTROL PLANE",
+        "total": 69,
+        "waiver": [
+          "D-161"
+        ]
+      },
+      {
+        "accepted": 0,
+        "blocking_decisions": [],
+        "days_left": 181,
+        "execution": "NOT_STARTED",
+        "health": "GREEN",
+        "milestone": "M4",
+        "open_predecessors": [
+          "M3"
+        ],
+        "reasons": [],
+        "sequence": "OK",
+        "share": 0.0,
+        "target_date": "2027-05-31",
+        "title": "DEVELOPER EXPERIENCE & ECOSYSTEM",
+        "total": 18,
+        "waiver": []
+      },
+      {
+        "accepted": 5,
+        "blocking_decisions": [],
+        "days_left": 227,
+        "execution": "IN_PROGRESS",
+        "health": "GREEN",
+        "milestone": "M5",
+        "open_predecessors": [
+          "M3"
+        ],
+        "reasons": [],
+        "sequence": "WAIVED",
+        "share": 8.620689655172415,
+        "target_date": "2027-07-16",
+        "title": "EXECUTION",
+        "total": 58,
+        "waiver": [
+          "D-112"
+        ]
+      },
+      {
+        "accepted": 0,
+        "blocking_decisions": [
+          "PD-002"
+        ],
+        "days_left": null,
+        "execution": "HOLD",
+        "health": "HOLD",
+        "milestone": "M6",
+        "open_predecessors": [],
+        "reasons": [
+          "no approved target date (owner hold)",
+          "blocking decision PD-002"
+        ],
+        "sequence": "n/a",
+        "share": null,
+        "target_date": null,
+        "title": "LAB & ROBOT (HOLD, excluded)",
+        "total": 0,
+        "waiver": []
+      },
+      {
+        "accepted": 9,
+        "blocking_decisions": [],
+        "days_left": 288,
+        "execution": "IN_PROGRESS",
+        "health": "GREEN",
+        "milestone": "M7",
+        "open_predecessors": [
+          "M4",
+          "M5"
+        ],
+        "reasons": [],
+        "sequence": "WAIVED",
+        "share": 34.61538461538461,
+        "target_date": "2027-09-15",
+        "title": "LIVE & RESULTS",
+        "total": 26,
+        "waiver": [
+          "D-112"
+        ]
+      },
+      {
+        "accepted": 11,
+        "blocking_decisions": [],
+        "days_left": 317,
+        "execution": "IN_PROGRESS",
+        "health": "GREEN",
+        "milestone": "M8",
+        "open_predecessors": [
+          "M7"
+        ],
+        "reasons": [],
+        "sequence": "WAIVED",
+        "share": 21.153846153846153,
+        "target_date": "2027-10-14",
+        "title": "PRODUCTION",
+        "total": 52,
+        "waiver": [
+          "D-112"
+        ]
+      }
+    ],
+    "next": "M1",
+    "overall": {
+      "health": "AMBER",
+      "reason": "M1: 30 day(s) to target, 47.5% complete (under 75%)"
+    },
+    "rule": {
+      "amber_days": 45,
+      "amber_pct": 75.0
+    }
+  },
   "sequence": [
     {
       "depends_on": [],
@@ -2622,7 +2829,7 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 0,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/README.md",
@@ -2640,7 +2847,7 @@
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 0,
+        "age_hours": 9,
         "ahead_by": 20,
         "changed_files": [
           "AGENTS.md",
@@ -2668,7 +2875,7 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 0,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2685,7 +2892,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 0,
+        "age_hours": 9,
         "ahead_by": 6,
         "changed_files": [
           "status/README.md",
@@ -2705,7 +2912,7 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 0,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2722,7 +2929,7 @@
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 0,
+        "age_hours": 9,
         "ahead_by": 4,
         "changed_files": [
           "status/README.md",
@@ -2740,7 +2947,7 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 0,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2757,7 +2964,7 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 0,
+        "age_hours": 9,
         "ahead_by": 8,
         "changed_files": [
           "README.md",

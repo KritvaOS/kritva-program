@@ -20,6 +20,7 @@ from pathlib import Path
 import planning as _pl
 import readiness as _rd
 import plan_register as _pr
+import schedule_health as _sh
 
 BAR_WIDTH = 30
 
@@ -103,26 +104,32 @@ def owner_action_rows(c):
                     found.append((SEVERITY[ch["status"]], r["repo"], ch))
         for _, repo, ch in sorted(found, key=lambda x: (x[0], x[1], x[2]["id"])):
             rows.append((f"{short_repo(repo)}: {ch['id']} is {ch['status']}", ch["detail"], "not recorded per check",
-                         "v2/tracking/repo_readiness.json"))
+                         "v2/tracking/repo_readiness.json", "HIGH" if ch["status"] == "FAIL" else "MEDIUM"))
     for g in c["gates"]:
         if g["status"] != "CLOSED":
             rows.append((f"{g['gate_id']} is {g['status']}", f"{g['title']}. Blocks {', '.join(g['blocking_effect'])}",
-                         g.get("owner") or "not recorded", "v2/GATE_REGISTER.md, v2/tracking/gate_closures.json"))
+                         g.get("owner") or "not recorded", "v2/GATE_REGISTER.md, v2/tracking/gate_closures.json", "HIGH"))
     pd = c.get("v2_plan_data")
     if pd:
         for x in _pl.pending_decisions(pd):
             if x.get("blocking"):
-                rows.append((f"{x['record_id']}: {x['title']}", x["required_action"], x.get("decision_authority") or "not recorded",
-                             "v2/planning/PENDING_DECISIONS.md"))
+                rows.append((f"{x['record_id']}: {x['title']}", x["required_action"],
+                             f"{x.get('decision_authority') or 'not recorded'}; due {x.get('due_date') or 'NO_DUE_DATE_RECORDED'}",
+                             "v2/planning/PENDING_DECISIONS.md", "HIGH"))
         rv = _pl.pending_reviews(pd)
         if rv:
             rows.append((f"{len(rv)} review(s) pending ({', '.join(x['record_id'] for x in rv)})",
                          "Review obligations on the V2 plan and the new repositories; no reviewer is assigned yet" if all(not x.get("reviewer") for x in rv) else "See the queue",
-                         "UNASSIGNED" if all(not x.get("reviewer") for x in rv) else "see queue", "v2/planning/PENDING_REVIEWS.md"))
+                         "UNASSIGNED" if all(not x.get("reviewer") for x in rv) else "see queue", "v2/planning/PENDING_REVIEWS.md", "MEDIUM"))
     waiting = sorted(t["task_id"] for t in c["tasks"] if t.get("evidence_state") == "REPORTED_AWAITING_APPROVAL")
     if waiting:
         rows.append((f"{len(waiting)} task(s) have reported CI evidence awaiting central approval",
-                     f"Zero credit until an approval is recorded: {', '.join(waiting)}", "not recorded", "v2/tracking/approvals.json"))
+                     f"Zero credit until an approval is recorded: {', '.join(waiting)}", "not recorded", "v2/tracking/approvals.json", "MEDIUM"))
+    for r in ((c.get("schedule") or {}).get("milestones") or []):
+        if r["health"] in ("AMBER", "RED", "UNKNOWN"):
+            todo = _sh.open_tasks(c, r["milestone"])
+            rows.append((f"{r['milestone']} schedule health is {r['health']}", "; ".join(r["reasons"]) + (f". {len(todo)} open task(s), listed under Open work or in STATUS_DETAIL.md" if todo else ""),
+                         "UNASSIGNED; due NO_DUE_DATE_RECORDED", "v2/planning/milestones.json", "HIGH" if r["health"] == "RED" else "MEDIUM"))
     return rows
 
 
@@ -134,7 +141,7 @@ def owner_actions_lines(c):
     L += ["Open items derived from the program records. Owners and due dates appear only where a record holds them. "
           "Blocking items from the V2 decision queue ([PENDING_DECISIONS.md](../planning/PENDING_DECISIONS.md)) are included; the append-only log [v2/DECISIONS.md](../DECISIONS.md) is not parsed.", "",
           "| # | Item | Why it matters | Recorded owner | Record |", "|---|---|---|---|---|"]
-    for i, (a, b, o, r) in enumerate(rows, 1):
+    for i, (a, b, o, r, _sev) in enumerate(rows, 1):
         L.append(f"| {i} | {a} | {b.replace('|', '/')} | {o} | {r} |")
     return L + [""]
 
@@ -397,12 +404,14 @@ def milestone_table_lines(c):
     meta = {m["id"].replace("V2-", ""): m for m in (c.get("v2_plan") or {}).get("milestones", [])}
     titles = s.get("titles") or {}
     vt = _v2_tasks_by_milestone(c)
+    sched = {r["milestone"]: r for r in (c.get("schedule") or {}).get("milestones", [])}
     L += ["Accepted weight over total weight (completed foundation, V2 baseline and approved plan).", "",
-          "| Milestone | Title | Target | Depends on | Sequence | Progress | Accepted / total weight | Share | Tasks accepted / total |", "|---|---|---|---|---|---|---|---|---|",
-          f"| Foundation (PRE_V2) | Completed before V2 | done | none | n/a | `{_bar20(t['fa'], t['fw'])}` | {_fmt(t['fa'])} / {_fmt(t['fw'])} | {_share(t['fa'], t['fw'])} | {t['fta']} / {t['ft']} |"]
-    seq = {r["milestone"]: r for r in c.get("sequence") or []}
+          "| Milestone | Title | Target | Days left | Execution | Sequence | Schedule health | Progress | Accepted / total weight | Share | Tasks accepted / total |",
+          "|---|---|---|---|---|---|---|---|---|---|---|",
+          f"| Foundation (PRE_V2) | Completed before V2 | done | n/a | CLOSED | n/a | n/a | `{_bar20(t['fa'], t['fw'])}` | {_fmt(t['fa'])} / {_fmt(t['fw'])} | {_share(t['fa'], t['fw'])} | {t['fta']} / {t['ft']} |"]
     today = (c.get("generated_at") or "")[:10]
     changed = False
+    waivers = []
     closed_ms = sorted(k for k, mm in meta.items() if mm.get("closed"))
     closed_txt = ("closed so far: " + ", ".join(closed_ms) + ". ") if closed_ms else "none of M0-M8 is closed yet. "
     for i in range(9):
@@ -411,7 +420,7 @@ def milestone_table_lines(c):
         rec = (m.get("phase") or "").split(" ", 1)[-1] if m.get("phase") else ""
         title = titles.get(k) or rec
         if k == "M6":
-            L.append(f"| M6 | {rec or 'LAB & ROBOT'} | HOLD | M5 | n/a | HOLD (excluded) | n/a | n/a | n/a |")
+            L.append(f"| M6 | {rec or 'LAB & ROBOT'} | HOLD | n/a | HOLD | n/a | HOLD | HOLD (excluded) | n/a | n/a | n/a |")
             continue
         date = m.get("target_date") or "none"
         if titles.get(k) and rec and titles[k] != rec:
@@ -420,25 +429,70 @@ def milestone_table_lines(c):
         v = s["by_milestone"].get(k, {"baseline": 0, "accepted": 0, "point": 0, "rows": 0})
         tot = v["baseline"] + v["point"]
         bt = vt.get(k, [0, 0])
-        sq = seq.get(k)
+        sr = sched.get(k)
         if m.get("target_date") and today and m["target_date"] < today and not m.get("closed"):
             date += " OVERDUE"
-        dep = ", ".join(sq["depends_on"]) if sq and sq["depends_on"] else "none"
-        if not sq:
-            sqt = "n/a"
-        elif sq["status"] == "OK":
-            sqt = "OK"
-        elif sq["status"] == "WAIVED":
-            sqt = f"STARTED before {', '.join(sq['open_predecessors'])} closed (waived {', '.join(sq['waiver'])})"
+        days = "n/a" if not sr or sr["days_left"] is None else ("closed" if sr["execution"] == "CLOSED" else str(sr["days_left"]))
+        if sr:
+            sqt = sr["sequence"]
+            if sr["waiver"]:
+                waivers.append(f"{k} before {', '.join(sr['open_predecessors'])} closed: {', '.join(sr['waiver'])}")
         else:
-            sqt = f"VIOLATION: started before {', '.join(sq['open_predecessors'])} closed"
-        L.append(f"| {k} | {title} | {date} | {dep} | {sqt} | `{_bar20(v['accepted'], tot)}` | {v['accepted']} / {tot} | {_share(v['accepted'], tot)} | {bt[0]} / {bt[1] + v['rows']} |")
-    L.append(f"| **Total** | | | | | `{_bar20(t['acc'], t['tot'])}` | **{t['acc']} / {t['tot']}** | **{_share(t['acc'], t['tot'])}** | **{t['tacc']} / {t['ttot']}** |")
+            sqt = "n/a"
+        L.append(f"| {k} | {title} | {date} | {days} | {sr['execution'] if sr else 'n/a'} | {sqt} | {sr['health'] if sr else 'n/a'} | `{_bar20(v['accepted'], tot)}` | {v['accepted']} / {tot} | {_share(v['accepted'], tot)} | {bt[0]} / {bt[1] + v['rows']} |")
+    L.append(f"| **Total** | | | | | | | `{_bar20(t['acc'], t['tot'])}` | **{t['acc']} / {t['tot']}** | **{_share(t['acc'], t['tot'])}** | **{t['tacc']} / {t['ttot']}** |")
     L += ["", "Target dates are the owner-approved planning dates; they are not commitments or forecasts. "
           "Rule (D-112): a milestone may not start until the milestones it depends on are closed. Closure needs a recorded completion record; " + closed_txt +
-          "STARTED means accepted weight or an in-progress plan task. Existing out-of-sequence work is grandfathered by waivers; a new start without a waiver is a validation error."]
+          "Execution IN_PROGRESS means accepted weight or an in-progress plan task. Existing out-of-sequence work is grandfathered by waivers"
+          + (f" ({'; '.join(waivers)})" if waivers else "") + "; a new start without a waiver is a validation error. A waiver is a sequence flag, not a schedule risk."]
+    sc = c.get("schedule")
+    if sc:
+        r = sc["rule"]
+        L += ["", f"Schedule health (owner-approved draft, 2026-11-30): AMBER when under {r['amber_days']} days to target and under {r['amber_pct']:.0f}% complete, or a blocking decision names the milestone; "
+                 "RED when the target has passed and the milestone is open; HOLD when no target date is approved; UNKNOWN when an input is missing. "
+                 "Critical gate failure and dependency risk are not yet defined by the owner and are not evaluated, so GREEN means no evaluated condition fired, not that no risk exists."]
     if changed:
-        L.append("\\* The plan title differs from the V2 milestone record (booking and commercial work belongs to kritva-raas, outside this plan); the date is carried over and must be re-confirmed.")
+        L += ["", "\\* The plan title differs from the V2 milestone record (booking and commercial work belongs to kritva-raas, outside this plan); the date is carried over and must be re-confirmed."]
+    return L + [""]
+
+
+def scorecard_lines(c):
+    """Four headline cards. Empty unless both the schedule block and the plan totals exist."""
+    sc, t = c.get("schedule"), totals(c)
+    if not sc or not t:
+        return []
+    ov = sc["overall"]
+    parts = _progress_parts(c)
+    pct = c["progress"].get("accepted_progress_pct")
+    nxt = next((r for r in sc["milestones"] if r["milestone"] == sc.get("next")), None)
+    nm = (f"**{nxt['milestone']} {nxt['title']}: {_share(nxt['accepted'], nxt['total'])}**" if nxt else "**none open**")
+    nd = (f"Target {nxt['target_date']}, {nxt['days_left']} day(s) left" if nxt else "no open milestone")
+    return ["## Executive scorecard", "",
+            "| Schedule health | Program progress | Active baseline progress | Next milestone |", "|---|---|---|---|",
+            f"| **{ov['health']}** | **{_share(t['acc'], t['tot'])}** | **{'N/A' if pct is None else str(pct) + '%'}** | {nm} |",
+            f"| {ov['reason']} | {t['acc']} / {t['tot']} weight, {t['tacc']} / {t['ttot']} tasks | "
+            f"{(_fmt(parts[0]) + ' / ' + _fmt(parts[1]) + ' baselined weight') if parts else 'basis not available'} | {nd} |", ""]
+
+
+def highlights_lines(c):
+    sc = c.get("schedule")
+    if not sc:
+        return []
+    L = ["## Period highlights", ""]
+    pt = _sh.period_text(c.get("period"))
+    L.append("- **Since the last recorded snapshot:** " + (pt or "no earlier consolidated figures are recorded; the change is shown from the next snapshot in which a figure changes."))
+    nk = sc.get("next")
+    if nk:
+        todo = _sh.open_tasks(c, nk)
+        by = {}
+        for _id, st in todo:
+            by[st] = by.get(st, 0) + 1
+        L.append(f"- **Next:** {nk} has {len(todo)} open task(s)" + (f" ({', '.join(f'{n} {st}' for st, n in sorted(by.items()))})" if todo else "") + ". Task list under Open work below.")
+    risky = [r for r in sc["milestones"] if r["health"] in ("AMBER", "RED", "UNKNOWN")]
+    waived = [r["milestone"] for r in sc["milestones"] if r["sequence"] == "WAIVED"]
+    unv = sum(1 for w in c.get("warnings", []) if UNVERIFIED.match(w))
+    risk = "; ".join(f"{r['milestone']} {r['health']} ({'; '.join(r['reasons'])})" for r in risky) or "no milestone is AMBER or RED under the evaluated rules"
+    L.append(f"- **Risks:** {risk}. {len(waived)} milestone(s) started before a predecessor closed under recorded waivers (a sequence flag, not scored as risk); {unv} workstream(s) have no status source.")
     return L + [""]
 
 
@@ -567,15 +621,22 @@ def open_milestone_lines(c):
 
 
 def attention_lines(c, limit=5):
-    rows = owner_action_rows(c)
+    rows = sorted(owner_action_rows(c), key=lambda r: {"HIGH": 0, "MEDIUM": 1}.get(r[4], 2))
     L = ["## Needs owner attention", ""]
     if not rows:
         return L + ["None recorded.", ""]
-    L += ["| # | Item | Why it matters | Owner |", "|---|---|---|---|"]
-    for i, (a, b, o, _r) in enumerate(rows[:limit], 1):
-        L.append(f"| {i} | {a} | {b.replace('|', '/')} | {o} |")
+    L += ["Severity: HIGH blocks a milestone, credit, a gate or a release or means a schedule target has passed; MEDIUM needs a decision or has schedule risk. "
+          "Owners and due dates appear only where a record holds them.", "",
+          "| # | Severity | Item | Required action / why it matters | Owner and due | Record |", "|---|---|---|---|---|---|"]
+    for i, (a, b, o, r, sev) in enumerate(rows[:limit], 1):
+        L.append(f"| {i} | {sev} | {a} | {b.replace('|', '/')} | {o} | {r} |")
     more = len(rows) - limit
-    return L + ["", (f"{more} more open item(s) are listed in [STATUS_DETAIL.md](STATUS_DETAIL.md)." if more > 0 else "All open items are shown."), ""]
+    L += ["", (f"{more} more open item(s) are listed in [STATUS_DETAIL.md](STATUS_DETAIL.md)." if more > 0 else "All blocking and schedule items are shown.")]
+    pdata = c.get("v2_plan_data")
+    nb = [x["record_id"] for x in _pl.pending_decisions(pdata) if not x.get("blocking")] if pdata else []
+    if nb:
+        L.append(f"Pending decisions that do not block a milestone: {', '.join(nb)} (see [PENDING_DECISIONS.md](../planning/PENDING_DECISIONS.md)).")
+    return L + [""]
 
 
 def foundation_lines(c):
@@ -621,5 +682,5 @@ def detail_extra_lines(c, phases):
 
 def render_view_lines(c, phases, measures_table):
     """Executive view. measures_table is kept for the detail file; it is not shown here."""
-    return [*header_lines(c), *headline_lines(c), *milestone_table_lines(c), *repo_table_lines(c), *matrix_lines(c), *open_milestone_lines(c),
-            *attention_lines(c), *foundation_lines(c), *health_lines(c)]
+    return [*header_lines(c), *scorecard_lines(c), *highlights_lines(c), *headline_lines(c), *milestone_table_lines(c), *attention_lines(c),
+            *repo_table_lines(c), *matrix_lines(c), *open_milestone_lines(c), *foundation_lines(c), *health_lines(c)]

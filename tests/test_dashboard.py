@@ -179,7 +179,7 @@ class Committed(unittest.TestCase):
         self.d = (TRACK / "STATUS_DETAIL.md").read_text(encoding="utf-8")
 
     def test_view_is_short_plain_markdown(self):
-        self.assertLess(len(self.v.splitlines()), 150)
+        self.assertLess(len(self.v.splitlines()), 190)  # was 150 before the scorecard, period highlights and schedule-health columns were added
         self.assertNotIn("mermaid", self.v.lower())
         self.assertEqual(self.v.count("```") % 2, 0)
         for h in ("## Program progress at a glance", "## Milestones", "## Repositories", "## Work by repository and milestone",

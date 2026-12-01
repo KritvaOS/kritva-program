@@ -43,6 +43,11 @@ read-only "currency_impact" block (derived from new_rule_reports(), no second ca
 or is not current. Demo register problems are printed as ERROR lines and fail the run (exit 1) but are kept out of
 "errors", so they never block history snapshots or the program figures.
 
+Schedule health (display only): tools/schedule_health.py adds a "schedule" block (days left, execution state, schedule health per
+milestone, overall schedule health, next milestone) and a "period" record (accepted weight, total scope and share against the
+previous committed consolidated_status.json) to consolidated_status.json, and STATUS_VIEW.md shows them. It runs after
+compute(), so it cannot change credit, the baseline, approvals, gates, weights or milestone closure.
+
 Exit codes: 0 ok | 1 validation errors | 2 config/IO error |
             3 stale/missing sources (--strict) | 4 --check drift |
             5 history verification failed
@@ -69,6 +74,7 @@ import dashboard  # noqa: E402  (display-only; never read by compute())
 import plan_register  # noqa: E402  (display-only; never read by compute())
 import sequence_check  # noqa: E402  (validation only; never read by compute())
 import demo_register  # noqa: E402  (display-only; never read by compute())
+import schedule_health  # noqa: E402  (display-only; never read by compute())
 
 REPORT_ENUMS = {
     "execution": {"NOT_STARTED", "IN_PROGRESS", "BLOCKED", "COMPLETE"},
@@ -821,7 +827,7 @@ def measures_table(c):
     ef = c.get("effort")
     return ["| Measure | Value | Scope and basis |", "|---|---|---|",
             f"| Accepted engineering progress | {'N/A' if pct is None else str(pct) + '%'} ({c['progress']['basis'].split(' (')[0]}) | "
-            f"Frozen baseline v{c['baseline_version']}: only the {len(c['tasks'])} baselined tasks (Core R1.0 and Community I2-I4). "
+            f"Frozen baseline v{c['baseline_version']}: only the {len(c['tasks'])} baselined tasks (completed Foundation work and V2 baseline tasks). "
             "Approval- and CI-evidence-credited. Baselined tasks only; the whole-program figure including approved plan scope is in STATUS_VIEW.md |",
             f"| Program phase (P0-P8) | {ps['current_phase'] if ps and ps['current_phase'] else 'unavailable'} | "
             + (f"Manual status in {ps['source']}, as of {ps['as_of']}; it may lag this report and is not derived from the engineering baseline |"
@@ -903,7 +909,8 @@ def render(c):
          "", "## Summary", "",
          f"- Generated at: {c['generated_at']} (freshness of sources is judged at this time)",
          f"- Baseline version: {c['baseline_version']} ({'APPROVED' if c['baseline_approved'] else 'DRAFT, not approved'})",
-         f"- Accepted engineering progress: {'N/A' if pct is None else str(pct) + '%'} ({c['progress']['basis']})",
+         f"- Accepted engineering progress (active baseline only): {'N/A' if pct is None else str(pct) + '%'} ({c['progress']['basis']}); "
+         "consolidated program progress including approved plan scope is in STATUS_VIEW.md",
          f"- Execution reported complete: {m['execution_complete']['tasks_complete']}/{m['execution_complete']['tasks_total']} tasks (repo-reported; not acceptance)",
          f"- Credited tasks: {sum(1 for t in c['tasks'] if t['credit'])}/{len(c['tasks'])}; "
          f"blocked by open gates: {sum(1 for t in c['tasks'] if t['blocked_by'])} "
@@ -1396,6 +1403,9 @@ def main():
             prev_c = json.loads(prev_out.read_text(encoding="utf-8"))
         except ValueError:
             prev_c = None
+    c["schedule"] = schedule_health.compute(c)  # display only: days left, execution state, schedule health (never credit)
+    c["consolidated_facts"] = schedule_health.consolidated_facts(dashboard.totals(c))
+    c["period"] = schedule_health.period_record(prev_c, c["consolidated_facts"], c["generated_at"])
     c["status_facts"] = dashboard.facts(c)
     c["changes"] = dashboard.changes_record(prev_c, c["status_facts"], c["generated_at"])
     targets = {root / TRACK / "consolidated_status.json": json.dumps({k: v for k, v in c.items() if k not in ("readiness_doc", "v2_plan_data")}, indent=2, sort_keys=True) + "\n",

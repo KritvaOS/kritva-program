@@ -337,7 +337,7 @@ class Generated(unittest.TestCase):
     def test_status_view_shows_plan_without_dates_for_hold(self):
         v = (ROOT / "v2/tracking/STATUS_VIEW.md").read_text(encoding="utf-8")
         self.assertIn("## Milestones", v)
-        self.assertIn("| M6 | LAB & ROBOT | HOLD | M5 | n/a | HOLD (excluded) |", v)
+        self.assertIn("| M6 | LAB & ROBOT | HOLD | n/a | HOLD | n/a | HOLD | HOLD (excluded) |", v)
         self.assertIn("| M0 | FOUNDATION | 2026-11-08", v)
 
     def test_plan_does_not_change_credit(self):
