@@ -37,7 +37,10 @@ class Rules(unittest.TestCase):
         x = m4(); x["intentionally_differs_from"]["canonical_id"] = "kritva-program::V2-M4"
         self.assertTrue(any("another program" in e for e in P.identity_problems([x])))
         x = m4(); x["intentionally_differs_from"]["decision"] = "TBD"
-        self.assertTrue(any("D-nnn" in e for e in P.identity_problems([x])))
+        self.assertTrue(any("decision record" in e for e in P.identity_problems([x])))
+        for ok in ("ED-104", "PUB:D-186", "ENT:ED-104", "D-186"):
+            x = m4(); x["intentionally_differs_from"]["decision"] = ok
+            self.assertEqual(P.identity_problems([x]), [], ok)
         x = m4(); del x["intentionally_differs_from"]["title"]
         self.assertTrue(any("needs canonical_id, title and decision" in e for e in P.identity_problems([x])))
 

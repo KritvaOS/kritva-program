@@ -113,8 +113,8 @@ def identity_problems(ms):
                     errs.append(f"{i}: intentionally_differs_from must name a milestone of another program, not {canon}")
                 elif "::" not in d["canonical_id"] or not d["canonical_id"].endswith(f"::{i}"):
                     errs.append(f"{i}: intentionally_differs_from.canonical_id must be '<other-program>::{i}'")
-                if not re.fullmatch(r"D-\d+", str(d["decision"])):
-                    errs.append(f"{i}: intentionally_differs_from.decision must be a D-nnn record")
+                if not re.fullmatch(r"(?:PUB:D|ENT:ED|ED|D)-\d+", str(d["decision"])):
+                    errs.append(f"{i}: intentionally_differs_from.decision must be a decision record (D-nnn, ED-nnn, PUB:D-nnn or ENT:ED-nnn)")
                 if not x.get("plan_title") or x["plan_title"] == d["title"]:
                     errs.append(f"{i}: an intentional difference needs a plan_title that differs from {d['title']!r}")
     return errs
