@@ -411,6 +411,7 @@ def milestone_table_lines(c):
           f"| Foundation (PRE_V2) | Completed before V2 | done | n/a | CLOSED | n/a | n/a | `{_bar20(t['fa'], t['fw'])}` | {_fmt(t['fa'])} / {_fmt(t['fw'])} | {_share(t['fa'], t['fw'])} | {t['fta']} / {t['ft']} |"]
     today = (c.get("generated_at") or "")[:10]
     changed = False
+    scope_notes = []
     waivers = []
     closed_ms = sorted(k for k, mm in meta.items() if mm.get("closed"))
     closed_txt = ("closed so far: " + ", ".join(closed_ms) + ". ") if closed_ms else "none of M0-M8 is closed yet. "
@@ -424,8 +425,11 @@ def milestone_table_lines(c):
             continue
         date = m.get("target_date") or "none"
         if titles.get(k) and rec and titles[k] != rec:
-            date += " *"
-            changed = True
+            if m.get("plan_title") == titles[k] and m.get("plan_date_confirmation"):
+                scope_notes.append(m)  # title difference is recorded and the date is owner-confirmed for this scope
+            else:
+                date += " *"
+                changed = True
         v = s["by_milestone"].get(k, {"baseline": 0, "accepted": 0, "point": 0, "rows": 0})
         tot = v["baseline"] + v["point"]
         bt = vt.get(k, [0, 0])
@@ -451,6 +455,11 @@ def milestone_table_lines(c):
         L += ["", f"Schedule health (owner-approved draft, 2026-11-30): AMBER when under {r['amber_days']} days to target and under {r['amber_pct']:.0f}% complete, or a blocking decision names the milestone; "
                  "RED when the target has passed and the milestone is open; HOLD when no target date is approved; UNKNOWN when an input is missing. "
                  "Critical gate failure and dependency risk are not yet defined by the owner and are not evaluated, so GREEN means no evaluated condition fired, not that no risk exists."]
+    for m in scope_notes:
+        diff = m.get("intentionally_differs_from") or {}
+        L += ["", f"Scope note ({m['canonical_id']}): {m['plan_scope_note']} "
+                  f"Differs intentionally from {diff.get('canonical_id', 'another program')} ({diff.get('title', '')}); decision {diff.get('decision', 'NOT RECORDED')}. "
+                  f"Target date: {m['plan_date_confirmation']}."]
     if changed:
         L += ["", "\\* The plan title differs from the V2 milestone record (booking and commercial work belongs to kritva-raas, outside this plan); the date is carried over and must be re-confirmed."]
     return L + [""]

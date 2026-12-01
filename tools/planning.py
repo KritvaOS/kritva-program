@@ -82,6 +82,44 @@ def topo(repos):
     return order, []
 
 
+IDENT_FIELDS = ("program", "canonical_id", "plan_title", "plan_scope_note", "plan_date_confirmation", "intentionally_differs_from")
+
+
+def identity_problems(ms):
+    """Milestone identity records (D-xxx milestone identity convention). A local ID such as V2-M4 is unique only inside its
+    program; the canonical identity is '<program>::<id>'. A milestone that carries any identity field must carry a consistent set:
+    the canonical ID must match program and id, a plan_title needs a recorded date confirmation, and a recorded intentional
+    difference from another program's milestone must name that milestone, its title and the decision that approved it. This keeps
+    a milestone from being copied between programs without a written decision. Also rejects duplicate canonical IDs."""
+    errs, seen = [], {}
+    for x in ms:
+        i = x.get("id")
+        if not any(f in x for f in IDENT_FIELDS):
+            continue
+        prog, canon = x.get("program"), x.get("canonical_id")
+        if not prog or canon != f"{prog}::{i}":
+            errs.append(f"{i}: canonical_id must be '<program>::{i}' with program set (got {canon!r}, program {prog!r})")
+        if canon in seen:
+            errs.append(f"{i}: duplicate canonical_id {canon!r} (also {seen[canon]})")
+        seen[canon] = i
+        if x.get("plan_title") and not x.get("plan_date_confirmation"):
+            errs.append(f"{i}: a plan_title needs plan_date_confirmation (owner confirmation of the target date for that scope)")
+        d = x.get("intentionally_differs_from")
+        if d is not None:
+            if not isinstance(d, dict) or not all(d.get(k) for k in ("canonical_id", "title", "decision")):
+                errs.append(f"{i}: intentionally_differs_from needs canonical_id, title and decision")
+            else:
+                if d["canonical_id"] == canon:
+                    errs.append(f"{i}: intentionally_differs_from must name a milestone of another program, not {canon}")
+                elif "::" not in d["canonical_id"] or not d["canonical_id"].endswith(f"::{i}"):
+                    errs.append(f"{i}: intentionally_differs_from.canonical_id must be '<other-program>::{i}'")
+                if not re.fullmatch(r"D-\d+", str(d["decision"])):
+                    errs.append(f"{i}: intentionally_differs_from.decision must be a D-nnn record")
+                if not x.get("plan_title") or x["plan_title"] == d["title"]:
+                    errs.append(f"{i}: an intentional difference needs a plan_title that differs from {d['title']!r}")
+    return errs
+
+
 def validate(data):
     errs = []
     m, p, d, r = data["milestones"], data["pipeline"], data["decisions"], data["reviews"]
@@ -128,6 +166,7 @@ def validate(data):
             errs.append(f"{i}: closure_record must point to a COMPLETION_RECORD.md")
         if x.get("owner") is not None and not str(x["owner"]).strip():
             errs.append(f"{i}: owner must be null or a name")
+    errs += identity_problems(ms)
     # ---- pipeline
     repos = p.get("repositories") or []
     rids = [x.get("repo_id") for x in repos]
@@ -315,7 +354,8 @@ def summary(data):
     return {"plan_status": data["milestones"]["status"], "program_start": data["milestones"]["program_start"]["date"],
             "horizon_end": data["milestones"]["horizon"]["end"],
             "milestones": [{"id": x["id"], "phase": f"{x['phase_id']} {x['phase_name']}", "target_date": x["target_date"],
-                            "schedule_status": x["schedule_status"], "closed": bool(x.get("closure_record"))} for x in ms],
+                            "schedule_status": x["schedule_status"], "closed": bool(x.get("closure_record")),
+                            **{k: x[k] for k in IDENT_FIELDS if k in x}} for x in ms],
             "pending_decisions": len(pd), "blocking_decisions": sum(1 for x in pd if x.get("blocking")),
             "pending_reviews": len(pr), "repositories": len(data["pipeline"]["repositories"])}
 

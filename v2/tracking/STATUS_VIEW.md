@@ -2,7 +2,7 @@
 
 # Kritva Program Status (generated)
 
-Snapshot generated 2026-12-01T02:10:29Z from committed data. Baseline v18 (APPROVED). Validation: 0 error(s), 18 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
+Snapshot generated 2026-12-01T02:39:04Z from committed data. Baseline v18 (APPROVED). Validation: 0 error(s), 18 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
 
 Views are snapshots of the records, not approvals, schedule commitments or forecasts. Progress is one weight-based figure; estimated effort and repository readiness are reported separately and are not mixed into it.
 
@@ -48,7 +48,7 @@ Accepted weight over total weight (completed foundation, V2 baseline and approve
 | M1 | STUDIO | 2026-12-31 | 30 | IN_PROGRESS | OK | AMBER | `██████████░░░░░░░░░░` | 19 / 40 | 47.5% | 4 / 9 |
 | M2 | BUILD & ARTIFACT | 2027-02-15 | 76 | IN_PROGRESS | WAIVED | GREEN | `███████████░░░░░░░░░` | 59 / 112 | 52.7% | 10 / 21 |
 | M3 | CONTROL PLANE | 2027-04-15 | 135 | IN_PROGRESS | WAIVED | GREEN | `█░░░░░░░░░░░░░░░░░░░` | 5 / 69 | 7.2% | 1 / 14 |
-| M4 | DEVELOPER EXPERIENCE & ECOSYSTEM | 2027-05-31 * | 181 | NOT_STARTED | OK | GREEN | `░░░░░░░░░░░░░░░░░░░░` | 0 / 18 | 0.0% | 0 / 4 |
+| M4 | DEVELOPER EXPERIENCE & ECOSYSTEM | 2027-05-31 | 181 | NOT_STARTED | OK | GREEN | `░░░░░░░░░░░░░░░░░░░░` | 0 / 18 | 0.0% | 0 / 4 |
 | M5 | EXECUTION | 2027-07-16 | 227 | IN_PROGRESS | WAIVED | GREEN | `██░░░░░░░░░░░░░░░░░░` | 5 / 58 | 8.6% | 1 / 11 |
 | M6 | LAB & ROBOT | HOLD | n/a | HOLD | n/a | HOLD | HOLD (excluded) | n/a | n/a | n/a |
 | M7 | LIVE & RESULTS | 2027-09-15 | 288 | IN_PROGRESS | WAIVED | GREEN | `███████░░░░░░░░░░░░░` | 9 / 26 | 34.6% | 2 / 6 |
@@ -59,7 +59,7 @@ Target dates are the owner-approved planning dates; they are not commitments or 
 
 Schedule health (owner-approved draft, 2026-11-30): AMBER when under 45 days to target and under 75% complete, or a blocking decision names the milestone; RED when the target has passed and the milestone is open; HOLD when no target date is approved; UNKNOWN when an input is missing. Critical gate failure and dependency risk are not yet defined by the owner and are not evaluated, so GREEN means no evaluated condition fired, not that no risk exists.
 
-\* The plan title differs from the V2 milestone record (booking and commercial work belongs to kritva-raas, outside this plan); the date is carried over and must be re-confirmed.
+Scope note (kritva-program::V2-M4): In kritva-program, M4 is developer experience and ecosystem (Studio workflow and SDK work). Booking and commercial work is outside this program; it is tracked as M4 in kritva-enterprise-program, which is a separate milestone with its own scope, dependencies and waivers. Do not copy either definition into the other program. Differs intentionally from kritva-enterprise-program::V2-M4 (BOOKING & COMMERCIAL); decision D-186. Target date: Dinesh, chat, 2026-12-01: 2027-05-31 accepted for the developer-experience scope.
 
 ## Needs owner attention
 

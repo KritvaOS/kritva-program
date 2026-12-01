@@ -107,7 +107,17 @@
       ],
       "owner": null,
       "approval": "Dinesh, chat, 2026-11-27 (D-160, PD-022); replaces D-076 date 2027-04-30",
-      "closure_record": null
+      "closure_record": null,
+      "program": "kritva-program",
+      "canonical_id": "kritva-program::V2-M4",
+      "plan_title": "DEVELOPER EXPERIENCE & ECOSYSTEM",
+      "plan_scope_note": "In kritva-program, M4 is developer experience and ecosystem (Studio workflow and SDK work). Booking and commercial work is outside this program; it is tracked as M4 in kritva-enterprise-program, which is a separate milestone with its own scope, dependencies and waivers. Do not copy either definition into the other program.",
+      "plan_date_confirmation": "Dinesh, chat, 2026-12-01: 2027-05-31 accepted for the developer-experience scope",
+      "intentionally_differs_from": {
+        "canonical_id": "kritva-enterprise-program::V2-M4",
+        "title": "BOOKING & COMMERCIAL",
+        "decision": "D-186"
+      }
     },
     {
       "id": "V2-M5",
