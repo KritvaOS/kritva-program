@@ -12,6 +12,7 @@ These instructions apply to the `kritva-program` repository, the program's singl
 - `v2/tracking/baseline.json`, `v2/tracking/approvals.json` and `v2/tracking/gate_closures.json`. Credit comes only from approved baseline tasks with passing evidence; a repo edit never creates credit.
 - The copies under `sources/`. They are refreshed from each repository's `status/status.json` by the refresh workflow or an owner-approved change.
 - Open safety gates and the mechanical HOLD.
+- Milestones across programs. A milestone ID is local to its program; its canonical identity is `<program>::<id>` (for example `kritva-program::V2-M4` is DEVELOPER EXPERIENCE & ECOSYSTEM and `kritva-enterprise-program::V2-M4` is BOOKING & COMMERCIAL). Never copy a milestone, its title, target date, dependencies, sequence waivers or closure evidence from one program's repository into another's, and never treat a waiver recorded in one program as applying to the other, without an owner decision that names both canonical IDs. A milestone that intentionally differs from another program's carries `canonical_id` and `intentionally_differs_from` in `v2/planning/milestones.json`; planning validation and `tests/test_milestone_identity.py` check them. Do not edit or remove those fields to silence a check; propose the change to the owner.
 
 ## Status semantics
 

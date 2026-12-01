@@ -16,6 +16,8 @@ Out of scope:
 
 Milestone (if this PR contributes to one):
 
+Cross-program milestone check: does this PR change a milestone, title, dependency or sequence waiver that also exists in another program (for example V2-M4 in kritva-program and kritva-enterprise-program)? Not applicable, or cite the D-nnn decision that approves it. Same milestone ID does not mean same scope, dependencies or waivers.
+
 ## Commits
 
 List the commits. Each carries a `Task:` or `Tasks:` footer (`Tasks: None (reason)` only on docs or chore).
