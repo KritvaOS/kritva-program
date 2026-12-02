@@ -14,7 +14,7 @@ This is a planning layer. It is not the frozen baseline: it adds no tasks, weigh
 | V2-M1 | P1 STUDIO | 2026-12-31 | APPROVED | V2-M0 | Studio scope and the capability interfaces it consumes are defined; the first capability contracts (Sense, Motion, Mind, Skill) are reviewed. |
 | V2-M2 | P2 BUILD & ARTIFACT | 2027-02-15 | APPROVED | V2-M1 | Versioned build and artifact flow works with reproducible metadata, integrity checks and compatibility rules; capability repositories pass contract validation with synthetic data. |
 | V2-M3 | P3 CONTROL PLANE | 2027-04-15 | APPROVED | V2-M2 | Control Plane lifecycle, job and run state, artifact references, authorisation boundaries and API contracts pass integration tests. |
-| V2-M4 | P4 BOOKING & COMMERCIAL | 2027-05-31 | APPROVED | V2-M3 | Booking, credits and commercial flows and their audit records are validated end to end. |
+| V2-M4 | P4 BOOKING & COMMERCIAL | 2027-05-31 | APPROVED | V2-M3 | The Studio workflow model and a reproducible Studio sample-project workflow are defined and demonstrable, and the SDK developer API and CLI, with examples, documentation and clean-environment tests, are available to a developer. |
 | V2-M5 | P5 EXECUTION | 2027-07-16 | APPROVED | V2-M3 | Jobs execute through the defined runtime and control path against simulated labs and robots; results and failures are observable and reproducible. |
 | V2-M6 | P6 LAB & ROBOT | NO DATE (HOLD) | HOLD | V2-M5 | Physical Lab Agent and robot work. On HOLD: mechanical scope is not reopened (D-003), so no date is proposed. |
 | V2-M7 | P7 LIVE & RESULTS | 2027-09-15 | APPROVED | V2-M4, V2-M5 | Live service and result flow validated in the available environment (software scope only); physical-robot claims remain gated on V2-M6. |
@@ -108,9 +108,10 @@ Target: 2027-05-31; schedule status APPROVED; owner UNASSIGNED; closure record n
 
 Exit conditions:
 
-- Audit records verified
-- Failure paths tested
-- No payment credentials handled outside an approved processor
+- Studio workflow model delivered (PROPOSED-NEW-COMMUNITY-011-01)
+- Demonstrable Studio sample-project workflow delivered (PROPOSED-NEW-COMMUNITY-011-02)
+- SDK developer API and CLI delivered (PROPOSED-NEW-COMMUNITY-012-01)
+- SDK examples, documentation and clean-environment tests delivered (PROPOSED-NEW-COMMUNITY-012-02)
 
 | Repository milestone | Repository | Status | Outcome |
 |---|---|---|---|
@@ -159,6 +160,8 @@ Exit conditions:
 
 - Telemetry and results flow validated in the available environment
 - Any physical-robot criterion stays BLOCKED by V2-M6
+
+Dependency V2-M4 (TRANSITIVE_TASK_DEPENDENCY, D-189; sequence waiver D-112): M7 keeps M4 in its prerequisite ancestry because the M4 task PROPOSED-NEW-COMMUNITY-012-02 is a prerequisite of the M5 task PROPOSED-NEW-COMMUNITY-013-01, which leads through 013-02, 014-01 and 014-02 to the M7 task PROPOSED-NEW-COMMUNITY-015. This is a transitive task dependency, not a requirement that all M4 deliverables complete before M7. KOS-SDK-007 and Community 015 do not depend on M4 directly. V2-M5 does not yet list V2-M4 in depends_on, so this direct edge is the only milestone-level trace of the chain. Evidence: PROPOSED-NEW-COMMUNITY-012-02 -> PROPOSED-NEW-COMMUNITY-013-01 -> PROPOSED-NEW-COMMUNITY-014-02 -> PROPOSED-NEW-COMMUNITY-015.
 
 | Repository milestone | Repository | Status | Outcome |
 |---|---|---|---|

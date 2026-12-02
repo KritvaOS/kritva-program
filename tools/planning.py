@@ -120,6 +120,45 @@ def identity_problems(ms):
     return errs
 
 
+DEP_TYPES = ("TASK_DEPENDENCY", "TRANSITIVE_TASK_DEPENDENCY", "DELIVERABLE_DEPENDENCY", "BUSINESS_DEPENDENCY", "SAFETY_DEPENDENCY")
+DECISION_REF = r"(?:PUB:D|ENT:ED|ED|D)-\d+"
+
+
+def rationale_problems(ms):
+    """Dependency rationales (optional per milestone). Explains WHY a depends_on edge exists; it is not a waiver and never
+    authorizes an out-of-sequence start (that stays in sequence_waivers.json). Each entry is keyed by a predecessor that must be in
+    depends_on and needs a type, a description and a decision_ref; task-based types also need evidence task IDs. A waiver
+    reference, if given, is recorded separately as sequence_waiver."""
+    errs = []
+    for x in ms:
+        i, rat = x.get("id"), x.get("dependency_rationales")
+        if rat is None:
+            continue
+        if not isinstance(rat, dict):
+            errs.append(f"{i}: dependency_rationales must be an object keyed by predecessor")
+            continue
+        for pred, r in rat.items():
+            if pred not in x.get("depends_on", []):
+                errs.append(f"{i}: dependency_rationales names {pred!r}, which is not in depends_on")
+            if not isinstance(r, dict):
+                errs.append(f"{i}: rationale for {pred} must be an object")
+                continue
+            if r.get("type") not in DEP_TYPES:
+                errs.append(f"{i}: rationale for {pred} needs a type from {list(DEP_TYPES)}")
+            if not str(r.get("description") or "").strip():
+                errs.append(f"{i}: rationale for {pred} needs a description")
+            if not re.fullmatch(DECISION_REF, str(r.get("decision_ref") or "")):
+                errs.append(f"{i}: rationale for {pred} needs a decision_ref (D-nnn, ED-nnn, PUB:D-nnn or ENT:ED-nnn)")
+            if r.get("type") in ("TASK_DEPENDENCY", "TRANSITIVE_TASK_DEPENDENCY"):
+                ev = r.get("evidence")
+                if not isinstance(ev, list) or len(ev) < 2 or not all(isinstance(e, str) and e.strip() for e in ev):
+                    errs.append(f"{i}: a task-based rationale for {pred} needs evidence: at least two task IDs (prerequisite first)")
+            sw = r.get("sequence_waiver")
+            if sw is not None and not re.fullmatch(DECISION_REF, str(sw)):
+                errs.append(f"{i}: sequence_waiver for {pred} must be a decision record")
+    return errs
+
+
 def validate(data):
     errs = []
     m, p, d, r = data["milestones"], data["pipeline"], data["decisions"], data["reviews"]
@@ -167,6 +206,7 @@ def validate(data):
         if x.get("owner") is not None and not str(x["owner"]).strip():
             errs.append(f"{i}: owner must be null or a name")
     errs += identity_problems(ms)
+    errs += rationale_problems(ms)
     # ---- pipeline
     repos = p.get("repositories") or []
     rids = [x.get("repo_id") for x in repos]
@@ -383,6 +423,10 @@ def render_milestones(data):
               f"Target: {x['target_date'] or 'none (HOLD)'}; schedule status {x['schedule_status']}; owner {x['owner'] or 'UNASSIGNED'}; "
               f"closure record {x['closure_record'] or 'none'}.", "", "Exit conditions:", ""]
         L += [f"- {c}" for c in x["exit_conditions"]]
+        for pred, r in (x.get("dependency_rationales") or {}).items():
+            L += ["", f"Dependency {pred} ({r['type']}, {r['decision_ref']}"
+                  + (f"; sequence waiver {r['sequence_waiver']}" if r.get("sequence_waiver") else "") + f"): {r['description']}"
+                  + (f" Evidence: {' -> '.join(r['evidence'])}." if r.get("evidence") else "")]
         subs = [s for s in m["repo_milestones"] if s["milestone_id"] == x["id"]]
         L += ["", "| Repository milestone | Repository | Status | Outcome |", "|---|---|---|---|"]
         for s in subs:
