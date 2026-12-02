@@ -33,7 +33,7 @@ V2-M4 has no accepted weight yet and V2-M6 is on HOLD (excluded). Milestone-leve
 
 1. PD-002: reopening criteria for P6 LAB & ROBOT are not defined (owner: Dinesh).
 2. 18 workstreams have no status source (UNVERIFIED); they earn no credit and are mostly out of this view's scope.
-3. A status report older than 14 days is treated as stale and its tasks lose credit; CI_DEV_INFRA and MIND reached that state on 2026-11-28.
+3. Status reports do not expire on age (commit-gap rule, D-164/D-165). A task loses credit only when its scope or shared material changed after the report's source commit.
 
 ## Decisions needed
 
@@ -43,6 +43,6 @@ V2-M4 has no accepted weight yet and V2-M6 is on HOLD (excluded). Milestone-leve
 
 | # | Action | Dependency | Expected outcome |
 |---|---|---|---|
-| 1 | Refresh the CI_DEV_INFRA and MIND reports before 2026-12-12 (14 days) | None | No stale-report warnings |
+| 1 | Refresh a report when its task's files change; there is no calendar deadline | None | No tasks reported against an outdated source commit |
 | 2 | Decide PD-002 | Owner decision | P6 reopening rules recorded |
 | 3 | Decide how to treat the 18 workstreams with no status source | Owner decision | Warnings fall or sources are registered |
