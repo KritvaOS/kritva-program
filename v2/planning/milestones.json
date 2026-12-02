@@ -99,11 +99,12 @@
       "depends_on": [
         "V2-M3"
       ],
-      "outcome": "Booking, credits and commercial flows and their audit records are validated end to end.",
+      "outcome": "The Studio workflow model and a reproducible Studio sample-project workflow are defined and demonstrable, and the SDK developer API and CLI, with examples, documentation and clean-environment tests, are available to a developer.",
       "exit_conditions": [
-        "Audit records verified",
-        "Failure paths tested",
-        "No payment credentials handled outside an approved processor"
+        "Studio workflow model delivered (PROPOSED-NEW-COMMUNITY-011-01)",
+        "Demonstrable Studio sample-project workflow delivered (PROPOSED-NEW-COMMUNITY-011-02)",
+        "SDK developer API and CLI delivered (PROPOSED-NEW-COMMUNITY-012-01)",
+        "SDK examples, documentation and clean-environment tests delivered (PROPOSED-NEW-COMMUNITY-012-02)"
       ],
       "owner": null,
       "approval": "Dinesh, chat, 2026-11-27 (D-160, PD-022); replaces D-076 date 2027-04-30",
@@ -117,7 +118,8 @@
         "canonical_id": "kritva-enterprise-program::V2-M4",
         "title": "BOOKING & COMMERCIAL",
         "decision": "D-186"
-      }
+      },
+      "exit_conditions_note": "Delivered means accepted under each row's own acceptance criteria once baselined; credit rules are unchanged. Wording proposed by Claude and applied on Dinesh's go-ahead (chat, 2026-12-02); see D-189."
     },
     {
       "id": "V2-M5",
@@ -173,7 +175,21 @@
       ],
       "owner": null,
       "approval": "Dinesh, chat, 2026-11-27 (D-160, PD-022); replaces D-076 date 2027-08-15",
-      "closure_record": null
+      "closure_record": null,
+      "dependency_rationales": {
+        "V2-M4": {
+          "type": "TRANSITIVE_TASK_DEPENDENCY",
+          "description": "M7 keeps M4 in its prerequisite ancestry because the M4 task PROPOSED-NEW-COMMUNITY-012-02 is a prerequisite of the M5 task PROPOSED-NEW-COMMUNITY-013-01, which leads through 013-02, 014-01 and 014-02 to the M7 task PROPOSED-NEW-COMMUNITY-015. This is a transitive task dependency, not a requirement that all M4 deliverables complete before M7. KOS-SDK-007 and Community 015 do not depend on M4 directly. V2-M5 does not yet list V2-M4 in depends_on, so this direct edge is the only milestone-level trace of the chain.",
+          "evidence": [
+            "PROPOSED-NEW-COMMUNITY-012-02",
+            "PROPOSED-NEW-COMMUNITY-013-01",
+            "PROPOSED-NEW-COMMUNITY-014-02",
+            "PROPOSED-NEW-COMMUNITY-015"
+          ],
+          "decision_ref": "D-189",
+          "sequence_waiver": "D-112"
+        }
+      }
     },
     {
       "id": "V2-M8",
