@@ -848,6 +848,35 @@
       "supersedes": [],
       "approval_ref": "D-188",
       "source": "Claude and ChatGPT review 2026-11-30 (advisory)"
+    },
+    {
+      "record_id": "PD-035",
+      "record_type": "DECISION",
+      "title": "Record Owner approval of Phase A governance reconciliation A-D01 to A-D06",
+      "status": "ACCEPTED",
+      "created_at": "2026-12-03",
+      "owner": "Dinesh",
+      "decision_authority": "Dinesh",
+      "due_date": null,
+      "scope": {
+        "phase_ids": [],
+        "repo_ids": [
+          "kritva-program",
+          "kritva-enterprise_program",
+          "kritva-standard"
+        ]
+      },
+      "required_action": "Resolved by D-191: A-D01 confirms independent public and Enterprise program authorities and read-only, commit-pinned Enterprise consumption of public status. A-D02 confirms kritva-standard is PUBLIC. A-D03 directs revision of KSTD-GOV-001 before its separate approval; the document remains DRAFT. A-D04 confirms repository source-of-record authority is distinct from document-level normative approval. A-D05 preserves the GitHub slug KritvaOS/kritva-enterprise_program, with display name Kritva Enterprise Program and canonical program identity kritva-enterprise-program. A-D06 confirms D-1 and approves execution of the controlled copyright rollout. No baseline, milestone, task, weight, gate, HOLD, implementation authority or credit changes. Enterprise README correction remains a separate Enterprise-repository action.",
+      "blocking": false,
+      "blocks": [],
+      "evidence_refs": [
+        "D-191",
+        "https://github.com/KritvaOS/kritva-program/pull/216",
+        "https://github.com/KritvaOS/kritva-standard/pull/11"
+      ],
+      "supersedes": [],
+      "approval_ref": "D-191",
+      "source": "Dinesh Owner approval in chat, 2026-12-03"
     }
   ]
 }
