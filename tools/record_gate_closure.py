@@ -7,6 +7,10 @@
     python3 tools/record_gate_closure.py --gates GATE-KOS-I3-SAFETY --closer Dinesh --evidence-commit <40hex> \\
         --reviewer-name Dinesh --reviewer-role "owner" --findings "..." --limitations "..." --reason "..." --approve
   Re-open a closed gate: add --reopen (the last record for a gate wins).
+  Closure IDs are per authority (this ledger). Pass the OTHER authority's ledger with --peer-ledger (repeatable; a
+  relative path resolves against the caller's working directory, not --root) and new IDs are allocated above every ID
+  in both. That lowers the collision risk; it does not guarantee global uniqueness if a ledger is stale or two
+  authorities allocate at the same time. Authority-qualified IDs are a separate owner decision.
 
 A safety gate is closed by a HUMAN safety review. This tool only records that the owner says it happened:
   * the record names the reviewer, role, commit reviewed, findings, limitations and rationale (all required;
@@ -41,6 +45,8 @@ def main():
     ap.add_argument("--limitations")
     ap.add_argument("--reason")
     ap.add_argument("--evidence-ref", action="append", default=[])
+    ap.add_argument("--peer-ledger", action="append", default=[],
+                    help="path to ANOTHER authority's gate_closures.json; new IDs are allocated above every ID in it too")
     ap.add_argument("--reopen", action="store_true")
     ap.add_argument("--approve", action="store_true")
     ap.add_argument("--at")
@@ -86,7 +92,24 @@ def main():
         print(f"REFUSED: closer {a.closer!r} is not an authorized approver", file=sys.stderr)
         return 1
     at = a.at or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    n = 1 + max([int(c["closure_id"][1:]) for c in ledger["closures"]
+    peers = []
+    for pp in a.peer_ledger:
+        try:
+            peer = json.loads(Path(pp).read_text(encoding="utf-8"))
+            rows = peer["closures"]
+            if not isinstance(rows, list) or not all(isinstance(c, dict) for c in rows):
+                raise ValueError("'closures' must be a list of records")
+            ids = [c.get("closure_id") for c in rows]
+            if len(ids) != len(set(ids)):
+                raise ValueError("duplicate closure_id in peer ledger")
+        except (OSError, ValueError, KeyError, TypeError) as e:
+            print(f"REFUSED: --peer-ledger {pp} unreadable or malformed: {e}", file=sys.stderr)
+            return 1
+        peers.extend(rows)
+    if not a.peer_ledger:
+        print("WARNING: cross-authority closure-ID uniqueness was not checked; no --peer-ledger supplied",
+              file=sys.stderr)
+    n = 1 + max([int(c["closure_id"][1:]) for c in ledger["closures"] + peers
                  if str(c.get("closure_id", "")).startswith("C") and c["closure_id"][1:].isdigit()] or [0])
     for g in a.gates:
         rec = {"closure_id": f"C{n:03d}", "gate_id": g, "disposition": "REOPENED" if a.reopen else "CLOSED",
