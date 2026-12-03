@@ -110,6 +110,84 @@ class GateClosures(unittest.TestCase):
                 self.assertEqual(p.returncode, 1, label)
                 self.assertFalse(row(r, "I3-001")["credit"], label)
 
+    def test_peer_ledger_allocation_warning_and_refusal(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = make_root(d)
+            peer = Path(d) / "peer.json"
+            peer.write_text(json.dumps({"closures": [{"closure_id": "C005"}]}))
+            p = tool(r, *ARGS, "--approve", "--peer-ledger", str(peer))
+            self.assertEqual(p.returncode, 0, p.stderr)
+            self.assertEqual(ledger(r)[0]["closure_id"], "C006")
+            self.assertNotIn("WARNING", p.stderr)
+        with tempfile.TemporaryDirectory() as d:
+            r = make_root(d)
+            p = tool(r, *ARGS, "--approve")
+            self.assertEqual(p.returncode, 0, p.stderr)
+            self.assertIn("WARNING: cross-authority", p.stderr)
+            self.assertEqual(ledger(r)[0]["closure_id"], "C001")
+        with tempfile.TemporaryDirectory() as d:
+            r = make_root(d)
+            bad = Path(d) / "bad.json"
+            bad.write_text("not json")
+            p = tool(r, *ARGS, "--approve", "--peer-ledger", str(bad))
+            self.assertEqual(p.returncode, 1)
+            self.assertFalse((r / "v2/tracking/gate_closures.json").exists())
+
+    def test_peer_ledger_with_c015_allocates_c016_and_bad_peers_are_refused(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = make_root(d)
+            peer = Path(d) / "peer.json"
+            peer.write_text(json.dumps({"closures": [{"closure_id": f"C{i:03d}"} for i in range(1, 16)]}))
+            p = tool(r, *ARGS, "--approve", "--peer-ledger", str(peer))
+            self.assertEqual(p.returncode, 0, p.stderr)
+            self.assertEqual(ledger(r)[0]["closure_id"], "C016")
+        for label, body in {"duplicate ids": {"closures": [{"closure_id": "C001"}, {"closure_id": "C001"}]},
+                            "no closures key": {"x": []}, "closures not a list": {"closures": 5},
+                            "record not an object": {"closures": ["C001"]}}.items():
+            with tempfile.TemporaryDirectory() as d:
+                r = make_root(d)
+                bad = Path(d) / "bad.json"
+                bad.write_text(json.dumps(body))
+                p = tool(r, *ARGS, "--approve", "--peer-ledger", str(bad))
+                self.assertEqual(p.returncode, 1, label)
+                self.assertFalse((r / "v2/tracking/gate_closures.json").exists(), label)
+
+    def test_dry_run_does_not_warn_about_peer_ledger(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = make_root(d)
+            p = tool(r, *ARGS)
+            self.assertEqual(p.returncode, 0, p.stderr)
+            self.assertNotIn("WARNING", p.stderr)
+
+    def test_close_reopen_close_sequence_restores_credit(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = make_root(d)
+            approved_i3(r)
+            self.assertEqual(tool(r, *ARGS, "--approve").returncode, 0)
+            reopen = ["--gates", GATE, "--closer", "Dinesh", "--reviewer-name", "Dinesh", "--reviewer-role", "owner",
+                      "--findings", "x", "--limitations", "none", "--reason", "reopen", "--reopen", "--approve"]
+            self.assertEqual(tool(r, *reopen).returncode, 0)
+            self.assertEqual(tool(r, *ARGS, "--approve").returncode, 0)
+            self.assertEqual([(c["closure_id"], c["disposition"]) for c in ledger(r)],
+                             [("C001", "CLOSED"), ("C002", "REOPENED"), ("C003", "CLOSED")])
+            self.assertEqual(consolidate(r).returncode, 0)
+            gates = {g["gate_id"]: g["status"] for g in json.loads((r / "v2/tracking/consolidated_status.json").read_text())["gates"]}
+            self.assertEqual(gates[GATE], "CLOSED")
+            self.assertTrue(row(r, "I3-001")["credit"])  # credit comes from the task's own approval plus the gate state
+
+    def test_duplicate_closure_id_in_hand_edited_ledger_is_an_error(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = make_root(d)
+            approved_i3(r)
+            rec = {"closure_id": "C001", "gate_id": GATE, "disposition": "CLOSED", "evidence_commit": SHA,
+                   "closed_at": "2026-10-13T00:00:00Z", "closed_by": "Dinesh",
+                   "reviewer": {"name": "D", "role": "owner"}, "scope_reviewed": {"milestone_ids": ["KOS-I3"], "task_ids": []},
+                   "findings": "f", "limitations": "l", "rationale": "r"}
+            (r / "v2/tracking/gate_closures.json").write_text(json.dumps({"closures": [rec, dict(rec)]}))
+            p = consolidate(r)
+            self.assertEqual(p.returncode, 1)
+            self.assertIn("duplicate closure_id", p.stdout + p.stderr)
+
 
 if __name__ == "__main__":
     unittest.main()
