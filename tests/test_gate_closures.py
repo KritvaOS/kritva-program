@@ -260,5 +260,37 @@ class ClosureCommitWarning(unittest.TestCase):
         self.assertEqual(cs.closure_commit_warnings([dict(gate, evidence_commit=None)], tasks, {"T-1": ap(OTHER)}), [])
 
 
+class ClosedGateNote(unittest.TestCase):
+    def test_frozen_open_note_is_kept_but_not_presented_as_current(self):
+        gates = [{"gate_id": "G", "status": "OPEN", "note": "OPEN per Community MILESTONE_STATUS.md. Scope is x."},
+                 {"gate_id": "H", "status": "OPEN", "note": "OPEN per Community MILESTONE_STATUS.md."},
+                 {"gate_id": "N", "status": "OPEN"}]
+        closure = {"closure_id": "C007", "closed_at": "2026-11-20T16:11:35Z", "closed_by": "Dinesh",
+                   "evidence_commit": SHA, "reviewer": {"name": "x", "role": "y"}, "limitations": "l"}
+        eff = {g["gate_id"]: g for g in cs.effective_gates(gates, {"G": closure, "N": dict(closure, closure_id="C008")})}
+        self.assertEqual(eff["G"]["frozen_note"], gates[0]["note"])
+        self.assertNotIn("OPEN per", eff["G"]["note"])
+        self.assertIn("CLOSED by closure C007 (2026-11-20).", eff["G"]["note"])
+        self.assertEqual(eff["H"]["note"], gates[1]["note"])  # still open: note unchanged
+        self.assertNotIn("frozen_note", eff["H"])
+        self.assertNotIn("note", eff["N"])  # closed gate without a note gets none invented
+        self.assertNotIn("frozen_note", eff["N"])
+        self.assertEqual(gates[0]["note"], "OPEN per Community MILESTONE_STATUS.md. Scope is x.")  # input not mutated
+
+    def test_generated_status_and_baseline_agree_after_closure_and_reopen(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = make_root(d)
+            approved_i3(r)
+            base_before = (r / "v2/tracking/baseline.json").read_bytes()
+            self.assertEqual(tool(r, *ARGS, "--approve").returncode, 0)
+            consolidate(r)
+            g = {x["gate_id"]: x for x in json.loads((r / "v2/tracking/consolidated_status.json").read_text())["gates"]}
+            self.assertEqual(g[GATE]["status"], "CLOSED")
+            self.assertNotIn("OPEN per", g[GATE].get("note", ""))
+            self.assertIn("OPEN per", g[GATE]["frozen_note"])
+            self.assertIn("OPEN per", g["GATE-KOS-I4-SAFETY"]["note"])  # I4 gate untouched
+            self.assertEqual((r / "v2/tracking/baseline.json").read_bytes(), base_before)  # baseline never edited
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-04T02:42:14Z (freshness of sources is judged at this time)
+- Generated at: 2026-12-04T03:08:15Z (freshness of sources is judged at this time)
 - Baseline version: 18 (APPROVED)
 - Accepted engineering progress (active baseline only): 100.0% (249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
 - Execution reported complete: 61/61 tasks (repo-reported; not acceptance)
@@ -33,18 +33,18 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-04T02:42:14Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-04T03:08:15Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | STALE | 2026-11-30T16:56:52Z (81h ago) | 2a3cb19 | 979d712 | 2 commit(s) | STATUS_ONLY |
-| COMMUNITY | STALE | 2026-11-30T16:56:52Z (81h ago) | 6ab0403 | 94cb0ac | 20 commit(s) | OTHER FILES (review): AGENTS.md, ARCHITECTURE.md, CONTRIBUTING.md, README.md, planning/AGENT_RULES.md |
-| CORE | STALE | 2026-11-30T16:56:52Z (81h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | STALE | 2026-11-30T16:56:52Z (81h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
-| MOTION | STALE | 2026-11-30T16:56:52Z (81h ago) | 1b39e1d | c68d6bb | 2 commit(s) | STATUS_ONLY |
-| SDK | STALE | 2026-11-30T16:56:52Z (81h ago) | 25d034c | 6191dcb | 4 commit(s) | STATUS_ONLY |
-| SENSE | STALE | 2026-11-30T16:56:52Z (81h ago) | ceb79d0 | f33b67b | 2 commit(s) | STATUS_ONLY |
-| SKILL | STALE | 2026-11-30T16:56:52Z (81h ago) | 690c666 | 3d38e45 | 8 commit(s) | OTHER FILES (review): README.md, docs/architecture/README.md, planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md |
+| CI_DEV_INFRA | STALE | 2026-11-30T16:56:52Z (82h ago) | 2a3cb19 | 979d712 | 2 commit(s) | STATUS_ONLY |
+| COMMUNITY | STALE | 2026-11-30T16:56:52Z (82h ago) | 6ab0403 | 94cb0ac | 20 commit(s) | OTHER FILES (review): AGENTS.md, ARCHITECTURE.md, CONTRIBUTING.md, README.md, planning/AGENT_RULES.md |
+| CORE | STALE | 2026-11-30T16:56:52Z (82h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | STALE | 2026-11-30T16:56:52Z (82h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
+| MOTION | STALE | 2026-11-30T16:56:52Z (82h ago) | 1b39e1d | c68d6bb | 2 commit(s) | STATUS_ONLY |
+| SDK | STALE | 2026-11-30T16:56:52Z (82h ago) | 25d034c | 6191dcb | 4 commit(s) | STATUS_ONLY |
+| SENSE | STALE | 2026-11-30T16:56:52Z (82h ago) | ceb79d0 | f33b67b | 2 commit(s) | STATUS_ONLY |
+| SKILL | STALE | 2026-11-30T16:56:52Z (82h ago) | 690c666 | 3d38e45 | 8 commit(s) | OTHER FILES (review): README.md, docs/architecture/README.md, planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md |
 
 ## Workstreams
 

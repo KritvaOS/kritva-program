@@ -757,9 +757,10 @@
       "closure_id": "C014",
       "closure_limitations": "Claude did not perform or verify the review. Closure rests on the owner's statement in chat on 2026-11-20. The reviewed commit is as stated by the owner and was not verified by Claude. Reviewer independence from the implementation is not stated. The review covers the software contract only: only mock devices and a simulated transport exist, and no physical actuator was involved. CI results are supporting evidence only.",
       "evidence_commit": "b62cc2e3c275aa23546a4ca466b4cb52e061e700",
+      "frozen_note": "OPEN per Community MILESTONE_STATUS.md. Scope is the whole milestone as a conservative default; the owner may narrow it to specific task_ids.",
       "frozen_status": "OPEN",
       "gate_id": "GATE-KOS-I3-SAFETY",
-      "note": "OPEN per Community MILESTONE_STATUS.md. Scope is the whole milestone as a conservative default; the owner may narrow it to specific task_ids.",
+      "note": "Effective state CLOSED by closure C014 (2026-11-20). The original baseline note is preserved in frozen_note and describes the gate at baseline freeze time.",
       "owner": "Dinesh",
       "reviewer": {
         "independent_of_implementation": "not-stated",
@@ -788,9 +789,10 @@
       "closure_id": "C015",
       "closure_limitations": "Claude did not perform or verify the review. Closure rests on the owner's statement in chat on 2026-11-20. The reviewed commit is as stated by the owner and was not verified by Claude. Reviewer independence from the implementation is not stated. The review covers the software contract only: only mock devices and a simulated transport exist, and no physical actuator was involved. CI results are supporting evidence only.",
       "evidence_commit": "b62cc2e3c275aa23546a4ca466b4cb52e061e700",
+      "frozen_note": "OPEN per Community MILESTONE_STATUS.md. I4-004..008 are flagged safety-relevant; milestone-wide scope is a conservative default pending owner narrowing.",
       "frozen_status": "OPEN",
       "gate_id": "GATE-KOS-I4-SAFETY",
-      "note": "OPEN per Community MILESTONE_STATUS.md. I4-004..008 are flagged safety-relevant; milestone-wide scope is a conservative default pending owner narrowing.",
+      "note": "Effective state CLOSED by closure C015 (2026-11-20). The original baseline note is preserved in frozen_note and describes the gate at baseline freeze time.",
       "owner": "Dinesh",
       "reviewer": {
         "independent_of_implementation": "not-stated",
@@ -817,9 +819,10 @@
       "closure_id": "C011",
       "closure_limitations": "Claude checked job conclusions only, not logs, sanitizer settings or test coverage. Reviewer independence from the implementation is not stated. Closure rests on the owner's approval stated in chat on 2026-10-26.",
       "evidence_commit": "8256ba331f4e09472fa6afc09dadef5ddabdc032",
+      "frozen_note": "Community docs say deferred; kritvaos-community ci.yml already has a variants job. Its results are UNVERIFIED. Scope (KOS-I4, release only) is UNVERIFIED.",
       "frozen_status": "OPEN",
       "gate_id": "GATE-KOS-CI-001",
-      "note": "Community docs say deferred; kritvaos-community ci.yml already has a variants job. Its results are UNVERIFIED. Scope (KOS-I4, release only) is UNVERIFIED.",
+      "note": "Effective state CLOSED by closure C011 (2026-10-26). The original baseline note is preserved in frozen_note and describes the gate at baseline freeze time.",
       "owner": "Dinesh",
       "reviewer": {
         "independent_of_implementation": "not-stated",
@@ -836,7 +839,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-12-04T02:42:14Z",
+  "generated_at": "2026-12-04T03:08:15Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 61,
@@ -2828,7 +2831,7 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 81,
+        "age_hours": 82,
         "ahead_by": 2,
         "changed_files": [
           "status/README.md",
@@ -2846,7 +2849,7 @@
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 81,
+        "age_hours": 82,
         "ahead_by": 20,
         "changed_files": [
           "AGENTS.md",
@@ -2874,7 +2877,7 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 81,
+        "age_hours": 82,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2891,7 +2894,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 81,
+        "age_hours": 82,
         "ahead_by": 6,
         "changed_files": [
           "status/README.md",
@@ -2911,7 +2914,7 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 81,
+        "age_hours": 82,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2928,7 +2931,7 @@
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 81,
+        "age_hours": 82,
         "ahead_by": 4,
         "changed_files": [
           "status/README.md",
@@ -2946,7 +2949,7 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 81,
+        "age_hours": 82,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2963,7 +2966,7 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 81,
+        "age_hours": 82,
         "ahead_by": 8,
         "changed_files": [
           "README.md",
