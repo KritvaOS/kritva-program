@@ -59,6 +59,33 @@ class CarryForward(unittest.TestCase):
             self.assertEqual(tool(r, "--approver", "Dinesh", "--approve").returncode, 1)
             self.assertEqual(len(ledger(r)), 1)
 
+    def test_peer_ledger_raises_carried_ids_and_bad_peer_refused(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = setup(d, 2)
+            pf = Path(d) / "peer.json"
+            pf.write_text(json.dumps({"approvals": [{"approval_id": "A785"}]}))
+            p = tool(r, "--peer-approvals", str(pf))
+            self.assertEqual(p.returncode, 0, p.stderr)
+            self.assertIn("dry run", p.stdout)
+            p = tool(r, "--peer-approvals", str(pf), "--approver", "Dinesh", "--reason", "x", "--approve")
+            self.assertEqual(p.returncode, 0, p.stderr)
+            self.assertNotIn("WARNING", p.stderr)
+            self.assertEqual(ledger(r)[-1]["approval_id"], "A786")
+            bad = Path(d) / "bad.json"
+            bad.write_text("{nope")
+            r3 = setup(tempfile.mkdtemp(), 2)
+            p = tool(r3, "--peer-approvals", str(bad))
+            self.assertEqual(p.returncode, 1)
+            self.assertEqual(len(ledger(r3)), 1)
+
+    def test_warns_without_peer_when_recording(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = setup(d, 2)
+            self.assertNotIn("WARNING", tool(r).stderr)
+            p = tool(r, "--approver", "Dinesh", "--reason", "x", "--approve")
+            self.assertEqual(p.returncode, 0, p.stderr)
+            self.assertIn("uniqueness was not checked", p.stderr)
+
 
 if __name__ == "__main__":
     unittest.main()
