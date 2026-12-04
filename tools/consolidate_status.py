@@ -524,6 +524,33 @@ def effective_gates(gates, closures):
     return out
 
 
+def closure_commit_warnings(gates, base_tasks, effective):
+    """Advisory only: where an effective gate closure and the effective PASS approvals of the tasks in that gate's scope
+    cite different commits. Compares commit references, nothing more: without git history it cannot show that the closure
+    commit contains or reviewed the task evidence. Changes no credit, error or exit code. Gates without a valid closure
+    (or without a 40-hex closure commit, which validate_closures reports) are skipped."""
+    out = []
+    for g in gates:
+        ec = str(g.get("evidence_commit") or "")
+        if g.get("status") != "CLOSED" or not g.get("closure_id") or not SHA.match(ec):
+            continue
+        sc = g.get("scope", {})
+        ids = set(sc.get("task_ids", [])) | {i for i, t in base_tasks.items()
+                                             if t.get("milestone_id") in set(sc.get("milestone_ids", []))}
+        approved = sorted(i for i in ids if i in effective and effective[i].get("acceptance") == "PASS"
+                          and effective[i].get("review_status") == "APPROVED")
+        diff = [i for i in approved if effective[i]["source_commit"] != ec]
+        if not diff:
+            continue
+        ex = diff[0]
+        lead = (f"none of the {len(approved)} approved in-scope task(s) rest on it" if len(diff) == len(approved)
+                else f"{len(diff)} of {len(approved)} approved in-scope tasks rest on a different commit")
+        out.append(f"gate {g['gate_id']}: closure {g['closure_id']} reviewed {ec[:7]}, but {lead} "
+                   f"(e.g. {ex} on {effective[ex]['source_commit'][:7]}); the closure and the task approvals are not tied to "
+                   f"the same commit (advisory; no credit effect)")
+    return out
+
+
 def gates_for(task, gates):
     """OPEN gates that block TASK_CREDIT for this task."""
     out = []
@@ -1241,6 +1268,7 @@ def main():
     errors += [f"{GATE_CLOSURES_FILE}: {x}" for x in cerrs]
     gates = effective_gates(base.get("gates", []), closures)
     base_eff = {**base, "gates": gates}
+    warnings += closure_commit_warnings(gates, base_tasks, effective)
 
     reports, out_ws, claimed, all_valid = {}, [], {}, {}
     cg_rows = None
