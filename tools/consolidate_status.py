@@ -513,14 +513,26 @@ def validate_closures(ledger, gates, authorized):
 
 
 def effective_gates(gates, closures):
-    """Gates as they stand now: baseline records, with CLOSED applied from the closure ledger."""
+    """Gates as they stand now: baseline records, with CLOSED applied from the closure ledger.
+
+    A frozen baseline note describes the gate at approval time (for example "OPEN per ..."). It is never edited. For a
+    gate that is now CLOSED the generated record keeps it as `frozen_note` and replaces `note` with a statement of the
+    effective state, so a stale "OPEN" note does not read as current."""
     out = []
     for g in gates:
         c = closures.get(g["gate_id"])
+        if not c:
+            out.append(dict(g, frozen_status=g["status"]))
+            continue
+        extra = {}
+        if g.get("note"):
+            extra = {"frozen_note": g.get("frozen_note", g["note"]),
+                     "note": (f"Effective state CLOSED by closure {c['closure_id']} ({str(c['closed_at'])[:10]}). "
+                              "The original baseline note is preserved in frozen_note and describes the gate at "
+                              "baseline freeze time.")}
         out.append(dict(g, frozen_status=g["status"], status="CLOSED", evidence_commit=c["evidence_commit"],
                         closed_at=c["closed_at"], closed_by=c["closed_by"], closure_id=c["closure_id"],
-                        reviewer=c["reviewer"], closure_limitations=c["limitations"]) if c
-                   else dict(g, frozen_status=g["status"]))
+                        reviewer=c["reviewer"], closure_limitations=c["limitations"], **extra))
     return out
 
 
