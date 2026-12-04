@@ -7,7 +7,10 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from support import GOOD, SHA, make_root, row, run, write_sources  # noqa: E402
+from support import GOOD, OTHER, SHA, make_root, row, run, write_sources  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import consolidate_status as cs  # noqa: E402
 
 GATE = "GATE-KOS-I3-SAFETY"
 ARGS = ["--gates", GATE, "--closer", "Dinesh", "--evidence-commit", SHA, "--reviewer-name", "Dinesh",
@@ -187,6 +190,74 @@ class GateClosures(unittest.TestCase):
             p = consolidate(r)
             self.assertEqual(p.returncode, 1)
             self.assertIn("duplicate closure_id", p.stdout + p.stderr)
+
+
+def commit_warnings(r):
+    c = json.loads((r / "v2/tracking/consolidated_status.json").read_text())
+    return [w for w in c["warnings"] if "not tied to the same commit" in w]
+
+
+def with_commit(commit):
+    a = list(ARGS)
+    a[a.index(SHA)] = commit
+    return a
+
+
+class ClosureCommitWarning(unittest.TestCase):
+    def test_mismatch_warns_without_changing_credit_or_exit_code(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = make_root(d)
+            approved_i3(r)
+            self.assertEqual(tool(r, *with_commit(OTHER), "--approve").returncode, 0)
+            self.assertEqual(consolidate(r).returncode, 0)
+            w = commit_warnings(r)
+            self.assertEqual(len(w), 1, w)
+            self.assertIn(f"gate {GATE}: closure C001 reviewed {OTHER[:7]}", w[0])
+            self.assertIn("none of the 1 approved in-scope task(s)", w[0])
+            self.assertIn(f"I3-001 on {SHA[:7]}", w[0])
+            self.assertTrue(row(r, "I3-001")["credit"])
+
+    def test_same_commit_no_approval_and_reopened_gate_do_not_warn(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = make_root(d)
+            approved_i3(r)
+            self.assertEqual(tool(r, *ARGS, "--approve").returncode, 0)
+            consolidate(r)
+            self.assertEqual(commit_warnings(r), [])
+        with tempfile.TemporaryDirectory() as d:
+            r = make_root(d)
+            write_sources(r, "I3-001", GOOD)
+            self.assertEqual(tool(r, *with_commit(OTHER), "--approve").returncode, 0)
+            consolidate(r)
+            self.assertEqual(commit_warnings(r), [])  # no approval in scope to compare
+        with tempfile.TemporaryDirectory() as d:
+            r = make_root(d)
+            approved_i3(r)
+            self.assertEqual(tool(r, *with_commit(OTHER), "--approve").returncode, 0)
+            p = tool(r, "--gates", GATE, "--closer", "Dinesh", "--reviewer-name", "Dinesh", "--reviewer-role", "owner",
+                     "--findings", "f", "--limitations", "none", "--reason", "reopen", "--reopen", "--approve")
+            self.assertEqual(p.returncode, 0, p.stderr)
+            consolidate(r)
+            self.assertEqual(commit_warnings(r), [])
+
+    def test_partial_mismatch_dedup_and_deterministic_example(self):
+        gate = {"gate_id": "G", "status": "CLOSED", "closure_id": "C001", "evidence_commit": SHA,
+                "scope": {"task_ids": ["T-1", "T-2"], "milestone_ids": ["M"]}}
+        tasks = {"T-1": {"milestone_id": "M"}, "T-2": {"milestone_id": "M"}, "T-3": {"milestone_id": "M"},
+                 "T-4": {"milestone_id": "X"}}
+
+        def ap(commit, acc="PASS"):
+            return {"source_commit": commit, "acceptance": acc, "review_status": "APPROVED"}
+        eff = {"T-1": ap(SHA), "T-2": ap(OTHER), "T-3": ap(OTHER), "T-4": ap(OTHER)}
+        w = cs.closure_commit_warnings([gate], tasks, eff)
+        self.assertEqual(len(w), 1)
+        self.assertIn("2 of 3 approved in-scope tasks rest on a different commit (e.g. T-2 on", w[0])  # T-4 out of scope
+        self.assertEqual(w, cs.closure_commit_warnings([gate], tasks, dict(reversed(list(eff.items())))))
+        eff["T-2"] = ap(OTHER, "FAIL")
+        eff["T-3"] = ap(SHA)
+        self.assertEqual(cs.closure_commit_warnings([gate], tasks, eff), [])  # non-PASS ignored; rest match
+        self.assertEqual(cs.closure_commit_warnings([dict(gate, status="OPEN")], tasks, {"T-1": ap(OTHER)}), [])
+        self.assertEqual(cs.closure_commit_warnings([dict(gate, evidence_commit=None)], tasks, {"T-1": ap(OTHER)}), [])
 
 
 if __name__ == "__main__":
