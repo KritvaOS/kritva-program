@@ -17,11 +17,16 @@ What --approve does (and refuses to do):
   * appends records (never edits or deletes): review_status APPROVED, acceptance PASS, baseline_version from
     baseline.json, source_commit = the evidence commit, evidence_refs = the CI run URL;
   * prints the review flags for each task (MILESTONE = accepted as of a later commit; RERUN = re-run result).
+Approval IDs are per authority (this ledger). Pass the OTHER authority's approvals.json with --peer-approvals
+(repeatable) so new IDs are allocated above every ID in it too; without it a warning is printed on --approve. This
+lowers collision risk only; it is not a global-uniqueness guarantee (stale peer copy, concurrent allocation).
+Relative peer paths resolve against the caller's cwd.
 Stdlib only. Never commits or pushes. Exit 0 ok | 1 refused | 2 usage/IO.
 """
 import argparse
 import datetime as dt
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -58,6 +63,29 @@ def plan(root, tasks, prefix):
     return base, ledger, picks, problems
 
 
+def load_peer_approvals(paths):
+    """Read other authorities' approvals.json files; return the set of their numeric approval IDs.
+
+    Raises ValueError on an unreadable or malformed ledger, a missing/malformed approval_id, or a duplicate inside one peer ledger.
+    """
+    used = set()
+    for pp in paths or []:
+        try:
+            rows = json.loads(Path(pp).read_text(encoding="utf-8"))["approvals"]
+            if not isinstance(rows, list) or not all(isinstance(x, dict) for x in rows):
+                raise ValueError("'approvals' must be a list of records")
+            ids = [x.get("approval_id") for x in rows]
+            bad = [i for i in ids if not (isinstance(i, str) and re.fullmatch(r"A\d+", i))]
+            if bad:
+                raise ValueError(f"malformed approval_id {bad[0]!r} (expected A plus digits)")
+            if len(ids) != len(set(ids)):
+                raise ValueError("duplicate approval_id in peer ledger")
+        except (OSError, ValueError, KeyError, TypeError) as e:
+            raise ValueError(f"--peer-approvals {pp} unreadable or malformed: {e}")
+        used.update(int(i[1:]) for i in ids)
+    return used
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--root", default=".")
@@ -67,6 +95,8 @@ def main():
     ap.add_argument("--approver")
     ap.add_argument("--reason", help="what you checked; stored as the rationale on every record")
     ap.add_argument("--at", help="ISO-8601 UTC approval time (default: now)")
+    ap.add_argument("--peer-approvals", action="append", default=[], metavar="PATH",
+                    help="path to ANOTHER authority's approvals.json; new IDs are allocated above every ID in it too (repeatable)")
     a = ap.parse_args()
     root = Path(a.root)
     try:
@@ -98,8 +128,17 @@ def main():
     except (ValueError, AttributeError):
         print("REFUSED: --at is not ISO-8601", file=sys.stderr)
         return 1
+    if not a.peer_approvals:
+        print("WARNING: cross-authority approval-ID uniqueness was not checked; no --peer-approvals supplied",
+              file=sys.stderr)
+    try:
+        peer_used = load_peer_approvals(a.peer_approvals)
+    except ValueError as e:
+        print(f"REFUSED: {e}", file=sys.stderr)
+        return 1
     n = 1 + max([int(x["approval_id"][1:]) for x in ledger["approvals"]
-                 if str(x.get("approval_id", "")).startswith("A") and x["approval_id"][1:].isdigit()] or [0])
+                 if str(x.get("approval_id", "")).startswith("A") and x["approval_id"][1:].isdigit()]
+                + sorted(peer_used) or [0])
     for r, repo, old in picks:
         rec = {"approval_id": f"A{n:03d}", "task_id": r["task_id"], "baseline_version": base["baseline_version"],
                "source_repo": repo, "source_commit": r["evidence"]["commit"], "review_status": "APPROVED",

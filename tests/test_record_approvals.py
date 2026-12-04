@@ -87,6 +87,63 @@ class RecordApprovals(unittest.TestCase):
             p = tool(r, "--tasks", "I2-001")
             self.assertIn("MILESTONE_LEVEL_ACCEPTED_AS_OF_COMMIT", p.stdout)
 
+    def peer(self, d, ids, name="peer.json", raw=None):
+        p = Path(d) / name
+        p.write_text(raw if raw is not None else json.dumps(
+            {"approvals": [{"approval_id": i, "task_id": "X"} for i in ids]}))
+        return str(p)
+
+    def test_peer_ledger_raises_allocated_id(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = make_root(d)
+            write_map(r)
+            pf = self.peer(d, ["A001", "A785"])
+            p = tool(r, "--tasks", "I2-001", "--approver", "Dinesh", "--reason", "x", "--approve",
+                     "--peer-approvals", pf)
+            self.assertEqual(p.returncode, 0, p.stderr)
+            self.assertNotIn("WARNING", p.stderr)
+            self.assertEqual(ledger(r)[0]["approval_id"], "A786")
+
+    def test_warns_without_peer_only_when_recording(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = make_root(d)
+            write_map(r)
+            p = tool(r, "--tasks", "I2-001")
+            self.assertNotIn("WARNING", p.stderr)
+            p = tool(r, "--tasks", "I2-001", "--approver", "Dinesh", "--reason", "x", "--approve")
+            self.assertEqual(p.returncode, 0, p.stderr)
+            self.assertIn("uniqueness was not checked", p.stderr)
+            self.assertEqual(ledger(r)[0]["approval_id"], "A001")
+
+    def test_multiple_peers_and_relative_path_resolve_against_cwd(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = make_root(d)
+            write_map(r)
+            self.peer(d, ["A010"], "p1.json")
+            self.peer(d, ["A900"], "p2.json")
+            p = subprocess.run([sys.executable, str(r / "tools/record_approvals.py"), "--root", str(r),
+                                "--tasks", "I2-001", "--approver", "Dinesh", "--reason", "x",
+                                "--approve", "--peer-approvals", "p1.json", "--peer-approvals", "p2.json"],
+                               capture_output=True, text=True, cwd=d)
+            self.assertEqual(p.returncode, 0, p.stderr)
+            self.assertEqual(ledger(r)[0]["approval_id"], "A901")
+
+    def test_bad_peer_is_refused_and_writes_nothing(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = make_root(d)
+            write_map(r)
+            before = (r / "v2/tracking/approvals.json").read_bytes()
+            args = ("--tasks", "I2-001", "--approver", "Dinesh", "--reason", "x", "--approve")
+            for pf in (str(Path(d) / "missing.json"), self.peer(d, [], "m.json", raw="{not json"),
+                       self.peer(d, [], "n.json", raw='{"approvals": 5}'),
+                       self.peer(d, ["A001", "A001"], "dup.json"),
+                       self.peer(d, ["A001", "B7"], "fmt.json"),
+                       self.peer(d, [], "noid.json", raw='{"approvals": [{"task_id": "X"}]}')):
+                p = tool(r, *args, "--peer-approvals", pf)
+                self.assertEqual(p.returncode, 1, pf)
+                self.assertIn("--peer-approvals", p.stderr)
+            self.assertEqual((r / "v2/tracking/approvals.json").read_bytes(), before)
+
 
 if __name__ == "__main__":
     unittest.main()
