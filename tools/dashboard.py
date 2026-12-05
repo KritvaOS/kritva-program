@@ -648,6 +648,34 @@ def attention_lines(c, limit=5):
     return L + [""]
 
 
+SAFETY_GATES = (("GATE-KOS-I3-SAFETY", "KOS-I3 human safety review"),
+                ("GATE-KOS-I4-SAFETY", "KOS-I4 human safety review"),
+                ("GATE-KOS-CI-001", "KOS-CI-001"))
+
+
+def safety_gate_sentence(c):
+    """State of the Community safety and CI gates, derived from the effective gate records (never fixed text)."""
+    by_id = {g.get("gate_id"): g for g in c.get("gates", [])}
+    parts, closed, opened = [], 0, 0
+    for gid, label in SAFETY_GATES:
+        g = by_id.get(gid)
+        if g is None:
+            parts.append(f"{label}: not in the gate register")
+        elif g.get("status") == "CLOSED":
+            closed += 1
+            ref = ", ".join(x for x in (g.get("closure_id"), (g.get("closed_at") or "")[:10]) if x)
+            parts.append(f"{label} CLOSED ({ref})" if ref else f"{label} CLOSED")
+        else:
+            opened += 1
+            parts.append(f"{label} OPEN" + (" (reopened)" if g.get("status") == "REOPENED" else ""))
+    text = "Gate state from the effective gate records: " + "; ".join(parts) + "."
+    if closed:
+        text += " A closure records the owner's review; reviewer independence is as recorded in each closure and is not verified by this report."
+    if opened:
+        text += " An open gate keeps blocking its recorded effects."
+    return text + " Software acceptance does not establish human-safety approval or physical validation."
+
+
 def foundation_lines(c):
     """Notes on the single total: how it relates to the earlier 90.64% figure, and the Community safety caveat."""
     t = totals(c)
@@ -662,8 +690,7 @@ def foundation_lines(c):
               "transfer credit between phases, or make planning-only tasks credit-eligible. Promoting planning tasks into a later baseline changes their classification, not the denominator or the accepted credit.", ""]
     fnd = _foundation_by_repo(c)
     if "Community" in fnd:
-        L += ["Community I3/I4 software implementation credit is included in Foundation (PRE_V2). The KOS-I3 and KOS-I4 human safety reviews remain open, KOS-I4 formal closure and physical actuator deployment stay blocked by them, and KOS-CI-001 is deferred. "
-              "Software acceptance does not establish human-safety approval or physical validation.", ""]
+        L += ["Community I3/I4 software implementation credit is included in Foundation (PRE_V2). " + safety_gate_sentence(c), ""]
     return L
 
 

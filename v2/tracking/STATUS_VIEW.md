@@ -2,7 +2,7 @@
 
 # Kritva Program Status (generated)
 
-Snapshot generated 2026-12-04T03:08:15Z from committed data. Baseline v18 (APPROVED). Validation: 0 error(s), 29 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
+Snapshot generated 2026-12-05T09:09:22Z from committed data. Baseline v18 (APPROVED). Validation: 0 error(s), 29 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
 
 Views are snapshots of the records, not approvals, schedule commitments or forecasts. Progress is one weight-based figure; estimated effort and repository readiness are reported separately and are not mixed into it.
 
@@ -11,13 +11,13 @@ Views are snapshots of the records, not approvals, schedule commitments or forec
 | Schedule health | Program progress | Active baseline progress | Next milestone |
 |---|---|---|---|
 | **AMBER** | **48.3%** | **100.0%** | **M1 STUDIO: 47.5%** |
-| M1: 27 day(s) to target, 47.5% complete (under 75%) | 249 / 516 weight, 61 / 115 tasks | 249 / 249 baselined weight | Target 2026-12-31, 27 day(s) left |
+| M1: 26 day(s) to target, 47.5% complete (under 75%) | 249 / 516 weight, 61 / 115 tasks | 249 / 249 baselined weight | Target 2026-12-31, 26 day(s) left |
 
 ## Period highlights
 
 - **Since the last recorded snapshot:** no earlier consolidated figures are recorded; the change is shown from the next snapshot in which a figure changes.
 - **Next:** M1 has 5 open task(s) (1 IN_PROGRESS, 4 NOT_STARTED). Task list under Open work below.
-- **Risks:** M1 AMBER (27 day(s) to target, 47.5% complete (under 75%)). 5 milestone(s) started before a predecessor closed under recorded waivers (a sequence flag, not scored as risk); 18 workstream(s) have no status source.
+- **Risks:** M1 AMBER (26 day(s) to target, 47.5% complete (under 75%)). 5 milestone(s) started before a predecessor closed under recorded waivers (a sequence flag, not scored as risk); 18 workstream(s) have no status source.
 
 ## Program progress at a glance
 
@@ -45,14 +45,14 @@ Accepted weight over total weight (completed foundation, V2 baseline and approve
 |---|---|---|---|---|---|---|---|---|---|---|
 | Foundation (PRE_V2) | Completed before V2 | done | n/a | CLOSED | n/a | n/a | `████████████████████` | 109 / 109 | 100.0% | 32 / 32 |
 | M0 | FOUNDATION | 2026-11-08 | closed | CLOSED | OK | GREEN | `████████████████████` | 32 / 32 | 100.0% | 9 / 9 |
-| M1 | STUDIO | 2026-12-31 | 27 | IN_PROGRESS | OK | AMBER | `██████████░░░░░░░░░░` | 19 / 40 | 47.5% | 4 / 9 |
-| M2 | BUILD & ARTIFACT | 2027-02-15 | 73 | IN_PROGRESS | WAIVED | GREEN | `███████████░░░░░░░░░` | 59 / 112 | 52.7% | 10 / 21 |
-| M3 | CONTROL PLANE | 2027-04-15 | 132 | IN_PROGRESS | WAIVED | GREEN | `█░░░░░░░░░░░░░░░░░░░` | 5 / 69 | 7.2% | 1 / 14 |
-| M4 | DEVELOPER EXPERIENCE & ECOSYSTEM | 2027-05-31 | 178 | NOT_STARTED | OK | GREEN | `░░░░░░░░░░░░░░░░░░░░` | 0 / 18 | 0.0% | 0 / 4 |
-| M5 | EXECUTION | 2027-07-16 | 224 | IN_PROGRESS | WAIVED | GREEN | `██░░░░░░░░░░░░░░░░░░` | 5 / 58 | 8.6% | 1 / 11 |
+| M1 | STUDIO | 2026-12-31 | 26 | IN_PROGRESS | OK | AMBER | `██████████░░░░░░░░░░` | 19 / 40 | 47.5% | 4 / 9 |
+| M2 | BUILD & ARTIFACT | 2027-02-15 | 72 | IN_PROGRESS | WAIVED | GREEN | `███████████░░░░░░░░░` | 59 / 112 | 52.7% | 10 / 21 |
+| M3 | CONTROL PLANE | 2027-04-15 | 131 | IN_PROGRESS | WAIVED | GREEN | `█░░░░░░░░░░░░░░░░░░░` | 5 / 69 | 7.2% | 1 / 14 |
+| M4 | DEVELOPER EXPERIENCE & ECOSYSTEM | 2027-05-31 | 177 | NOT_STARTED | OK | GREEN | `░░░░░░░░░░░░░░░░░░░░` | 0 / 18 | 0.0% | 0 / 4 |
+| M5 | EXECUTION | 2027-07-16 | 223 | IN_PROGRESS | WAIVED | GREEN | `██░░░░░░░░░░░░░░░░░░` | 5 / 58 | 8.6% | 1 / 11 |
 | M6 | LAB & ROBOT | HOLD | n/a | HOLD | n/a | HOLD | HOLD (excluded) | n/a | n/a | n/a |
-| M7 | LIVE & RESULTS | 2027-09-15 | 285 | IN_PROGRESS | WAIVED | GREEN | `███████░░░░░░░░░░░░░` | 9 / 26 | 34.6% | 2 / 6 |
-| M8 | PRODUCTION | 2027-10-14 | 314 | IN_PROGRESS | WAIVED | GREEN | `████░░░░░░░░░░░░░░░░` | 11 / 52 | 21.2% | 2 / 9 |
+| M7 | LIVE & RESULTS | 2027-09-15 | 284 | IN_PROGRESS | WAIVED | GREEN | `███████░░░░░░░░░░░░░` | 9 / 26 | 34.6% | 2 / 6 |
+| M8 | PRODUCTION | 2027-10-14 | 313 | IN_PROGRESS | WAIVED | GREEN | `████░░░░░░░░░░░░░░░░` | 11 / 52 | 21.2% | 2 / 9 |
 | **Total** | | | | | | | `██████████░░░░░░░░░░` | **249 / 516** | **48.3%** | **61 / 115** |
 
 Target dates are the owner-approved planning dates; they are not commitments or forecasts. Rule (D-112): a milestone may not start until the milestones it depends on are closed. Closure needs a recorded completion record; closed so far: M0. Execution IN_PROGRESS means accepted weight or an in-progress plan task. Existing out-of-sequence work is grandfathered by waivers (M2 before M1 closed: D-112; M3 before M2 closed: D-161; M5 before M3 closed: D-112; M7 before M4, M5 closed: D-112; M8 before M7 closed: D-112); a new start without a waiver is a validation error. A waiver is a sequence flag, not a schedule risk.
@@ -68,7 +68,7 @@ Severity: HIGH blocks a milestone, credit, a gate or a release or means a schedu
 | # | Severity | Item | Required action / why it matters | Owner and due | Record |
 |---|---|---|---|---|---|
 | 1 | HIGH | PD-002: Define P6 LAB & ROBOT reopening criteria | Say who can reopen mechanical work, what safety and mechanical readiness evidence is required, and whether P7 and P8 physical acceptance depend on V2-M6. | Dinesh; due NO_DUE_DATE_RECORDED | v2/planning/PENDING_DECISIONS.md |
-| 2 | MEDIUM | M1 schedule health is AMBER | 27 day(s) to target, 47.5% complete (under 75%). 5 open task(s), listed under Open work or in STATUS_DETAIL.md | UNASSIGNED; due NO_DUE_DATE_RECORDED | v2/planning/milestones.json |
+| 2 | MEDIUM | M1 schedule health is AMBER | 26 day(s) to target, 47.5% complete (under 75%). 5 open task(s), listed under Open work or in STATUS_DETAIL.md | UNASSIGNED; due NO_DUE_DATE_RECORDED | v2/planning/milestones.json |
 
 All blocking and schedule items are shown.
 Pending decisions that do not block a milestone: PD-020 (see [PENDING_DECISIONS.md](../planning/PENDING_DECISIONS.md)).
@@ -135,7 +135,7 @@ The previously displayed 100.0% (249/249) used the same accepted weight but a na
 
 Consolidated program completion is a reporting aggregate across Foundation and V2 scope. It does not merge their baselines, alter task ownership, transfer credit between phases, or make planning-only tasks credit-eligible. Promoting planning tasks into a later baseline changes their classification, not the denominator or the accepted credit.
 
-Community I3/I4 software implementation credit is included in Foundation (PRE_V2). The KOS-I3 and KOS-I4 human safety reviews remain open, KOS-I4 formal closure and physical actuator deployment stay blocked by them, and KOS-CI-001 is deferred. Software acceptance does not establish human-safety approval or physical validation.
+Community I3/I4 software implementation credit is included in Foundation (PRE_V2). Gate state from the effective gate records: KOS-I3 human safety review CLOSED (C014, 2026-11-20); KOS-I4 human safety review CLOSED (C015, 2026-11-20); KOS-CI-001 CLOSED (C011, 2026-10-26). A closure records the owner's review; reviewer independence is as recorded in each closure and is not verified by this report. Software acceptance does not establish human-safety approval or physical validation.
 
 ## Data health
 
