@@ -5,8 +5,9 @@
 **Plan owner:** Dinesh (program owner)  
 **Milestone:** `V2-M1` — STUDIO  
 **Current approved target:** 2026-12-31 (D-160, 2026-11-27; replaces the withdrawn D-076 M1 date)  
-**Baseline reference:** approved baseline v17  
-**Status snapshot reviewed:** `v2/tracking/STATUS_VIEW.md`, generated 2026-11-28T07:35:06Z
+**Baseline reference:** approved baseline v18  
+**Status snapshot reviewed:** `v2/tracking/STATUS_VIEW.md`, generated 2026-12-05T16:43:54Z (after the source refreshes of pull requests 227 and 228)  
+**Revision:** 2 (2026-12-05) adds `PROPOSED-NEW-STUDIO-001`, which D-170 placed in M1 after revision 1 was written from the 2026-11-28 snapshot, and records the candidate evidence for the Studio exit condition. Revision 1 is in the history of this file.
 
 ## 1. Purpose
 
@@ -16,16 +17,16 @@ The plan is intentionally limited to the approved M1 scope and the M1 exit condi
 
 ## 2. Current position
 
-The 2026-11-28 generated status view reports:
+The 2026-12-05 generated status view reports (revision 1 used the 2026-11-28 view, before D-170 added the Studio row, and showed 4 of 8 tasks and 19 of 36 weight):
 
 | Measure | Snapshot |
 |---|---:|
-| M1 accepted | 4 of 8 tasks |
-| M1 accepted weight | 19 of 36 |
-| Remaining | 4 tasks |
-| Remaining weight | 17 |
+| M1 accepted | 4 of 9 tasks |
+| M1 accepted weight | 19 of 40 |
+| Remaining | 5 tasks |
+| Remaining weight | 21 |
 
-The four remaining items shown in the M1 block are:
+The five remaining items shown in the M1 block are:
 
 | Repository | Task ID | Current status | Weight | Plan disposition |
 |---|---|---:|---:|---|
@@ -33,10 +34,11 @@ The four remaining items shown in the M1 block are:
 | Community | `PROPOSED-NEW-COMMUNITY-018-01` | NOT_STARTED | 4 | Contract inventory and compatibility matrix |
 | Community | `PROPOSED-NEW-COMMUNITY-018-02` | NOT_STARTED | 4 | Automated pin/version compatibility checks |
 | Skill | `KOS-SKILL-001` | IN_PROGRESS | 5 | Skill manifest and execution contract |
+| Studio | `PROPOSED-NEW-STUDIO-001` (KOS-STUDIO-001 in kritva-studio) | NOT_STARTED in the register; plan and architecture direction approved (D-171) | 4 | Studio scope and architecture |
 
 The four credited M1 tasks in the snapshot are `KOS-SENSE-001`, `KOS-MIND-001`, `KOS-MOTION-001` and `KOS-SDK-001`. Their existing credit is not reopened by this plan. Revisit only if new evidence identifies a regression or invalid acceptance.
 
-**Important accounting distinction:** the Community items are approved planning rows and Skill-001 is an approved planning task in the program register, but planning approval is not baseline inclusion or task credit. Under baseline v17, approved-plan tasks earn no credit until separately baselined, completed, accepted and supported by the required evidence. Do not modify `v2/tracking/baseline.json`, approvals or gate-closure records as part of executing this plan.
+**Important accounting distinction:** the Community items and Studio-001 are approved planning rows and Skill-001 is an approved planning task in the program register, but planning approval is not baseline inclusion or task credit. Under baseline v18, approved-plan tasks earn no credit until separately baselined, completed, accepted and supported by the required evidence. Do not modify `v2/tracking/baseline.json`, approvals or gate-closure records as part of executing this plan.
 
 ## 3. Milestone outcome and formal exit conditions
 
@@ -68,9 +70,10 @@ Community-018-02: implement deterministic pin/version checks
                   +------------------------------+
                                                  |
 Skill-001: manifest and execution contract ------+--> integrated M1 contract review
-  (progress in parallel; reconcile final pins)         |
-                                                       v
-                                            M1 exit review and record
+  (progress in parallel; reconcile final pins)    |    |
+                                                  |    v
+Studio-001: scope and architecture ---------------+  M1 exit review and record
+  (plan approved, D-171; boundaries checked against Community-002)
 ```
 
 The program register already declares the sequence:
@@ -78,7 +81,7 @@ The program register already declares the sequence:
 - `PROPOSED-NEW-COMMUNITY-018-01` depends on `PROPOSED-NEW-COMMUNITY-002`.
 - `PROPOSED-NEW-COMMUNITY-018-02` depends on `PROPOSED-NEW-COMMUNITY-018-01`.
 
-Do not start 018-02 before the inventory and its compatibility rules are reviewable. Skill-001 is a parallel workstream: its design and contract drafting can proceed while Community-002 and 018-01 are underway, but its final dependency pins and cross-repository references must be reconciled against the approved inventory before acceptance.
+Do not start 018-02 before the inventory and its compatibility rules are reviewable. Studio-001 is also parallel: its plan and architecture direction are already approved (D-171), and its boundary map (KOS-STUDIO-001 AC-002) should be checked against the Community-002 architecture before acceptance. Skill-001 is a parallel workstream: its design and contract drafting can proceed while Community-002 and 018-01 are underway, but its final dependency pins and cross-repository references must be reconciled against the approved inventory before acceptance.
 
 ### 4.2 Execution waves
 
@@ -87,6 +90,7 @@ Do not start 018-02 before the inventory and its compatibility rules are reviewa
 | A — Architecture | Community-002 | Plan acknowledged; current architecture and decisions collected | Existing architecture reconciled, ownership/boundaries reviewed, evidence linked |
 | B — Contract inventory | Community-018-01 | Community-002 architecture direction is stable and reviewed | Inventory/matrix complete, source pins traceable, compatibility rules reviewed |
 | Parallel — Skill contract | KOS-SKILL-001 | Owner-approved task acceptance criteria and authoritative dependency contracts identified | Manifest/execution contract reviewed, criteria evidenced, final pins reconciled with inventory |
+| Parallel — Studio scope | Studio-001 | Plan and architecture direction approved (D-171) | Acceptance criteria AC-001 to AC-008 evidenced; Studio status source registered; baseline inclusion approved separately |
 | C — Automation | Community-018-02 | 018-01 inventory and rules accepted for implementation | Deterministic checker and positive/negative fixtures integrated in CI |
 | D — Integration and closure | All M1 items and milestone exit conditions | Task evidence complete; no unresolved blocking discrepancy | Integrated review passes and approved M1 completion record is recorded |
 
@@ -191,6 +195,26 @@ Required sequence:
 - Exact closing-commit CI results for implemented required checks. Any `NOT_IMPLEMENTED` gate remains visible and cannot be counted as PASS.
 - Repository task acceptance record and status update.
 
+### 5.5 Studio — PROPOSED-NEW-STUDIO-001
+
+**Repository task:** KOS-STUDIO-001 in `KritvaOS/kritva-studio` (`planning/tasks/KOS-STUDIO-001/ACCEPTANCE_CRITERIA.md`, AC-001 to AC-008).  
+**Prerequisite:** none inside M1; Studio ownership location decided (D-166).
+
+**Current position (recorded, not verified by this plan):**
+
+- D-171 records the owner's approval of the plan and architecture direction (interim D-047 owner approval, not independent). That is the evidence named by AC-007; AC-008 asks for a matching kritva-program record, for which D-171 and kritva-studio pull request 4 are the candidates.
+- The program register still shows the task NOT_STARTED with credit 0, and `V2-M1-STUDIO-001` stays PROPOSED with no tasks in `milestones.json` (D-171 point 3).
+- STUDIO has no status source (`v2/tracking/sources.json`), so the workstream is UNVERIFIED and no Studio report can be consumed. Status-source onboarding is one of the open decisions under AC-004.
+
+**Exit evidence for M1:**
+
+- Review records for AC-001 to AC-006 against the merged kritva-studio documents at an immutable commit.
+- AC-007 and AC-008 mapped to D-171 and the program record, or the gap named.
+- A registered Studio status source and a report at a recorded commit, if the task is to earn credit.
+- A separate owner-approved baseline amendment before any credit; until then the task can complete without credit.
+
+**M1 boundary:** M1 covers scope and architecture only. KOS-STUDIO-002 and 003 Part B (implementation) and KOS-STUDIO-004 belong to later milestones and are not pulled forward.
+
 ## 6. Integrated cross-repository review
 
 After the four task packages are ready, conduct one integrated review. The review should confirm:
@@ -259,6 +283,7 @@ Do not create or approve a completion record while any required exit condition i
 | Skill criteria remain proposed | No approval record exists | Do not claim task acceptance; obtain owner approval first |
 | Skill acceptance depends on unimplemented M2 gates | Unit/integration/regression gates are still NOT_IMPLEMENTED | Keep those gates visible; limit M1 claim to contract deliverable; track implementation in M2 |
 | Checker policy is ambiguous | Matrix does not define unknown/missing version behaviour | Resolve policy before implementation; default to fail/report unresolved, never assume compatibility |
+| Studio has no status source | STUDIO stays UNVERIFIED when the M1 review starts | Studio-001 can complete but cannot earn credit; record that in the completion record or register the source first |
 | M1 exit conditions lack evidence | P0 review, contract tags/reviews or Studio ownership decision cannot be verified | Keep M1 open and escalate; task completion does not substitute for exit evidence |
 | Baseline/credit confusion | Planning task completion is reported as weighted credit | Correct status/reporting; use separate baseline amendment and acceptance process |
 
@@ -268,7 +293,8 @@ The following are explicit checkpoints for the owner; this plan does not make th
 
 - Approve the task acceptance criteria for KOS-SKILL-001.
 - Confirm the interpretation and evidence location for DEP-001 (P0 exit review) and the contract task-001 `v0.1.0` exit condition.
-- Confirm the authoritative record for the Studio ownership decision, or record the decision if still open.
+- Confirm D-166 (Studio in its own repository, `KritvaOS/kritva-studio`) as the authoritative record for exit condition 3, or name another.
+- Decide whether to register a Studio status source and propose Studio-001 for the baseline before the M1 target, or to complete it without credit.
 - Approve any needed baseline amendment separately before planning-only tasks can earn credit.
 - Approve the final M1 completion record and milestone closure.
 
@@ -279,6 +305,7 @@ The following are explicit checkpoints for the owner; this plan does not make th
 3. Review and merge Community-002.
 4. Build and review Community-018-01 from the reconciled architecture and authoritative contract sources.
 5. Reconcile Skill-001 final pins and contract against the accepted inventory; complete its task review.
+   In parallel, review KOS-STUDIO-001 AC-001 to AC-006 in kritva-studio and decide on its status source and baseline route.
 6. Implement Community-018-02 only against the reviewed inventory/rules; validate positive and negative fixtures in CI.
 7. Perform the integrated cross-repository review and verify all formal M1 exit conditions.
 8. Complete task acceptance and any separate baseline amendment/credit process that the owner authorizes.
