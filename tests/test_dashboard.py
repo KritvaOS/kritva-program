@@ -212,6 +212,65 @@ class Committed(unittest.TestCase):
             self.assertEqual(subprocess.run(cmd, capture_output=True).returncode, 4)
 
 
+class SafetyGateSentence(unittest.TestCase):
+    I3 = {"gate_id": "GATE-KOS-I3-SAFETY", "status": "CLOSED", "closure_id": "C009", "closed_at": "2026-10-17T07:45:00Z"}
+    I4 = {"gate_id": "GATE-KOS-I4-SAFETY", "status": "CLOSED", "closure_id": "C010", "closed_at": "2026-10-17T07:45:00Z"}
+    CI = {"gate_id": "GATE-KOS-CI-001", "status": "CLOSED", "closure_id": "C011", "closed_at": "2026-10-26T00:00:00Z"}
+    DISCLAIMER = "Software acceptance does not establish human-safety approval or physical validation."
+
+    def sentence(self, *gates):
+        return D.safety_gate_sentence({"gates": [dict(g) for g in gates]})
+
+    def test_closed_gates_are_not_called_open(self):
+        s = self.sentence(self.I3, self.I4, self.CI)
+        self.assertNotIn("remain open", s)
+        self.assertNotIn("OPEN", s)
+        self.assertIn("KOS-I3 human safety review CLOSED (C009, 2026-10-17)", s)
+        self.assertIn("KOS-I4 human safety review CLOSED (C010, 2026-10-17)", s)
+        self.assertIn("KOS-CI-001 CLOSED (C011, 2026-10-26)", s)
+        self.assertIn("not verified by this report", s)
+        self.assertNotIn("keeps blocking", s)
+
+    def test_an_open_gate_is_still_reported_open(self):
+        i4 = dict(self.I4, status="OPEN")
+        s = self.sentence(self.I3, i4, self.CI)
+        self.assertIn("KOS-I4 human safety review OPEN", s)
+        self.assertIn("KOS-I3 human safety review CLOSED (C009", s)
+        self.assertIn("keeps blocking its recorded effects", s)
+
+    def test_a_reopened_gate_is_open_even_with_a_closure_id(self):
+        s = self.sentence(dict(self.I3, status="REOPENED"), self.I4, self.CI)
+        self.assertIn("KOS-I3 human safety review OPEN (reopened)", s)
+        self.assertNotIn("KOS-I3 human safety review CLOSED", s)
+
+    def test_missing_gate_is_stated_and_does_not_crash(self):
+        s = self.sentence(self.I3)
+        self.assertIn("KOS-I4 human safety review: not in the gate register", s)
+        self.assertIn("KOS-CI-001: not in the gate register", s)
+
+    def test_order_is_fixed_and_input_is_not_mutated(self):
+        gates = [dict(self.CI), dict(self.I4), dict(self.I3)]
+        before = copy.deepcopy(gates)
+        a = D.safety_gate_sentence({"gates": gates})
+        b = D.safety_gate_sentence({"gates": list(reversed(gates))})
+        self.assertEqual(a, b)
+        self.assertEqual(gates, before)
+        self.assertLess(a.index("KOS-I3"), a.index("KOS-I4"))
+        self.assertLess(a.index("KOS-I4"), a.index("KOS-CI-001"))
+
+    def test_disclaimer_is_always_present(self):
+        for gates in ((self.I3, self.I4, self.CI), (dict(self.I3, status="OPEN"),), ()):
+            self.assertTrue(self.sentence(*gates).endswith(self.DISCLAIMER))
+
+    def test_committed_view_follows_the_gate_ledger(self):
+        gates = json.loads((TRACK / "consolidated_status.json").read_text(encoding="utf-8"))["gates"]
+        view = (TRACK / "STATUS_VIEW.md").read_text(encoding="utf-8")
+        status = {g["gate_id"]: g["status"] for g in gates}
+        if all(status.get(gid) == "CLOSED" for gid, _ in D.SAFETY_GATES):
+            self.assertNotIn("remain open", view)
+        self.assertIn(D.safety_gate_sentence({"gates": gates}), view)
+
+
 if __name__ == "__main__":
     unittest.main()
 
