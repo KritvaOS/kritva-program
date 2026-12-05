@@ -4,7 +4,7 @@
   "repo": "KritvaOS/kritva-skill",
   "source": {
     "branch": "main",
-    "commit": "3d38e45567c04881e0ac569ab4e577ee1f37d0aa",
+    "commit": "93c64c29de49c2ab66941fc5a471796d4abd14ca",
     "tag": null
   },
   "tasks": [
@@ -35,5 +35,5 @@
       ]
     }
   ],
-  "updated_at": "2026-11-27T13:50:14Z"
+  "updated_at": "2026-12-05T16:33:49Z"
 }
