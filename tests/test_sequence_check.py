@@ -17,6 +17,7 @@ def make_root(waivers=None):
     ms = [{"id": "V2-M0", "depends_on": []}, {"id": "V2-M1", "depends_on": ["V2-M0"]}, {"id": "V2-M2", "depends_on": ["V2-M1"]},
           {"id": "V2-M6", "depends_on": ["V2-M2"]}]
     (d / S.MILESTONES).write_text(json.dumps({"milestones": ms}))
+    (d / S.DECISIONS).write_text("| ID | Decision | Status |\n|---|---|---|\n| D-112 | Existing sequence waiver | Accepted |\n", encoding="utf-8")
     if waivers is not None:
         (d / S.WAIVERS).write_text(json.dumps({"waivers": waivers}))
     return d
@@ -67,6 +68,33 @@ class Sequence(unittest.TestCase):
     def test_incomplete_waiver_is_an_error(self):
         _, errs = S.check(make_root([{"milestone": "V2-M1", "predecessor": "V2-M0"}]), data())
         self.assertTrue(any("needs milestone, predecessor, decision and reason" in e for e in errs))
+
+    def test_demo_readiness_waiver_requires_accepted_or_approved_decision(self):
+        root = make_root([{"milestone": "V2-M1", "predecessor": "V2-M0", "decision": "D-112", "reason": "r"}])
+        approved, errs = S.load_waivers(root, approved_only=True)
+        self.assertEqual(errs, [])
+        self.assertIn(("V2-M1", "V2-M0"), approved)
+        (root / S.DECISIONS).write_text("| ID | Decision | Status |\n|---|---|---|\n| D-112 | Proposed waiver | Proposed |\n", encoding="utf-8")
+        approved, errs = S.load_waivers(root, approved_only=True)
+        self.assertEqual(errs, [])
+        self.assertNotIn(("V2-M1", "V2-M0"), approved)
+        # The legacy sequence display remains unchanged; only D-177 readiness consumes approved_only.
+        legacy, errs = S.load_waivers(root)
+        self.assertEqual(errs, [])
+        self.assertIn(("V2-M1", "V2-M0"), legacy)
+
+    def test_demo_readiness_waiver_requires_decision_to_exist(self):
+        root = make_root([{"milestone": "V2-M1", "predecessor": "V2-M0", "decision": "D-999", "reason": "r"}])
+        approved, errs = S.load_waivers(root, approved_only=True)
+        self.assertEqual(errs, [])
+        self.assertEqual(approved, {})
+
+    def test_missing_decision_log_fails_closed_for_demo_readiness_waivers(self):
+        root = make_root([{"milestone": "V2-M1", "predecessor": "V2-M0", "decision": "D-112", "reason": "r"}])
+        (root / S.DECISIONS).unlink()
+        approved, errs = S.load_waivers(root, approved_only=True)
+        self.assertEqual(errs, [])
+        self.assertEqual(approved, {})
 
     def test_hold_milestone_is_not_checked(self):
         rows, _ = S.check(make_root(), data())

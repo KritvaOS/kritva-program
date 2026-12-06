@@ -25,6 +25,15 @@ def demo(**kw):
     return d
 
 
+def ready_review():
+    sha = "a" * 40
+    return {"reviewed_by": "owner", "reviewed_at": "2026-12-06T00:00:00Z",
+            "integration_check": {"status": "PASS", "evidence": "evidence/integration.md", "revision": sha},
+            "demo_entry_check": {"status": "PASS", "evidence": "evidence/demo-entry.md", "revision": sha},
+            "evidence": [{"reference": "evidence/demo-record.md", "revision": sha}],
+            "open_blockers": []}
+
+
 def mapped(tasks=("T-1", "T-2"), **kw):
     """A software demo with a correct mapping hash; returns (demo, decision_texts)."""
     d = demo()
@@ -32,6 +41,8 @@ def mapped(tasks=("T-1", "T-2"), **kw):
          "upstream_milestones": ["V2-M0"], "approved_by_decision": "D-900", "mapping_hash": ""}
     d["mapping"] = m
     d.update(kw)
+    if d.get("readiness") == "READY":
+        d["readiness_review"] = ready_review()
     m["mapping_hash"] = D.mapping_hash(d["id"], d["kind"], m)
     return d, {"D-900": f"| D-900 | approves mapping {m['mapping_hash']} | why | effects | Accepted (test) |"}
 
@@ -161,6 +172,11 @@ class Decisions(unittest.TestCase):
         d, t = mapped(); d["mapping"]["approved_by_decision"] = "178"
         self.assertTrue(any("approved_by_decision" in e for e in problems(reg(d), t)))
 
+    def test_proposed_mapping_decision_is_not_approval(self):
+        d, t = mapped()
+        proposed = {"D-900": f"| D-900 | {d['mapping']['mapping_hash']} | Proposed |"}
+        self.assertTrue(any("not marked Accepted or Approved" in e for e in problems(reg(d), proposed)))
+
     def test_decision_rows_parser(self):
         with tempfile.TemporaryDirectory() as td:
             r = Path(td); (r / "v2").mkdir()
@@ -209,6 +225,14 @@ class Cli(unittest.TestCase):
 class Committed(unittest.TestCase):
     def test_committed_register_is_valid_against_the_real_baseline_and_decisions(self):
         self.assertEqual(D.check(ROOT), [])
+
+    def test_committed_hardware_demos_remain_hold_not_started_and_unmapped(self):
+        data = json.loads((ROOT / "v2/tracking/demo_register.json").read_text(encoding="utf-8"))
+        hardware = [d for d in data["demos"] if d["kind"] == "hardware"]
+        self.assertEqual(len(hardware), 6)
+        for d in hardware:
+            self.assertEqual((d["readiness"], d["execution"], d["mapping"]),
+                             ("HOLD", "NOT_STARTED", None), d["id"])
 
     def test_module_is_display_only(self):
         src = (ROOT / "tools/demo_register.py").read_text(encoding="utf-8")
@@ -301,6 +325,35 @@ class Summary(unittest.TestCase):
         r, _ = one(d, t, c=status((True, True, True)))
         self.assertEqual((r["readiness_effective"], r["ready_blockers"]), ("READY", []))
 
+    def test_software_ready_requires_explicit_review_evidence(self):
+        d, t = mapped(("T-1",), readiness="READY")
+        d.pop("readiness_review")
+        r, _ = one(d, t, c=status((True, True, True)))
+        self.assertEqual(r["readiness_effective"], "READY_BLOCKED")
+        self.assertTrue(any("readiness_review record" in b for b in r["ready_blockers"]))
+
+    def test_software_ready_requires_pass_checks_revision_and_no_open_blockers(self):
+        d, t = mapped(("T-1",), readiness="READY")
+        d["readiness_review"]["integration_check"]["status"] = "FAIL"
+        d["readiness_review"]["demo_entry_check"]["revision"] = "short"
+        d["readiness_review"]["open_blockers"] = ["open integration defect"]
+        r, _ = one(d, t, c=status((True, True, True)))
+        self.assertEqual(r["readiness_effective"], "READY_BLOCKED")
+        self.assertTrue(any("integration check is not PASS" in b for b in r["ready_blockers"]))
+        self.assertTrue(any("full 40-character commit SHA" in b for b in r["ready_blockers"]))
+        self.assertTrue(any("open blocker" in b for b in r["ready_blockers"]))
+
+    def test_software_ready_review_guard_covers_all_eight_registered_ids(self):
+        for n in range(1, 9):
+            d, _ = mapped(("T-1",), readiness="READY")
+            d["id"] = f"SW-DEMO-{n:02d}"
+            d.pop("readiness_review")
+            d["mapping"]["mapping_hash"] = D.mapping_hash(d["id"], d["kind"], d["mapping"])
+            t = {"D-900": f"| D-900 | approves mapping {d['mapping']['mapping_hash']} | Accepted |"}
+            r, _ = one(d, t, c=status((True, True, True)))
+            self.assertEqual(r["readiness_effective"], "READY_BLOCKED", d["id"])
+            self.assertTrue(any("readiness_review record" in b for b in r["ready_blockers"]), d["id"])
+
     def test_upstream_open_blocks_ready_unless_the_exact_pair_is_waived(self):
         d, t = mapped(("T-1",), readiness="READY")
         d["mapping"]["upstream_milestones"] = ["V2-M0"]
@@ -351,6 +404,22 @@ class Summary(unittest.TestCase):
         self.assertTrue(p)
         self.assertNotEqual(r["readiness_effective"], "READY_BLOCKED")
 
+    def test_missing_consolidated_baseline_task_row_invalidates_mapping(self):
+        d, t = mapped(("T-1",))
+        c = status((True, True, True))
+        c["tasks"] = [x for x in c["tasks"] if x["task_id"] != "T-1"]
+        r, p = one(d, t, c=c)
+        self.assertEqual(r["mapping_state"], "INVALID")
+        self.assertTrue(any("T-1 is missing from consolidated task records" in x for x in p))
+
+    def test_missing_milestone_data_blocks_software_ready(self):
+        d, t = mapped(("T-1",), readiness="READY")
+        c = status((True, True, True))
+        c["v2_plan"]["milestones"] = []
+        r, _ = one(d, t, c=c)
+        self.assertEqual(r["readiness_effective"], "READY_BLOCKED")
+        self.assertTrue(any("milestone data is missing" in b for b in r["ready_blockers"]))
+
     def test_unknown_milestone_is_a_problem(self):
         d, t = mapped(("T-1",))
         d["mapping"]["upstream_milestones"] = ["V2-M7"]
@@ -382,6 +451,15 @@ class Rendering(unittest.TestCase):
         text = "\n".join(D.view_lines(self.c()))
         self.assertIn("## Demos", text)
         self.assertIn("No demos are registered", text)
+
+    def test_readiness_review_evidence_is_visible_in_detail_report(self):
+        d, t = mapped(("T-1",), readiness="READY")
+        r, _ = one(d, t, c=status((True, True, True)))
+        detail = "\n".join(D.detail_lines(self.c(r)))
+        self.assertIn("Readiness review attestation: owner", detail)
+        self.assertIn("Integration check: PASS", detail)
+        self.assertIn("evidence/demo-record.md", detail)
+        self.assertIn("a" * 40, detail)
 
     def test_sections_split_by_kind_and_show_not_mapped(self):
         sw, _ = one(demo(), None)
