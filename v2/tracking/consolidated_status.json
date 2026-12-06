@@ -549,6 +549,26 @@
       {
         "credit_withheld_by_commit_gap": [],
         "execution": "NOT_STARTED",
+        "id": "SW-DEMO-01",
+        "kind": "software",
+        "mapping": null,
+        "mapping_state": "NOT_MAPPED",
+        "matrix": [],
+        "milestone_context": null,
+        "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.",
+        "planning_est_weight": 0,
+        "planning_tasks": [],
+        "problems": [],
+        "progress": null,
+        "readiness_declared": "NOT_ASSESSED",
+        "readiness_effective": "NOT_ASSESSED",
+        "ready_blockers": [],
+        "tasks": [],
+        "title": "Studio"
+      },
+      {
+        "credit_withheld_by_commit_gap": [],
+        "execution": "NOT_STARTED",
         "id": "SW-DEMO-02",
         "kind": "software",
         "mapping": {
@@ -683,6 +703,46 @@
           }
         ],
         "title": "SDK / Build"
+      },
+      {
+        "credit_withheld_by_commit_gap": [],
+        "execution": "NOT_STARTED",
+        "id": "SW-DEMO-03",
+        "kind": "software",
+        "mapping": null,
+        "mapping_state": "NOT_MAPPED",
+        "matrix": [],
+        "milestone_context": null,
+        "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.",
+        "planning_est_weight": 0,
+        "planning_tasks": [],
+        "problems": [],
+        "progress": null,
+        "readiness_declared": "NOT_ASSESSED",
+        "readiness_effective": "NOT_ASSESSED",
+        "ready_blockers": [],
+        "tasks": [],
+        "title": "Control Plane"
+      },
+      {
+        "credit_withheld_by_commit_gap": [],
+        "execution": "NOT_STARTED",
+        "id": "SW-DEMO-04",
+        "kind": "software",
+        "mapping": null,
+        "mapping_state": "NOT_MAPPED",
+        "matrix": [],
+        "milestone_context": null,
+        "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.",
+        "planning_est_weight": 0,
+        "planning_tasks": [],
+        "problems": [],
+        "progress": null,
+        "readiness_declared": "NOT_ASSESSED",
+        "readiness_effective": "NOT_ASSESSED",
+        "ready_blockers": [],
+        "tasks": [],
+        "title": "Developer Experience"
       },
       {
         "credit_withheld_by_commit_gap": [],
@@ -1067,6 +1127,186 @@
           }
         ],
         "title": "Robotics Runtime"
+      },
+      {
+        "credit_withheld_by_commit_gap": [],
+        "execution": "NOT_STARTED",
+        "id": "SW-DEMO-06",
+        "kind": "software",
+        "mapping": null,
+        "mapping_state": "NOT_MAPPED",
+        "matrix": [],
+        "milestone_context": null,
+        "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.",
+        "planning_est_weight": 0,
+        "planning_tasks": [],
+        "problems": [],
+        "progress": null,
+        "readiness_declared": "NOT_ASSESSED",
+        "readiness_effective": "NOT_ASSESSED",
+        "ready_blockers": [],
+        "tasks": [],
+        "title": "Mind / Skill"
+      },
+      {
+        "credit_withheld_by_commit_gap": [],
+        "execution": "NOT_STARTED",
+        "id": "SW-DEMO-07",
+        "kind": "software",
+        "mapping": null,
+        "mapping_state": "NOT_MAPPED",
+        "matrix": [],
+        "milestone_context": null,
+        "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.",
+        "planning_est_weight": 0,
+        "planning_tasks": [],
+        "problems": [],
+        "progress": null,
+        "readiness_declared": "NOT_ASSESSED",
+        "readiness_effective": "NOT_ASSESSED",
+        "ready_blockers": [],
+        "tasks": [],
+        "title": "Simulation"
+      },
+      {
+        "credit_withheld_by_commit_gap": [],
+        "execution": "NOT_STARTED",
+        "id": "SW-DEMO-08",
+        "kind": "software",
+        "mapping": null,
+        "mapping_state": "NOT_MAPPED",
+        "matrix": [],
+        "milestone_context": null,
+        "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.",
+        "planning_est_weight": 0,
+        "planning_tasks": [],
+        "problems": [],
+        "progress": null,
+        "readiness_declared": "NOT_ASSESSED",
+        "readiness_effective": "NOT_ASSESSED",
+        "ready_blockers": [],
+        "tasks": [],
+        "title": "Integrated Platform"
+      },
+      {
+        "credit_withheld_by_commit_gap": [],
+        "execution": "NOT_STARTED",
+        "id": "HW-DEMO-01",
+        "kind": "hardware",
+        "mapping": null,
+        "mapping_state": "NOT_MAPPED",
+        "matrix": [],
+        "milestone_context": null,
+        "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.",
+        "planning_est_weight": 0,
+        "planning_tasks": [],
+        "problems": [],
+        "progress": null,
+        "readiness_declared": "HOLD",
+        "readiness_effective": "HOLD",
+        "ready_blockers": [],
+        "tasks": [],
+        "title": "MCU Subnode"
+      },
+      {
+        "credit_withheld_by_commit_gap": [],
+        "execution": "NOT_STARTED",
+        "id": "HW-DEMO-02",
+        "kind": "hardware",
+        "mapping": null,
+        "mapping_state": "NOT_MAPPED",
+        "matrix": [],
+        "milestone_context": null,
+        "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.",
+        "planning_est_weight": 0,
+        "planning_tasks": [],
+        "problems": [],
+        "progress": null,
+        "readiness_declared": "HOLD",
+        "readiness_effective": "HOLD",
+        "ready_blockers": [],
+        "tasks": [],
+        "title": "Motor Endpoint"
+      },
+      {
+        "credit_withheld_by_commit_gap": [],
+        "execution": "NOT_STARTED",
+        "id": "HW-DEMO-03",
+        "kind": "hardware",
+        "mapping": null,
+        "mapping_state": "NOT_MAPPED",
+        "matrix": [],
+        "milestone_context": null,
+        "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.",
+        "planning_est_weight": 0,
+        "planning_tasks": [],
+        "problems": [],
+        "progress": null,
+        "readiness_declared": "HOLD",
+        "readiness_effective": "HOLD",
+        "ready_blockers": [],
+        "tasks": [],
+        "title": "FOC Control"
+      },
+      {
+        "credit_withheld_by_commit_gap": [],
+        "execution": "NOT_STARTED",
+        "id": "HW-DEMO-04",
+        "kind": "hardware",
+        "mapping": null,
+        "mapping_state": "NOT_MAPPED",
+        "matrix": [],
+        "milestone_context": null,
+        "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.",
+        "planning_est_weight": 0,
+        "planning_tasks": [],
+        "problems": [],
+        "progress": null,
+        "readiness_declared": "HOLD",
+        "readiness_effective": "HOLD",
+        "ready_blockers": [],
+        "tasks": [],
+        "title": "Communication"
+      },
+      {
+        "credit_withheld_by_commit_gap": [],
+        "execution": "NOT_STARTED",
+        "id": "HW-DEMO-05",
+        "kind": "hardware",
+        "mapping": null,
+        "mapping_state": "NOT_MAPPED",
+        "matrix": [],
+        "milestone_context": null,
+        "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.",
+        "planning_est_weight": 0,
+        "planning_tasks": [],
+        "problems": [],
+        "progress": null,
+        "readiness_declared": "HOLD",
+        "readiness_effective": "HOLD",
+        "ready_blockers": [],
+        "tasks": [],
+        "title": "Actuator Integration"
+      },
+      {
+        "credit_withheld_by_commit_gap": [],
+        "execution": "NOT_STARTED",
+        "id": "HW-DEMO-06",
+        "kind": "hardware",
+        "mapping": null,
+        "mapping_state": "NOT_MAPPED",
+        "matrix": [],
+        "milestone_context": null,
+        "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.",
+        "planning_est_weight": 0,
+        "planning_tasks": [],
+        "problems": [],
+        "progress": null,
+        "readiness_declared": "HOLD",
+        "readiness_effective": "HOLD",
+        "ready_blockers": [],
+        "tasks": [],
+        "title": "Robot Integration"
       }
     ],
     "problems": []
@@ -1169,7 +1409,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-12-06T03:52:50Z",
+  "generated_at": "2026-12-06T05:51:13Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 61,
@@ -3166,7 +3406,7 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 0,
+        "age_hours": 1,
         "ahead_by": 2,
         "changed_files": [
           "status/README.md",
@@ -3184,7 +3424,7 @@
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 0,
+        "age_hours": 1,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3201,7 +3441,7 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 0,
+        "age_hours": 1,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3218,7 +3458,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 0,
+        "age_hours": 1,
         "ahead_by": 6,
         "changed_files": [
           "status/README.md",
@@ -3238,7 +3478,7 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 0,
+        "age_hours": 1,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3255,7 +3495,7 @@
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 0,
+        "age_hours": 1,
         "ahead_by": 4,
         "changed_files": [
           "status/README.md",
@@ -3273,7 +3513,7 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 0,
+        "age_hours": 1,
         "ahead_by": 4,
         "changed_files": [
           "README.md",
@@ -3293,7 +3533,7 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 0,
+        "age_hours": 1,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"

@@ -2,6 +2,15 @@
   "schema_version": 1,
   "demos": [
     {
+      "id": "SW-DEMO-01",
+      "title": "Studio",
+      "kind": "software",
+      "readiness": "NOT_ASSESSED",
+      "execution": "NOT_STARTED",
+      "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.",
+      "mapping": null
+    },
+    {
       "id": "SW-DEMO-02",
       "title": "SDK / Build",
       "kind": "software",
@@ -23,6 +32,24 @@
         "approved_by_decision": "D-181",
         "mapping_hash": "b0fb71acff2f11e407fa780f7c3007e6d7f080b9adde8848869be95dd380241c"
       }
+    },
+    {
+      "id": "SW-DEMO-03",
+      "title": "Control Plane",
+      "kind": "software",
+      "readiness": "NOT_ASSESSED",
+      "execution": "NOT_STARTED",
+      "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.",
+      "mapping": null
+    },
+    {
+      "id": "SW-DEMO-04",
+      "title": "Developer Experience",
+      "kind": "software",
+      "readiness": "NOT_ASSESSED",
+      "execution": "NOT_STARTED",
+      "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.",
+      "mapping": null
     },
     {
       "id": "SW-DEMO-05",
@@ -59,6 +86,87 @@
         "approved_by_decision": "D-180",
         "mapping_hash": "87d6c172bca2b5bbffbbeb34598007d65cc01061ee7b05d2aae44e8f0e3744eb"
       }
+    },
+    {
+      "id": "SW-DEMO-06",
+      "title": "Mind / Skill",
+      "kind": "software",
+      "readiness": "NOT_ASSESSED",
+      "execution": "NOT_STARTED",
+      "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.",
+      "mapping": null
+    },
+    {
+      "id": "SW-DEMO-07",
+      "title": "Simulation",
+      "kind": "software",
+      "readiness": "NOT_ASSESSED",
+      "execution": "NOT_STARTED",
+      "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.",
+      "mapping": null
+    },
+    {
+      "id": "SW-DEMO-08",
+      "title": "Integrated Platform",
+      "kind": "software",
+      "readiness": "NOT_ASSESSED",
+      "execution": "NOT_STARTED",
+      "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.",
+      "mapping": null
+    },
+    {
+      "id": "HW-DEMO-01",
+      "title": "MCU Subnode",
+      "kind": "hardware",
+      "readiness": "HOLD",
+      "execution": "NOT_STARTED",
+      "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.",
+      "mapping": null
+    },
+    {
+      "id": "HW-DEMO-02",
+      "title": "Motor Endpoint",
+      "kind": "hardware",
+      "readiness": "HOLD",
+      "execution": "NOT_STARTED",
+      "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.",
+      "mapping": null
+    },
+    {
+      "id": "HW-DEMO-03",
+      "title": "FOC Control",
+      "kind": "hardware",
+      "readiness": "HOLD",
+      "execution": "NOT_STARTED",
+      "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.",
+      "mapping": null
+    },
+    {
+      "id": "HW-DEMO-04",
+      "title": "Communication",
+      "kind": "hardware",
+      "readiness": "HOLD",
+      "execution": "NOT_STARTED",
+      "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.",
+      "mapping": null
+    },
+    {
+      "id": "HW-DEMO-05",
+      "title": "Actuator Integration",
+      "kind": "hardware",
+      "readiness": "HOLD",
+      "execution": "NOT_STARTED",
+      "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.",
+      "mapping": null
+    },
+    {
+      "id": "HW-DEMO-06",
+      "title": "Robot Integration",
+      "kind": "hardware",
+      "readiness": "HOLD",
+      "execution": "NOT_STARTED",
+      "note": "Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.",
+      "mapping": null
     }
   ]
 }
