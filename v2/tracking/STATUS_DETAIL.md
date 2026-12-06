@@ -6,15 +6,15 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-06T15:06:22Z (freshness of sources is judged at this time)
+- Generated at: 2026-12-06T15:12:18Z (freshness of sources is judged at this time)
 - Baseline version: 18 (APPROVED)
-- Accepted engineering progress (active baseline only): 100.0% (249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
-- Execution reported complete: 61/61 tasks (repo-reported; not acceptance)
-- Credited tasks: 61/61; blocked by open gates: 0 (none)
-- Evidence coverage: 61/61 tasks with approved, verified evidence; 61 with the CI run confirmed against GitHub (policy: required for credit)
-- Release readiness: READY (open release gates: none; uncredited tasks: 0)
+- Accepted engineering progress (active baseline only): 99.2% (247/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
+- Execution reported complete: 60/61 tasks (repo-reported; not acceptance)
+- Credited tasks: 60/61; blocked by open gates: 0 (none)
+- Evidence coverage: 60/61 tasks with approved, verified evidence; 60 with the CI run confirmed against GitHub (policy: required for credit)
+- Release readiness: NOT_READY (open release gates: none; uncredited tasks: 1)
 - Schedule: NOT TRACKED here. Effort and capability are owner estimates in their own section, separate from progress
-- Evidence classes of credited tasks: MILESTONE 40, OWN 20, RERUN 1
+- Evidence classes of credited tasks: MILESTONE 40, OWN 20
 - Evidence qualification: MILESTONE-class tasks were validated by a CI run on a LATER commit ("accepted as of" that commit), not by a run on the task's own commit; the tested commit is shown per task. UNSPECIFIED means the evidence class is not recorded. Open safety gates keep gated tasks at zero credit and release readiness NOT_READY. Credit reflects approval and CI evidence, not physical validation or safety sign-off.
 
 ## Program phase status (manual; separate scope from the engineering baseline)
@@ -33,18 +33,18 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-06T15:06:22Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-06T15:12:18Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | FRESH | 2026-12-06T09:19:53Z (5h ago) | 2120493 | ebff920 | 2 commit(s) | STATUS_ONLY |
-| COMMUNITY | FRESH | 2026-12-06T09:19:53Z (5h ago) | 957b6b6 | ad8e099 | 2 commit(s) | STATUS_ONLY |
-| CORE | FRESH | 2026-12-06T09:19:53Z (5h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | FRESH | 2026-12-06T09:19:53Z (5h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
-| MOTION | FRESH | 2026-12-06T09:19:53Z (5h ago) | 4e53d02 | f48cce9 | 2 commit(s) | STATUS_ONLY |
-| SDK | FRESH | 2026-12-06T09:19:53Z (5h ago) | 25d034c | 6191dcb | 4 commit(s) | STATUS_ONLY |
-| SENSE | FRESH | 2026-12-06T09:19:53Z (5h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
-| SKILL | FRESH | 2026-12-06T09:19:53Z (5h ago) | 67a8d1c | 93c64c2 | 2 commit(s) | STATUS_ONLY |
+| CI_DEV_INFRA | FRESH | 2026-12-06T15:11:56Z (0h ago) | d78a765 | 945dbdb | 2 commit(s) | STATUS_ONLY |
+| COMMUNITY | FRESH | 2026-12-06T15:11:56Z (0h ago) | b3f4c83 | ad8e099 | 4 commit(s) | OTHER FILES (review): examples/nexus_edge_demo/README.md, status/status.json |
+| CORE | FRESH | 2026-12-06T15:11:56Z (0h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | FRESH | 2026-12-06T15:11:56Z (0h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
+| MOTION | FRESH | 2026-12-06T15:11:56Z (0h ago) | 4e53d02 | f48cce9 | 2 commit(s) | STATUS_ONLY |
+| SDK | FRESH | 2026-12-06T15:11:56Z (0h ago) | 3a3f522 | 6191dcb | 6 commit(s) | OTHER FILES (review): planning/MILESTONE.md, status/README.md, status/status.json |
+| SENSE | FRESH | 2026-12-06T15:11:56Z (0h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
+| SKILL | FRESH | 2026-12-06T15:11:56Z (0h ago) | 67a8d1c | 93c64c2 | 2 commit(s) | STATUS_ONLY |
 
 ## Workstreams
 
@@ -58,7 +58,7 @@ BASELINED means approved baseline tasks exist. NOT BASELINED is neither zero pro
 | ACT_L | KritvaOS/kritva-actuator-l | NOT BASELINED | UNVERIFIED | 0 | ------- |
 | ACT_M | KritvaOS/kritva-actuator-m | NOT BASELINED | UNVERIFIED | 0 | ------- |
 | ACT_S | KritvaOS/kritva-actuator-s | NOT BASELINED | UNVERIFIED | 0 | ------- |
-| CI_DEV_INFRA | KritvaOS/kritva-program | BASELINED (6 tasks) | OK | 6 | ebff920 |
+| CI_DEV_INFRA | KritvaOS/kritva-program | BASELINED (6 tasks) | OK | 6 | 945dbdb |
 | COMMUNITY | KritvaOS/kritvaos-community | BASELINED (21 tasks) | OK | 21 | ad8e099 |
 | CONNECT | KritvaOS/kritva-connect | NOT BASELINED | UNVERIFIED | 0 | ------- |
 | CONTROL_PLANE | UNVERIFIED | NOT BASELINED | UNVERIFIED | 0 | ------- |
@@ -85,14 +85,14 @@ No approved task-to-phase mapping exists (baseline tasks have no phase), so ever
 
 | Group | Tasks | Execution complete | Credited | Weight | Accepted weight |
 |---|---|---|---|---|---|
-| UNMAPPED | 61 | 61 | 61 | 249 | 249 |
+| UNMAPPED | 61 | 60 | 60 | 249 | 247 |
 
 ## Rollup by workstream
 
 | Group | Tasks | Execution complete | Credited | Weight | Accepted weight |
 |---|---|---|---|---|---|
 | CI_DEV_INFRA | 6 | 6 | 6 | 23 | 23 |
-| COMMUNITY | 21 | 21 | 21 | 71 | 71 |
+| COMMUNITY | 21 | 20 | 20 | 71 | 69 |
 | CORE | 10 | 10 | 10 | 35 | 35 |
 | MIND | 2 | 2 | 2 | 8 | 8 |
 | MOTION | 6 | 6 | 6 | 34 | 34 |
@@ -107,7 +107,7 @@ No approved task-to-phase mapping exists (baseline tasks have no phase), so ever
 | KF-CORE-R10 | 9 | 9 | 9 | 30 | 30 |
 | KOS-I2 | 6 | 6 | 6 | 18 | 18 |
 | KOS-I3 | 7 | 7 | 7 | 23 | 23 |
-| KOS-I4 | 8 | 8 | 8 | 30 | 30 |
+| KOS-I4 | 8 | 7 | 7 | 30 | 28 |
 | KRP-ENG | 2 | 2 | 2 | 8 | 8 |
 | V2-M0-CORE-001 | 1 | 1 | 1 | 5 | 5 |
 | V2-M0-MIND-001 | 1 | 1 | 1 | 3 | 3 |
@@ -141,7 +141,7 @@ Rows: PRE_V2 5, V2_REPO 50.
 | KF-CORE-R10 | PRE_V2 | - | CORE | - | 9 | 9 | 30 | 30 | - |
 | KOS-I2 | PRE_V2 | - | COMMUNITY | - | 6 | 6 | 18 | 18 | - |
 | KOS-I3 | PRE_V2 | - | COMMUNITY | - | 7 | 7 | 23 | 23 | - |
-| KOS-I4 | PRE_V2 | - | COMMUNITY | - | 8 | 8 | 30 | 30 | - |
+| KOS-I4 | PRE_V2 | - | COMMUNITY | - | 8 | 7 | 30 | 28 | - |
 | KRP-ENG | PRE_V2 | - | CI_DEV_INFRA | - | 2 | 2 | 8 | 8 | - |
 | V2-M0-CORE-001 | V2_REPO | V2-M0 | CORE | PROPOSED | 1 | 1 | 5 | 5 | v2/milestones/V2-M0/COMPLETION_RECORD.md |
 | V2-M0-MIND-001 | V2_REPO | V2-M0 | MIND | PROPOSED | 1 | 1 | 3 | 3 | v2/milestones/V2-M0/COMPLETION_RECORD.md |
@@ -218,7 +218,7 @@ Rows: PRE_V2 5, V2_REPO 50.
 | I4-005 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: a690520 (task a690520), run 37407633177 | yes | weight 4 x approval A742 (PASS, APPROVED) on commit a690520 with PASS evidence |
 | I4-006 | COMMUNITY | 5 | COMPLETE | PASS | yes | OWN: 94aa01d (task 94aa01d), run 37497496804 | yes | weight 5 x approval A743 (PASS, APPROVED) on commit 94aa01d with PASS evidence |
 | I4-007 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: cd51be8 (task cd51be8), run 37507901354 | yes | weight 4 x approval A744 (PASS, APPROVED) on commit cd51be8 with PASS evidence |
-| I4-008 | COMMUNITY | 2 | COMPLETE | PASS | yes | RERUN: 79f4daf (task 79f4daf), run 37561636952 | yes | weight 2 x approval A745 (PASS, APPROVED) on commit 79f4daf with PASS evidence |
+| I4-008 | COMMUNITY | 2 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
 | KF-CORE-M0-001 | CORE | 5 | COMPLETE | PASS | yes | MILESTONE: 0b30a99 (task 71a82e9), run 42398261494 | yes | weight 5 x approval A770 (PASS, APPROVED) on commit 0b30a99 with PASS evidence |
 | KF-CORE-R10-001 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task 1dba571), run 37192914607 | yes | weight 3 x approval A746 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
 | KF-CORE-R10-002 | CORE | 4 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task bbe10b6), run 37192914607 | yes | weight 4 x approval A747 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
@@ -273,6 +273,10 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 - C015 limitations: Claude did not perform or verify the review. Closure rests on the owner's statement in chat on 2026-11-20. The reviewed commit is as stated by the owner and was not verified by Claude. Reviewer independence from the implementation is not stated. The review covers the software contract only: only mock devices and a simulated transport exist, and no physical actuator was involved. CI results are supporting evidence only.
 - C011 limitations: Claude checked job conclusions only, not logs, sanitizer settings or test coverage. Reviewer independence from the implementation is not stated. Closure rests on the owner's approval stated in chat on 2026-10-26.
 
+## Evidence health
+
+- I4-008: no current report from the owning workstream
+
 ## Warnings
 
 - ACTUATION_CONTROLS: no status source (UNVERIFIED)
@@ -281,12 +285,14 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 - ACT_L: no status source (UNVERIFIED)
 - ACT_M: no status source (UNVERIFIED)
 - ACT_S: no status source (UNVERIFIED)
+- COMMUNITY: 1 task(s) changed since the report and earn no credit until it is refreshed: I4-008
 - CONNECT: no status source (UNVERIFIED)
 - CONTROL_PLANE: no status source (UNVERIFIED)
 - CONTROL_PLANE_API: no status source (UNVERIFIED)
 - DEVICE_ENDPOINT: no status source (UNVERIFIED)
 - EDUCATION_APPLICATIONS: no status source (UNVERIFIED)
 - ELECTRICAL_POWER: no status source (UNVERIFIED)
+- I4-008: not reported by COMMUNITY (no credit)
 - INTEGRATION_SOFTWARE_VALIDATION: no status source (UNVERIFIED)
 - MANUFACTURING_FLEET: no status source (UNVERIFIED)
 - MECHANICAL: no status source (UNVERIFIED)
@@ -301,7 +307,7 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 
 | Measure | Value | Scope and basis |
 |---|---|---|
-| Accepted engineering progress | 100.0% (249/249 weight) | Frozen baseline v18: only the 61 baselined tasks (completed Foundation work and V2 baseline tasks). Approval- and CI-evidence-credited. Baselined tasks only; the whole-program figure including approved plan scope is in STATUS_VIEW.md |
+| Accepted engineering progress | 99.2% (247/249 weight) | Frozen baseline v18: only the 61 baselined tasks (completed Foundation work and V2 baseline tasks). Approval- and CI-evidence-credited. Baselined tasks only; the whole-program figure including approved plan scope is in STATUS_VIEW.md |
 | Program phase (P0-P8) | P1 STUDIO (P0 closed, D-118; later milestones started under recorded waivers; P6 on HOLD) | Manual status in v2/tracking/STATUS.md, as of 2026-12-06; it may lag this report and is not derived from the engineering baseline |
 
 
@@ -378,11 +384,11 @@ Open items derived from the program records. Owners and due dates appear only wh
 
 ## What changed
 
-Compared with the snapshot generated 2026-12-05T16:43:54Z (recorded 2026-12-05T17:29:10Z). The record is replaced only when a tracked fact changes.
+Compared with the snapshot generated 2026-12-06T15:06:22Z (recorded 2026-12-06T15:12:18Z). The record is replaced only when a tracked fact changes.
 
-- Accepted progress: 238/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)
-- Credited tasks: added KRP-ENG-002, KRP-M0-003, KRP-M0-004
-- Warnings: 25 -> 21
+- Accepted progress: 249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 247/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)
+- Credited tasks: removed I4-008
+- Warnings: 21 -> 23
 
 ## Approved plan by milestone and repository (owner-approved; no credit; not the baseline)
 
@@ -420,12 +426,12 @@ V2-M6 (physical validation) is on HOLD and excluded. Mechanical, actuator, kritv
 ## Accepted engineering progress by workstream
 
 ```text
-249/249 weight  ██████████████████████████████  100.0%
+247/249 weight  ██████████████████████████████  99.2%
 ```
 
 | Workstream | Accepted / baseline weight | Share | Tasks credited / baselined |
 |---|---|---|---|
-| COMMUNITY | 71/71 | 100.0% | 21/21 |
+| COMMUNITY | 69/71 | 97.2% | 20/21 |
 | SENSE | 52/52 | 100.0% | 11/11 |
 | CORE | 35/35 | 100.0% | 10/10 |
 | MOTION | 34/34 | 100.0% | 6/6 |
@@ -469,7 +475,7 @@ Order only. Start and end dates, durations and percent complete are TBD in [v2/R
 | Measure | Value |
 |---|---|
 | Validation errors | 0 |
-| Warnings | 21 |
+| Warnings | 23 |
 | Workstreams registered / baselined | 26 / 8 |
 | Workstreams with no status source (UNVERIFIED) | 18 |
 | Source freshness | FRESH 8 |
@@ -478,6 +484,8 @@ No status source, so no evidence and no credit (not zero progress): ACTUATION_CO
 
 Other warnings:
 
+- COMMUNITY: 1 task(s) changed since the report and earn no credit until it is refreshed: I4-008
+- I4-008: not reported by COMMUNITY (no credit)
 - gate GATE-KOS-CI-001: closure C011 reviewed 8256ba3, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)
 - gate GATE-KOS-I3-SAFETY: closure C014 reviewed b62cc2e, but none of the 7 approved in-scope task(s) rest on it (e.g. I3-001 on 8256ba3); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)
 - gate GATE-KOS-I4-SAFETY: closure C015 reviewed b62cc2e, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)
