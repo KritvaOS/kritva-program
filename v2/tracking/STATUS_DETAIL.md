@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-06T09:20:13Z (freshness of sources is judged at this time)
+- Generated at: 2026-12-06T15:06:22Z (freshness of sources is judged at this time)
 - Baseline version: 18 (APPROVED)
 - Accepted engineering progress (active baseline only): 100.0% (249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
 - Execution reported complete: 61/61 tasks (repo-reported; not acceptance)
@@ -33,18 +33,18 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-06T09:20:13Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-06T15:06:22Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | FRESH | 2026-12-06T09:19:53Z (0h ago) | 2120493 | ebff920 | 2 commit(s) | STATUS_ONLY |
-| COMMUNITY | FRESH | 2026-12-06T09:19:53Z (0h ago) | 957b6b6 | ad8e099 | 2 commit(s) | STATUS_ONLY |
-| CORE | FRESH | 2026-12-06T09:19:53Z (0h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | FRESH | 2026-12-06T09:19:53Z (0h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
-| MOTION | FRESH | 2026-12-06T09:19:53Z (0h ago) | 4e53d02 | f48cce9 | 2 commit(s) | STATUS_ONLY |
-| SDK | FRESH | 2026-12-06T09:19:53Z (0h ago) | 25d034c | 6191dcb | 4 commit(s) | STATUS_ONLY |
-| SENSE | FRESH | 2026-12-06T09:19:53Z (0h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
-| SKILL | FRESH | 2026-12-06T09:19:53Z (0h ago) | 67a8d1c | 93c64c2 | 2 commit(s) | STATUS_ONLY |
+| CI_DEV_INFRA | FRESH | 2026-12-06T09:19:53Z (5h ago) | 2120493 | ebff920 | 2 commit(s) | STATUS_ONLY |
+| COMMUNITY | FRESH | 2026-12-06T09:19:53Z (5h ago) | 957b6b6 | ad8e099 | 2 commit(s) | STATUS_ONLY |
+| CORE | FRESH | 2026-12-06T09:19:53Z (5h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | FRESH | 2026-12-06T09:19:53Z (5h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
+| MOTION | FRESH | 2026-12-06T09:19:53Z (5h ago) | 4e53d02 | f48cce9 | 2 commit(s) | STATUS_ONLY |
+| SDK | FRESH | 2026-12-06T09:19:53Z (5h ago) | 25d034c | 6191dcb | 4 commit(s) | STATUS_ONLY |
+| SENSE | FRESH | 2026-12-06T09:19:53Z (5h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
+| SKILL | FRESH | 2026-12-06T09:19:53Z (5h ago) | 67a8d1c | 93c64c2 | 2 commit(s) | STATUS_ONLY |
 
 ## Workstreams
 
@@ -340,12 +340,13 @@ Approved plan rows (no credit). Weights are planning estimates. Status is the ex
 | M3 | SDK | PROPOSED-NEW-SDK-004 | Control Plane client and transport foundation (excludes job operations; conditional on an approved Control Plane API) | 5 | NOT_STARTED |
 | M3 | SDK | PROPOSED-NEW-SDK-009 | Motion, Mind and Skill adapters (conditional on approved, tagged component contracts) | 6 | NOT_STARTED |
 | M3 | Studio | PROPOSED-NEW-STUDIO-003 | Capability discovery and integration (conditional on approved contracts and the SDK boundary; unapproved capabilities stay blocked or deferred) | 5 | NOT_STARTED |
-| M4 | SDK | PROPOSED-NEW-COMMUNITY-012-01 | SDK developer API and CLI | 4 | NOT_STARTED |
+| M4 | SDK | PROPOSED-NEW-COMMUNITY-012-01 | SDK Python developer API (CLI is owned by Studio, D-201) | 4 | NOT_STARTED |
 | M4 | SDK | PROPOSED-NEW-COMMUNITY-012-02 | SDK examples, documentation and clean-environment tests | 5 | NOT_STARTED |
 | M4 | Studio | PROPOSED-NEW-COMMUNITY-011-01 | Studio workflow model | 5 | NOT_STARTED |
 | M4 | Studio | PROPOSED-NEW-COMMUNITY-011-02 | Demonstrable Studio sample-project workflow | 4 | NOT_STARTED |
 | M5 | Community | PROPOSED-NEW-COMMUNITY-013-01 | Simulator job execution orchestration | 5 | NOT_STARTED |
 | M5 | Community | PROPOSED-NEW-COMMUNITY-013-02 | Deterministic execution and result handoff | 5 | NOT_STARTED |
+| M5 | Community | PROPOSED-NEW-COMMUNITY-019 | Sense-to-Motion simulation harness in kritvaos-community (software and simulation only) | 5 | NOT_STARTED |
 | M5 | Mind | KOS-MIND-005 | Mind execution and runtime integration | 6 | NOT_STARTED |
 | M5 | Mind | KOS-MIND-006 | Mind execution conformance and validation | 6 | NOT_STARTED |
 | M5 | Mind | KOS-MIND-007 | Joint Mind-to-Skill integration | 6 | NOT_STARTED |
@@ -387,7 +388,7 @@ Compared with the snapshot generated 2026-12-05T16:43:54Z (recorded 2026-12-05T1
 
 Source: [SEVEN_REPO_PLAN_REGISTER.md](../planning/SEVEN_REPO_PLAN_REGISTER.md), recorded as an owner-approved planning record in D-109. Planning weights are estimates, not baseline weights: they earn no credit and are not part of the 155/171 figure above. Each row below keeps the V2 baseline and the approved plan in separate columns.
 
-V2 baseline weight 140 (140 accepted). Approved plan 54 rows, 267 [208-330] (14 retired parents not counted). Total V2 plan weight 407 [348-470]; provisional accepted share 140/407 = 34.4% [29.8%-40.2%].
+V2 baseline weight 140 (140 accepted). Approved plan 55 rows, 272 [212-336] (14 retired parents not counted). Total V2 plan weight 412 [352-476]; provisional accepted share 140/412 = 34.0% [29.4%-39.8%].
 
 | Milestone | V2 baseline weight | Accepted weight | Plan rows | Plan weight [low-high] | Total plan weight |
 |---|---|---|---|---|---|
@@ -396,23 +397,23 @@ V2 baseline weight 140 (140 accepted). Approved plan 54 rows, 267 [208-330] (14 
 | M2 | 59 | 59 | 11 | 53 [42-65] | 112 |
 | M3 | 5 | 5 | 13 | 64 [48-83] | 69 |
 | M4 | 0 | 0 | 4 | 18 [14-22] | 18 |
-| M5 | 5 | 5 | 10 | 53 [41-65] | 58 |
+| M5 | 5 | 5 | 11 | 58 [45-71] | 63 |
 | M7 | 9 | 9 | 4 | 17 [13-21] | 26 |
 | M8 | 11 | 11 | 7 | 41 [34-48] | 52 |
-| Total | 140 | 140 | 54 | 267 [208-330] | 407 |
+| Total | 140 | 140 | 55 | 272 [212-336] | 412 |
 
 | Repository | Plan rows | Plan weight [low-high] |
 |---|---|---|
 | Program | 1 | 5 [4-6] |
 | Core | 2 | 11 [9-13] |
-| Community | 22 | 102 [80-124] |
+| Community | 23 | 107 [84-130] |
 | Sense | 0 | 0 [0-0] |
 | Mind | 8 | 45 [35-55] |
 | Motion | 2 | 12 [10-14] |
 | Skill | 5 | 26 [20-33] |
 | SDK | 9 | 43 [32-55] |
 | Studio | 5 | 23 [18-30] |
-| Total | 54 | 267 [208-330] |
+| Total | 55 | 272 [212-336] |
 
 V2-M6 (physical validation) is on HOLD and excluded. Mechanical, actuator, kritva-enterprise_program and kritva-raas work are outside this plan.
 
@@ -536,7 +537,7 @@ Dependency matrix by repository and repository milestone (derived from the basel
 ### SW-DEMO-05 Robotics Runtime (software)
 
 - Mapped baselined scope: 100.0% (86/86 weight)
-- Milestone context: target V2-M5 8.6% (5/58 weight, GREEN); upstream V2-M3 7.2% (5/69 weight, GREEN); 4 mapped task(s) allocated after the target milestone
+- Milestone context: target V2-M5 7.9% (5/63 weight, GREEN); upstream V2-M3 7.2% (5/69 weight, GREEN); 4 mapped task(s) allocated after the target milestone
 - Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
 - Execution: NOT_STARTED
 - Note: Pilot mapping (Sense + Motion). Accepted tasks are candidate evidence, not demo acceptance.

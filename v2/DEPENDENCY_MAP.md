@@ -12,9 +12,10 @@
 | DEP-003 | P6 LAB & ROBOT | Mechanical HOLD reopened (design, actuators, BOM, fabrication) | Scope | Recorded decision in DECISIONS.md | Blocked (HOLD) |
 | DEP-004 | P6 LAB & ROBOT physical acceptance | P5 EXECUTION simulated results | Evidence | Simulated acceptance does **not** substitute for physical safety | Open |
 | DEP-005 | All new planning | Core R1.0 / Community I2–I4 evidence | Evidence | Referenced, not recreated | Open *(unverified)* |
-| DEP-006 | kritva-sdk (SDK-003, SDK-005) | kritva-sense contract 0.1.0 (`contract/SENSE_CONTRACT.md`, `contract/sense-sample.schema.json`), pin tag `v0.2.0` = 543f5743d6ffd8fa1ed1ee5fdbf8295ae6a69a77 | Interface | Approved Sense contract vendored as an immutable pinned snapshot; CI drift check | PLANNED (PLANNING_ONLY) |
+| DEP-006 | kritva-sdk (SDK-003, SDK-005) | kritva-sense contract 0.1.0 (`contract/SENSE_CONTRACT.md`, `contract/sense-sample.schema.json`), pin tag `v0.2.0` = 543f5743d6ffd8fa1ed1ee5fdbf8295ae6a69a77 | Interface | Approved Sense contract vendored as an immutable pinned snapshot; CI drift check | Pin VERIFIED (D-201): tag `v0.2.0` resolves to the stated commit. Vendored snapshot and CI drift check remain conditions of the SDK tasks |
 | DEP-007 | kritva-sdk (SDK-004) | Approved Control Plane service API and security boundary | Interface | Control Plane API approved (D-148, provisional) | Unresolved: no approved API |
 | DEP-008 | kritva-sdk (SDK-006) | Approved simulation interface (placement open, D-144) | Interface | Sim interface approved | Unresolved: no approved interface |
+| DEP-009 | kritvaos-community (PROPOSED-NEW-COMMUNITY-019) | kritva-sense tag `v0.2.0` = 543f5743d6ffd8fa1ed1ee5fdbf8295ae6a69a77 and kritva-motion `v0.1.0` preview tag = 4e072fd085d60cee6ef9361a64cbc716fa709db9 (D-190, provisional) | Interface | Exact commit pins verified by the harness CI job; a pin change needs an explicit decision and a harness re-run; software and simulation evidence only (DEP-004) | PLANNED (PLANNING_ONLY) |
 
 ## To derive in P0
 

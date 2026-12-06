@@ -25,11 +25,12 @@ Not in scope, and not claimed: a Motion runtime process, durable storage, an eve
 | No Motion runtime process, durable storage, event transport, Core security interface or real backend | `kritva-motion` README | VERIFIED as not implemented | Must be stated in the demo |
 | Some conformance IDs are DEFERRED and never counted as passed | `kritva-motion` README, conformance manifest | VERIFIED | Do not claim full conformance |
 | Motion architecture draft is PROPOSED, not approved | `kritva-motion` README | VERIFIED | Do not describe the architecture as approved |
-| Sense contract and reference implementation (pinned v0.2.0 reference used by the SDK) | `kritva-sdk` README, DEP-006 | VERIFIED as existing; contract pin PLANNED | Sense steps limited to what the pin supports |
+| Sense contract and reference implementation (pinned v0.2.0 reference used by the SDK) | `kritva-sdk` README, DEP-006 | VERIFIED as existing; pin VERIFIED (D-201) | Sense steps limited to what the pin supports |
 | Sense task details for the mapped IDs | `kritva-sense` repository | UNVERIFIED in this plan | Read the Sense repository before the readiness review |
 | Simulation interface | DEP-008 | UNRESOLVED | Simulation here means the Motion scripted simulator only |
 | Simulation is not physical or safety validation | DEP-004 | VERIFIED | Required statement in the demo |
 | Actuator hardware family | `kritva-motion` README | HOLD | Excluded |
+| Community Sense-to-Motion harness (PROPOSED-NEW-COMMUNITY-019) | D-201 | PLANNED | Not built. Do not present it as available |
 
 ## 4. Planned demo procedure
 
@@ -49,7 +50,8 @@ Exact commands come from the Motion and Sense repositories' own test and Makefil
 | Dependency | Provider | Source | State | Effect on readiness |
 |---|---|---|---|---|
 | Upstream milestone V2-M3 | Program | register `upstream_milestones` | Context only | An unclosed upstream milestone blocks a READY claim |
-| Sense contract pin | kritva-sense | DEP-006 | PLANNED | Resolve before describing the pin as approved |
+| Sense contract pin | kritva-sense | DEP-006 | VERIFIED | Pin is `v0.2.0` (D-201) |
+| Sense and Motion exact pins for the Community harness | kritva-sense, kritva-motion | DEP-009 | PLANNED | Applies only once the harness exists |
 | Simulation interface | Program | DEP-008 | UNRESOLVED | Limits the demo to the Motion scripted simulator |
 | Schedule | `v2/planning/milestones.json` | D-183 | Not copied here | Date questions are answered there only |
 
@@ -63,7 +65,7 @@ CI evidence for the Sense and Motion test, conformance and scenario runs at a na
 
 ## 8. Open questions and blockers
 
-- The mapping covers Sense and Motion tasks only. Whether M5 planning tasks should be added needs an owner decision and a new mapping hash (D-177); this plan does not assume it.
+- The mapping covers Sense and Motion tasks only. D-201 adds the planning task PROPOSED-NEW-COMMUNITY-019 for a Community harness. Mapping v2 comes only after the task and the scenario exist, with its own owner decision and hash (D-177). This plan does not assume it.
 - Some Motion tasks may still be awaiting owner acceptance. Their state is read from the register, not from this file.
 - A real Motion runtime is not planned in this slice. If the demo is expected to show one, that is a scope change for the owner.
 

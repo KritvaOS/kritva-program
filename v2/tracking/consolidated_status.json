@@ -291,8 +291,8 @@
   "consolidated_facts": {
     "accepted": 249,
     "tasks_accepted": 61,
-    "tasks_total": 115,
-    "total": 516
+    "tasks_total": 116,
+    "total": 521
   },
   "currency_impact": {
     "rule": "commit-gap",
@@ -905,8 +905,8 @@
             "health": "GREEN",
             "known": true,
             "milestone": "V2-M5",
-            "share": 8.6,
-            "total": 58
+            "share": 7.9,
+            "total": 63
           },
           "upstream": [
             {
@@ -1409,7 +1409,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-12-06T09:20:13Z",
+  "generated_at": "2026-12-06T15:06:22Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 61,
@@ -2091,18 +2091,18 @@
   ],
   "period": {
     "from": {
-      "accepted": 238,
-      "tasks_accepted": 58,
-      "tasks_total": 115,
-      "total": 516
-    },
-    "recorded_at": "2026-12-05T17:29:10Z",
-    "since": "2026-12-05T16:43:54Z",
-    "to": {
       "accepted": 249,
       "tasks_accepted": 61,
       "tasks_total": 115,
       "total": 516
+    },
+    "recorded_at": "2026-12-06T15:06:22Z",
+    "since": "2026-12-06T09:20:13Z",
+    "to": {
+      "accepted": 249,
+      "tasks_accepted": 61,
+      "tasks_total": 116,
+      "total": 521
     }
   },
   "phase_sequence": [
@@ -2188,10 +2188,10 @@
       "M5": {
         "accepted": 5,
         "baseline": 5,
-        "high": 65,
-        "low": 41,
-        "point": 53,
-        "rows": 10
+        "high": 71,
+        "low": 45,
+        "point": 58,
+        "rows": 11
       },
       "M7": {
         "accepted": 9,
@@ -2216,10 +2216,10 @@
         "accepted_tasks": 0,
         "baseline": 0,
         "baseline_tasks": 0,
-        "high": 124,
-        "low": 80,
-        "point": 102,
-        "rows": 22
+        "high": 130,
+        "low": 84,
+        "point": 107,
+        "rows": 23
       },
       "Core": {
         "accepted": 5,
@@ -2303,8 +2303,8 @@
       }
     },
     "file": "v2/planning/SEVEN_REPO_PLAN_REGISTER.md",
-    "high": 330,
-    "low": 208,
+    "high": 336,
+    "low": 212,
     "matrix": {
       "Community": {
         "M1": {
@@ -2328,8 +2328,8 @@
         "M5": {
           "accepted": 0,
           "baseline": 0,
-          "point": 10,
-          "rows": 2
+          "point": 15,
+          "rows": 3
         },
         "M7": {
           "accepted": 0,
@@ -2589,9 +2589,9 @@
         }
       }
     },
-    "point": 267,
+    "point": 272,
     "retired_parents": 14,
-    "rows": 54,
+    "rows": 55,
     "tasks": [
       {
         "id": "PROPOSED-NEW-PROGRAM-002",
@@ -2886,7 +2886,7 @@
         "milestone": "M4",
         "repo": "SDK",
         "status": "NOT_STARTED",
-        "title": "SDK developer API and CLI",
+        "title": "SDK Python developer API (CLI is owned by Studio, D-201)",
         "weight": 4
       },
       {
@@ -3023,6 +3023,14 @@
         "repo": "Studio",
         "status": "NOT_STARTED",
         "title": "Capability discovery and integration (conditional on approved contracts and the SDK boundary; unapproved capabilities stay blocked or deferred)",
+        "weight": 5
+      },
+      {
+        "id": "PROPOSED-NEW-COMMUNITY-019",
+        "milestone": "M5",
+        "repo": "Community",
+        "status": "NOT_STARTED",
+        "title": "Sense-to-Motion simulation harness in kritvaos-community (software and simulation only)",
         "weight": 5
       }
     ],
@@ -3218,10 +3226,10 @@
         ],
         "reasons": [],
         "sequence": "WAIVED",
-        "share": 8.620689655172415,
+        "share": 7.936507936507936,
         "target_date": "2027-07-16",
         "title": "EXECUTION",
-        "total": 58,
+        "total": 63,
         "waiver": [
           "D-112"
         ]
@@ -3406,7 +3414,7 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 0,
+        "age_hours": 5,
         "ahead_by": 2,
         "changed_files": [
           "status/README.md",
@@ -3424,7 +3432,7 @@
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 0,
+        "age_hours": 5,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3441,7 +3449,7 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 0,
+        "age_hours": 5,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3458,7 +3466,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 0,
+        "age_hours": 5,
         "ahead_by": 6,
         "changed_files": [
           "status/README.md",
@@ -3478,7 +3486,7 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 0,
+        "age_hours": 5,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3495,7 +3503,7 @@
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 0,
+        "age_hours": 5,
         "ahead_by": 4,
         "changed_files": [
           "status/README.md",
@@ -3513,7 +3521,7 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 0,
+        "age_hours": 5,
         "ahead_by": 4,
         "changed_files": [
           "README.md",
@@ -3533,7 +3541,7 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 0,
+        "age_hours": 5,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"

@@ -99,11 +99,11 @@
       "depends_on": [
         "V2-M3"
       ],
-      "outcome": "The Studio workflow model and a reproducible Studio sample-project workflow are defined and demonstrable, and the SDK developer API and CLI, with examples, documentation and clean-environment tests, are available to a developer.",
+      "outcome": "The Studio workflow model and a reproducible Studio sample-project workflow are defined and demonstrable, and the Studio CLI and the SDK Python developer API, with SDK examples, documentation and clean-environment tests, are available to a developer.",
       "exit_conditions": [
         "Studio workflow model delivered (PROPOSED-NEW-COMMUNITY-011-01)",
-        "Demonstrable Studio sample-project workflow delivered (PROPOSED-NEW-COMMUNITY-011-02)",
-        "SDK developer API and CLI delivered (PROPOSED-NEW-COMMUNITY-012-01)",
+        "Demonstrable Studio sample-project workflow, and the Studio CLI and user documentation (KOS-STUDIO-004), delivered (PROPOSED-NEW-COMMUNITY-011-02)",
+        "SDK Python developer API delivered, excluding any CLI (PROPOSED-NEW-COMMUNITY-012-01)",
         "SDK examples, documentation and clean-environment tests delivered (PROPOSED-NEW-COMMUNITY-012-02)"
       ],
       "owner": null,
@@ -119,7 +119,7 @@
         "title": "BOOKING & COMMERCIAL",
         "decision": "D-186"
       },
-      "exit_conditions_note": "Delivered means accepted under each row's own acceptance criteria once baselined; credit rules are unchanged. Wording proposed by Claude and applied on Dinesh's go-ahead (chat, 2026-12-02); see D-189."
+      "exit_conditions_note": "Delivered means accepted under each row's own acceptance criteria once baselined; credit rules are unchanged. Wording proposed by Claude and applied on Dinesh's go-ahead (chat, 2026-12-02); see D-189. Exit conditions revised by D-201 so that the CLI is owned by Studio and the SDK delivers the Python API."
     },
     {
       "id": "V2-M5",
@@ -592,7 +592,7 @@
       "id": "V2-M5-SDK-001",
       "milestone_id": "V2-M5",
       "repo_code": "SDK",
-      "outcome": "Simulation adapter and reproducible examples, conditional on an approved simulation interface; evidence labelled simulation.",
+      "outcome": "Simulation adapter and its conformance tests, conditional on an approved simulation interface; evidence labelled simulation.",
       "status": "PROPOSED",
       "tasks": []
     },

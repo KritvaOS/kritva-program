@@ -14,7 +14,7 @@ This is a planning layer. It is not the frozen baseline: it adds no tasks, weigh
 | V2-M1 | P1 STUDIO | 2026-12-31 | APPROVED | V2-M0 | Studio scope and the capability interfaces it consumes are defined; the first capability contracts (Sense, Motion, Mind, Skill) are reviewed. |
 | V2-M2 | P2 BUILD & ARTIFACT | 2027-02-15 | APPROVED | V2-M1 | Versioned build and artifact flow works with reproducible metadata, integrity checks and compatibility rules; capability repositories pass contract validation with synthetic data. |
 | V2-M3 | P3 CONTROL PLANE | 2027-04-15 | APPROVED | V2-M2 | Control Plane lifecycle, job and run state, artifact references, authorisation boundaries and API contracts pass integration tests. |
-| V2-M4 | P4 BOOKING & COMMERCIAL | 2027-05-31 | APPROVED | V2-M3 | The Studio workflow model and a reproducible Studio sample-project workflow are defined and demonstrable, and the SDK developer API and CLI, with examples, documentation and clean-environment tests, are available to a developer. |
+| V2-M4 | P4 BOOKING & COMMERCIAL | 2027-05-31 | APPROVED | V2-M3 | The Studio workflow model and a reproducible Studio sample-project workflow are defined and demonstrable, and the Studio CLI and the SDK Python developer API, with SDK examples, documentation and clean-environment tests, are available to a developer. |
 | V2-M5 | P5 EXECUTION | 2027-07-16 | APPROVED | V2-M3 | Jobs execute through the defined runtime and control path against simulated labs and robots; results and failures are observable and reproducible. |
 | V2-M6 | P6 LAB & ROBOT | NO DATE (HOLD) | HOLD | V2-M5 | Physical Lab Agent and robot work. On HOLD: mechanical scope is not reopened (D-003), so no date is proposed. |
 | V2-M7 | P7 LIVE & RESULTS | 2027-09-15 | APPROVED | V2-M4, V2-M5 | Live service and result flow validated in the available environment (software scope only); physical-robot claims remain gated on V2-M6. |
@@ -109,8 +109,8 @@ Target: 2027-05-31; schedule status APPROVED; owner UNASSIGNED; closure record n
 Exit conditions:
 
 - Studio workflow model delivered (PROPOSED-NEW-COMMUNITY-011-01)
-- Demonstrable Studio sample-project workflow delivered (PROPOSED-NEW-COMMUNITY-011-02)
-- SDK developer API and CLI delivered (PROPOSED-NEW-COMMUNITY-012-01)
+- Demonstrable Studio sample-project workflow, and the Studio CLI and user documentation (KOS-STUDIO-004), delivered (PROPOSED-NEW-COMMUNITY-011-02)
+- SDK Python developer API delivered, excluding any CLI (PROPOSED-NEW-COMMUNITY-012-01)
 - SDK examples, documentation and clean-environment tests delivered (PROPOSED-NEW-COMMUNITY-012-02)
 
 | Repository milestone | Repository | Status | Outcome |
@@ -132,7 +132,7 @@ Exit conditions:
 | V2-M5-MOTION-001 | kritva-motion | PROPOSED | Motion commands validated against a simulated actuator interface. |
 | V2-M5-SENSE-001 | kritva-sense | PROPOSED | Sense frames validated in simulated execution. |
 | V2-M5-ACTUATOR-001 | kritva-actuator | PROPOSED | Shared actuator interface verified in software only (no physical claim). |
-| V2-M5-SDK-001 | kritva-sdk | PROPOSED | Simulation adapter and reproducible examples, conditional on an approved simulation interface; evidence labelled simulation. |
+| V2-M5-SDK-001 | kritva-sdk | PROPOSED | Simulation adapter and its conformance tests, conditional on an approved simulation interface; evidence labelled simulation. |
 
 ### V2-M6 P6 LAB & ROBOT
 
