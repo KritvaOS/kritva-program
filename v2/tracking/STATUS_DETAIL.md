@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-06T03:52:50Z (freshness of sources is judged at this time)
+- Generated at: 2026-12-06T05:51:13Z (freshness of sources is judged at this time)
 - Baseline version: 18 (APPROVED)
 - Accepted engineering progress (active baseline only): 100.0% (249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
 - Execution reported complete: 61/61 tasks (repo-reported; not acceptance)
@@ -33,18 +33,18 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-06T03:52:50Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-06T05:51:13Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | FRESH | 2026-12-06T03:52:28Z (0h ago) | 5c9e639 | 9eb9831 | 2 commit(s) | STATUS_ONLY |
-| COMMUNITY | FRESH | 2026-12-06T03:52:28Z (0h ago) | 957b6b6 | ad8e099 | 2 commit(s) | STATUS_ONLY |
-| CORE | FRESH | 2026-12-06T03:52:28Z (0h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | FRESH | 2026-12-06T03:52:28Z (0h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
-| MOTION | FRESH | 2026-12-06T03:52:28Z (0h ago) | 4e53d02 | f48cce9 | 2 commit(s) | STATUS_ONLY |
-| SDK | FRESH | 2026-12-06T03:52:28Z (0h ago) | 25d034c | 6191dcb | 4 commit(s) | STATUS_ONLY |
-| SENSE | FRESH | 2026-12-06T03:52:28Z (0h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
-| SKILL | FRESH | 2026-12-06T03:52:28Z (0h ago) | 67a8d1c | 93c64c2 | 2 commit(s) | STATUS_ONLY |
+| CI_DEV_INFRA | FRESH | 2026-12-06T03:52:28Z (1h ago) | 5c9e639 | 9eb9831 | 2 commit(s) | STATUS_ONLY |
+| COMMUNITY | FRESH | 2026-12-06T03:52:28Z (1h ago) | 957b6b6 | ad8e099 | 2 commit(s) | STATUS_ONLY |
+| CORE | FRESH | 2026-12-06T03:52:28Z (1h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | FRESH | 2026-12-06T03:52:28Z (1h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
+| MOTION | FRESH | 2026-12-06T03:52:28Z (1h ago) | 4e53d02 | f48cce9 | 2 commit(s) | STATUS_ONLY |
+| SDK | FRESH | 2026-12-06T03:52:28Z (1h ago) | 25d034c | 6191dcb | 4 commit(s) | STATUS_ONLY |
+| SENSE | FRESH | 2026-12-06T03:52:28Z (1h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
+| SKILL | FRESH | 2026-12-06T03:52:28Z (1h ago) | 67a8d1c | 93c64c2 | 2 commit(s) | STATUS_ONLY |
 
 ## Workstreams
 
@@ -485,6 +485,14 @@ Other warnings:
 
 Source: v2/tracking/demo_register.json. Each mapping is an owner-approved record bound to a canonical hash quoted in the approving decision. A task counts once per demo. Planning tasks never count toward progress. INVALID is a register problem, not a BLOCKED demo.
 
+### SW-DEMO-01 Studio (software)
+
+- Mapped baselined scope: NOT_MAPPED
+- Milestone context: n/a
+- Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
+- Execution: NOT_STARTED
+- Note: Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.
+
 ### SW-DEMO-02 SDK / Build (software)
 
 - Mapped baselined scope: 100.0% (23/23 weight)
@@ -508,6 +516,22 @@ Dependency matrix by repository and repository milestone (derived from the basel
 | KOS-SDK-002 | Python package foundation and reproducible build, with clean-environment installation and import tests | SDK | V2-M2-SDK-001 | AT_TARGET | 8 | yes | CURRENT |
 | KOS-SDK-003 | Configuration, contract compatibility and Sense models | SDK | V2-M2-SDK-001 | AT_TARGET | 6 | yes | CURRENT |
 | KOS-SDK-005 | Sense API, stream and frame-graph adapters | SDK | V2-M3-SDK-001 | AFTER_TARGET | 5 | yes | CURRENT |
+
+### SW-DEMO-03 Control Plane (software)
+
+- Mapped baselined scope: NOT_MAPPED
+- Milestone context: n/a
+- Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
+- Execution: NOT_STARTED
+- Note: Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.
+
+### SW-DEMO-04 Developer Experience (software)
+
+- Mapped baselined scope: NOT_MAPPED
+- Milestone context: n/a
+- Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
+- Execution: NOT_STARTED
+- Note: Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.
 
 ### SW-DEMO-05 Robotics Runtime (software)
 
@@ -554,3 +578,75 @@ Dependency matrix by repository and repository milestone (derived from the basel
 | KOS-SENSE-009 | Synthetic integration gate | SENSE | V2-M2-SENSE-001 | BEFORE_TARGET | 6 | yes | CURRENT |
 | KOS-SENSE-010 | Regression gate and compatibility suite | SENSE | V2-M2-SENSE-001 | BEFORE_TARGET | 5 | yes | CURRENT |
 | KOS-SENSE-M0-001 | Sense governance and acceptance review | SENSE | V2-M0-SENSE-001 | BEFORE_TARGET | 3 | yes | CURRENT |
+
+### SW-DEMO-06 Mind / Skill (software)
+
+- Mapped baselined scope: NOT_MAPPED
+- Milestone context: n/a
+- Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
+- Execution: NOT_STARTED
+- Note: Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.
+
+### SW-DEMO-07 Simulation (software)
+
+- Mapped baselined scope: NOT_MAPPED
+- Milestone context: n/a
+- Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
+- Execution: NOT_STARTED
+- Note: Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.
+
+### SW-DEMO-08 Integrated Platform (software)
+
+- Mapped baselined scope: NOT_MAPPED
+- Milestone context: n/a
+- Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
+- Execution: NOT_STARTED
+- Note: Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED; not 0%.
+
+### HW-DEMO-01 MCU Subnode (hardware)
+
+- Mapped baselined scope: NOT_MAPPED
+- Milestone context: n/a
+- Readiness: declared HOLD, effective HOLD
+- Execution: NOT_STARTED
+- Note: Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.
+
+### HW-DEMO-02 Motor Endpoint (hardware)
+
+- Mapped baselined scope: NOT_MAPPED
+- Milestone context: n/a
+- Readiness: declared HOLD, effective HOLD
+- Execution: NOT_STARTED
+- Note: Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.
+
+### HW-DEMO-03 FOC Control (hardware)
+
+- Mapped baselined scope: NOT_MAPPED
+- Milestone context: n/a
+- Readiness: declared HOLD, effective HOLD
+- Execution: NOT_STARTED
+- Note: Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.
+
+### HW-DEMO-04 Communication (hardware)
+
+- Mapped baselined scope: NOT_MAPPED
+- Milestone context: n/a
+- Readiness: declared HOLD, effective HOLD
+- Execution: NOT_STARTED
+- Note: Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.
+
+### HW-DEMO-05 Actuator Integration (hardware)
+
+- Mapped baselined scope: NOT_MAPPED
+- Milestone context: n/a
+- Readiness: declared HOLD, effective HOLD
+- Execution: NOT_STARTED
+- Note: Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.
+
+### HW-DEMO-06 Robot Integration (hardware)
+
+- Mapped baselined scope: NOT_MAPPED
+- Milestone context: n/a
+- Readiness: declared HOLD, effective HOLD
+- Execution: NOT_STARTED
+- Note: Proposed demo from the D-177 working list (D-199). No approved mapping, so NOT_MAPPED. HOLD until PD-002 and V2-M6 are decided (D-177, D-184); no hardware work is authorized.

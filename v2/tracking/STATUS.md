@@ -27,11 +27,30 @@ V2-M4 has no accepted weight yet and V2-M6 is on HOLD (excluded). Milestone-leve
 
 Demo status is generated and not copied here (D-177). See the Demos section of STATUS_VIEW.md and the demo register in STATUS_DETAIL.md; the register itself is `v2/tracking/demo_register.json`. The dependency progress shown there counts accepted baselined tasks only: it is not demo readiness and not milestone completion, and it never changes the V2 program percentage. The Demos section shows target and upstream milestone context beside each figure, and the detail report holds the demo dependency matrix by repository, repository milestone and task.
 
+Demo list (D-199). Mapping says whether the owner has approved a task mapping. Readiness and execution are owner-declared. Progress figures are generated in STATUS_VIEW.md and are not copied here.
+
+| ID | Demo | Kind | Target milestone | Approved mapping | Readiness | Execution |
+|---|---|---|---|---|---|---|
+| SW-DEMO-01 | Studio | Software | Not confirmed | No | NOT_ASSESSED | NOT_STARTED |
+| SW-DEMO-02 | SDK / Build | Software | V2-M2 | Yes (D-181) | NOT_ASSESSED | NOT_STARTED |
+| SW-DEMO-03 | Control Plane | Software | Not confirmed | No | NOT_ASSESSED | NOT_STARTED |
+| SW-DEMO-04 | Developer Experience | Software | V2-M4 | No | NOT_ASSESSED | NOT_STARTED |
+| SW-DEMO-05 | Robotics Runtime | Software | V2-M5 | Yes (D-180) | NOT_ASSESSED | NOT_STARTED |
+| SW-DEMO-06 | Mind / Skill | Software | Not confirmed | No | NOT_ASSESSED | NOT_STARTED |
+| SW-DEMO-07 | Simulation | Software | Not confirmed | No | NOT_ASSESSED | NOT_STARTED |
+| SW-DEMO-08 | Integrated Platform | Software | Not confirmed | No | NOT_ASSESSED | NOT_STARTED |
+| HW-DEMO-01 | MCU Subnode | Hardware | V2-M6 (proposed association) | No | HOLD | NOT_STARTED |
+| HW-DEMO-02 | Motor Endpoint | Hardware | V2-M6 (proposed association) | No | HOLD | NOT_STARTED |
+| HW-DEMO-03 | FOC Control | Hardware | V2-M6 (proposed association) | No | HOLD | NOT_STARTED |
+| HW-DEMO-04 | Communication | Hardware | V2-M6 (proposed association) | No | HOLD | NOT_STARTED |
+| HW-DEMO-05 | Actuator Integration | Hardware | V2-M6 (proposed association) | No | HOLD | NOT_STARTED |
+| HW-DEMO-06 | Robot Integration | Hardware | V2-M6 (proposed association) | No | HOLD | NOT_STARTED |
+
 Plan of record (owner decisions; no figures here):
 
 - First demo: SDK / Build, for open-source contributors and internal validation. A labelled development preview is acceptable, and the formal date is conditional on milestone closure (D-184). Robotics Runtime follows. Mappings: D-181 and D-180.
-- Further software demos are registered only after their tasks are baselined and the owner approves each mapping (D-177).
-- Hardware demos: none registered. They stay held until PD-002 and the V2-M6 reopening criteria are decided. Mechanical work is paper-only under D-003 (D-192 to D-194), and CAD needs a separate scope-specific owner decision (D-193).
+- The other twelve demos are listed as NOT_MAPPED (D-199). A demo is mapped only after its tasks are baselined and the owner approves its mapping (D-177). NOT_MAPPED is not 0%.
+- Hardware demos are held. They stay NOT_MAPPED and on HOLD until PD-002 and the V2-M6 reopening criteria are decided; V2-M6 is a proposed association only. Mechanical work is paper-only under D-003 (D-192 to D-194), and CAD needs a separate scope-specific owner decision (D-193).
 
 ## Completed since the last update (2026-10-09)
 
@@ -47,7 +66,7 @@ Plan of record (owner decisions; no figures here):
 2. 18 workstreams have no status source (UNVERIFIED); they earn no credit and are mostly out of this view's scope.
 3. Status reports do not expire on age (commit-gap rule, D-164/D-165). A task loses credit only when its scope or shared material changed after the report's source commit.
 4. V2-M1 is the milestone to watch. Its exit conditions need the Skill contract reviewed and tagged v0.1.0 as defined in D-195, the Motion preview tag (D-190) and an approved completion record (D-182). Schedule health is generated in STATUS_VIEW.md.
-5. Hardware demos cannot be registered or planned until PD-002 and the V2-M6 reopening criteria are decided (D-177); CAD stays gated (D-193).
+5. Hardware demos are listed but held: they cannot be mapped or planned until PD-002 and the V2-M6 reopening criteria are decided (D-177, D-199); CAD stays gated (D-193).
 
 ## Decisions needed
 
@@ -62,4 +81,4 @@ Plan of record (owner decisions; no figures here):
 | 2 | Decide PD-002 | Owner decision | P6 reopening rules recorded |
 | 3 | Decide how to treat the 18 workstreams with no status source | Owner decision | Warnings fall or sources are registered |
 | 4 | Refresh the CI_DEV_INFRA report after this change lands, so KRP-ENG-002 keeps its credit | Report refresh (D-165) | KRP-ENG-002 current under the commit-gap rule |
-| 5 | Register further software demos only after their tasks are baselined | Owner approval of each mapping (D-177) | Demo list grows through the approved process |
+| 5 | Map the listed software demos one at a time, only after their tasks are baselined | Owner approval of each mapping (D-177) | NOT_MAPPED demos gain approved mappings through the decision process |

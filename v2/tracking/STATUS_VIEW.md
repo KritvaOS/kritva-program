@@ -2,7 +2,7 @@
 
 # Kritva Program Status (generated)
 
-Snapshot generated 2026-12-06T03:52:50Z from committed data. Baseline v18 (APPROVED). Validation: 0 error(s), 21 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
+Snapshot generated 2026-12-06T05:51:13Z from committed data. Baseline v18 (APPROVED). Validation: 0 error(s), 21 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
 
 Views are snapshots of the records, not approvals, schedule commitments or forecasts. Progress is one weight-based figure; estimated effort and repository readiness are reported separately and are not mixed into it.
 
@@ -155,9 +155,22 @@ Display only (D-177). Mapped baselined scope is accepted baseline task weight ov
 
 | Demo | Mapped baselined scope | Milestone context | Readiness | Execution |
 |---|---|---|---|---|
+| SW-DEMO-01 Studio | NOT_MAPPED | n/a | NOT_ASSESSED | NOT_STARTED |
 | SW-DEMO-02 SDK / Build | 100.0% (23/23 weight) | target V2-M2 52.7% (59/112 weight, GREEN); upstream V2-M1 47.5% (19/40 weight, AMBER); 1 mapped task(s) allocated after the target milestone | NOT_ASSESSED | NOT_STARTED |
+| SW-DEMO-03 Control Plane | NOT_MAPPED | n/a | NOT_ASSESSED | NOT_STARTED |
+| SW-DEMO-04 Developer Experience | NOT_MAPPED | n/a | NOT_ASSESSED | NOT_STARTED |
 | SW-DEMO-05 Robotics Runtime | 100.0% (86/86 weight) | target V2-M5 8.6% (5/58 weight, GREEN); upstream V2-M3 7.2% (5/69 weight, GREEN); 4 mapped task(s) allocated after the target milestone | NOT_ASSESSED | NOT_STARTED |
+| SW-DEMO-06 Mind / Skill | NOT_MAPPED | n/a | NOT_ASSESSED | NOT_STARTED |
+| SW-DEMO-07 Simulation | NOT_MAPPED | n/a | NOT_ASSESSED | NOT_STARTED |
+| SW-DEMO-08 Integrated Platform | NOT_MAPPED | n/a | NOT_ASSESSED | NOT_STARTED |
 
 ### Hardware demos
 
-None registered.
+| Demo | Mapped baselined scope | Milestone context | Readiness | Execution |
+|---|---|---|---|---|
+| HW-DEMO-01 MCU Subnode | NOT_MAPPED | n/a | HOLD | NOT_STARTED |
+| HW-DEMO-02 Motor Endpoint | NOT_MAPPED | n/a | HOLD | NOT_STARTED |
+| HW-DEMO-03 FOC Control | NOT_MAPPED | n/a | HOLD | NOT_STARTED |
+| HW-DEMO-04 Communication | NOT_MAPPED | n/a | HOLD | NOT_STARTED |
+| HW-DEMO-05 Actuator Integration | NOT_MAPPED | n/a | HOLD | NOT_STARTED |
+| HW-DEMO-06 Robot Integration | NOT_MAPPED | n/a | HOLD | NOT_STARTED |
