@@ -841,7 +841,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-12-05T17:29:10Z",
+  "generated_at": "2026-12-06T02:58:08Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 61,
@@ -2474,7 +2474,7 @@
   },
   "program_status": {
     "accepted_progress": "see STATUS_VIEW.md (figures are generated there and deliberately not copied here, so they cannot drift)",
-    "as_of": "2026-11-28",
+    "as_of": "2026-12-06",
     "current_phase": "P1 STUDIO (P0 closed, D-118; later milestones started under recorded waivers; P6 on HOLD)",
     "phases": [
       {
@@ -2542,12 +2542,12 @@
   ],
   "require_run_verification": true,
   "schedule": {
-    "as_of": "2026-12-05",
+    "as_of": "2026-12-06",
     "milestones": [
       {
         "accepted": 32,
         "blocking_decisions": [],
-        "days_left": -27,
+        "days_left": -28,
         "execution": "CLOSED",
         "health": "GREEN",
         "milestone": "M0",
@@ -2565,13 +2565,13 @@
       {
         "accepted": 19,
         "blocking_decisions": [],
-        "days_left": 26,
+        "days_left": 25,
         "execution": "IN_PROGRESS",
         "health": "AMBER",
         "milestone": "M1",
         "open_predecessors": [],
         "reasons": [
-          "26 day(s) to target, 47.5% complete (under 75%)"
+          "25 day(s) to target, 47.5% complete (under 75%)"
         ],
         "sequence": "OK",
         "share": 47.5,
@@ -2583,7 +2583,7 @@
       {
         "accepted": 59,
         "blocking_decisions": [],
-        "days_left": 72,
+        "days_left": 71,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M2",
@@ -2603,7 +2603,7 @@
       {
         "accepted": 5,
         "blocking_decisions": [],
-        "days_left": 131,
+        "days_left": 130,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M3",
@@ -2623,7 +2623,7 @@
       {
         "accepted": 0,
         "blocking_decisions": [],
-        "days_left": 177,
+        "days_left": 176,
         "execution": "NOT_STARTED",
         "health": "GREEN",
         "milestone": "M4",
@@ -2641,7 +2641,7 @@
       {
         "accepted": 5,
         "blocking_decisions": [],
-        "days_left": 223,
+        "days_left": 222,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M5",
@@ -2682,7 +2682,7 @@
       {
         "accepted": 9,
         "blocking_decisions": [],
-        "days_left": 284,
+        "days_left": 283,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M7",
@@ -2703,7 +2703,7 @@
       {
         "accepted": 11,
         "blocking_decisions": [],
-        "days_left": 313,
+        "days_left": 312,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M8",
@@ -2724,7 +2724,7 @@
     "next": "M1",
     "overall": {
       "health": "AMBER",
-      "reason": "M1: 26 day(s) to target, 47.5% complete (under 75%)"
+      "reason": "M1: 25 day(s) to target, 47.5% complete (under 75%)"
     },
     "rule": {
       "amber_days": 45,
@@ -2838,7 +2838,7 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 0,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2855,7 +2855,7 @@
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 0,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2872,7 +2872,7 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 0,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2889,7 +2889,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 0,
+        "age_hours": 9,
         "ahead_by": 6,
         "changed_files": [
           "status/README.md",
@@ -2909,7 +2909,7 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 0,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2926,7 +2926,7 @@
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 0,
+        "age_hours": 9,
         "ahead_by": 4,
         "changed_files": [
           "status/README.md",
@@ -2944,7 +2944,7 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 0,
+        "age_hours": 9,
         "ahead_by": 4,
         "changed_files": [
           "README.md",
@@ -2964,7 +2964,7 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 0,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
