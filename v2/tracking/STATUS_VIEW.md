@@ -2,7 +2,7 @@
 
 # Kritva Program Status (generated)
 
-Snapshot generated 2026-12-06T02:58:08Z from committed data. Baseline v18 (APPROVED). Validation: 0 error(s), 21 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
+Snapshot generated 2026-12-06T03:39:47Z from committed data. Baseline v18 (APPROVED). Validation: 0 error(s), 21 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
 
 Views are snapshots of the records, not approvals, schedule commitments or forecasts. Progress is one weight-based figure; estimated effort and repository readiness are reported separately and are not mixed into it.
 
@@ -149,14 +149,14 @@ Details: [STATUS_DETAIL.md](STATUS_DETAIL.md).
 
 ## Demos
 
-Display only (D-177). Dependency progress is accepted baseline task weight over mapped baseline task weight; it never changes the V2 program percentage. NOT_MAPPED means no approved mapping exists and is not 0%. Readiness is declared by the owner; the tool can only block READY. Detail: STATUS_DETAIL.md.
+Display only (D-177). Mapped baselined scope is accepted baseline task weight over mapped baseline task weight: it is not demo readiness and not milestone completion, and it never changes the V2 program percentage. Milestone context shows how complete the demo's target and upstream milestones are. NOT_MAPPED means no approved mapping exists and is not 0%. Readiness is declared by the owner; the tool can only block READY. Detail: STATUS_DETAIL.md.
 
 ### Software demos
 
-| Demo | Dependency progress | Readiness | Execution |
-|---|---|---|---|
-| SW-DEMO-02 SDK / Build | 100.0% (23/23 weight) | NOT_ASSESSED | NOT_STARTED |
-| SW-DEMO-05 Robotics Runtime | 100.0% (86/86 weight) | NOT_ASSESSED | NOT_STARTED |
+| Demo | Mapped baselined scope | Milestone context | Readiness | Execution |
+|---|---|---|---|---|
+| SW-DEMO-02 SDK / Build | 100.0% (23/23 weight) | target V2-M2 52.7% (59/112 weight, GREEN); upstream V2-M1 47.5% (19/40 weight, AMBER); 1 mapped task(s) allocated after the target milestone | NOT_ASSESSED | NOT_STARTED |
+| SW-DEMO-05 Robotics Runtime | 100.0% (86/86 weight) | target V2-M5 8.6% (5/58 weight, GREEN); upstream V2-M3 7.2% (5/69 weight, GREEN); 4 mapped task(s) allocated after the target milestone | NOT_ASSESSED | NOT_STARTED |
 
 ### Hardware demos
 
