@@ -37,7 +37,8 @@ D-151 re-homed six D-109 SDK rows from Community to the SDK repository (IDs and 
 | Approved child rows | 26 | 121 | 95 | 147 |
 | New SDK planning rows (D-153) | 5 | 25 | 18 | 33 |
 | New Studio planning rows (D-170) | 3 | 14 | 11 | 19 |
-| Counted planning register | 54 | 267 | 208 | 330 |
+| New Community planning row (D-201) | 1 | 5 | 4 | 6 |
+| Counted planning register | 55 | 272 | 212 | 336 |
 | Retired parents (not counted) | 14 | - | - | - |
 | Moved to the baseline in v11 (D-117, not counted) | 10 | 34 | 24 | 44 |
 | Of those, descoped and removed from baseline v12 (D-119, not counted) | 1 | 2 | 1 | 3 |
@@ -56,10 +57,10 @@ V2 baseline (v11, once frozen) is separate: 101 V2 weight, 54 accepted, 23 task 
 | M2 | 11 | 53 | 42 | 65 | 46 | 19 |
 | M3 | 13 | 64 | 48 | 83 | 5 | 0 |
 | M4 | 4 | 18 | 14 | 22 | 0 | 0 |
-| M5 | 10 | 53 | 41 | 65 | 5 | 5 |
+| M5 | 11 | 58 | 45 | 71 | 5 | 5 |
 | M7 | 4 | 17 | 13 | 21 | 9 | 9 |
 | M8 | 7 | 41 | 34 | 48 | 11 | 11 |
-| Total | 54 | 267 | 208 | 330 | 127 | 54 |
+| Total | 55 | 272 | 212 | 336 | 127 | 54 |
 
 M6 is excluded (HOLD). M4 reuses the ID as Developer Experience and Ecosystem.
 
@@ -83,14 +84,14 @@ Milestone titles used by this plan (status views show these titles). Booking and
 |---|---:|---:|---:|---:|
 | Program | 1 | 5 | 4 | 6 |
 | Core | 2 | 11 | 9 | 13 |
-| Community | 22 | 102 | 80 | 124 |
+| Community | 23 | 107 | 84 | 130 |
 | Sense | 0 | 0 | 0 | 0 |
 | Mind | 8 | 45 | 35 | 55 |
 | Motion | 2 | 12 | 10 | 14 |
 | Skill | 5 | 26 | 20 | 33 |
 | SDK | 9 | 43 | 32 | 55 |
 | Studio | 5 | 23 | 18 | 30 |
-| Total | 54 | 267 | 208 | 330 |
+| Total | 55 | 272 | 212 | 336 |
 
 ## 4. Column definitions
 
@@ -143,7 +144,7 @@ Titles and execution statuses are register-friendly summaries. Before relying on
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-010-02 | Community | M3 | API, lifecycle and authorization integration tests | PROPOSED-NEW-COMMUNITY-010 | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-010-01 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-011-01 | Studio | M4 | Studio workflow model | PROPOSED-NEW-COMMUNITY-011 | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-010-02 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-011-02 | Studio | M4 | Demonstrable Studio sample-project workflow | PROPOSED-NEW-COMMUNITY-011 | 4 | 3 | 5 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-011-01 |
-| PLANNING_TASK | PROPOSED-NEW-COMMUNITY-012-01 | SDK | M4 | SDK developer API and CLI | PROPOSED-NEW-COMMUNITY-012 | 4 | 3 | 5 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-011-02 |
+| PLANNING_TASK | PROPOSED-NEW-COMMUNITY-012-01 | SDK | M4 | SDK Python developer API (CLI is owned by Studio, D-201) | PROPOSED-NEW-COMMUNITY-012 | 4 | 3 | 5 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-011-02 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-012-02 | SDK | M4 | SDK examples, documentation and clean-environment tests | PROPOSED-NEW-COMMUNITY-012 | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-012-01 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-013-01 | Community | M5 | Simulator job execution orchestration | PROPOSED-NEW-COMMUNITY-013 | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-012-02 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-013-02 | Community | M5 | Deterministic execution and result handoff | PROPOSED-NEW-COMMUNITY-013 | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-013-01 |
@@ -248,3 +249,11 @@ Three planning rows added by D-170 for the kritva-studio tasks KOS-STUDIO-001, 0
 | PLANNING_TASK | PROPOSED-NEW-STUDIO-001 | Studio | M1 | Studio scope and architecture |  | 4 | 3 | 5 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: none |
 | PLANNING_TASK | PROPOSED-NEW-STUDIO-002 | Studio | M2 | Workspace and project lifecycle |  | 5 | 4 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-STUDIO-001 |
 | PLANNING_TASK | PROPOSED-NEW-STUDIO-003 | Studio | M3 | Capability discovery and integration (conditional on approved contracts and the SDK boundary; unapproved capabilities stay blocked or deferred) |  | 5 | 4 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-STUDIO-001 |
+
+## 15. New Community planning row (D-201)
+
+One planning row added by D-201 for the Community-owned Sense-to-Motion simulation harness (software and simulation only, DEP-004). 5 weight [4-6] is new; the owner approves it when he merges the D-201 pull request. The row is APPROVED_PLAN with credit 0: planning weight is not implementation progress and earns no credit before an approved baseline task, approval and accepted evidence (D-109). It does not map SW-DEMO-05 to M5; a mapping needs its own owner decision and hash (D-177).
+
+| record_type | id | repo | milestone | title | parent_id | weight_point | low | high | plan_state | execution_status | credit | counted | dependencies |
+|---|---|---|---|---|---|---:|---:|---:|---|---|---:|---|---|
+| PLANNING_TASK | PROPOSED-NEW-COMMUNITY-019 | Community | M5 | Sense-to-Motion simulation harness in kritvaos-community (software and simulation only) |  | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: kritva-sense tag v0.2.0 and kritva-motion v0.1.0 preview tag (D-190) |

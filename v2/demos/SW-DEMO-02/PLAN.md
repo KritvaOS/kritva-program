@@ -27,7 +27,7 @@ Not in scope, and not claimed: a network client, a CLI, a stable release, a runt
 | Typed errors, compatibility, minimal config, vendored Sense contract and validator (SDK-003) | `kritva-sdk` README | VERIFIED as implemented | Validator steps can be shown |
 | Sense stream and frame-graph adapters with parity to the pinned upstream reference (SDK-005) | `kritva-sdk` README (D-161, D-181) | VERIFIED as implemented | Parity steps can be shown |
 | SDK-001 architecture task | `kritva-sdk` README | VERIFIED | Architecture reference only |
-| Sense contract pin for the SDK | DEP-006 (PLANNED in program dependency records) | PLANNED | Do not call the pin approved until DEP-006 is resolved |
+| Sense contract pin for the SDK | DEP-006 (pin verified, D-201) | VERIFIED | The pin is `v0.2.0`. Vendored snapshot and CI drift check remain SDK conditions |
 | Control Plane API and simulation interface | DEP-007, DEP-008 | UNRESOLVED | Excluded from this demo |
 | Release and PyPI availability of the package name | `kritva-sdk` ARCHITECTURE.md open decisions | UNRESOLVED | No release or publish step is planned |
 | Repo-level acceptance criteria for the SDK | `kritva-sdk` ACCEPTANCE_CRITERIA.md | PROPOSED | The demo does not claim repository acceptance |
@@ -49,7 +49,7 @@ Exact commands come from `kritva-sdk` TESTING.md and its Makefile when the demo 
 
 | Dependency | Provider | Source | State | Effect on readiness |
 |---|---|---|---|---|
-| Sense contract 0.1.0 and the pinned upstream reference | kritva-sense | DEP-006, `kritva-sdk` README | PLANNED pin | Readiness review must confirm the pinned revision |
+| Sense contract 0.1.0 and the pinned upstream reference | kritva-sense | DEP-006, `kritva-sdk` README | VERIFIED pin | Readiness review must still confirm the revision the SDK vendors |
 | Upstream milestone V2-M1 | Program | register `upstream_milestones` | Context only | An unclosed upstream milestone blocks a READY claim (see register rules) |
 | Schedule | `v2/planning/milestones.json` | D-183 | Not copied here | Date questions are answered there only |
 
@@ -65,7 +65,7 @@ CI evidence for the build, install, unit, drift and conformance runs at a named 
 
 - V2-M1 closure conditions are open. Whether the formal demo date moves if V2-M1 does not close is an owner decision (D-184).
 - The SDK milestone file in `kritva-sdk` may carry copied dates that differ from the program schedule. The program schedule governs.
-- DEP-006 pin status must be resolved before the demo describes the Sense pin as approved.
+- The Sense pin is verified (D-201). The readiness review must still confirm the revision the SDK vendors and that the CI drift check passes.
 
 ## 9. Approval
 

@@ -122,7 +122,7 @@ Merge method: **merge** (decision PD-010 is pending). Releases use annotated Sem
 - V2-M1-SDK-001 (2026-12-31, PROPOSED): Python-first contract-first SDK architecture and public API reviewed; first-release scope limited to approved contracts (Sense 0.1.0).
 - V2-M2-SDK-001 (2027-02-15, PROPOSED): Python package foundation, reproducible build, configuration, contract compatibility and Sense models over vendored pinned schemas.
 - V2-M3-SDK-001 (2027-04-15, PROPOSED): Control Plane and capability adapters, conditional on an approved Control Plane API and approved upstream contracts; not implied to exist.
-- V2-M5-SDK-001 (2027-07-16, PROPOSED): Simulation adapter and reproducible examples, conditional on an approved simulation interface; evidence labelled simulation.
+- V2-M5-SDK-001 (2027-07-16, PROPOSED): Simulation adapter and its conformance tests, conditional on an approved simulation interface; evidence labelled simulation.
 - V2-M7-SDK-001 (2027-09-15, PROPOSED): Telemetry, event and result interfaces where approved upstream contracts define them (software scope).
 - V2-M8-SDK-001 (2027-10-14, PROPOSED): Security, compatibility and release readiness review complete.
 
