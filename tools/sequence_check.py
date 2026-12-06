@@ -15,6 +15,9 @@ from pathlib import Path
 
 MILESTONES = "v2/planning/milestones.json"
 WAIVERS = "v2/planning/sequence_waivers.json"
+DECISIONS = "v2/DECISIONS.md"
+ACCEPTED_RE = re.compile(r"^(Accepted|Approved)\b")
+DECISION_RE = re.compile(r"^D-\d+$")
 STARTED_STATES = {"IN_PROGRESS", "COMPLETE", "COMPLETED", "ACCEPTED"}
 
 
@@ -22,20 +25,46 @@ def _short(mid):
     return mid.replace("V2-", "")
 
 
-def load_waivers(root):
+def _decision_rows(root):
+    """Read decision rows as {decision ID: status}; malformed/non-table lines are ignored."""
+    p = Path(root) / DECISIONS
+    if not p.exists():
+        return None
+    rows = {}
+    for line in p.read_text(encoding="utf-8").splitlines():
+        cells = [x.strip() for x in line.strip().strip("|").split("|")]
+        if len(cells) >= 3 and DECISION_RE.match(cells[0]):
+            rows[cells[0]] = cells[-1]
+    return rows
+
+
+def load_waivers(root, approved_only=False):
     p = Path(root) / WAIVERS
     if not p.exists():
         return {}, []
     try:
         data = json.loads(p.read_text(encoding="utf-8"))
+        if not isinstance(data, dict) or not isinstance(data.get("waivers", []), list):
+            return {}, [f"{WAIVERS} must contain a waivers list"]
+        decisions = _decision_rows(root) if approved_only else None
+        # The sequence report preserves its historical waiver classification. Demo READY checks
+        # request approved_only=True so an unaccepted decision cannot satisfy D-177 readiness.
+        if approved_only and decisions is None:
+            return {}, []
         out, errs = {}, []
         for w in data.get("waivers", []):
-            if not all(w.get(k) for k in ("milestone", "predecessor", "decision", "reason")):
+            if not isinstance(w, dict) or not all(w.get(k) for k in ("milestone", "predecessor", "decision", "reason")):
                 errs.append(f"waiver {w} needs milestone, predecessor, decision and reason")
                 continue
+            if approved_only:
+                decision = w["decision"]
+                if not isinstance(decision, str) or not DECISION_RE.match(decision) or decision not in decisions:
+                    continue
+                if not ACCEPTED_RE.match(decisions[decision]):
+                    continue
             out[(w["milestone"], w["predecessor"])] = w
         return out, errs
-    except (ValueError, AttributeError) as e:
+    except (ValueError, AttributeError, OSError) as e:
         return {}, [f"{WAIVERS} is not valid: {e}"]
 
 

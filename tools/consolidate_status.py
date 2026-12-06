@@ -1433,7 +1433,7 @@ def main():
             demo_problems.append(f"{demo_register.REGISTER} is not valid JSON: {e}")
         if ddata is not None:
             plan_w = {t["id"]: t for t in (c.get("plan_register") or {}).get("tasks", [])}
-            wv, werrs = sequence_check.load_waivers(root)
+            wv, werrs = sequence_check.load_waivers(root, approved_only=True)
             c["demo_register"] = demo_register.summarize(
                 ddata, c, set(base_tasks), plan_w, demo_register.decision_rows(root), wv, c["currency_impact"], set(effective))
             demo_problems += werrs + c["demo_register"]["problems"]

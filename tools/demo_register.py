@@ -16,7 +16,12 @@ Register shape (schema_version 1):
             "readiness": NOT_ASSESSED | NOT_READY | READY | CONDITIONAL | HOLD,   # owner-declared
             "execution": NOT_STARTED | IN_PROGRESS | BLOCKED | DEMONSTRATED | ACCEPTED | FAILED,
             "note": str (optional),
+            "readiness_review": REVIEW (required to declare software READY),
             "mapping": null | MAPPING}                   # null means NOT_MAPPED (never shown as 0%)
+
+    REVIEW = {reviewed_by, reviewed_at, integration_check, demo_entry_check, evidence, open_blockers}.
+    Each check is {status: PASS, evidence: non-empty reference, revision: full 40-hex commit SHA};
+    evidence is a non-empty list of {reference, revision}; open_blockers must be explicitly empty.
 
     MAPPING = {"mapping_version": int >= 1,
                "target_milestone": str,
@@ -37,7 +42,7 @@ Checks (every problem is reported; none is fatal to the others):
 
 Reporting (summarize): dependency progress is accepted baseline weight over mapped baseline weight, or NOT_MAPPED
 (never 0%). Readiness is owner-declared; the tool may block READY (READY_BLOCKED) when a required task is unbaselined
-or has no credit, or when an upstream milestone is open without a waiver for that exact milestone/predecessor pair.
+or has no credit, when a mapped baseline task is absent from consolidated records, when a software READY review is incomplete, or when an upstream milestone is open without a validated waiver for that exact milestone/predecessor pair.
 It never promotes a readiness value. A demo with structural problems is INVALID (not BLOCKED) and shows no figures;
 those problems are reported separately from the program errors.
 
@@ -60,7 +65,7 @@ EXECUTION = ("NOT_STARTED", "IN_PROGRESS", "BLOCKED", "DEMONSTRATED", "ACCEPTED"
 ID_RE = re.compile(r"^(SW|HW)-DEMO-\d{2}$")
 DECISION_RE = re.compile(r"^D-\d+$")
 HASH_RE = re.compile(r"^[0-9a-f]{64}$")
-DEMO_KEYS = {"id", "title", "kind", "readiness", "execution", "note", "mapping"}
+DEMO_KEYS = {"id", "title", "kind", "readiness", "execution", "note", "mapping", "readiness_review"}
 MAPPING_KEYS = {"mapping_version", "target_milestone", "required_tasks", "upstream_milestones",
                 "approved_by_decision", "mapping_hash"}
 
@@ -77,6 +82,46 @@ def mapping_hash(demo_id, kind, mapping):
 
 def _str_list(v):
     return isinstance(v, list) and all(isinstance(x, str) and x for x in v)
+
+
+def _ready_review_blockers(d):
+    """Fail closed on missing software READY attestation, checks, evidence revisions or open blockers."""
+    review = d.get("readiness_review")
+    if not isinstance(review, dict):
+        return ["software READY requires a readiness_review record"]
+    blockers = []
+    if not isinstance(review.get("reviewed_by"), str) or not review["reviewed_by"].strip():
+        blockers.append("readiness_review reviewed_by is missing")
+    if not isinstance(review.get("reviewed_at"), str) or not review["reviewed_at"].strip():
+        blockers.append("readiness_review reviewed_at is missing")
+    for key, label in (("integration_check", "integration"), ("demo_entry_check", "demo-entry")):
+        check = review.get(key)
+        if not isinstance(check, dict):
+            blockers.append(f"{label} check is missing")
+            continue
+        if check.get("status") != "PASS":
+            blockers.append(f"{label} check is not PASS")
+        if not isinstance(check.get("evidence"), str) or not check["evidence"].strip():
+            blockers.append(f"{label} check evidence reference is missing")
+        if not isinstance(check.get("revision"), str) or not re.fullmatch(r"[0-9a-fA-F]{40}", check["revision"]):
+            blockers.append(f"{label} check revision must be a full 40-character commit SHA")
+    evidence = review.get("evidence")
+    if not isinstance(evidence, list) or not evidence:
+        blockers.append("readiness evidence references are missing")
+    else:
+        for i, item in enumerate(evidence):
+            if not isinstance(item, dict) or not isinstance(item.get("reference"), str) or not item["reference"].strip():
+                blockers.append(f"readiness evidence item {i + 1} has no reference")
+            if not isinstance(item, dict) or not isinstance(item.get("revision"), str) or not re.fullmatch(r"[0-9a-fA-F]{40}", item["revision"]):
+                blockers.append(f"readiness evidence item {i + 1} has no full 40-character revision")
+    open_blockers = review.get("open_blockers")
+    if not isinstance(open_blockers, list):
+        blockers.append("readiness_review must explicitly declare open_blockers as a list")
+    else:
+        blockers.extend(f"open blocker: {b}" for b in open_blockers if isinstance(b, str) and b.strip())
+        if any(not isinstance(b, str) or not b.strip() for b in open_blockers):
+            blockers.append("readiness_review contains an invalid open blocker entry")
+    return blockers
 
 
 def validate(data, baseline_task_ids, plan_task_ids=frozenset(), decision_texts=None):
@@ -268,6 +313,12 @@ def summarize(data, c, baseline_ids, plan_rows, decision_texts, waivers, impact,
         did = d.get("id") if isinstance(d.get("id"), str) else "?"
         mine = [p for p in problems if p.startswith(f"{did}:")]
         m = d.get("mapping") if isinstance(d.get("mapping"), dict) else None
+        if m is not None and isinstance(m.get("required_tasks"), list):
+            for tid in m["required_tasks"]:
+                if tid in baseline_ids and tid not in tasks:
+                    problem = f"{did}: required baseline task {tid} is missing from consolidated task records"
+                    mine.append(problem)
+                    problems.append(problem)
         if m is not None and closed and not mine:
             for mid in [m.get("target_milestone")] + list(m.get("upstream_milestones") or []):
                 if mid not in closed:
@@ -279,6 +330,8 @@ def summarize(data, c, baseline_ids, plan_rows, decision_texts, waivers, impact,
                "planning_tasks": [], "planning_est_weight": 0, "tasks": [], "matrix": [], "milestone_context": None,
                "credit_withheld_by_commit_gap": [],
                "ready_blockers": [], "problems": mine}
+        if "readiness_review" in d:
+            row["readiness_review"] = d["readiness_review"]
         if mine:
             row.update(mapping_state="INVALID", readiness_effective="INVALID")
             rows.append(row)
@@ -314,8 +367,11 @@ def summarize(data, c, baseline_ids, plan_rows, decision_texts, waivers, impact,
                    planning_tasks=sorted(plan_t),
                    planning_est_weight=sum(int((plan_rows.get(t) or {}).get("weight") or 0) for t in plan_t),
                    tasks=trows, matrix=_matrix(trows), credit_withheld_by_commit_gap=sorted(withheld), ready_blockers=blockers)
+        if d.get("readiness") == "READY" and d.get("kind") == "software":
+            blockers.extend(_ready_review_blockers(d))
         if d.get("readiness") == "READY" and blockers:
             row["readiness_effective"] = "READY_BLOCKED"
+            row["ready_blockers"] = blockers
         rows.append(row)
     return {"demos": rows, "problems": sorted(problems)}
 
@@ -428,6 +484,19 @@ def detail_lines(c):
               f"- Execution: {r['execution']}"]
         if r["note"]:
             L.append(f"- Note: {r['note']}")
+        review = r.get("readiness_review")
+        if isinstance(review, dict):
+            L.append(f"- Readiness review attestation: {review.get('reviewed_by') or 'reviewer not recorded'} at {review.get('reviewed_at') or 'time not recorded'}")
+            for key, label in (("integration_check", "Integration"), ("demo_entry_check", "Demo-entry")):
+                check = review.get(key)
+                if isinstance(check, dict):
+                    L.append(f"- {label} check: {check.get('status', 'not recorded')}; evidence {check.get('evidence') or 'missing'}; revision {check.get('revision') or 'missing'}")
+            for item in review.get("evidence", []) if isinstance(review.get("evidence"), list) else []:
+                if isinstance(item, dict):
+                    L.append(f"- Readiness evidence: {item.get('reference') or 'missing'} (revision {item.get('revision') or 'missing'})")
+            blockers = review.get("open_blockers")
+            if isinstance(blockers, list):
+                L.append(f"- Declared open blockers: {', '.join(str(x) for x in blockers) if blockers else 'none'}")
         if r["mapping"]:
             mp = r["mapping"]
             L.append(f"- Mapping: version {mp['mapping_version']}, target {mp['target_milestone']}, upstream "
