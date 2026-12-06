@@ -181,9 +181,22 @@ def _validate_mapping(tag, d, m, baseline_ids, plan_ids, decision_texts):
     elif decision_texts is not None:
         if dec not in decision_texts:
             errs.append(f"{tag}: approving decision {dec} is not in {DECISIONS}")
-        elif isinstance(m["mapping_hash"], str) and m["mapping_hash"] not in decision_texts[dec]:
-            errs.append(f"{tag}: approving decision {dec} does not quote the mapping hash")
+        else:
+            if isinstance(m["mapping_hash"], str) and m["mapping_hash"] not in decision_texts[dec]:
+                errs.append(f"{tag}: approving decision {dec} does not quote the mapping hash")
+            status = decision_status(decision_texts[dec])
+            if not ACCEPTED_RE.match(status):
+                errs.append(f"{tag}: approving decision {dec} is not marked Accepted or Approved (status: {status[:60] or 'none'})")
     return errs
+
+
+ACCEPTED_RE = re.compile(r"^(Accepted|Approved)\b")
+
+
+def decision_status(row):
+    """The status cell (last cell) of a decision row; empty when the row has none."""
+    cells = row.rstrip().rstrip("|").rsplit("|", 1)
+    return cells[-1].strip() if len(cells) == 2 else ""
 
 
 # ---- display summary ---------------------------------------------------------------------------------
@@ -195,10 +208,42 @@ def _pct(accepted, total):
     return None if not total else round(100.0 * accepted / total, 1)
 
 
-def _task_row(tid, tasks, impact):
+def _ms_num(mid):
+    m = re.match(r"^V2-M(\d+)$", mid or "")
+    return int(m.group(1)) if m else None
+
+
+def _allocation(program_milestone, target):
+    """Where the task's program milestone sits relative to the demo's target milestone."""
+    a, b = _ms_num(program_milestone), _ms_num(target)
+    if a is None or b is None:
+        return "UNKNOWN"
+    return "AFTER_TARGET" if a > b else ("AT_TARGET" if a == b else "BEFORE_TARGET")
+
+
+def _task_row(tid, tasks, impact, pm=None, target=None):
     t = tasks[tid]
     st = (impact.get("tasks") or {}).get(tid, {}).get("state")
-    return {"id": tid, "weight": t.get("weight"), "credit": bool(t.get("credit")), "currency": st}
+    rm = t.get("milestone_id")
+    prog = (pm or {}).get(rm)
+    prog = prog if prog and prog != "-" else None
+    return {"id": tid, "title": t.get("title"), "workstream": t.get("workstream_id"), "repo_milestone": rm,
+            "program_milestone": prog, "allocation": _allocation(prog, target),
+            "weight": t.get("weight"), "credit": bool(t.get("credit")), "currency": st}
+
+
+def _matrix(trows):
+    """Roll-up by repository and repository milestone (derived from the baseline task rows; never stored in the register)."""
+    groups = {}
+    for t in trows:
+        g = groups.setdefault((t["workstream"] or "?", t["repo_milestone"] or "?"),
+                              {"workstream": t["workstream"], "repo_milestone": t["repo_milestone"],
+                               "program_milestone": t["program_milestone"], "allocation": t["allocation"],
+                               "tasks": [], "weight": 0, "credited_weight": 0})
+        g["tasks"].append(t["id"])
+        g["weight"] += t["weight"] or 0
+        g["credited_weight"] += (t["weight"] or 0) if t["credit"] else 0
+    return [dict(g, tasks=sorted(g["tasks"])) for _k, g in sorted(groups.items())]
 
 
 def summarize(data, c, baseline_ids, plan_rows, decision_texts, waivers, impact, approved_ids):
@@ -215,6 +260,7 @@ def summarize(data, c, baseline_ids, plan_rows, decision_texts, waivers, impact,
         return {"demos": [], "problems": problems}
     tasks = {t["task_id"]: t for t in c.get("tasks", [])}
     closed = {m["id"]: bool(m.get("closed")) for m in (c.get("v2_plan") or {}).get("milestones", [])}
+    pm = {r.get("milestone"): r.get("program_milestone") for r in (c.get("milestone_alignment") or []) if isinstance(r, dict)}
     rows = []
     for d in data["demos"]:
         if not isinstance(d, dict):
@@ -230,7 +276,8 @@ def summarize(data, c, baseline_ids, plan_rows, decision_texts, waivers, impact,
         row = {"id": did, "title": d.get("title"), "kind": d.get("kind"), "execution": d.get("execution"),
                "readiness_declared": d.get("readiness"), "readiness_effective": d.get("readiness"),
                "note": d.get("note"), "mapping_state": "NOT_MAPPED", "mapping": None, "progress": None,
-               "planning_tasks": [], "planning_est_weight": 0, "tasks": [], "credit_withheld_by_commit_gap": [],
+               "planning_tasks": [], "planning_est_weight": 0, "tasks": [], "matrix": [], "milestone_context": None,
+               "credit_withheld_by_commit_gap": [],
                "ready_blockers": [], "problems": mine}
         if mine:
             row.update(mapping_state="INVALID", readiness_effective="INVALID")
@@ -241,7 +288,7 @@ def summarize(data, c, baseline_ids, plan_rows, decision_texts, waivers, impact,
             continue
         base_t = [t for t in m["required_tasks"] if t in tasks]
         plan_t = [t for t in m["required_tasks"] if t not in tasks]
-        trows = [_task_row(t, tasks, impact) for t in base_t]
+        trows = [_task_row(t, tasks, impact, pm, m["target_milestone"]) for t in base_t]
         total = sum(t["weight"] or 0 for t in trows)
         acc = sum(t["weight"] or 0 for t in trows if t["credit"])
         withheld = [t["id"] for t in trows if not t["credit"] and t["currency"] in NO_CREDIT_STATES and t["id"] in approved_ids]
@@ -250,6 +297,8 @@ def summarize(data, c, baseline_ids, plan_rows, decision_texts, waivers, impact,
             if not t["credit"]:
                 why = "its credit is withheld by the commit-gap rule" if t["id"] in withheld else "it has no credit"
                 blockers.append(f"{t['id']}: {why}")
+        if not closed:  # fail closed: without milestone data, upstream closure cannot be verified
+            blockers.append("V2 milestone data is missing, so upstream milestone closure cannot be verified")
         for up in m["upstream_milestones"]:
             if closed and not closed.get(up, False) and (m["target_milestone"], up) not in waivers:
                 blockers.append(f"{up} is not closed and no waiver covers {m['target_milestone']} after {up}")
@@ -259,14 +308,59 @@ def summarize(data, c, baseline_ids, plan_rows, decision_texts, waivers, impact,
                             "approved_by_decision": m["approved_by_decision"]},
                    progress={"pct": _pct(acc, total), "accepted_weight": acc, "mapped_weight": total,
                              "baselined_tasks": len(base_t), "credited_tasks": sum(1 for t in trows if t["credit"]),
-                             "scope": "baselined" if plan_t else "all"},
+                             "scope": "baselined" if plan_t else "all",
+                             "tasks_after_target": sum(1 for t in trows if t["allocation"] == "AFTER_TARGET"),
+                             "tasks_allocation_unknown": sum(1 for t in trows if t["allocation"] == "UNKNOWN")},
                    planning_tasks=sorted(plan_t),
                    planning_est_weight=sum(int((plan_rows.get(t) or {}).get("weight") or 0) for t in plan_t),
-                   tasks=trows, credit_withheld_by_commit_gap=sorted(withheld), ready_blockers=blockers)
+                   tasks=trows, matrix=_matrix(trows), credit_withheld_by_commit_gap=sorted(withheld), ready_blockers=blockers)
         if d.get("readiness") == "READY" and blockers:
             row["readiness_effective"] = "READY_BLOCKED"
         rows.append(row)
     return {"demos": rows, "problems": sorted(problems)}
+
+
+def _ctx(mid, idx):
+    key = mid[3:] if isinstance(mid, str) and mid.startswith("V2-") else mid
+    m = idx.get(key)
+    if not m:
+        return {"milestone": mid, "known": False}
+    share = m.get("share")
+    return {"milestone": mid, "known": True, "share": None if share is None else round(share, 1),
+            "accepted": m.get("accepted"), "total": m.get("total"), "health": m.get("health"), "execution": m.get("execution")}
+
+
+def add_milestone_context(c):
+    """Attach target and upstream milestone progress to each mapped demo row (display only; run after the schedule is computed)."""
+    dr = c.get("demo_register")
+    if not dr:
+        return
+    idx = {m.get("milestone"): m for m in ((c.get("schedule") or {}).get("milestones") or []) if isinstance(m, dict)}
+    for r in dr["demos"]:
+        mp = r.get("mapping")
+        if r.get("mapping_state") == "MAPPED" and mp:
+            r["milestone_context"] = {"target": _ctx(mp["target_milestone"], idx),
+                                      "upstream": [_ctx(u, idx) for u in mp["upstream_milestones"]]}
+
+
+def _ctx_text(x):
+    if not x["known"]:
+        return f"{x['milestone']}: no milestone data"
+    sh = "n/a" if x["share"] is None else f"{x['share']}%"
+    return f"{x['milestone']} {sh} ({x['accepted']}/{x['total']} weight, {x['health']})"
+
+
+def _context_cell(r):
+    mc = r.get("milestone_context")
+    if not mc:
+        return "n/a"
+    cell = "target " + _ctx_text(mc["target"])
+    if mc["upstream"]:
+        cell += "; upstream " + ", ".join(_ctx_text(u) for u in mc["upstream"])
+    n = (r.get("progress") or {}).get("tasks_after_target") or 0
+    if n:
+        cell += f"; {n} mapped task(s) allocated after the target milestone"
+    return cell
 
 
 def _progress_cell(r):
@@ -295,9 +389,10 @@ def view_lines(c):
     if dr is None:
         return []
     L = ["", "## Demos", "",
-         "Display only (D-177). Dependency progress is accepted baseline task weight over mapped baseline task weight; it never "
-         "changes the V2 program percentage. NOT_MAPPED means no approved mapping exists and is not 0%. Readiness is declared by "
-         "the owner; the tool can only block READY. Detail: STATUS_DETAIL.md."]
+         "Display only (D-177). Mapped baselined scope is accepted baseline task weight over mapped baseline task weight: it is not "
+         "demo readiness and not milestone completion, and it never changes the V2 program percentage. Milestone context shows how "
+         "complete the demo's target and upstream milestones are. NOT_MAPPED means no approved mapping exists and is not 0%. "
+         "Readiness is declared by the owner; the tool can only block READY. Detail: STATUS_DETAIL.md."]
     if not dr["demos"] and not dr["problems"]:
         return L + ["", "No demos are registered in v2/tracking/demo_register.json."]
     for kind, title in (("software", "Software demos"), ("hardware", "Hardware demos")):
@@ -306,12 +401,12 @@ def view_lines(c):
         if not rows:
             L.append("None registered.")
             continue
-        L += ["| Demo | Dependency progress | Readiness | Execution |", "|---|---|---|---|"]
+        L += ["| Demo | Mapped baselined scope | Milestone context | Readiness | Execution |", "|---|---|---|---|---|"]
         for r in rows:
             rd = r["readiness_effective"]
             if rd == "READY_BLOCKED":
                 rd = f"READY_BLOCKED ({len(r['ready_blockers'])} blocker(s))"
-            L.append(f"| {r['id']} {r['title']} | {_progress_cell(r)} | {rd} | {r['execution']} |")
+            L.append(f"| {r['id']} {r['title']} | {_progress_cell(r)} | {_context_cell(r)} | {rd} | {r['execution']} |")
     if dr["problems"]:
         L += ["", f"Demo register: {len(dr['problems'])} problem(s), shown in STATUS_DETAIL.md."]
     return L
@@ -327,7 +422,8 @@ def detail_lines(c):
          "problem, not a BLOCKED demo."]
     for r in dr["demos"]:
         L += ["", f"### {r['id']} {r['title']} ({r['kind']})", "",
-              f"- Dependency progress: {_progress_cell(r)}",
+              f"- Mapped baselined scope: {_progress_cell(r)}",
+              f"- Milestone context: {_context_cell(r)}",
               f"- Readiness: declared {r['readiness_declared']}, effective {r['readiness_effective']}",
               f"- Execution: {r['execution']}"]
         if r["note"]:
@@ -340,10 +436,19 @@ def detail_lines(c):
             L.append(f"- READY blocker: {b}")
         for p in r["problems"]:
             L.append(f"- Problem: {p}")
+        if r["matrix"]:
+            L += ["", "Dependency matrix by repository and repository milestone (derived from the baseline; AFTER_TARGET means the task "
+                  "is allocated to a program milestone later than the demo's target):", "",
+                  "| Repository | Repository milestone | Program milestone | Allocation | Tasks | Weight | Credited weight |",
+                  "|---|---|---|---|---|---|---|"]
+            L += [f"| {g['workstream']} | {g['repo_milestone']} | {g['program_milestone'] or 'n/a'} | {g['allocation']} | "
+                  f"{', '.join(g['tasks'])} | {g['weight']} | {g['credited_weight']} |" for g in r["matrix"]]
         if r["tasks"] or r["planning_tasks"]:
-            L += ["", "| Task | Weight | Credit | Currency (commit-gap) |", "|---|---|---|---|"]
-            L += [f"| {t['id']} | {t['weight']} | {'yes' if t['credit'] else 'no'} | {t['currency'] or 'n/a'} |" for t in r["tasks"]]
-            L += [f"| {t} | planning, not counted | no | n/a |" for t in r["planning_tasks"]]
+            L += ["", "| Task | Title | Repository | Repository milestone | Allocation | Weight | Credit | Currency (commit-gap) |",
+                  "|---|---|---|---|---|---|---|---|"]
+            L += [f"| {t['id']} | {str(t['title'] or '').replace('|', '/')} | {t['workstream']} | {t['repo_milestone']} | "
+                  f"{t['allocation']} | {t['weight']} | {'yes' if t['credit'] else 'no'} | {t['currency'] or 'n/a'} |" for t in r["tasks"]]
+            L += [f"| {t} | planning task | n/a | n/a | n/a | not counted | no | n/a |" for t in r["planning_tasks"]]
     other = [p for p in dr["problems"] if not any(p in r["problems"] for r in dr["demos"])]
     if other:
         L += ["", "### Register problems", ""] + [f"- {p}" for p in other]

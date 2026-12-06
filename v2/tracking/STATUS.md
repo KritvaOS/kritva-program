@@ -25,7 +25,7 @@ V2-M4 has no accepted weight yet and V2-M6 is on HOLD (excluded). Milestone-leve
 
 ## Demos
 
-Demo status is generated and not copied here (D-177). See the Demos section of STATUS_VIEW.md and the demo register in STATUS_DETAIL.md; the register itself is `v2/tracking/demo_register.json`. The dependency progress shown there counts accepted baselined tasks only: it is not demo readiness and not milestone completion, and it never changes the V2 program percentage. A demo-level dependency matrix by repository, milestone and task is planned reporting work and is not generated yet.
+Demo status is generated and not copied here (D-177). See the Demos section of STATUS_VIEW.md and the demo register in STATUS_DETAIL.md; the register itself is `v2/tracking/demo_register.json`. The dependency progress shown there counts accepted baselined tasks only: it is not demo readiness and not milestone completion, and it never changes the V2 program percentage. The Demos section shows target and upstream milestone context beside each figure, and the detail report holds the demo dependency matrix by repository, repository milestone and task.
 
 Plan of record (owner decisions; no figures here):
 
@@ -61,5 +61,5 @@ Plan of record (owner decisions; no figures here):
 | 1 | Refresh a report when its task's files change; there is no calendar deadline | None | No tasks reported against an outdated source commit |
 | 2 | Decide PD-002 | Owner decision | P6 reopening rules recorded |
 | 3 | Decide how to treat the 18 workstreams with no status source | Owner decision | Warnings fall or sources are registered |
-| 4 | Add the demo dependency matrix and target-milestone progress to the generated demo reports | KRP-ENG-002 reporting; report refresh afterwards (D-165) | Demo figures cannot be misread as milestone completion |
+| 4 | Refresh the CI_DEV_INFRA report after this change lands, so KRP-ENG-002 keeps its credit | Report refresh (D-165) | KRP-ENG-002 current under the commit-gap rule |
 | 5 | Register further software demos only after their tasks are baselined | Owner approval of each mapping (D-177) | Demo list grows through the approved process |

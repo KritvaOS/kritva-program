@@ -33,7 +33,7 @@ def mapped(tasks=("T-1", "T-2"), **kw):
     d["mapping"] = m
     d.update(kw)
     m["mapping_hash"] = D.mapping_hash(d["id"], d["kind"], m)
-    return d, {"D-900": f"| D-900 | approves mapping {m['mapping_hash']} |"}
+    return d, {"D-900": f"| D-900 | approves mapping {m['mapping_hash']} | why | effects | Accepted (test) |"}
 
 
 def reg(*demos):
@@ -154,7 +154,7 @@ class Decisions(unittest.TestCase):
     def test_decision_must_exist_and_quote_hash(self):
         d, t = mapped()
         self.assertTrue(any("not in" in e for e in problems(reg(d), {})))
-        self.assertTrue(any("does not quote" in e for e in problems(reg(d), {"D-900": "| D-900 | no hash here |"})))
+        self.assertTrue(any("does not quote" in e for e in problems(reg(d), {"D-900": "| D-900 | no hash here | Accepted |"})))
         self.assertEqual(problems(reg(d), t), [])
 
     def test_decision_id_format(self):
@@ -221,8 +221,15 @@ class Committed(unittest.TestCase):
 WAIVER = {("V2-M1", "V2-M0"): {"decision": "D-1"}}
 
 
+REPO_MS = ("M-A1", "M-A1", "M-A2")   # repository milestones of T-1, T-2, T-3
+
+
 def status(credit=(True, False, False)):
-    return {"tasks": [{"task_id": f"T-{i + 1}", "weight": w, "credit": cr} for i, (w, cr) in enumerate(zip((3, 5, 2), credit))],
+    return {"tasks": [{"task_id": f"T-{i + 1}", "title": ("Task one", "Task two", "Task three")[i], "workstream_id": "WS-A",
+                       "milestone_id": REPO_MS[i], "weight": w, "credit": cr}
+                      for i, (w, cr) in enumerate(zip((3, 5, 2), credit))],
+            "milestone_alignment": [{"milestone": "M-A1", "program_milestone": "V2-M0"},
+                                    {"milestone": "M-A2", "program_milestone": "V2-M3"}],
             "v2_plan": {"milestones": [{"id": "V2-M0", "closed": True}, {"id": "V2-M1", "closed": False}]}}
 
 
@@ -299,7 +306,7 @@ class Summary(unittest.TestCase):
         d["mapping"]["upstream_milestones"] = ["V2-M0"]
         d["mapping"]["target_milestone"] = "V2-M1"
         d["mapping"]["mapping_hash"] = D.mapping_hash(d["id"], d["kind"], d["mapping"])
-        t = {"D-900": f"| D-900 | {d['mapping']['mapping_hash']} |"}
+        t = {"D-900": f"| D-900 | {d['mapping']['mapping_hash']} | Accepted |"}
         c = status((True, True, True))
         c["v2_plan"]["milestones"][0]["closed"] = False          # V2-M0 open
         r, _ = one(d, t, c=c)
@@ -348,7 +355,7 @@ class Summary(unittest.TestCase):
         d, t = mapped(("T-1",))
         d["mapping"]["upstream_milestones"] = ["V2-M7"]
         d["mapping"]["mapping_hash"] = D.mapping_hash(d["id"], d["kind"], d["mapping"])
-        t = {"D-900": f"| D-900 | {d['mapping']['mapping_hash']} |"}
+        t = {"D-900": f"| D-900 | {d['mapping']['mapping_hash']} | Accepted |"}
         r, p = one(d, t)
         self.assertEqual(r["mapping_state"], "INVALID")
         self.assertTrue(any("V2-M7 is not in the V2 milestone plan" in x for x in p))
@@ -382,7 +389,7 @@ class Rendering(unittest.TestCase):
         text = "\n".join(D.view_lines(self.c(sw, hw)))
         self.assertIn("### Software demos", text)
         self.assertIn("### Hardware demos", text)
-        self.assertIn("| HW-DEMO-01 Sample | NOT_MAPPED | HOLD | NOT_STARTED |", text)
+        self.assertIn("| HW-DEMO-01 Sample | NOT_MAPPED | n/a | HOLD | NOT_STARTED |", text)
 
     def test_empty_kind_says_none_registered(self):
         sw, _ = one(demo(), None)
@@ -401,14 +408,184 @@ class Rendering(unittest.TestCase):
         text = "\n".join(D.detail_lines(self.c(r)))
         self.assertIn(d["mapping"]["mapping_hash"], text)
         self.assertIn("approved by D-900", text)
-        self.assertIn("| T-1 | 3 | yes | CURRENT |", text)
-        self.assertIn("| P-9 | planning, not counted | no | n/a |", text)
+        self.assertIn("| T-1 | Task one | WS-A | M-A1 | BEFORE_TARGET | 3 | yes | CURRENT |", text)
+        self.assertIn("| P-9 | planning task | n/a | n/a | n/a | not counted | no | n/a |", text)
 
     def test_generated_text_is_deterministic(self):
         d, t = mapped(("T-1", "T-2"))
         r1, _ = one(d, t)
         r2, _ = one(copy.deepcopy(d), t)
         self.assertEqual(D.view_lines(self.c(r1)), D.view_lines(self.c(r2)))
+
+
+DATE_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
+
+
+def schedule(*rows):
+    return {"milestones": [dict({"execution": "IN_PROGRESS"}, **r) for r in rows]}
+
+
+SCHED = schedule({"milestone": "M0", "share": 100.0, "accepted": 32, "total": 32, "health": "GREEN", "execution": "CLOSED"},
+                 {"milestone": "M1", "share": 47.5, "accepted": 19, "total": 40, "health": "AMBER"})
+
+
+def full_summary(tasks=("T-1", "T-2", "T-3"), c=None, **kw):
+    """Summarize a mapped demo and attach milestone context the way the consolidator does."""
+    d, t = mapped(tasks, **kw)
+    c = c or status((True, True, True))
+    out = D.summarize(reg(d), c, BASE, {}, t, {}, {}, set(BASE))
+    c["demo_register"] = out
+    return c, out["demos"][0]
+
+
+class Matrix(unittest.TestCase):
+    def test_task_rows_carry_repository_milestone_and_allocation(self):
+        _c, r = full_summary()
+        by = {t["id"]: t for t in r["tasks"]}
+        self.assertEqual((by["T-1"]["workstream"], by["T-1"]["repo_milestone"], by["T-1"]["program_milestone"]), ("WS-A", "M-A1", "V2-M0"))
+        self.assertEqual(by["T-1"]["allocation"], "BEFORE_TARGET")   # target V2-M1, task allocated to V2-M0
+        self.assertEqual(by["T-3"]["allocation"], "AFTER_TARGET")    # allocated to V2-M3
+        self.assertEqual(r["progress"]["tasks_after_target"], 1)
+
+    def test_rollup_groups_by_repository_and_repository_milestone(self):
+        _c, r = full_summary()
+        g = {(x["workstream"], x["repo_milestone"]): x for x in r["matrix"]}
+        self.assertEqual(set(g), {("WS-A", "M-A1"), ("WS-A", "M-A2")})
+        self.assertEqual((g[("WS-A", "M-A1")]["tasks"], g[("WS-A", "M-A1")]["weight"], g[("WS-A", "M-A1")]["credited_weight"]),
+                         (["T-1", "T-2"], 8, 8))
+        self.assertEqual(g[("WS-A", "M-A2")]["allocation"], "AFTER_TARGET")
+
+    def test_credit_is_counted_per_task_in_the_rollup(self):
+        c = status((True, False, False))
+        _c, r = full_summary(c=c)
+        g = {(x["workstream"], x["repo_milestone"]): x for x in r["matrix"]}
+        self.assertEqual((g[("WS-A", "M-A1")]["weight"], g[("WS-A", "M-A1")]["credited_weight"]), (8, 3))
+
+    def test_unknown_allocation_when_the_task_milestone_is_not_in_the_alignment(self):
+        c = status((True, True, True)); c["milestone_alignment"] = []
+        _c, r = full_summary(c=c)
+        self.assertTrue(all(t["allocation"] == "UNKNOWN" and t["program_milestone"] is None for t in r["tasks"]))
+        self.assertEqual(r["progress"]["tasks_allocation_unknown"], 3)
+        self.assertEqual(r["progress"]["tasks_after_target"], 0)
+
+    def test_the_register_cannot_hold_task_ownership_or_milestones(self):
+        d, t = mapped(); d["matrix"] = []
+        self.assertTrue(any("unknown key 'matrix'" in e for e in problems(reg(d), t)))
+        d, t = mapped(); d["mapping"]["repo_milestones"] = {}
+        self.assertTrue(any("unknown key" in e for e in problems(reg(d), t)))
+
+    def test_matrix_does_not_change_progress(self):
+        d, t = mapped(("T-1", "T-2"))
+        r, _ = one(d, t)
+        self.assertEqual((r["progress"]["pct"], r["progress"]["accepted_weight"], r["progress"]["mapped_weight"]), (37.5, 3, 8))
+
+    def test_detail_shows_the_matrix_and_task_table(self):
+        c, _r = full_summary()
+        text = "\n".join(D.detail_lines(c))
+        self.assertIn("Dependency matrix by repository and repository milestone", text)
+        self.assertIn("| WS-A | M-A1 | V2-M0 | BEFORE_TARGET | T-1, T-2 | 8 | 8 |", text)
+        self.assertIn("| WS-A | M-A2 | V2-M3 | AFTER_TARGET | T-3 | 2 | 2 |", text)
+
+
+class MilestoneContext(unittest.TestCase):
+    def test_target_and_upstream_progress_beside_the_demo(self):
+        c, _r = full_summary(); c["schedule"] = SCHED
+        D.add_milestone_context(c)
+        text = "\n".join(D.view_lines(c))
+        self.assertIn("target V2-M1 47.5% (19/40 weight, AMBER)", text)
+        self.assertIn("upstream V2-M0 100.0% (32/32 weight, GREEN)", text)
+        self.assertIn("1 mapped task(s) allocated after the target milestone", text)
+
+    def test_context_is_structured_in_the_row(self):
+        c, _r = full_summary(); c["schedule"] = SCHED
+        D.add_milestone_context(c)
+        mc = c["demo_register"]["demos"][0]["milestone_context"]
+        self.assertEqual((mc["target"]["milestone"], mc["target"]["known"], mc["target"]["share"]), ("V2-M1", True, 47.5))
+        self.assertEqual([u["milestone"] for u in mc["upstream"]], ["V2-M0"])
+
+    def test_missing_schedule_says_no_milestone_data_and_does_not_crash(self):
+        c, _r = full_summary()
+        D.add_milestone_context(c)
+        text = "\n".join(D.view_lines(c))
+        self.assertIn("target V2-M1: no milestone data", text)
+
+    def test_not_mapped_demo_has_no_context(self):
+        sw, _ = one(demo(), None)
+        c = {"demo_register": {"demos": [sw], "problems": []}, "schedule": SCHED}
+        D.add_milestone_context(c)
+        self.assertIsNone(sw["milestone_context"])
+        self.assertIn("| SW-DEMO-01 Sample | NOT_MAPPED | n/a | NOT_ASSESSED | NOT_STARTED |", "\n".join(D.view_lines(c)))
+
+    def test_context_never_changes_progress_or_readiness(self):
+        c, r = full_summary(readiness="NOT_READY")
+        before = (r["progress"], r["readiness_effective"], r["ready_blockers"])
+        c["schedule"] = SCHED
+        D.add_milestone_context(c)
+        self.assertEqual((r["progress"], r["readiness_effective"], r["ready_blockers"]), before)
+
+    def test_rendered_text_copies_no_dates_and_labels_the_figure(self):
+        c, _r = full_summary(); c["schedule"] = SCHED
+        D.add_milestone_context(c)
+        for text in ("\n".join(D.view_lines(c)), "\n".join(D.detail_lines(c))):
+            self.assertIsNone(DATE_RE.search(text), "milestone dates belong to milestones.json only (D-183)")
+        view = "\n".join(D.view_lines(c))
+        self.assertIn("Mapped baselined scope", view)
+        self.assertNotIn("Dependency progress", view)
+        self.assertIn("not demo readiness and not milestone completion", view)
+
+
+class FailClosed(unittest.TestCase):
+    def test_ready_is_blocked_when_milestone_data_is_missing(self):
+        d, t = mapped(("T-1",), readiness="READY")
+        for c in ({"tasks": status((True, True, True))["tasks"]},
+                  {"tasks": status((True, True, True))["tasks"], "v2_plan": {"milestones": []}}):
+            r, _ = one(d, t, c=c)
+            self.assertEqual(r["readiness_effective"], "READY_BLOCKED")
+            self.assertTrue(any("milestone data is missing" in b for b in r["ready_blockers"]), r["ready_blockers"])
+
+    def test_ready_still_passes_with_milestone_data_and_closed_upstream(self):
+        d, t = mapped(("T-1",), readiness="READY")
+        r, _ = one(d, t, c=status((True, True, True)))
+        self.assertEqual((r["readiness_effective"], r["ready_blockers"]), ("READY", []))
+
+    def test_missing_data_never_promotes_or_demotes_a_declared_state(self):
+        d, t = mapped(("T-1",), readiness="NOT_READY")
+        r, _ = one(d, t, c={"tasks": status((True, True, True))["tasks"]})
+        self.assertEqual(r["readiness_effective"], "NOT_READY")
+
+
+class AcceptedDecision(unittest.TestCase):
+    def row(self, status_cell):
+        d, _t = mapped()
+        h = d["mapping"]["mapping_hash"]
+        return d, {"D-900": f"| D-900 | approves {h} | why | effects | {status_cell} |"}
+
+    def test_status_parser(self):
+        self.assertEqual(D.decision_status("| D-1 | a | b | c | Accepted (x) |"), "Accepted (x)")
+        self.assertEqual(D.decision_status("| D-1 | a | b | c | Approved"), "Approved")
+        self.assertEqual(D.decision_status("no pipes"), "")
+
+    def test_accepted_and_approved_statuses_are_valid(self):
+        for st in ("Accepted (owner approval in chat, recorded when this pull request is merged)", "Approved",
+                   "Approved by Owner in chat 2026-12-03; public record pending PR merge"):
+            d, t = self.row(st)
+            self.assertEqual(problems(reg(d), t), [], st)
+
+    def test_proposed_open_rejected_or_missing_status_is_a_problem(self):
+        for st in ("Proposed", "Open (accepted when the owner merges this pull request)", "Rejected", "Superseded by D-1", ""):
+            d, t = self.row(st)
+            self.assertTrue(any("is not marked Accepted or Approved" in e for e in problems(reg(d), t)), st)
+
+    def test_a_row_without_a_status_cell_is_a_problem(self):
+        d, _t = mapped()
+        t = {"D-900": f"| D-900 | approves {d['mapping']['mapping_hash']} |"}
+        self.assertTrue(any("is not marked Accepted or Approved" in e for e in problems(reg(d), t)))
+
+    def test_unaccepted_decision_makes_the_demo_invalid_in_the_summary(self):
+        d, t = self.row("Proposed")
+        r, p = one(d, t)
+        self.assertEqual((r["mapping_state"], r["readiness_effective"]), ("INVALID", "INVALID"))
+        self.assertTrue(any("is not marked Accepted or Approved" in x for x in p))
 
 
 class Integration(unittest.TestCase):
@@ -476,7 +653,11 @@ class Integration(unittest.TestCase):
         self.assertEqual(set(c1["currency_impact"]["tasks"]), {t["task_id"] for t in c1["tasks"]})
         view = (self.r / "v2/tracking/STATUS_VIEW.md").read_text(encoding="utf-8")
         self.assertIn("| SW-DEMO-01 Sample | 100.0% (", view)
+        self.assertIn("Milestone context", view)
         self.assertIn(d["mapping"]["mapping_hash"], (self.r / "v2/tracking/STATUS_DETAIL.md").read_text(encoding="utf-8"))
+        self.assertTrue(row["matrix"], "the dependency matrix is derived from the baseline")
+        self.assertTrue(row["milestone_context"]["target"]["known"], "target milestone progress comes from the schedule block")
+        self.assertIn("Dependency matrix by repository and repository milestone", (self.r / "v2/tracking/STATUS_DETAIL.md").read_text(encoding="utf-8"))
 
     def test_invalid_register_fails_the_run_but_not_the_program_status(self):
         self.write_register(reg())

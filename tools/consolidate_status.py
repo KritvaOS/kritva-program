@@ -1444,6 +1444,7 @@ def main():
         except ValueError:
             prev_c = None
     c["schedule"] = schedule_health.compute(c)  # display only: days left, execution state, schedule health (never credit)
+    demo_register.add_milestone_context(c)  # display only: target and upstream milestone progress beside each demo
     c["consolidated_facts"] = schedule_health.consolidated_facts(dashboard.totals(c))
     c["period"] = schedule_health.period_record(prev_c, c["consolidated_facts"], c["generated_at"])
     c["status_facts"] = dashboard.facts(c)

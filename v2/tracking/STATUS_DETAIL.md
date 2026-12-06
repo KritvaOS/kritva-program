@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-06T02:58:08Z (freshness of sources is judged at this time)
+- Generated at: 2026-12-06T03:39:47Z (freshness of sources is judged at this time)
 - Baseline version: 18 (APPROVED)
 - Accepted engineering progress (active baseline only): 100.0% (249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
 - Execution reported complete: 61/61 tasks (repo-reported; not acceptance)
@@ -33,18 +33,18 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-06T02:58:08Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-06T03:39:47Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | FRESH | 2026-12-05T17:28:44Z (9h ago) | f262809 | 491a4d5 | 2 commit(s) | STATUS_ONLY |
-| COMMUNITY | FRESH | 2026-12-05T17:28:44Z (9h ago) | 957b6b6 | ad8e099 | 2 commit(s) | STATUS_ONLY |
-| CORE | FRESH | 2026-12-05T17:28:44Z (9h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | FRESH | 2026-12-05T17:28:44Z (9h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
-| MOTION | FRESH | 2026-12-05T17:28:44Z (9h ago) | 4e53d02 | f48cce9 | 2 commit(s) | STATUS_ONLY |
-| SDK | FRESH | 2026-12-05T17:28:44Z (9h ago) | 25d034c | 6191dcb | 4 commit(s) | STATUS_ONLY |
-| SENSE | FRESH | 2026-12-05T17:28:44Z (9h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
-| SKILL | FRESH | 2026-12-05T17:28:44Z (9h ago) | 67a8d1c | 93c64c2 | 2 commit(s) | STATUS_ONLY |
+| CI_DEV_INFRA | FRESH | 2026-12-05T17:28:44Z (10h ago) | f262809 | 491a4d5 | 2 commit(s) | STATUS_ONLY |
+| COMMUNITY | FRESH | 2026-12-05T17:28:44Z (10h ago) | 957b6b6 | ad8e099 | 2 commit(s) | STATUS_ONLY |
+| CORE | FRESH | 2026-12-05T17:28:44Z (10h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | FRESH | 2026-12-05T17:28:44Z (10h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
+| MOTION | FRESH | 2026-12-05T17:28:44Z (10h ago) | 4e53d02 | f48cce9 | 2 commit(s) | STATUS_ONLY |
+| SDK | FRESH | 2026-12-05T17:28:44Z (10h ago) | 25d034c | 6191dcb | 4 commit(s) | STATUS_ONLY |
+| SENSE | FRESH | 2026-12-05T17:28:44Z (10h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
+| SKILL | FRESH | 2026-12-05T17:28:44Z (10h ago) | 67a8d1c | 93c64c2 | 2 commit(s) | STATUS_ONLY |
 
 ## Workstreams
 
@@ -487,43 +487,70 @@ Source: v2/tracking/demo_register.json. Each mapping is an owner-approved record
 
 ### SW-DEMO-02 SDK / Build (software)
 
-- Dependency progress: 100.0% (23/23 weight)
+- Mapped baselined scope: 100.0% (23/23 weight)
+- Milestone context: target V2-M2 52.7% (59/112 weight, GREEN); upstream V2-M1 47.5% (19/40 weight, AMBER); 1 mapped task(s) allocated after the target milestone
 - Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
 - Execution: NOT_STARTED
 - Note: Pilot mapping (SDK / Build). Accepted tasks are candidate evidence, not demo acceptance.
 - Mapping: version 1, target V2-M2, upstream V2-M1, approved by D-181, hash b0fb71acff2f11e407fa780f7c3007e6d7f080b9adde8848869be95dd380241c
 
-| Task | Weight | Credit | Currency (commit-gap) |
-|---|---|---|---|
-| KOS-SDK-001 | 4 | yes | CURRENT |
-| KOS-SDK-002 | 8 | yes | CURRENT |
-| KOS-SDK-003 | 6 | yes | CURRENT |
-| KOS-SDK-005 | 5 | yes | CURRENT |
+Dependency matrix by repository and repository milestone (derived from the baseline; AFTER_TARGET means the task is allocated to a program milestone later than the demo's target):
+
+| Repository | Repository milestone | Program milestone | Allocation | Tasks | Weight | Credited weight |
+|---|---|---|---|---|---|---|
+| SDK | V2-M1-SDK-001 | V2-M1 | BEFORE_TARGET | KOS-SDK-001 | 4 | 4 |
+| SDK | V2-M2-SDK-001 | V2-M2 | AT_TARGET | KOS-SDK-002, KOS-SDK-003 | 14 | 14 |
+| SDK | V2-M3-SDK-001 | V2-M3 | AFTER_TARGET | KOS-SDK-005 | 5 | 5 |
+
+| Task | Title | Repository | Repository milestone | Allocation | Weight | Credit | Currency (commit-gap) |
+|---|---|---|---|---|---|---|---|
+| KOS-SDK-001 | Python-first SDK architecture and developer API design | SDK | V2-M1-SDK-001 | BEFORE_TARGET | 4 | yes | CURRENT |
+| KOS-SDK-002 | Python package foundation and reproducible build, with clean-environment installation and import tests | SDK | V2-M2-SDK-001 | AT_TARGET | 8 | yes | CURRENT |
+| KOS-SDK-003 | Configuration, contract compatibility and Sense models | SDK | V2-M2-SDK-001 | AT_TARGET | 6 | yes | CURRENT |
+| KOS-SDK-005 | Sense API, stream and frame-graph adapters | SDK | V2-M3-SDK-001 | AFTER_TARGET | 5 | yes | CURRENT |
 
 ### SW-DEMO-05 Robotics Runtime (software)
 
-- Dependency progress: 100.0% (86/86 weight)
+- Mapped baselined scope: 100.0% (86/86 weight)
+- Milestone context: target V2-M5 8.6% (5/58 weight, GREEN); upstream V2-M3 7.2% (5/69 weight, GREEN); 4 mapped task(s) allocated after the target milestone
 - Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
 - Execution: NOT_STARTED
 - Note: Pilot mapping (Sense + Motion). Accepted tasks are candidate evidence, not demo acceptance.
 - Mapping: version 1, target V2-M5, upstream V2-M3, approved by D-180, hash 87d6c172bca2b5bbffbbeb34598007d65cc01061ee7b05d2aae44e8f0e3744eb
 
-| Task | Weight | Credit | Currency (commit-gap) |
-|---|---|---|---|
-| KOS-MOTION-001 | 5 | yes | CURRENT |
-| KOS-MOTION-002 | 5 | yes | CURRENT |
-| KOS-MOTION-003 | 8 | yes | CURRENT |
-| KOS-MOTION-004 | 7 | yes | CURRENT |
-| KOS-MOTION-005 | 6 | yes | CURRENT |
-| KOS-MOTION-M0-001 | 3 | yes | CURRENT |
-| KOS-SENSE-001 | 5 | yes | CURRENT |
-| KOS-SENSE-002 | 4 | yes | CURRENT |
-| KOS-SENSE-003 | 5 | yes | CURRENT |
-| KOS-SENSE-004 | 4 | yes | CURRENT |
-| KOS-SENSE-005 | 4 | yes | CURRENT |
-| KOS-SENSE-006 | 5 | yes | CURRENT |
-| KOS-SENSE-007 | 5 | yes | CURRENT |
-| KOS-SENSE-008 | 6 | yes | CURRENT |
-| KOS-SENSE-009 | 6 | yes | CURRENT |
-| KOS-SENSE-010 | 5 | yes | CURRENT |
-| KOS-SENSE-M0-001 | 3 | yes | CURRENT |
+Dependency matrix by repository and repository milestone (derived from the baseline; AFTER_TARGET means the task is allocated to a program milestone later than the demo's target):
+
+| Repository | Repository milestone | Program milestone | Allocation | Tasks | Weight | Credited weight |
+|---|---|---|---|---|---|---|
+| MOTION | V2-M0-MOTION-001 | V2-M0 | BEFORE_TARGET | KOS-MOTION-M0-001 | 3 | 3 |
+| MOTION | V2-M1-MOTION-001 | V2-M1 | BEFORE_TARGET | KOS-MOTION-001 | 5 | 5 |
+| MOTION | V2-M2-MOTION-001 | V2-M2 | BEFORE_TARGET | KOS-MOTION-002 | 5 | 5 |
+| MOTION | V2-M2-MOTION-002 | V2-M2 | BEFORE_TARGET | KOS-MOTION-003 | 8 | 8 |
+| MOTION | V2-M2-MOTION-003 | V2-M2 | BEFORE_TARGET | KOS-MOTION-005 | 6 | 6 |
+| MOTION | V2-M2-MOTION-004 | V2-M2 | BEFORE_TARGET | KOS-MOTION-004 | 7 | 7 |
+| SENSE | V2-M0-SENSE-001 | V2-M0 | BEFORE_TARGET | KOS-SENSE-M0-001 | 3 | 3 |
+| SENSE | V2-M1-SENSE-001 | V2-M1 | BEFORE_TARGET | KOS-SENSE-001 | 5 | 5 |
+| SENSE | V2-M2-SENSE-001 | V2-M2 | BEFORE_TARGET | KOS-SENSE-002, KOS-SENSE-004, KOS-SENSE-009, KOS-SENSE-010 | 19 | 19 |
+| SENSE | V2-M5-SENSE-001 | V2-M5 | AT_TARGET | KOS-SENSE-003 | 5 | 5 |
+| SENSE | V2-M7-SENSE-001 | V2-M7 | AFTER_TARGET | KOS-SENSE-005, KOS-SENSE-006 | 9 | 9 |
+| SENSE | V2-M8-SENSE-001 | V2-M8 | AFTER_TARGET | KOS-SENSE-007, KOS-SENSE-008 | 11 | 11 |
+
+| Task | Title | Repository | Repository milestone | Allocation | Weight | Credit | Currency (commit-gap) |
+|---|---|---|---|---|---|---|---|
+| KOS-MOTION-001 | Motion command and state contract | MOTION | V2-M1-MOTION-001 | BEFORE_TARGET | 5 | yes | CURRENT |
+| KOS-MOTION-002 | Command validation, limit enforcement and fault-path tests | MOTION | V2-M2-MOTION-001 | BEFORE_TARGET | 5 | yes | CURRENT |
+| KOS-MOTION-003 | Motion lifecycle, termination and fault state machine | MOTION | V2-M2-MOTION-002 | BEFORE_TARGET | 8 | yes | CURRENT |
+| KOS-MOTION-004 | Motion execution backend interface, simulator and integration and regression gates | MOTION | V2-M2-MOTION-004 | BEFORE_TARGET | 7 | yes | CURRENT |
+| KOS-MOTION-005 | Motion stores, configuration activation and event publisher | MOTION | V2-M2-MOTION-003 | BEFORE_TARGET | 6 | yes | CURRENT |
+| KOS-MOTION-M0-001 | Motion governance and acceptance review | MOTION | V2-M0-MOTION-001 | BEFORE_TARGET | 3 | yes | CURRENT |
+| KOS-SENSE-001 | Sense architecture and data contract | SENSE | V2-M1-SENSE-001 | BEFORE_TARGET | 5 | yes | CURRENT |
+| KOS-SENSE-002 | Contract validation and synthetic-data tests | SENSE | V2-M2-SENSE-001 | BEFORE_TARGET | 4 | yes | CURRENT |
+| KOS-SENSE-003 | Deterministic frame graph and transform validation for simulated samples | SENSE | V2-M5-SENSE-001 | AT_TARGET | 5 | yes | CURRENT |
+| KOS-SENSE-004 | Deterministic synthetic sensor sample generator | SENSE | V2-M2-SENSE-001 | BEFORE_TARGET | 4 | yes | CURRENT |
+| KOS-SENSE-005 | Telemetry stream contract and reference validator | SENSE | V2-M7-SENSE-001 | AFTER_TARGET | 4 | yes | CURRENT |
+| KOS-SENSE-006 | Consumer conformance harness | SENSE | V2-M7-SENSE-001 | AFTER_TARGET | 5 | yes | CURRENT |
+| KOS-SENSE-007 | Python package and reproducible release | SENSE | V2-M8-SENSE-001 | AFTER_TARGET | 5 | yes | CURRENT |
+| KOS-SENSE-008 | Repository security and CI assurance review | SENSE | V2-M8-SENSE-001 | AFTER_TARGET | 6 | yes | CURRENT |
+| KOS-SENSE-009 | Synthetic integration gate | SENSE | V2-M2-SENSE-001 | BEFORE_TARGET | 6 | yes | CURRENT |
+| KOS-SENSE-010 | Regression gate and compatibility suite | SENSE | V2-M2-SENSE-001 | BEFORE_TARGET | 5 | yes | CURRENT |
+| KOS-SENSE-M0-001 | Sense governance and acceptance review | SENSE | V2-M0-SENSE-001 | BEFORE_TARGET | 3 | yes | CURRENT |

@@ -561,6 +561,64 @@
           ]
         },
         "mapping_state": "MAPPED",
+        "matrix": [
+          {
+            "allocation": "BEFORE_TARGET",
+            "credited_weight": 4,
+            "program_milestone": "V2-M1",
+            "repo_milestone": "V2-M1-SDK-001",
+            "tasks": [
+              "KOS-SDK-001"
+            ],
+            "weight": 4,
+            "workstream": "SDK"
+          },
+          {
+            "allocation": "AT_TARGET",
+            "credited_weight": 14,
+            "program_milestone": "V2-M2",
+            "repo_milestone": "V2-M2-SDK-001",
+            "tasks": [
+              "KOS-SDK-002",
+              "KOS-SDK-003"
+            ],
+            "weight": 14,
+            "workstream": "SDK"
+          },
+          {
+            "allocation": "AFTER_TARGET",
+            "credited_weight": 5,
+            "program_milestone": "V2-M3",
+            "repo_milestone": "V2-M3-SDK-001",
+            "tasks": [
+              "KOS-SDK-005"
+            ],
+            "weight": 5,
+            "workstream": "SDK"
+          }
+        ],
+        "milestone_context": {
+          "target": {
+            "accepted": 59,
+            "execution": "IN_PROGRESS",
+            "health": "GREEN",
+            "known": true,
+            "milestone": "V2-M2",
+            "share": 52.7,
+            "total": 112
+          },
+          "upstream": [
+            {
+              "accepted": 19,
+              "execution": "IN_PROGRESS",
+              "health": "AMBER",
+              "known": true,
+              "milestone": "V2-M1",
+              "share": 47.5,
+              "total": 40
+            }
+          ]
+        },
         "note": "Pilot mapping (SDK / Build). Accepted tasks are candidate evidence, not demo acceptance.",
         "planning_est_weight": 0,
         "planning_tasks": [],
@@ -571,35 +629,57 @@
           "credited_tasks": 4,
           "mapped_weight": 23,
           "pct": 100.0,
-          "scope": "all"
+          "scope": "all",
+          "tasks_after_target": 1,
+          "tasks_allocation_unknown": 0
         },
         "readiness_declared": "NOT_ASSESSED",
         "readiness_effective": "NOT_ASSESSED",
         "ready_blockers": [],
         "tasks": [
           {
+            "allocation": "BEFORE_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-SDK-001",
-            "weight": 4
+            "program_milestone": "V2-M1",
+            "repo_milestone": "V2-M1-SDK-001",
+            "title": "Python-first SDK architecture and developer API design",
+            "weight": 4,
+            "workstream": "SDK"
           },
           {
+            "allocation": "AT_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-SDK-002",
-            "weight": 8
+            "program_milestone": "V2-M2",
+            "repo_milestone": "V2-M2-SDK-001",
+            "title": "Python package foundation and reproducible build, with clean-environment installation and import tests",
+            "weight": 8,
+            "workstream": "SDK"
           },
           {
+            "allocation": "AT_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-SDK-003",
-            "weight": 6
+            "program_milestone": "V2-M2",
+            "repo_milestone": "V2-M2-SDK-001",
+            "title": "Configuration, contract compatibility and Sense models",
+            "weight": 6,
+            "workstream": "SDK"
           },
           {
+            "allocation": "AFTER_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-SDK-005",
-            "weight": 5
+            "program_milestone": "V2-M3",
+            "repo_milestone": "V2-M3-SDK-001",
+            "title": "Sense API, stream and frame-graph adapters",
+            "weight": 5,
+            "workstream": "SDK"
           }
         ],
         "title": "SDK / Build"
@@ -619,6 +699,167 @@
           ]
         },
         "mapping_state": "MAPPED",
+        "matrix": [
+          {
+            "allocation": "BEFORE_TARGET",
+            "credited_weight": 3,
+            "program_milestone": "V2-M0",
+            "repo_milestone": "V2-M0-MOTION-001",
+            "tasks": [
+              "KOS-MOTION-M0-001"
+            ],
+            "weight": 3,
+            "workstream": "MOTION"
+          },
+          {
+            "allocation": "BEFORE_TARGET",
+            "credited_weight": 5,
+            "program_milestone": "V2-M1",
+            "repo_milestone": "V2-M1-MOTION-001",
+            "tasks": [
+              "KOS-MOTION-001"
+            ],
+            "weight": 5,
+            "workstream": "MOTION"
+          },
+          {
+            "allocation": "BEFORE_TARGET",
+            "credited_weight": 5,
+            "program_milestone": "V2-M2",
+            "repo_milestone": "V2-M2-MOTION-001",
+            "tasks": [
+              "KOS-MOTION-002"
+            ],
+            "weight": 5,
+            "workstream": "MOTION"
+          },
+          {
+            "allocation": "BEFORE_TARGET",
+            "credited_weight": 8,
+            "program_milestone": "V2-M2",
+            "repo_milestone": "V2-M2-MOTION-002",
+            "tasks": [
+              "KOS-MOTION-003"
+            ],
+            "weight": 8,
+            "workstream": "MOTION"
+          },
+          {
+            "allocation": "BEFORE_TARGET",
+            "credited_weight": 6,
+            "program_milestone": "V2-M2",
+            "repo_milestone": "V2-M2-MOTION-003",
+            "tasks": [
+              "KOS-MOTION-005"
+            ],
+            "weight": 6,
+            "workstream": "MOTION"
+          },
+          {
+            "allocation": "BEFORE_TARGET",
+            "credited_weight": 7,
+            "program_milestone": "V2-M2",
+            "repo_milestone": "V2-M2-MOTION-004",
+            "tasks": [
+              "KOS-MOTION-004"
+            ],
+            "weight": 7,
+            "workstream": "MOTION"
+          },
+          {
+            "allocation": "BEFORE_TARGET",
+            "credited_weight": 3,
+            "program_milestone": "V2-M0",
+            "repo_milestone": "V2-M0-SENSE-001",
+            "tasks": [
+              "KOS-SENSE-M0-001"
+            ],
+            "weight": 3,
+            "workstream": "SENSE"
+          },
+          {
+            "allocation": "BEFORE_TARGET",
+            "credited_weight": 5,
+            "program_milestone": "V2-M1",
+            "repo_milestone": "V2-M1-SENSE-001",
+            "tasks": [
+              "KOS-SENSE-001"
+            ],
+            "weight": 5,
+            "workstream": "SENSE"
+          },
+          {
+            "allocation": "BEFORE_TARGET",
+            "credited_weight": 19,
+            "program_milestone": "V2-M2",
+            "repo_milestone": "V2-M2-SENSE-001",
+            "tasks": [
+              "KOS-SENSE-002",
+              "KOS-SENSE-004",
+              "KOS-SENSE-009",
+              "KOS-SENSE-010"
+            ],
+            "weight": 19,
+            "workstream": "SENSE"
+          },
+          {
+            "allocation": "AT_TARGET",
+            "credited_weight": 5,
+            "program_milestone": "V2-M5",
+            "repo_milestone": "V2-M5-SENSE-001",
+            "tasks": [
+              "KOS-SENSE-003"
+            ],
+            "weight": 5,
+            "workstream": "SENSE"
+          },
+          {
+            "allocation": "AFTER_TARGET",
+            "credited_weight": 9,
+            "program_milestone": "V2-M7",
+            "repo_milestone": "V2-M7-SENSE-001",
+            "tasks": [
+              "KOS-SENSE-005",
+              "KOS-SENSE-006"
+            ],
+            "weight": 9,
+            "workstream": "SENSE"
+          },
+          {
+            "allocation": "AFTER_TARGET",
+            "credited_weight": 11,
+            "program_milestone": "V2-M8",
+            "repo_milestone": "V2-M8-SENSE-001",
+            "tasks": [
+              "KOS-SENSE-007",
+              "KOS-SENSE-008"
+            ],
+            "weight": 11,
+            "workstream": "SENSE"
+          }
+        ],
+        "milestone_context": {
+          "target": {
+            "accepted": 5,
+            "execution": "IN_PROGRESS",
+            "health": "GREEN",
+            "known": true,
+            "milestone": "V2-M5",
+            "share": 8.6,
+            "total": 58
+          },
+          "upstream": [
+            {
+              "accepted": 5,
+              "execution": "IN_PROGRESS",
+              "health": "GREEN",
+              "known": true,
+              "milestone": "V2-M3",
+              "share": 7.2,
+              "total": 69
+            }
+          ]
+        },
         "note": "Pilot mapping (Sense + Motion). Accepted tasks are candidate evidence, not demo acceptance.",
         "planning_est_weight": 0,
         "planning_tasks": [],
@@ -629,113 +870,200 @@
           "credited_tasks": 17,
           "mapped_weight": 86,
           "pct": 100.0,
-          "scope": "all"
+          "scope": "all",
+          "tasks_after_target": 4,
+          "tasks_allocation_unknown": 0
         },
         "readiness_declared": "NOT_ASSESSED",
         "readiness_effective": "NOT_ASSESSED",
         "ready_blockers": [],
         "tasks": [
           {
+            "allocation": "BEFORE_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-MOTION-001",
-            "weight": 5
+            "program_milestone": "V2-M1",
+            "repo_milestone": "V2-M1-MOTION-001",
+            "title": "Motion command and state contract",
+            "weight": 5,
+            "workstream": "MOTION"
           },
           {
+            "allocation": "BEFORE_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-MOTION-002",
-            "weight": 5
+            "program_milestone": "V2-M2",
+            "repo_milestone": "V2-M2-MOTION-001",
+            "title": "Command validation, limit enforcement and fault-path tests",
+            "weight": 5,
+            "workstream": "MOTION"
           },
           {
+            "allocation": "BEFORE_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-MOTION-003",
-            "weight": 8
+            "program_milestone": "V2-M2",
+            "repo_milestone": "V2-M2-MOTION-002",
+            "title": "Motion lifecycle, termination and fault state machine",
+            "weight": 8,
+            "workstream": "MOTION"
           },
           {
+            "allocation": "BEFORE_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-MOTION-004",
-            "weight": 7
+            "program_milestone": "V2-M2",
+            "repo_milestone": "V2-M2-MOTION-004",
+            "title": "Motion execution backend interface, simulator and integration and regression gates",
+            "weight": 7,
+            "workstream": "MOTION"
           },
           {
+            "allocation": "BEFORE_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-MOTION-005",
-            "weight": 6
+            "program_milestone": "V2-M2",
+            "repo_milestone": "V2-M2-MOTION-003",
+            "title": "Motion stores, configuration activation and event publisher",
+            "weight": 6,
+            "workstream": "MOTION"
           },
           {
+            "allocation": "BEFORE_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-MOTION-M0-001",
-            "weight": 3
+            "program_milestone": "V2-M0",
+            "repo_milestone": "V2-M0-MOTION-001",
+            "title": "Motion governance and acceptance review",
+            "weight": 3,
+            "workstream": "MOTION"
           },
           {
+            "allocation": "BEFORE_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-SENSE-001",
-            "weight": 5
+            "program_milestone": "V2-M1",
+            "repo_milestone": "V2-M1-SENSE-001",
+            "title": "Sense architecture and data contract",
+            "weight": 5,
+            "workstream": "SENSE"
           },
           {
+            "allocation": "BEFORE_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-SENSE-002",
-            "weight": 4
+            "program_milestone": "V2-M2",
+            "repo_milestone": "V2-M2-SENSE-001",
+            "title": "Contract validation and synthetic-data tests",
+            "weight": 4,
+            "workstream": "SENSE"
           },
           {
+            "allocation": "AT_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-SENSE-003",
-            "weight": 5
+            "program_milestone": "V2-M5",
+            "repo_milestone": "V2-M5-SENSE-001",
+            "title": "Deterministic frame graph and transform validation for simulated samples",
+            "weight": 5,
+            "workstream": "SENSE"
           },
           {
+            "allocation": "BEFORE_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-SENSE-004",
-            "weight": 4
+            "program_milestone": "V2-M2",
+            "repo_milestone": "V2-M2-SENSE-001",
+            "title": "Deterministic synthetic sensor sample generator",
+            "weight": 4,
+            "workstream": "SENSE"
           },
           {
+            "allocation": "AFTER_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-SENSE-005",
-            "weight": 4
+            "program_milestone": "V2-M7",
+            "repo_milestone": "V2-M7-SENSE-001",
+            "title": "Telemetry stream contract and reference validator",
+            "weight": 4,
+            "workstream": "SENSE"
           },
           {
+            "allocation": "AFTER_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-SENSE-006",
-            "weight": 5
+            "program_milestone": "V2-M7",
+            "repo_milestone": "V2-M7-SENSE-001",
+            "title": "Consumer conformance harness",
+            "weight": 5,
+            "workstream": "SENSE"
           },
           {
+            "allocation": "AFTER_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-SENSE-007",
-            "weight": 5
+            "program_milestone": "V2-M8",
+            "repo_milestone": "V2-M8-SENSE-001",
+            "title": "Python package and reproducible release",
+            "weight": 5,
+            "workstream": "SENSE"
           },
           {
+            "allocation": "AFTER_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-SENSE-008",
-            "weight": 6
+            "program_milestone": "V2-M8",
+            "repo_milestone": "V2-M8-SENSE-001",
+            "title": "Repository security and CI assurance review",
+            "weight": 6,
+            "workstream": "SENSE"
           },
           {
+            "allocation": "BEFORE_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-SENSE-009",
-            "weight": 6
+            "program_milestone": "V2-M2",
+            "repo_milestone": "V2-M2-SENSE-001",
+            "title": "Synthetic integration gate",
+            "weight": 6,
+            "workstream": "SENSE"
           },
           {
+            "allocation": "BEFORE_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-SENSE-010",
-            "weight": 5
+            "program_milestone": "V2-M2",
+            "repo_milestone": "V2-M2-SENSE-001",
+            "title": "Regression gate and compatibility suite",
+            "weight": 5,
+            "workstream": "SENSE"
           },
           {
+            "allocation": "BEFORE_TARGET",
             "credit": true,
             "currency": "CURRENT",
             "id": "KOS-SENSE-M0-001",
-            "weight": 3
+            "program_milestone": "V2-M0",
+            "repo_milestone": "V2-M0-SENSE-001",
+            "title": "Sense governance and acceptance review",
+            "weight": 3,
+            "workstream": "SENSE"
           }
         ],
         "title": "Robotics Runtime"
@@ -841,7 +1169,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-12-06T02:58:08Z",
+  "generated_at": "2026-12-06T03:39:47Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 61,
@@ -2838,7 +3166,7 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 9,
+        "age_hours": 10,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2855,7 +3183,7 @@
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 9,
+        "age_hours": 10,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2872,7 +3200,7 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 9,
+        "age_hours": 10,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2889,7 +3217,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 9,
+        "age_hours": 10,
         "ahead_by": 6,
         "changed_files": [
           "status/README.md",
@@ -2909,7 +3237,7 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 9,
+        "age_hours": 10,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -2926,7 +3254,7 @@
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 9,
+        "age_hours": 10,
         "ahead_by": 4,
         "changed_files": [
           "status/README.md",
@@ -2944,7 +3272,7 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 9,
+        "age_hours": 10,
         "ahead_by": 4,
         "changed_files": [
           "README.md",
@@ -2964,7 +3292,7 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 9,
+        "age_hours": 10,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
