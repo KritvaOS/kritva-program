@@ -49,7 +49,7 @@ Demo list (D-199). Mapping says whether the owner has approved a task mapping. R
 Plan of record (owner decisions; no figures here):
 
 - First demo: SDK / Build, for open-source contributors and internal validation. A labelled development preview is acceptable, and the formal date is conditional on milestone closure (D-184). Robotics Runtime follows. Mappings: D-181 and D-180.
-- The other twelve demos are listed as NOT_MAPPED (D-199). A demo is mapped only after its tasks are baselined and the owner approves its mapping (D-177). NOT_MAPPED is not 0%.
+- The other twelve demos are listed as NOT_MAPPED (D-199). A demo is mapped when the owner approves a mapping bound to a hash (D-177). Planning-register tasks may be listed in a mapping but never count toward progress and block READY. NOT_MAPPED is not 0%.
 - Hardware demos are held. They stay NOT_MAPPED and on HOLD until PD-002 and the V2-M6 reopening criteria are decided; V2-M6 is a proposed association only. Mechanical work is paper-only under D-003 (D-192 to D-194), and CAD needs a separate scope-specific owner decision (D-193).
 
 ## Completed since the last update (2026-10-09)
@@ -81,4 +81,4 @@ Plan of record (owner decisions; no figures here):
 | 2 | Decide PD-002 | Owner decision | P6 reopening rules recorded |
 | 3 | Decide how to treat the 18 workstreams with no status source | Owner decision | Warnings fall or sources are registered |
 | 4 | Refresh the CI_DEV_INFRA report after this change lands, so KRP-ENG-002 keeps its credit | Report refresh (D-165) | KRP-ENG-002 current under the commit-gap rule |
-| 5 | Map the listed software demos one at a time, only after their tasks are baselined | Owner approval of each mapping (D-177) | NOT_MAPPED demos gain approved mappings through the decision process |
+| 5 | Map the listed software demos one at a time; planning tasks may be listed but earn no credit | Owner approval of each mapping (D-177) | NOT_MAPPED demos gain approved mappings through the decision process |
