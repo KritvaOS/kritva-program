@@ -375,7 +375,6 @@ Open items derived from the program records. Owners and due dates appear only wh
 | # | Item | Why it matters | Recorded owner | Record |
 |---|---|---|---|---|
 | 1 | PD-002: Define P6 LAB & ROBOT reopening criteria | Say who can reopen mechanical work, what safety and mechanical readiness evidence is required, and whether P7 and P8 physical acceptance depend on V2-M6. | Dinesh; due NO_DUE_DATE_RECORDED | v2/planning/PENDING_DECISIONS.md |
-| 2 | M1 schedule health is AMBER | 24 day(s) to target, 47.5% complete (under 75%). 5 open task(s), listed under Open work or in STATUS_DETAIL.md | UNASSIGNED; due NO_DUE_DATE_RECORDED | v2/planning/milestones.json |
 
 ## What changed
 

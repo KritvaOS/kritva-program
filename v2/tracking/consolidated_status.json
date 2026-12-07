@@ -630,7 +630,7 @@
           "upstream": [
             {
               "accepted": 19,
-              "execution": "IN_PROGRESS",
+              "execution": "CLOSED",
               "health": "GREEN",
               "known": true,
               "milestone": "V2-M1",
