@@ -7,7 +7,7 @@ This plan carries no dates, percentages or weights. The target milestone is name
 
 ## 1. Purpose and audience
 
-Robotics Runtime follows SDK / Build in the plan of record (D-184). The demo is software only. It shows Sense and Motion contract behaviour in simulation, using the approved mapping (D-180) as its task scope.
+Robotics Runtime follows SDK / Build in the plan of record (D-184). The demo is software only. It shows Sense and Motion contract behaviour in simulation, using the approved mapping (D-203, version 2) as its task scope.
 
 ## 2. Scope and non-goals
 
@@ -65,7 +65,7 @@ CI evidence for the Sense and Motion test, conformance and scenario runs at a na
 
 ## 8. Open questions and blockers
 
-- The mapping covers Sense and Motion tasks only. D-201 adds the planning task PROPOSED-NEW-COMMUNITY-019 for a Community harness. Mapping v2 comes only after the task and the scenario exist, with its own owner decision and hash (D-177). This plan does not assume it.
+- Mapping v2 (D-203) lists the 17 baselined Sense and Motion tasks and the planning task PROPOSED-NEW-COMMUNITY-019 for the Community harness. The planning task is not counted in progress and blocks READY until it is baselined and credited.
 - Some Motion tasks may still be awaiting owner acceptance. Their state is read from the register, not from this file.
 - A real Motion runtime is not planned in this slice. If the demo is expected to show one, that is a scope change for the owner.
 
