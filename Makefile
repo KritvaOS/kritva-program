@@ -39,7 +39,8 @@ REPOS := \
 	kritva-actuator-embedded \
 	kritva-actuator-s \
 	kritva-actuator-m \
-	kritva-actuator-l
+	kritva-actuator-l \
+	kritva-sim
 
 .DEFAULT_GOAL := help
 .PHONY: help all sync git_sync test regen verify readme_check pr_open pr_watch pr_land pr_check ship merge

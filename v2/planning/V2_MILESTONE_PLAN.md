@@ -84,6 +84,7 @@ Exit conditions:
 | V2-M2-CORE-001 | kritva-core | PROPOSED | Artifact and compatibility contract published as a versioned release. |
 | V2-M2-SDK-001 | kritva-sdk | PROPOSED | Python package foundation, reproducible build, configuration, contract compatibility and Sense models over vendored pinned schemas. |
 | V2-M2-STUDIO-001 | kritva-studio | PROPOSED | Studio project and workspace contract, lifecycle model, versioning and migration rules are defined in KritvaOS/kritva-studio; any implementation that depends on the SDK is conditional on a compatible released SDK. A planning allocation at risk, not a delivery commitment. |
+| V2-M2-SIM-001 | kritva-sim | PROPOSED | SIM defines its owned portable scenario/replay contract, versioned simulation artifact interface and manifest, and contract-only conformance fixtures, while inventorying existing Motion, Sense and Community simulation assets without replacing them. Planning allocation only; no simulator backend or physical/safety validation. |
 
 ### V2-M3 P3 CONTROL PLANE
 
