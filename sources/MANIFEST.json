@@ -8,8 +8,8 @@
         "status/status.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2026-12-06T15:11:56Z",
-      "fetched_head": "d78a765ecaf62a1298ea845ee413bb30c137d79a",
+      "fetched_at": "2026-12-07T02:26:22Z",
+      "fetched_head": "4556408f926700db7175fdc3d7c5f4ec1cf5b735",
       "gap_kind": "STATUS_ONLY",
       "impact": {
         "affected": {},
@@ -21,54 +21,43 @@
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2026-12-06T15:11:56Z",
+      "last_attempt_at": "2026-12-07T02:26:22Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritva-program",
-      "report_source_commit": "945dbdbffcb8f7774820c5e696c55119e34172db",
-      "report_updated_at": "2026-12-06T15:09:26Z",
+      "report_source_commit": "01007c9e84933c5e05213948c1e3e57495ceade1",
+      "report_updated_at": "2026-12-07T02:19:57Z",
       "state": "FETCHED",
       "status_only": true,
       "tasks": 6
     },
     "COMMUNITY": {
-      "ahead_by": 4,
+      "ahead_by": 2,
       "changed_files": [
-        "examples/nexus_edge_demo/README.md",
         "status/status.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2026-12-06T15:11:56Z",
-      "fetched_head": "b3f4c83f3e510cd73bb7b162e379e0de579dab98",
-      "gap_kind": "OTHER_FILES",
+      "fetched_at": "2026-12-07T02:26:22Z",
+      "fetched_head": "0b85b114d5000030b7b73d335d061c443e7b48bb",
+      "gap_kind": "STATUS_ONLY",
       "impact": {
-        "affected": {
-          "I4-008": {
-            "classes": [
-              "TASK_SCOPE"
-            ],
-            "files": [
-              "examples/nexus_edge_demo/README.md"
-            ],
-            "state": "AFFECTED"
-          }
-        },
+        "affected": {},
         "basis": "task_scopes",
         "registry_baseline_version": 18,
         "summary": {
-          "AFFECTED": 1,
-          "CURRENT": 20,
+          "AFFECTED": 0,
+          "CURRENT": 21,
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2026-12-06T15:11:56Z",
+      "last_attempt_at": "2026-12-07T02:26:22Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritvaos-community",
-      "report_source_commit": "ad8e0999d81d2d2d133bf825735545191b89885b",
-      "report_updated_at": "2026-12-05T16:35:14Z",
+      "report_source_commit": "210f312081a86d022f02bb42f517bbb01347c76e",
+      "report_updated_at": "2026-12-07T02:19:57Z",
       "state": "FETCHED",
-      "status_only": false,
+      "status_only": true,
       "tasks": 21
     },
     "CORE": {
@@ -77,7 +66,7 @@
         "status/status.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2026-12-06T15:11:56Z",
+      "fetched_at": "2026-12-07T02:26:22Z",
       "fetched_head": "42253f9d9a81dd0823d383895d3c3f34d9a236bd",
       "gap_kind": "STATUS_ONLY",
       "impact": {
@@ -90,7 +79,7 @@
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2026-12-06T15:11:56Z",
+      "last_attempt_at": "2026-12-07T02:26:22Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritva-core",
@@ -109,7 +98,7 @@
         "status/status.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2026-12-06T15:11:56Z",
+      "fetched_at": "2026-12-07T02:26:22Z",
       "fetched_head": "f7160641b1096f4eb529b4f850ff2ad2bd1c132e",
       "gap_kind": "STATUS_ONLY",
       "impact": {
@@ -122,7 +111,7 @@
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2026-12-06T15:11:56Z",
+      "last_attempt_at": "2026-12-07T02:26:22Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritva-mind",
@@ -133,14 +122,16 @@
       "tasks": 2
     },
     "MOTION": {
-      "ahead_by": 2,
+      "ahead_by": 4,
       "changed_files": [
+        "planning/MILESTONE.md",
+        "planning/TASKS.md",
         "status/status.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2026-12-06T15:11:56Z",
-      "fetched_head": "4e53d02b9cc296f259a8858771bc971802bc912b",
-      "gap_kind": "STATUS_ONLY",
+      "fetched_at": "2026-12-07T02:26:22Z",
+      "fetched_head": "5fd4d15c38e2b926325b7f972415c7eb851c5001",
+      "gap_kind": "OTHER_FILES",
       "impact": {
         "affected": {},
         "basis": "task_scopes",
@@ -151,26 +142,37 @@
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2026-12-06T15:11:56Z",
+      "last_attempt_at": "2026-12-07T02:26:22Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritva-motion",
       "report_source_commit": "f48cce9117fd8913b2f5d3b269ec03dc6cd3d5ce",
       "report_updated_at": "2026-12-02T13:02:21Z",
       "state": "FETCHED",
-      "status_only": true,
+      "status_only": false,
       "tasks": 6
     },
     "SDK": {
-      "ahead_by": 6,
+      "ahead_by": 8,
       "changed_files": [
+        "planning/CHANGELOG.md",
         "planning/MILESTONE.md",
+        "planning/MILESTONE_STATUS.md",
+        "planning/TASKS.md",
+        "planning/milestones/V2-M4-SDK-001/MILESTONE.md",
+        "planning/milestones/V2-M4-SDK-001/tasks/KOS-SDK-010/ACCEPTANCE_CRITERIA.md",
+        "planning/milestones/V2-M4-SDK-001/tasks/KOS-SDK-010/TASK.md",
+        "planning/milestones/V2-M4-SDK-001/tasks/KOS-SDK-011/ACCEPTANCE_CRITERIA.md",
+        "planning/milestones/V2-M4-SDK-001/tasks/KOS-SDK-011/TASK.md",
+        "planning/milestones/V2-M5-SDK-001/MILESTONE.md",
+        "planning/milestones/V2-M5-SDK-001/tasks/KOS-SDK-006/ACCEPTANCE_CRITERIA.md",
+        "planning/milestones/V2-M5-SDK-001/tasks/KOS-SDK-006/TASK.md",
         "status/README.md",
         "status/status.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2026-12-06T15:11:56Z",
-      "fetched_head": "3a3f522bd1ed2025073418590c714fbce1e6391d",
+      "fetched_at": "2026-12-07T02:26:22Z",
+      "fetched_head": "3c85112a37138fc1f6b639977b1d50938d6702bd",
       "gap_kind": "OTHER_FILES",
       "impact": {
         "affected": {},
@@ -182,7 +184,7 @@
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2026-12-06T15:11:56Z",
+      "last_attempt_at": "2026-12-07T02:26:22Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritva-sdk",
@@ -201,7 +203,7 @@
         "status/status.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2026-12-06T15:11:56Z",
+      "fetched_at": "2026-12-07T02:26:22Z",
       "fetched_head": "44ab5e12d6f082fcc8858f4c7959fe8129f19a31",
       "gap_kind": "OTHER_FILES",
       "impact": {
@@ -214,7 +216,7 @@
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2026-12-06T15:11:56Z",
+      "last_attempt_at": "2026-12-07T02:26:22Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritva-sense",
@@ -230,7 +232,7 @@
         "status/status.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2026-12-06T15:11:56Z",
+      "fetched_at": "2026-12-07T02:26:22Z",
       "fetched_head": "67a8d1cfc42271d7427e5f98d0c982910eca4c98",
       "gap_kind": "STATUS_ONLY",
       "impact": {
@@ -243,7 +245,7 @@
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2026-12-06T15:11:56Z",
+      "last_attempt_at": "2026-12-07T02:26:22Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritva-skill",
