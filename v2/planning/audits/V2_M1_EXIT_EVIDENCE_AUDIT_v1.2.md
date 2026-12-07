@@ -3,7 +3,7 @@
 **Status:** DRAFT — evidence audit for Owner review; not a task acceptance, baseline amendment, milestone approval or closure record.  
 **Audit date:** 2026-12-07  
 **Program baseline reference:** v18 (unchanged)  
-**Program head reviewed:** `632eb8dad57b0547f47de15031bdcc9048595918` (kritva-program PR #260 merge)  
+**Program head reviewed:** `68fb7ba1595e3bdc16f59d2748bad1652c923c7d` (kritva-program PR #262 merge; D-212)  
 **Skill head reviewed:** PR #40 merge `18c7f15749eb31ae4face0b02ad61e40cc7617c2`  
 **Supersedes:** v1.1 as the latest point-in-time evidence audit; v1.0 and v1.1 remain preserved.
 
@@ -66,10 +66,10 @@ D-166 records the Owner decision to place Studio in `KritvaOS/kritva-studio`. Th
 
 | Order | Action | Authority / boundary |
 |---|---|---|
-| 1 | Resolve the exact Core task-001 contract deliverable/identity and immutable commit that satisfies D-209's Core review/tag gate; then perform the required review and `v0.1.0` tag evidence. | Owner decision/clarification required. Do not repurpose `KF-CORE-M0-001`, invent a task ID, add a baseline row or award credit without explicit authorization. |
+| 1 | Recheck DEP-001 and D-166 against current authoritative evidence, including any later superseding Owner decision. | Final closure evidence check; D-182 records the Owner disposition for DEP-001, but the M0 completion record is not a separate P0 exit-review artifact. Do not overstate it. |
 | 2 | Recheck DEP-001 and D-166 against current authoritative evidence. | Final closure evidence check; do not overstate the M0 record as a separate P0 review artifact. |
-| 3 | Conduct the integrated V2-M1 exit review across Core, Sense, Motion, Mind and Skill, with explicit deferred/provisional disclosures. | Evidence review only. |
-| 4 | Prepare the global V2-M1 completion record and request Owner approval. | Do not change `milestones.json` `closure_record`, task status, credit or milestone closure before Owner approval. |
+| 3 | Reconcile the integrated review against the three formal exit conditions and current task/credit records; record any unresolved Owner disposition rather than silently treating it as PASS. | Do not change task status, credit, baseline or gate state through the audit. |
+| 4 | Prepare the global V2-M1 completion record only when all formal exit conditions are supported, then request Owner approval. | Do not change `milestones.json` `closure_record`, task status, credit or milestone closure before Owner approval. |
 
 ## 7. Explicit non-changes
 
@@ -79,7 +79,7 @@ This audit makes no change to task IDs, estimates, weights, task inventory, base
 
 - `v2/planning/milestones.json` — V2-M1 exit conditions; `closure_record: null`.
 - `v2/planning/M1_CLOSURE_EXECUTION_PLAN.md` revision 4 — D-209 Core gate and formal closure path.
-- `v2/DECISIONS.md` — D-081, D-118, D-166, D-182, D-190, D-195, D-209, D-211.
+- `v2/DECISIONS.md` — D-081, D-118, D-166, D-182, D-190, D-195, D-209, D-211, D-212.
 - `v2/milestones/V2-M0/COMPLETION_RECORD.md` — approved M0 completion evidence and its listed exit-condition dispositions.
 - Core `planning/TASKS.md` — `KF-CORE-M0-001` remains an M0 task; D-212 designates it as the M1 verification reference without changing its identity or mapping.
 - Core annotated tag object `656729d7fc8d91d6a2e98efac2ba4c1dcc497de9`; peeled target `8ac173f8a331ed15e3180126d199482040b70964`; tagger date `2026-12-07T17:25:54Z`.
