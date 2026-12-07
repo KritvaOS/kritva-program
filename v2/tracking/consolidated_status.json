@@ -648,7 +648,7 @@
           "baselined_tasks": 4,
           "credited_tasks": 4,
           "mapped_weight": 23,
-          "pct": 100,
+          "pct": 100.0,
           "scope": "all",
           "tasks_after_target": 1,
           "tasks_allocation_unknown": 0
@@ -931,7 +931,7 @@
           "baselined_tasks": 17,
           "credited_tasks": 17,
           "mapped_weight": 86,
-          "pct": 100,
+          "pct": 100.0,
           "scope": "baselined",
           "tasks_after_target": 4,
           "tasks_allocation_unknown": 0
@@ -3097,7 +3097,7 @@
     "source": "v2/tracking/STATUS.md"
   },
   "progress": {
-    "accepted_progress_pct": 100,
+    "accepted_progress_pct": 100.0,
     "basis": "249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)"
   },
   "registered_no_weight": [
@@ -3153,7 +3153,7 @@
           "closed"
         ],
         "sequence": "OK",
-        "share": 100,
+        "share": 100.0,
         "target_date": "2026-11-08",
         "title": "FOUNDATION",
         "total": 32,
@@ -3225,7 +3225,7 @@
         ],
         "reasons": [],
         "sequence": "OK",
-        "share": 0,
+        "share": 0.0,
         "target_date": "2027-05-31",
         "title": "DEVELOPER EXPERIENCE & ECOSYSTEM",
         "total": 18,
@@ -3321,7 +3321,7 @@
     },
     "rule": {
       "amber_days": 45,
-      "amber_pct": 75
+      "amber_pct": 75.0
     }
   },
   "sequence": [
@@ -3663,7 +3663,7 @@
     "pending_decisions": 1,
     "pending_reviews": 0,
     "progress": "249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
-    "progress_pct": 100,
+    "progress_pct": 100.0,
     "readiness": {},
     "warnings": 21
   },
@@ -5451,7 +5451,7 @@
       },
       {
         "closed": true,
-        "id": "V2-M1",
+        "id": "V2-M1"
         "phase": "P1 STUDIO",
         "schedule_status": "APPROVED",
         "target_date": "2026-12-31"
