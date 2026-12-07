@@ -11,7 +11,7 @@ This is a planning layer. It is not the frozen baseline: it adds no tasks, weigh
 | ID | Phase | Target | Schedule status | Depends on | Outcome |
 |---|---|---|---|---|---|
 | V2-M0 | P0 FOUNDATION | 2026-11-08 | APPROVED | - | Governance contracts, status schemas, repository ownership, CI and PR conventions and evidence requirements are consistent and checked in every repository. |
-| V2-M1 | P1 STUDIO | 2026-12-31 | APPROVED | V2-M0 | Studio scope and the capability interfaces it consumes are defined; the first capability contracts (Sense, Motion, Mind, Skill) are reviewed. |
+| V2-M1 | P1 STUDIO | 2026-12-31 | APPROVED | V2-M0 | Studio scope and the capability interfaces it consumes are defined; the first platform and capability contracts (Core, Sense, Motion, Mind, Skill) are reviewed. |
 | V2-M2 | P2 BUILD & ARTIFACT | 2027-02-15 | APPROVED | V2-M1 | Versioned build and artifact flow works with reproducible metadata, integrity checks and compatibility rules; capability repositories pass contract validation with synthetic data. |
 | V2-M3 | P3 CONTROL PLANE | 2027-04-15 | APPROVED | V2-M2 | Control Plane lifecycle, job and run state, artifact references, authorisation boundaries and API contracts pass integration tests. |
 | V2-M4 | P4 BOOKING & COMMERCIAL | 2027-05-31 | APPROVED | V2-M3 | The Studio workflow model and a reproducible Studio sample-project workflow are defined and demonstrable, and the Studio CLI and the SDK Python developer API, with SDK examples, documentation and clean-environment tests, are available to a developer. |
@@ -49,7 +49,7 @@ Target: 2026-12-31; schedule status APPROVED; owner UNASSIGNED; closure record n
 Exit conditions:
 
 - P0 exit review passed (DEP-001)
-- Contract task 001 of each capability repository reviewed and tagged v0.1.0
+- Contract task 001 of each required platform/capability repository (Core, Sense, Motion, Mind, Skill) reviewed and tagged v0.1.0
 - Studio ownership location (repo or component) decided
 
 | Repository milestone | Repository | Status | Outcome |

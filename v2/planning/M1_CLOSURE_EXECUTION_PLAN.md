@@ -7,7 +7,7 @@
 **Current approved target:** 2026-12-31 (D-160, 2026-11-27; replaces the withdrawn D-076 M1 date)  
 **Baseline reference:** approved baseline v18  
 **Status snapshot reviewed:** `v2/tracking/STATUS_VIEW.md`, generated 2026-12-05T16:43:54Z (after the source refreshes of pull requests 227 and 228)  
-**Revision:** 3 (2026-12-07) clarifies the formal M1 exit path, separates non-gating Community and Studio planning rows, and reconciles repository-placement references against D-166, D-205, D-206 and D-208. Revision 2 and earlier remain in the history of this file.
+**Revision:** 4 (2026-12-07) applies Owner decision D-209: approves Skill AC-001 through AC-006 and makes Core task-001 review/tag verification an explicit additional M1 gate. It retains the separation of non-gating Community and Studio planning rows. Revision 3 and earlier remain in the history of this file.
 
 ## 1. Purpose
 
@@ -44,14 +44,14 @@ The four credited M1 tasks in the snapshot are `KOS-SENSE-001`, `KOS-MIND-001`, 
 
 ## 3. Milestone outcome and formal exit conditions
 
-The authoritative V2-M1 outcome in `v2/planning/milestones.json` is:
+The authoritative V2-M1 outcome in `v2/planning/milestones.json`, as amended by Owner decision D-209, is:
 
-> Studio scope and the capability interfaces it consumes are defined; the first capability contracts (Sense, Motion, Mind, Skill) are reviewed.
+> Studio scope and the capability interfaces it consumes are defined; the first platform and capability contracts (Core, Sense, Motion, Mind, Skill) are reviewed.
 
 The recorded milestone exit conditions are:
 
 1. P0 exit review passed (DEP-001).
-2. Contract task 001 of each capability repository reviewed and tagged `v0.1.0`.
+2. Contract task 001 of each required platform/capability repository (Core, Sense, Motion, Mind, Skill) reviewed and tagged `v0.1.0`.
 3. Studio ownership location (repository or component) decided.
 
 These are the complete formal M1 exit conditions currently recorded. The three Community planning rows and Studio-001 are not additional exit conditions. The milestone completion review must verify each condition against an authoritative decision, review, tag or other immutable evidence. A task marked complete in a status table is not, by itself, proof that an M1 exit condition is satisfied.
@@ -65,7 +65,7 @@ The M1 closure review is governed by the three formal exit conditions in section
 The formal path is:
 
 1. Verify the P0 exit review evidence for DEP-001.
-2. Verify that contract task 001 in each capability repository (Core, Sense, Mind, Motion and Skill) has been reviewed and tagged `v0.1.0`, using the applicable approved decision/review and immutable tag evidence.
+2. Verify that contract task 001 in each required platform/capability repository (Core, Sense, Mind, Motion and Skill) has been reviewed and tagged `v0.1.0`, using the applicable approved decision/review and immutable tag evidence. Core is an explicit additional M1 verification gate under D-209.
 3. Verify the Studio ownership-location decision recorded in D-166, which places Studio in its own repository, `KritvaOS/kritva-studio`.
 4. Conduct the milestone review against those conditions and the authoritative evidence.
 5. Prepare the M1 completion record and request Owner approval. Do not close the milestone or change `closure_record` without that approval.
@@ -86,7 +86,7 @@ The rows retain their existing IDs, estimates, status, credit and recorded plann
 
 ### 4.3 Skill work and formal contract evidence
 
-`KOS-SKILL-001` remains IN_PROGRESS. Its contract work is relevant to the formal requirement that the Skill capability's task 001 be reviewed and tagged `v0.1.0`. The task's own acceptance criteria must be Owner-approved before they are treated as normative. Keep M1 scope limited to the contract review/tag evidence required by the milestone; do not pull M2 implementation gates forward or claim unimplemented gates pass.
+`KOS-SKILL-001` remains IN_PROGRESS. Its functional acceptance criteria AC-001 through AC-006 are Owner-approved under D-209 and are normative for the task. Its contract work is relevant to the formal requirement that Skill task 001 be reviewed and tagged `v0.1.0`. Keep M1 scope limited to the contract review/tag evidence required by the milestone; do not pull M2 implementation gates forward or claim unimplemented gates pass.
 
 ## 5. Architecture and repository-decision references
 
@@ -104,7 +104,7 @@ Do not repeat superseded placement statements or infer implementation/approval f
 The integrated M1 review must independently verify:
 
 1. DEP-001 P0 exit review evidence.
-2. Immutable review and `v0.1.0` tag evidence for task 001 in each capability repository, including Skill.
+2. Immutable review and `v0.1.0` tag evidence for task 001 in each required repository: Core, Sense, Mind, Motion and Skill.
 3. D-166 as the authoritative Studio ownership-location decision, unless a later Owner-approved decision supersedes it.
 4. Consistency between the milestone definition, task evidence, decisions and completion record.
 5. Explicit disposition of unresolved items without silently converting optional planning rows into M1 gates.
@@ -163,8 +163,8 @@ Do not create or approve a completion record while any required exit condition i
 | Risk | Trigger | Required response |
 |---|---|---|
 | DEP-001 evidence is ambiguous or unavailable | No authoritative P0 exit-review evidence can be located | Request Owner disposition; do not infer satisfaction from a status label |
-| A capability task-001 contract is not reviewed/tagged | Required review or immutable `v0.1.0` tag evidence is missing | Keep the formal exit condition open; request the relevant repository review/evidence |
-| Skill criteria remain proposed | No Owner approval record exists | Do not treat proposed criteria as normative or claim task acceptance |
+| A required Core or capability task-001 contract is not reviewed/tagged | Required review or immutable `v0.1.0` tag evidence is missing | Keep the formal exit condition open; request the relevant repository review/evidence |
+| Skill criteria approval is not reflected in the canonical repository record | D-209 is not merged or the Skill criteria file has not been aligned to it | Keep the criteria approval traceable to D-209; do not claim task acceptance from criteria approval |
 | Skill contract references are unresolved | No approved immutable dependency reference exists | Record the gap and request Owner disposition; do not invent a pin |
 | Studio ownership decision is superseded or unclear | A later Owner-approved decision conflicts with D-166 | Use the latest authoritative Owner decision and update the evidence trail through the program process |
 | Optional planning work is mistaken for a formal gate | Community planning rows or Studio-001 are described as required for M1 closure without an approved milestone change | Correct the statement; preserve existing IDs, estimates, baseline, credit and mappings |
@@ -175,8 +175,8 @@ Do not create or approve a completion record while any required exit condition i
 
 This plan does not make the following decisions:
 
-- Approve the task acceptance criteria for `KOS-SKILL-001` before those criteria are treated as normative.
-- Confirm the interpretation and authoritative evidence location for DEP-001 (P0 exit review) and the contract task-001 `v0.1.0` condition.
+- No further approval of the current Skill AC-001 through AC-006 criteria is pending; D-209 approves them as written. A future change requires a separately versioned criteria revision and Owner decision.
+- Confirm the authoritative evidence location for DEP-001 (P0 exit review). The required task-001 verification set is Core, Sense, Mind, Motion and Skill under D-209.
 - Confirm whether any later Owner-approved decision supersedes D-166 as the Studio ownership-location record.
 - Separately decide whether to authorize execution, re-scope, baseline or re-map any of the three Community planning rows. Until such a decision is recorded, they remain non-gating and are not part of this M1 closure execution path.
 - Separately decide whether to authorize execution or baseline treatment of Studio-001. Studio-001 is not required for the Studio ownership-location exit condition.
