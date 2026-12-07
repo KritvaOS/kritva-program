@@ -7,7 +7,7 @@
 **Current approved target:** 2026-12-31 (D-160, 2026-11-27; replaces the withdrawn D-076 M1 date)  
 **Baseline reference:** approved baseline v18  
 **Status snapshot reviewed:** `v2/tracking/STATUS_VIEW.md`, generated 2026-12-05T16:43:54Z (after the source refreshes of pull requests 227 and 228)  
-**Revision:** 3 (2026-12-07) clarifies the formal M1 exit path, separates non-gating Community and Studio planning rows, and reconciles repository-placement references against D-166, D-205, D-206, D-208 and D-209. Revision 2 and earlier remain in the history of this file.
+**Revision:** 4 (2026-12-07) applies Owner decision D-209: approves Skill AC-001 through AC-006 and makes Core task-001 review/tag verification an explicit additional M1 gate. It retains the separation of non-gating Community and Studio planning rows. Revision 3 and earlier remain in the history of this file.
 
 ## 1. Purpose
 
@@ -164,7 +164,7 @@ Do not create or approve a completion record while any required exit condition i
 |---|---|---|
 | DEP-001 evidence is ambiguous or unavailable | No authoritative P0 exit-review evidence can be located | Request Owner disposition; do not infer satisfaction from a status label |
 | A required Core or capability task-001 contract is not reviewed/tagged | Required review or immutable `v0.1.0` tag evidence is missing | Keep the formal exit condition open; request the relevant repository review/evidence |
-| Skill criteria remain proposed | No Owner approval record exists | Do not treat proposed criteria as normative or claim task acceptance |
+| Skill criteria approval is not reflected in the canonical repository record | D-209 is not merged or the Skill criteria file has not been aligned to it | Keep the criteria approval traceable to D-209; do not claim task acceptance from criteria approval |
 | Skill contract references are unresolved | No approved immutable dependency reference exists | Record the gap and request Owner disposition; do not invent a pin |
 | Studio ownership decision is superseded or unclear | A later Owner-approved decision conflicts with D-166 | Use the latest authoritative Owner decision and update the evidence trail through the program process |
 | Optional planning work is mistaken for a formal gate | Community planning rows or Studio-001 are described as required for M1 closure without an approved milestone change | Correct the statement; preserve existing IDs, estimates, baseline, credit and mappings |
