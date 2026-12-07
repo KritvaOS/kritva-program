@@ -42,10 +42,10 @@
       "depends_on": [
         "V2-M0"
       ],
-      "outcome": "Studio scope and the capability interfaces it consumes are defined; the first capability contracts (Sense, Motion, Mind, Skill) are reviewed.",
+      "outcome": "Studio scope and the capability interfaces it consumes are defined; the first platform and capability contracts (Core, Sense, Motion, Mind, Skill) are reviewed.",
       "exit_conditions": [
         "P0 exit review passed (DEP-001)",
-        "Contract task 001 of each capability repository reviewed and tagged v0.1.0",
+        "Contract task 001 of each required platform/capability repository (Core, Sense, Motion, Mind, Skill) reviewed and tagged v0.1.0",
         "Studio ownership location (repo or component) decided"
       ],
       "owner": null,
