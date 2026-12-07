@@ -3078,20 +3078,20 @@
         "review": "RECORDED"
       },
       {
-        "acceptance": "—",
+        "acceptance": "\u2014",
         "accepted": "see STATUS_VIEW.md",
         "execution": "IN_PROGRESS",
         "name": "STUDIO",
         "phase": "P1",
-        "review": "—"
+        "review": "\u2014"
       },
       {
-        "acceptance": "—",
+        "acceptance": "\u2014",
         "accepted": "see STATUS_VIEW.md",
         "execution": "IN_PROGRESS",
-        "name": "—",
-        "phase": "P2–P8",
-        "review": "—"
+        "name": "\u2014",
+        "phase": "P2\u2013P8",
+        "review": "\u2014"
       }
     ],
     "source": "v2/tracking/STATUS.md"
