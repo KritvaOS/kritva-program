@@ -67,7 +67,7 @@ D-166 records the Owner decision to place Studio in `KritvaOS/kritva-studio`. Th
 | Order | Action | Authority / boundary |
 |---|---|---|
 | 1 | Recheck DEP-001 and D-166 against current authoritative evidence, including any later superseding Owner decision. | Final closure evidence check; D-182 records the Owner disposition for DEP-001, but the M0 completion record is not a separate P0 exit-review artifact. Do not overstate it. |
-| 2 | Recheck DEP-001 and D-166 against current authoritative evidence. | Final closure evidence check; do not overstate the M0 record as a separate P0 review artifact. |
+| 2 | Conduct the integrated V2-M1 exit review across Core, Sense, Mind, Motion and Skill. Explicitly inspect each contract's review record, tag target/annotation, check evidence, waivers, deferred work and provisional sections. | Evidence review only. Core's D-047 review limitation and draft wording must remain visible; preview tags are not stable releases. |
 | 3 | Reconcile the integrated review against the three formal exit conditions and current task/credit records; record any unresolved Owner disposition rather than silently treating it as PASS. | Do not change task status, credit, baseline or gate state through the audit. |
 | 4 | Prepare the global V2-M1 completion record only when all formal exit conditions are supported, then request Owner approval. | Do not change `milestones.json` `closure_record`, task status, credit or milestone closure before Owner approval. |
 
