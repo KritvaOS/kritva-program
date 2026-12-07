@@ -611,6 +611,14 @@
       "outcome": "Security, compatibility and release readiness review complete.",
       "status": "PROPOSED",
       "tasks": []
+    },
+    {
+      "id": "V2-M2-SIM-001",
+      "milestone_id": "V2-M2",
+      "repo_code": "SIM",
+      "outcome": "SIM defines its owned portable scenario/replay contract, versioned simulation artifact interface and manifest, and contract-only conformance fixtures, while inventorying existing Motion, Sense and Community simulation assets without replacing them. Planning allocation only; no simulator backend or physical/safety validation.",
+      "status": "PROPOSED",
+      "tasks": []
     }
   ],
   "historical_milestones": {
