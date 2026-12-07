@@ -1,12 +1,12 @@
-# V2-M1 Global Completion Record — Owner Review Draft
+# V2-M1 Global Completion Record — Owner-Approved
 
 **Milestone:** `V2-M1` — STUDIO  
-**Status:** PROPOSED — submitted for Owner review; not approved and not a milestone closure record yet.  
+**Status:** APPROVED — Owner-approved global completion record; authoritative milestone closure reference is updated by the accompanying closure PR.  
 **Review date:** 2026-12-07  
 **Target date:** 2026-12-31 (D-160; approved planning target)  
 **Program baseline:** v18 (unchanged)  
 **Authoritative milestone definition:** `v2/planning/milestones.json`  
-**Current closure state:** `closure_record: null`
+**Current closure state:** `closure_record` is set to this file by the accompanying authorized milestone-record update.
 
 ## 1. Purpose and approval boundary
 
@@ -91,6 +91,7 @@ The evidence review and Owner dispositions were consolidated through:
 | [PR #263](https://github.com/KritvaOS/kritva-program/pull/263) | Merged; preceding V2-M1 exit evidence work. Merge commit: `12687ff903df295a5f8ebf5c9dc248d403ee2907`. |
 | [PR #264](https://github.com/KritvaOS/kritva-program/pull/264) | Merged; integrated V2-M1 exit review. Merge commit: `5f0ce415213bf33a69da759fb17f23a1849acc04`. |
 | [PR #265](https://github.com/KritvaOS/kritva-program/pull/265) | Merged; D-213 Owner disposition approving the M1-specific condition-2 evidence interpretation. Merge commit: `d518e79284d8791857f5ce6cdc07f34b5f18afb0`. |
+| [PR #266](https://github.com/KritvaOS/kritva-program/pull/266) | Merged by the program Owner on 2026-12-07, approving this consolidated completion record. Reviewed head: `3542d3145b8069ee9e775aed5338c54c193e455b`; merge commit: `721fdd0f090064ab9a3de7bf50243af1eee524ee`. |
 
 The integrated review is `v2/planning/audits/V2_M1_INTEGRATED_EXIT_REVIEW_v1.md`. The condition-2 evidence ledger and D-213 proposal are in `v2/planning/audits/V2_M1_EXIT_CONDITION_2_OWNER_DECISION_PROPOSAL.md`.
 
@@ -128,24 +129,26 @@ This is a documentation/governance completion record. It does not introduce soft
 - The five annotated tag objects and peeled targets were re-read from GitHub on 2026-12-07, as recorded in the D-213 evidence brief.
 - Core run IDs and results are enumerated in section 3.2 and D-212.
 - Repository-specific check evidence for Sense, Mind, Motion and Skill remains in the respective repository completion/review records and annotated tag evidence referenced by D-081, D-182, D-190, D-195 and D-211. This record does not invent or restate unverified run IDs.
-- No local `make preflight` was run as part of this GitHub-only documentation workflow. PR CI is the validation authority for this PR; pending checks must not be treated as passed.
+- No local `make preflight` was run as part of this GitHub-only documentation workflow.
+- PR #266 CI on reviewed head `3542d3145b8069ee9e775aed5338c54c193e455b`: `readme-check` run `47886725074` PASS; `secret-scan` `47886725287` PASS; `tag-policy-check` `47886725124` PASS; `commit-message-check` `47886725208` PASS; `status` `47886725101` PASS; `pr-acceptance-gate` `47886725109` PASS; `unit-tests` `47886725222` PASS.
 
-## 8. Owner review and approval
+## 8. Owner approval
 
-**Requested Owner decision:** approve this consolidated completion record as the V2-M1 global completion record, with all qualifications and non-claims above retained.
+**Owner decision:** APPROVED. The program Owner approved this consolidated completion record by merging [PR #266](https://github.com/KritvaOS/kritva-program/pull/266), with all qualifications, deferred work and non-claims above retained.
 
-Owner review checklist:
-- [ ] Confirm the three formal exit-condition dispositions and their evidence provenance.
-- [ ] Confirm D-213 is the intended M1-specific interpretation for condition 2, including the Core DRAFT/pending-central-approval qualification and Mind/Motion/Skill limitations.
-- [ ] Confirm the deferred-work and non-claim statements are accurate.
-- [ ] Approve this completion record through the program's prescribed merge process.
+Owner approval checklist:
+- [x] Confirm the three formal exit-condition dispositions and their evidence provenance.
+- [x] Confirm D-213 as the M1-specific interpretation for condition 2, including the Core DRAFT/pending-central-approval qualification and Mind/Motion/Skill limitations.
+- [x] Confirm the deferred-work and non-claim statements are accurate.
+- [x] Approve this completion record through the program's prescribed merge process.
 
-**Owner approval:** PENDING.  
-**Approving Owner:** ____________________  
-**Approval date:** ____________________  
-**Program commit reviewed:** ____________________
+**Owner approval:** APPROVED by merge of PR #266.  
+**Approving Owner:** Dinesh (GitHub account `dineshannayya`; PR merged by this account).  
+**Approval date:** 2026-12-07.  
+**Program commit reviewed:** `3542d3145b8069ee9e775aed5338c54c193e455b`.  
+**Approval merge commit:** `721fdd0f090064ab9a3de7bf50243af1eee524ee`.
 
-Upon approval, the authorized closure process may set `v2/planning/milestones.json` V2-M1 `closure_record` to this file. Until that separate approval and authoritative update occur, `closure_record` must remain `null` and V2-M1 remains OPEN.
+The accompanying authorized update to `v2/planning/milestones.json` sets V2-M1 `closure_record` to this file. V2-M1 becomes formally closed when that update is merged.
 
 ## 9. Evidence index
 
@@ -162,4 +165,4 @@ Upon approval, the authorized closure process may set `v2/planning/milestones.js
 
 ---
 
-**Closure boundary:** This is an Owner-review draft. It does not close V2-M1, set `closure_record`, grant task credit, or authorize a stable release or implementation.
+**Closure boundary:** Owner approval is evidenced by PR #266. Formal milestone closure is recorded only by the accompanying authorized update to `v2/planning/milestones.json`. No task credit, stable release or implementation authorization is created.
