@@ -149,10 +149,10 @@ Rows: PRE_V2 5, V2_REPO 51.
 | V2-M0-PROGRAM-001 | V2_REPO | V2-M0 | CI_DEV_INFRA | PROPOSED | 4 | 4 | 15 | 15 | v2/milestones/V2-M0/COMPLETION_RECORD.md |
 | V2-M0-SENSE-001 | V2_REPO | V2-M0 | SENSE | PROPOSED | 1 | 1 | 3 | 3 | v2/milestones/V2-M0/COMPLETION_RECORD.md |
 | V2-M0-SKILL-001 | V2_REPO | V2-M0 | SKILL | PROPOSED | 1 | 1 | 3 | 3 | v2/milestones/V2-M0/COMPLETION_RECORD.md |
-| V2-M1-MIND-001 | V2_REPO | V2-M1 | MIND | PROPOSED | 1 | 1 | 5 | 5 | none |
-| V2-M1-MOTION-001 | V2_REPO | V2-M1 | MOTION | PROPOSED | 1 | 1 | 5 | 5 | none |
-| V2-M1-SDK-001 | V2_REPO | V2-M1 | SDK | PROPOSED | 1 | 1 | 4 | 4 | none |
-| V2-M1-SENSE-001 | V2_REPO | V2-M1 | SENSE | PROPOSED | 1 | 1 | 5 | 5 | none |
+| V2-M1-MIND-001 | V2_REPO | V2-M1 | MIND | PROPOSED | 1 | 1 | 5 | 5 | v2/milestones/V2-M1/COMPLETION_RECORD.md |
+| V2-M1-MOTION-001 | V2_REPO | V2-M1 | MOTION | PROPOSED | 1 | 1 | 5 | 5 | v2/milestones/V2-M1/COMPLETION_RECORD.md |
+| V2-M1-SDK-001 | V2_REPO | V2-M1 | SDK | PROPOSED | 1 | 1 | 4 | 4 | v2/milestones/V2-M1/COMPLETION_RECORD.md |
+| V2-M1-SENSE-001 | V2_REPO | V2-M1 | SENSE | PROPOSED | 1 | 1 | 5 | 5 | v2/milestones/V2-M1/COMPLETION_RECORD.md |
 | V2-M2-MOTION-001 | V2_REPO | V2-M2 | MOTION | CLOSED | 1 | 1 | 5 | 5 | none |
 | V2-M2-MOTION-002 | V2_REPO | V2-M2 | MOTION | CLOSED | 1 | 1 | 8 | 8 | none |
 | V2-M2-MOTION-003 | V2_REPO | V2-M2 | MOTION | CLOSED | 1 | 1 | 6 | 6 | none |
@@ -164,9 +164,9 @@ Rows: PRE_V2 5, V2_REPO 51.
 | V2-M7-SENSE-001 | V2_REPO | V2-M7 | SENSE | PROPOSED | 2 | 2 | 9 | 9 | none |
 | V2-M8-SENSE-001 | V2_REPO | V2-M8 | SENSE | CLOSED | 2 | 2 | 11 | 11 | none |
 | V2-M0-COMMUNITY-001 | V2_REPO | V2-M0 | COMMUNITY | PROPOSED | 0 | 0 | - | - | v2/milestones/V2-M0/COMPLETION_RECORD.md |
-| V2-M1-COMMUNITY-001 | V2_REPO | V2-M1 | COMMUNITY | PROPOSED | 0 | 0 | - | - | none |
-| V2-M1-SKILL-001 | V2_REPO | V2-M1 | SKILL | PROPOSED | 0 | 0 | - | - | none |
-| V2-M1-STUDIO-001 | V2_REPO | V2-M1 | STUDIO | PROPOSED | 0 | 0 | - | - | none |
+| V2-M1-COMMUNITY-001 | V2_REPO | V2-M1 | COMMUNITY | PROPOSED | 0 | 0 | - | - | v2/milestones/V2-M1/COMPLETION_RECORD.md |
+| V2-M1-SKILL-001 | V2_REPO | V2-M1 | SKILL | PROPOSED | 0 | 0 | - | - | v2/milestones/V2-M1/COMPLETION_RECORD.md |
+| V2-M1-STUDIO-001 | V2_REPO | V2-M1 | STUDIO | PROPOSED | 0 | 0 | - | - | v2/milestones/V2-M1/COMPLETION_RECORD.md |
 | V2-M2-CORE-001 | V2_REPO | V2-M2 | CORE | PROPOSED | 0 | 0 | - | - | none |
 | V2-M2-MIND-001 | V2_REPO | V2-M2 | MIND | PROPOSED | 0 | 0 | - | - | none |
 | V2-M2-SIM-001 | V2_REPO | V2-M2 | SIM | PROPOSED | 0 | 0 | - | - | none |
@@ -444,7 +444,7 @@ Program start 2026-09-14 and a horizon ending 2027-10-14 are owner-approved (D-0
 | Milestone | Phase | Target | Schedule status | Closed |
 |---|---|---|---|---|
 | V2-M0 | P0 FOUNDATION | 2026-11-08 | APPROVED | yes |
-| V2-M1 | P1 STUDIO | 2026-12-31 | APPROVED | no |
+| V2-M1 | P1 STUDIO | 2026-12-31 | APPROVED | yes |
 | V2-M2 | P2 BUILD & ARTIFACT | 2027-02-15 | APPROVED | no |
 | V2-M3 | P3 CONTROL PLANE | 2027-04-15 | APPROVED | no |
 | V2-M4 | P4 BOOKING & COMMERCIAL | 2027-05-31 | APPROVED | no |

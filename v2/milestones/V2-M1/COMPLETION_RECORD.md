@@ -12,7 +12,7 @@
 
 This document consolidates the evidence and Owner-approved dispositions for the three formal V2-M1 exit conditions. It is prepared for Owner review under section 9 of `v2/planning/M1_CLOSURE_EXECUTION_PLAN.md`.
 
-**This draft does not itself approve or close V2-M1.** The milestone remains OPEN until the Owner approves the final completion record through the program's prescribed merge process and the authoritative milestone record is updated accordingly.
+**This record is Owner-approved.** The Owner approved it by merging PR #266; the authoritative milestone record in this PR sets V2-M1 `closure_record` to this file. The milestone closure is effective when this PR is merged.
 
 No task acceptance, central approval, credit, baseline/weight change, stable release, implementation authorization, or independent safety/security review is created by this record.
 
@@ -148,11 +148,11 @@ Owner approval checklist:
 **Program commit reviewed:** `3542d3145b8069ee9e775aed5338c54c193e455b`.  
 **Approval merge commit:** `721fdd0f090064ab9a3de7bf50243af1eee524ee`.
 
-The accompanying authorized update to `v2/planning/milestones.json` sets V2-M1 `closure_record` to this file. V2-M1 becomes formally closed when that update is merged.
+The accompanying authorized update to `v2/planning/milestones.json` sets V2-M1 `closure_record` to this file. V2-M1 is formally closed when this PR is merged.
 
 ## 9. Evidence index
 
-- `v2/planning/milestones.json` — authoritative V2-M1 scope, three exit conditions and current null closure record.
+- `v2/planning/milestones.json` — authoritative V2-M1 scope, three exit conditions and approved closure record `v2/milestones/V2-M1/COMPLETION_RECORD.md`.
 - `v2/planning/M1_CLOSURE_EXECUTION_PLAN.md` revision 4 — formal closure procedure and separation of non-gating planning rows.
 - `v2/DEPENDENCY_MAP.md` — DEP-001 disposition.
 - `v2/milestones/V2-M0/COMPLETION_RECORD.md` — approved M0 closure and its qualifications.
