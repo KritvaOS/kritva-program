@@ -281,12 +281,10 @@
   },
   "changes": {
     "items": [
-      "Accepted progress: 249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 247/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
-      "Credited tasks: removed I4-008",
-      "Warnings: 21 -> 23"
+      "Pending decisions: 2 -> 1"
     ],
-    "recorded_at": "2026-12-06T15:12:18Z",
-    "since": "2026-12-06T15:06:22Z"
+    "recorded_at": "2026-12-07T02:14:42Z",
+    "since": "2026-12-06T15:12:18Z"
   },
   "consolidated_facts": {
     "accepted": 247,
@@ -750,9 +748,9 @@
         "id": "SW-DEMO-05",
         "kind": "software",
         "mapping": {
-          "approved_by_decision": "D-180",
-          "mapping_hash": "87d6c172bca2b5bbffbbeb34598007d65cc01061ee7b05d2aae44e8f0e3744eb",
-          "mapping_version": 1,
+          "approved_by_decision": "D-203",
+          "mapping_hash": "054cac79fed4c10d53feec6af1922af1c6db617794e894c892d9453e753fee22",
+          "mapping_version": 2,
           "target_milestone": "V2-M5",
           "upstream_milestones": [
             "V2-M3"
@@ -920,9 +918,11 @@
             }
           ]
         },
-        "note": "Pilot mapping (Sense + Motion). Accepted tasks are candidate evidence, not demo acceptance.",
-        "planning_est_weight": 0,
-        "planning_tasks": [],
+        "note": "Pilot mapping v2 (Sense + Motion, plus the Community harness planning task). Accepted tasks are candidate evidence, not demo acceptance.",
+        "planning_est_weight": 5,
+        "planning_tasks": [
+          "PROPOSED-NEW-COMMUNITY-019"
+        ],
         "problems": [],
         "progress": {
           "accepted_weight": 86,
@@ -930,13 +930,15 @@
           "credited_tasks": 17,
           "mapped_weight": 86,
           "pct": 100.0,
-          "scope": "all",
+          "scope": "baselined",
           "tasks_after_target": 4,
           "tasks_allocation_unknown": 0
         },
         "readiness_declared": "NOT_ASSESSED",
         "readiness_effective": "NOT_ASSESSED",
-        "ready_blockers": [],
+        "ready_blockers": [
+          "PROPOSED-NEW-COMMUNITY-019 is not baselined"
+        ],
         "tasks": [
           {
             "allocation": "BEFORE_TARGET",
@@ -1411,7 +1413,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-12-06T15:12:18Z",
+  "generated_at": "2026-12-07T02:14:42Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 61,
@@ -3120,12 +3122,12 @@
   ],
   "require_run_verification": true,
   "schedule": {
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "milestones": [
       {
         "accepted": 32,
         "blocking_decisions": [],
-        "days_left": -28,
+        "days_left": -29,
         "execution": "CLOSED",
         "health": "GREEN",
         "milestone": "M0",
@@ -3143,13 +3145,13 @@
       {
         "accepted": 19,
         "blocking_decisions": [],
-        "days_left": 25,
+        "days_left": 24,
         "execution": "IN_PROGRESS",
         "health": "AMBER",
         "milestone": "M1",
         "open_predecessors": [],
         "reasons": [
-          "25 day(s) to target, 47.5% complete (under 75%)"
+          "24 day(s) to target, 47.5% complete (under 75%)"
         ],
         "sequence": "OK",
         "share": 47.5,
@@ -3161,7 +3163,7 @@
       {
         "accepted": 59,
         "blocking_decisions": [],
-        "days_left": 71,
+        "days_left": 70,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M2",
@@ -3181,7 +3183,7 @@
       {
         "accepted": 5,
         "blocking_decisions": [],
-        "days_left": 130,
+        "days_left": 129,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M3",
@@ -3201,7 +3203,7 @@
       {
         "accepted": 0,
         "blocking_decisions": [],
-        "days_left": 176,
+        "days_left": 175,
         "execution": "NOT_STARTED",
         "health": "GREEN",
         "milestone": "M4",
@@ -3219,7 +3221,7 @@
       {
         "accepted": 5,
         "blocking_decisions": [],
-        "days_left": 222,
+        "days_left": 221,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M5",
@@ -3260,7 +3262,7 @@
       {
         "accepted": 9,
         "blocking_decisions": [],
-        "days_left": 283,
+        "days_left": 282,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M7",
@@ -3281,7 +3283,7 @@
       {
         "accepted": 11,
         "blocking_decisions": [],
-        "days_left": 312,
+        "days_left": 311,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M8",
@@ -3302,7 +3304,7 @@
     "next": "M1",
     "overall": {
       "health": "AMBER",
-      "reason": "M1: 25 day(s) to target, 47.5% complete (under 75%)"
+      "reason": "M1: 24 day(s) to target, 47.5% complete (under 75%)"
     },
     "rule": {
       "amber_days": 45,
@@ -3416,7 +3418,7 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 0,
+        "age_hours": 11,
         "ahead_by": 2,
         "changed_files": [
           "status/README.md",
@@ -3434,7 +3436,7 @@
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 0,
+        "age_hours": 11,
         "ahead_by": 4,
         "changed_files": [
           "examples/nexus_edge_demo/README.md",
@@ -3452,7 +3454,7 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 0,
+        "age_hours": 11,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3469,7 +3471,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 0,
+        "age_hours": 11,
         "ahead_by": 6,
         "changed_files": [
           "status/README.md",
@@ -3489,7 +3491,7 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 0,
+        "age_hours": 11,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3506,7 +3508,7 @@
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 0,
+        "age_hours": 11,
         "ahead_by": 6,
         "changed_files": [
           "planning/MILESTONE.md",
@@ -3525,7 +3527,7 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 0,
+        "age_hours": 11,
         "ahead_by": 4,
         "changed_files": [
           "README.md",
@@ -3545,7 +3547,7 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 0,
+        "age_hours": 11,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3636,7 +3638,7 @@
       "GATE-KOS-I3-SAFETY": "CLOSED",
       "GATE-KOS-I4-SAFETY": "CLOSED"
     },
-    "pending_decisions": 2,
+    "pending_decisions": 1,
     "pending_reviews": 0,
     "progress": "247/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
     "progress_pct": 99.2,
@@ -5486,7 +5488,7 @@
         "target_date": "2027-10-14"
       }
     ],
-    "pending_decisions": 2,
+    "pending_decisions": 1,
     "pending_reviews": 0,
     "plan_status": "PROPOSED",
     "program_start": "2026-09-14",

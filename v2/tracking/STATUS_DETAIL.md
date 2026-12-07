@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-06T15:12:18Z (freshness of sources is judged at this time)
+- Generated at: 2026-12-07T02:14:42Z (freshness of sources is judged at this time)
 - Baseline version: 18 (APPROVED)
 - Accepted engineering progress (active baseline only): 99.2% (247/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
 - Execution reported complete: 60/61 tasks (repo-reported; not acceptance)
@@ -33,18 +33,18 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-06T15:12:18Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-07T02:14:42Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | FRESH | 2026-12-06T15:11:56Z (0h ago) | d78a765 | 945dbdb | 2 commit(s) | STATUS_ONLY |
-| COMMUNITY | FRESH | 2026-12-06T15:11:56Z (0h ago) | b3f4c83 | ad8e099 | 4 commit(s) | OTHER FILES (review): examples/nexus_edge_demo/README.md, status/status.json |
-| CORE | FRESH | 2026-12-06T15:11:56Z (0h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | FRESH | 2026-12-06T15:11:56Z (0h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
-| MOTION | FRESH | 2026-12-06T15:11:56Z (0h ago) | 4e53d02 | f48cce9 | 2 commit(s) | STATUS_ONLY |
-| SDK | FRESH | 2026-12-06T15:11:56Z (0h ago) | 3a3f522 | 6191dcb | 6 commit(s) | OTHER FILES (review): planning/MILESTONE.md, status/README.md, status/status.json |
-| SENSE | FRESH | 2026-12-06T15:11:56Z (0h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
-| SKILL | FRESH | 2026-12-06T15:11:56Z (0h ago) | 67a8d1c | 93c64c2 | 2 commit(s) | STATUS_ONLY |
+| CI_DEV_INFRA | FRESH | 2026-12-06T15:11:56Z (11h ago) | d78a765 | 945dbdb | 2 commit(s) | STATUS_ONLY |
+| COMMUNITY | FRESH | 2026-12-06T15:11:56Z (11h ago) | b3f4c83 | ad8e099 | 4 commit(s) | OTHER FILES (review): examples/nexus_edge_demo/README.md, status/status.json |
+| CORE | FRESH | 2026-12-06T15:11:56Z (11h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | FRESH | 2026-12-06T15:11:56Z (11h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
+| MOTION | FRESH | 2026-12-06T15:11:56Z (11h ago) | 4e53d02 | f48cce9 | 2 commit(s) | STATUS_ONLY |
+| SDK | FRESH | 2026-12-06T15:11:56Z (11h ago) | 3a3f522 | 6191dcb | 6 commit(s) | OTHER FILES (review): planning/MILESTONE.md, status/README.md, status/status.json |
+| SENSE | FRESH | 2026-12-06T15:11:56Z (11h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
+| SKILL | FRESH | 2026-12-06T15:11:56Z (11h ago) | 67a8d1c | 93c64c2 | 2 commit(s) | STATUS_ONLY |
 
 ## Workstreams
 
@@ -380,15 +380,13 @@ Open items derived from the program records. Owners and due dates appear only wh
 | # | Item | Why it matters | Recorded owner | Record |
 |---|---|---|---|---|
 | 1 | PD-002: Define P6 LAB & ROBOT reopening criteria | Say who can reopen mechanical work, what safety and mechanical readiness evidence is required, and whether P7 and P8 physical acceptance depend on V2-M6. | Dinesh; due NO_DUE_DATE_RECORDED | v2/planning/PENDING_DECISIONS.md |
-| 2 | M1 schedule health is AMBER | 25 day(s) to target, 47.5% complete (under 75%). 5 open task(s), listed under Open work or in STATUS_DETAIL.md | UNASSIGNED; due NO_DUE_DATE_RECORDED | v2/planning/milestones.json |
+| 2 | M1 schedule health is AMBER | 24 day(s) to target, 47.5% complete (under 75%). 5 open task(s), listed under Open work or in STATUS_DETAIL.md | UNASSIGNED; due NO_DUE_DATE_RECORDED | v2/planning/milestones.json |
 
 ## What changed
 
-Compared with the snapshot generated 2026-12-06T15:06:22Z (recorded 2026-12-06T15:12:18Z). The record is replaced only when a tracked fact changes.
+Compared with the snapshot generated 2026-12-06T15:12:18Z (recorded 2026-12-07T02:14:42Z). The record is replaced only when a tracked fact changes.
 
-- Accepted progress: 249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 247/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)
-- Credited tasks: removed I4-008
-- Warnings: 21 -> 23
+- Pending decisions: 2 -> 1
 
 ## Approved plan by milestone and repository (owner-approved; no credit; not the baseline)
 
@@ -458,7 +456,7 @@ Program start 2026-09-14 and a horizon ending 2027-10-14 are owner-approved (D-0
 | V2-M7 | P7 LIVE & RESULTS | 2027-09-15 | APPROVED | no |
 | V2-M8 | P8 PRODUCTION | 2027-10-14 | APPROVED | no |
 
-Pending: 2 decisions (1 blocking) and 0 reviews. See [PENDING_DECISIONS.md](../planning/PENDING_DECISIONS.md), [PENDING_REVIEWS.md](../planning/PENDING_REVIEWS.md), [V2_MILESTONE_PLAN.md](../planning/V2_MILESTONE_PLAN.md) and the PR approval sequence in [V2_REPO_PLAN.md](../planning/V2_REPO_PLAN.md).
+Pending: 1 decisions (1 blocking) and 0 reviews. See [PENDING_DECISIONS.md](../planning/PENDING_DECISIONS.md), [PENDING_REVIEWS.md](../planning/PENDING_REVIEWS.md), [V2_MILESTONE_PLAN.md](../planning/V2_MILESTONE_PLAN.md) and the PR approval sequence in [V2_REPO_PLAN.md](../planning/V2_REPO_PLAN.md).
 
 ## Dated milestones (approved dates only)
 
@@ -544,12 +542,13 @@ Dependency matrix by repository and repository milestone (derived from the basel
 
 ### SW-DEMO-05 Robotics Runtime (software)
 
-- Mapped baselined scope: 100.0% (86/86 weight)
+- Mapped baselined scope: 100.0% of baselined scope (86/86 weight); 1 required planning tasks, not counted (est. weight 5)
 - Milestone context: target V2-M5 7.9% (5/63 weight, GREEN); upstream V2-M3 7.2% (5/69 weight, GREEN); 4 mapped task(s) allocated after the target milestone
 - Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
 - Execution: NOT_STARTED
-- Note: Pilot mapping (Sense + Motion). Accepted tasks are candidate evidence, not demo acceptance.
-- Mapping: version 1, target V2-M5, upstream V2-M3, approved by D-180, hash 87d6c172bca2b5bbffbbeb34598007d65cc01061ee7b05d2aae44e8f0e3744eb
+- Note: Pilot mapping v2 (Sense + Motion, plus the Community harness planning task). Accepted tasks are candidate evidence, not demo acceptance.
+- Mapping: version 2, target V2-M5, upstream V2-M3, approved by D-203, hash 054cac79fed4c10d53feec6af1922af1c6db617794e894c892d9453e753fee22
+- READY blocker: PROPOSED-NEW-COMMUNITY-019 is not baselined
 
 Dependency matrix by repository and repository milestone (derived from the baseline; AFTER_TARGET means the task is allocated to a program milestone later than the demo's target):
 
@@ -587,6 +586,7 @@ Dependency matrix by repository and repository milestone (derived from the basel
 | KOS-SENSE-009 | Synthetic integration gate | SENSE | V2-M2-SENSE-001 | BEFORE_TARGET | 6 | yes | CURRENT |
 | KOS-SENSE-010 | Regression gate and compatibility suite | SENSE | V2-M2-SENSE-001 | BEFORE_TARGET | 5 | yes | CURRENT |
 | KOS-SENSE-M0-001 | Sense governance and acceptance review | SENSE | V2-M0-SENSE-001 | BEFORE_TARGET | 3 | yes | CURRENT |
+| PROPOSED-NEW-COMMUNITY-019 | planning task | n/a | n/a | n/a | not counted | no | n/a |
 
 ### SW-DEMO-06 Mind / Skill (software)
 

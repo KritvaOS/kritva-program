@@ -403,7 +403,7 @@
       "record_id": "PD-020",
       "record_type": "DECISION",
       "title": "Clarify Control Plane capability ownership, implementation responsibility and the planned repository location in D-144",
-      "status": "PROPOSED",
+      "status": "ACCEPTED",
       "created_at": "2026-11-23",
       "owner": null,
       "decision_authority": "Dinesh",
@@ -417,7 +417,7 @@
           "kritva-connect"
         ]
       },
-      "required_action": "Confirm during V2-M3 planning the repository location and ownership arrangement for the Control Plane. Working direction (D-148, provisional): RaaS owns the capability and its implementation responsibility, and the code is planned for the separate repository recorded in D-144. Before V2-M3 implementation planning, revisit the repository registration, ownership arrangements and dependencies; the Security Owner review of the authorisation boundary is a prerequisite for accepting the authorisation design (KOS-CONNECT-003 stage 2). D-144 is not superseded by this record.",
+      "required_action": "Resolved by D-205: the Enterprise/RaaS programme owns the Control Plane capability and its implementation responsibility (D-148); the implementation stays private there (D-156), so the repository planned in D-144 is not created under this program; the public contract is KritvaOS/kritva-control-plane-api (D-162). Approval of the public API contract is a separate decision, not given by D-205. D-144 is not superseded by this record.",
       "blocking": false,
       "blocks": [],
       "evidence_refs": [
@@ -426,7 +426,7 @@
         "D-148"
       ],
       "supersedes": [],
-      "approval_ref": null,
+      "approval_ref": "D-205",
       "source": "Connect planning review, 2026-11-23; working direction recorded in D-148"
     },
     {
