@@ -40,7 +40,9 @@ class Records(unittest.TestCase):
                 self.assertTrue(m["target_date"] and m["approval"] and "D-076" in m["approval"], m["id"])
             self.assertNotEqual(m["id"] == "V2-M6" and m["schedule_status"], "APPROVED")
             self.assertIsNone(m["owner"])
-            if m["id"] != "V2-M0":  # V2-M0 closed by D-118
+            if m["id"] == "V2-M1":  # Owner-approved closure record
+                self.assertEqual(m["closure_record"], "v2/milestones/V2-M1/COMPLETION_RECORD.md")
+            elif m["id"] != "V2-M0":  # V2-M0 closed by D-118
                 self.assertIsNone(m["closure_record"])
 
     def test_no_placeholder_tasks_and_no_weights(self):

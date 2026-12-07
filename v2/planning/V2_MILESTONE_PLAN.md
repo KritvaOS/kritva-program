@@ -44,7 +44,7 @@ Exit conditions:
 
 ### V2-M1 P1 STUDIO
 
-Target: 2026-12-31; schedule status APPROVED; owner UNASSIGNED; closure record none.
+Target: 2026-12-31; schedule status APPROVED; owner UNASSIGNED; closure record v2/milestones/V2-M1/COMPLETION_RECORD.md.
 
 Exit conditions:
 

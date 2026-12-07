@@ -36,7 +36,7 @@ class Alignment(unittest.TestCase):
         self.assertEqual(r["KOS-I2"]["program_milestone"], "-")
         self.assertEqual(r["V2-M1-SENSE-001"]["class"], "V2_REPO")
         self.assertEqual(r["V2-M1-SENSE-001"]["program_milestone"], "V2-M1")
-        self.assertEqual(r["V2-M1-SENSE-001"]["closure"], "none")
+        self.assertEqual(r["V2-M1-SENSE-001"]["closure"], "v2/milestones/V2-M1/COMPLETION_RECORD.md")
 
     def test_planned_repo_milestones_have_zero_tasks_and_no_warning(self):
         base, by = base_and_rollup()
