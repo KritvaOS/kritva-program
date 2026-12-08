@@ -13478,6 +13478,21 @@
       ],
       "rationale": "Carry forward onto baseline v19 (D-220); same evidence commits, no new judgement",
       "supersedes": "A785"
+    },
+    {
+      "approval_id": "A847",
+      "task_id": "PROPOSED-NEW-COMMUNITY-002",
+      "baseline_version": 19,
+      "source_repo": "KritvaOS/kritvaos-community",
+      "source_commit": "31044d10cdbab9364a61930f7323e0a25360746d",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-12-08T18:41:58Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritvaos-community/actions/runs/48120927286"
+      ],
+      "rationale": "AC-001 to AC-008 met per REVIEW.md at 31044d1; accepted in D-218; KritvaOS CI run 48120927286 PASS"
     }
   ]
 }
