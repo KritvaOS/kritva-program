@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-08T03:09:13Z (freshness of sources is judged at this time)
+- Generated at: 2026-12-08T17:57:06Z (freshness of sources is judged at this time)
 - Baseline version: 18 (APPROVED)
 - Accepted engineering progress (active baseline only): 100.0% (249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
 - Execution reported complete: 61/61 tasks (repo-reported; not acceptance)
@@ -33,18 +33,18 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-08T03:09:13Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-08T17:57:06Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | WARN | 2026-12-07T02:26:22Z (24h ago) | 4556408 | 01007c9 | 2 commit(s) | STATUS_ONLY |
-| COMMUNITY | WARN | 2026-12-07T02:26:22Z (24h ago) | 0b85b11 | 210f312 | 2 commit(s) | STATUS_ONLY |
-| CORE | WARN | 2026-12-07T02:26:22Z (24h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | WARN | 2026-12-07T02:26:22Z (24h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
-| MOTION | WARN | 2026-12-07T02:26:22Z (24h ago) | 5fd4d15 | f48cce9 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/TASKS.md, status/status.json |
-| SDK | WARN | 2026-12-07T02:26:22Z (24h ago) | 3c85112 | 6191dcb | 8 commit(s) | OTHER FILES (review): planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, planning/TASKS.md, planning/milestones/V2-M4-SDK-001/MILESTONE.md |
-| SENSE | WARN | 2026-12-07T02:26:22Z (24h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
-| SKILL | WARN | 2026-12-07T02:26:22Z (24h ago) | 67a8d1c | 93c64c2 | 2 commit(s) | STATUS_ONLY |
+| CI_DEV_INFRA | WARN | 2026-12-07T02:26:22Z (39h ago) | 4556408 | 01007c9 | 2 commit(s) | STATUS_ONLY |
+| COMMUNITY | WARN | 2026-12-07T02:26:22Z (39h ago) | 0b85b11 | 210f312 | 2 commit(s) | STATUS_ONLY |
+| CORE | WARN | 2026-12-07T02:26:22Z (39h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | WARN | 2026-12-07T02:26:22Z (39h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
+| MOTION | WARN | 2026-12-07T02:26:22Z (39h ago) | 5fd4d15 | f48cce9 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/TASKS.md, status/status.json |
+| SDK | WARN | 2026-12-07T02:26:22Z (39h ago) | 3c85112 | 6191dcb | 8 commit(s) | OTHER FILES (review): planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, planning/TASKS.md, planning/milestones/V2-M4-SDK-001/MILESTONE.md |
+| SENSE | WARN | 2026-12-07T02:26:22Z (39h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
+| SKILL | WARN | 2026-12-07T02:26:22Z (39h ago) | 67a8d1c | 93c64c2 | 2 commit(s) | STATUS_ONLY |
 
 ## Workstreams
 
@@ -312,11 +312,11 @@ Approved plan rows (no credit). Weights are planning estimates. Status is the ex
 
 | Milestone | Repository | Task | Title | Weight | Status |
 |---|---|---|---|---|---|
-| M1 | Community | PROPOSED-NEW-COMMUNITY-002 | Cross-capability architecture documentation | 4 | NOT_STARTED |
+| M1 | Community | PROPOSED-NEW-COMMUNITY-002 | Cross-capability architecture documentation | 4 | COMPLETE |
 | M1 | Community | PROPOSED-NEW-COMMUNITY-018-01 | Capability contract inventory and compatibility matrix | 4 | NOT_STARTED |
 | M1 | Community | PROPOSED-NEW-COMMUNITY-018-02 | Automated version and pin compatibility checks | 4 | NOT_STARTED |
 | M1 | Skill | KOS-SKILL-001 | Skill foundational contract and capability integration | 5 | IN_PROGRESS |
-| M1 | Studio | PROPOSED-NEW-STUDIO-001 | Studio scope and architecture | 4 | NOT_STARTED |
+| M1 | Studio | PROPOSED-NEW-STUDIO-001 | Studio scope and architecture | 4 | COMPLETE |
 | M2 | Core | PROPOSED-NEW-CORE-002 | Core build and artifact integration | 5 | NOT_STARTED |
 | M2 | Community | PROPOSED-NEW-COMMUNITY-003-01 | Build artifact handoff specification and metadata | 4 | NOT_STARTED |
 | M2 | Community | PROPOSED-NEW-COMMUNITY-003-02 | Reproducible integration build and artifact hash | 5 | NOT_STARTED |

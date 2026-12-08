@@ -106,7 +106,7 @@ Titles and execution statuses are register-friendly summaries. Before relying on
 | PLANNING_TASK | PROPOSED-NEW-PROGRAM-002 | Program | M8 | Production governance and release readiness |  | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: none |
 | PLANNING_TASK | PROPOSED-NEW-CORE-002 | Core | M2 | Core build and artifact integration |  | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: none |
 | PLANNING_TASK | PROPOSED-NEW-CORE-003 | Core | M8 | Core release and security review |  | 6 | 5 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-CORE-002 |
-| PLANNING_TASK | PROPOSED-NEW-COMMUNITY-002 | Community | M1 | Cross-capability architecture documentation |  | 4 | 3 | 5 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: none |
+| PLANNING_TASK | PROPOSED-NEW-COMMUNITY-002 | Community | M1 | Cross-capability architecture documentation |  | 4 | 3 | 5 | APPROVED_PLAN | COMPLETE | 0 | true | PROPOSED: none |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-006 | Community | M3 | Control Plane service conformance |  | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-005-02 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-015 | Community | M7 | Live and results public documentation |  | 3 | 2 | 4 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-014-02 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-017 | Community | M8 | Community release and security review |  | 6 | 5 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-016-02 |
@@ -246,7 +246,7 @@ Three planning rows added by D-170 for the kritva-studio tasks KOS-STUDIO-001, 0
 
 | record_type | id | repo | milestone | title | parent_id | weight_point | low | high | plan_state | execution_status | credit | counted | dependencies |
 |---|---|---|---|---|---|---:|---:|---:|---|---|---:|---|---|
-| PLANNING_TASK | PROPOSED-NEW-STUDIO-001 | Studio | M1 | Studio scope and architecture |  | 4 | 3 | 5 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: none |
+| PLANNING_TASK | PROPOSED-NEW-STUDIO-001 | Studio | M1 | Studio scope and architecture |  | 4 | 3 | 5 | APPROVED_PLAN | COMPLETE | 0 | true | PROPOSED: none |
 | PLANNING_TASK | PROPOSED-NEW-STUDIO-002 | Studio | M2 | Workspace and project lifecycle |  | 5 | 4 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-STUDIO-001 |
 | PLANNING_TASK | PROPOSED-NEW-STUDIO-003 | Studio | M3 | Capability discovery and integration (conditional on approved contracts and the SDK boundary; unapproved capabilities stay blocked or deferred) |  | 5 | 4 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-STUDIO-001 |
 
