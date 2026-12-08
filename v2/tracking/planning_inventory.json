@@ -596,16 +596,16 @@
       "credit_eligible": false,
       "source": {
         "repo": "KritvaOS/kritva-studio",
-        "commit": "f285e13bad396be2bd7b35b6ce221d4866962ec0",
+        "commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
         "path": "planning/TASKS.md",
-        "sha256": "89974fb15087a26216b6a4e4448cb3712404ac5edf4a8fadc83500c278ad9727"
+        "sha256": "9c8167492dc291d19cd4248232ce0d9bcd59b3b60947aeddc89448b08653334e"
       },
       "tasks": [
         {
           "task_id": "KOS-STUDIO-001",
           "title": "Studio scope and architecture",
           "recorded_status": "NOT_RECORDED",
-          "status_authority": "Studio owner (Dinesh); the source labels the task APPROVED_PLAN (owner approval of the plan and architecture direction, 2026-11-29, D-171); not a program acceptance"
+          "status_authority": "Studio owner (Dinesh); the source labels the task COMPLETE with program acceptance pending (plan and architecture direction approved 2026-11-29, D-171; evidence in planning/tasks/KOS-STUDIO-001/EVIDENCE.md); see the KOS-STUDIO-001 acceptance record in DECISIONS.md"
         },
         {
           "task_id": "KOS-STUDIO-002",

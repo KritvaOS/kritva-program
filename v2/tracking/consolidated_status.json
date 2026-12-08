@@ -1413,7 +1413,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-12-08T03:09:13Z",
+  "generated_at": "2026-12-08T17:57:06Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 61,
@@ -2637,7 +2637,7 @@
         "id": "PROPOSED-NEW-COMMUNITY-002",
         "milestone": "M1",
         "repo": "Community",
-        "status": "NOT_STARTED",
+        "status": "COMPLETE",
         "title": "Cross-capability architecture documentation",
         "weight": 4
       },
@@ -3021,7 +3021,7 @@
         "id": "PROPOSED-NEW-STUDIO-001",
         "milestone": "M1",
         "repo": "Studio",
-        "status": "NOT_STARTED",
+        "status": "COMPLETE",
         "title": "Studio scope and architecture",
         "weight": 4
       },
@@ -3427,7 +3427,7 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 24,
+        "age_hours": 39,
         "ahead_by": 2,
         "changed_files": [
           "status/README.md",
@@ -3445,7 +3445,7 @@
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 24,
+        "age_hours": 39,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3462,7 +3462,7 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 24,
+        "age_hours": 39,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3479,7 +3479,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 24,
+        "age_hours": 39,
         "ahead_by": 6,
         "changed_files": [
           "status/README.md",
@@ -3499,7 +3499,7 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 24,
+        "age_hours": 39,
         "ahead_by": 4,
         "changed_files": [
           "planning/MILESTONE.md",
@@ -3518,7 +3518,7 @@
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 24,
+        "age_hours": 39,
         "ahead_by": 8,
         "changed_files": [
           "planning/CHANGELOG.md",
@@ -3548,7 +3548,7 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 24,
+        "age_hours": 39,
         "ahead_by": 4,
         "changed_files": [
           "README.md",
@@ -3568,7 +3568,7 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 24,
+        "age_hours": 39,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"

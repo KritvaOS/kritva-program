@@ -2,7 +2,7 @@
 
 # Kritva Program Status (generated)
 
-Snapshot generated 2026-12-08T03:09:13Z from committed data. Baseline v18 (APPROVED). Validation: 0 error(s), 21 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
+Snapshot generated 2026-12-08T17:57:06Z from committed data. Baseline v18 (APPROVED). Validation: 0 error(s), 21 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
 
 Views are snapshots of the records, not approvals, schedule commitments or forecasts. Progress is one weight-based figure; estimated effort and repository readiness are reported separately and are not mixed into it.
 
@@ -115,14 +115,14 @@ M1 is the earliest milestone with open tasks: 19 of 40 weight accepted, 9 tasks 
 
 | Repository | Task | Title | Weight | Status |
 |---|---|---|---|---|
-| Community | PROPOSED-NEW-COMMUNITY-002 | Cross-capability architecture documentation | 4 | NOT_STARTED |
+| Community | PROPOSED-NEW-COMMUNITY-002 | Cross-capability architecture documentation | 4 | COMPLETE |
 | Community | PROPOSED-NEW-COMMUNITY-018-01 | Capability contract inventory and compatibility matrix | 4 | NOT_STARTED |
 | Community | PROPOSED-NEW-COMMUNITY-018-02 | Automated version and pin compatibility checks | 4 | NOT_STARTED |
 | Sense | KOS-SENSE-001 | Sense architecture and data contract | 5 | COMPLETE (credited) |
 | Mind | KOS-MIND-001 | Mind foundational contract and schema work | 5 | COMPLETE (credited) |
 | Motion | KOS-MOTION-001 | Motion command and state contract | 5 | COMPLETE (credited) |
 | Skill | KOS-SKILL-001 | Skill foundational contract and capability integration | 5 | IN_PROGRESS |
-| Studio | PROPOSED-NEW-STUDIO-001 | Studio scope and architecture | 4 | NOT_STARTED |
+| Studio | PROPOSED-NEW-STUDIO-001 | Studio scope and architecture | 4 | COMPLETE |
 | Sdk | KOS-SDK-001 | Python-first SDK architecture and developer API design | 4 | COMPLETE (credited) |
 
 Weights add up to 40. Every milestone's tasks are listed in [STATUS_DETAIL.md](STATUS_DETAIL.md).
