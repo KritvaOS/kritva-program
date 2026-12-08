@@ -149,10 +149,10 @@ Rows: PRE_V2 5, V2_REPO 51.
 | V2-M0-PROGRAM-001 | V2_REPO | V2-M0 | CI_DEV_INFRA | PROPOSED | 4 | 4 | 15 | 15 | v2/milestones/V2-M0/COMPLETION_RECORD.md |
 | V2-M0-SENSE-001 | V2_REPO | V2-M0 | SENSE | PROPOSED | 1 | 1 | 3 | 3 | v2/milestones/V2-M0/COMPLETION_RECORD.md |
 | V2-M0-SKILL-001 | V2_REPO | V2-M0 | SKILL | PROPOSED | 1 | 1 | 3 | 3 | v2/milestones/V2-M0/COMPLETION_RECORD.md |
-| V2-M1-MIND-001 | V2_REPO | V2-M1 | MIND | PROPOSED | 1 | 1 | 5 | 5 | none |
-| V2-M1-MOTION-001 | V2_REPO | V2-M1 | MOTION | PROPOSED | 1 | 1 | 5 | 5 | none |
-| V2-M1-SDK-001 | V2_REPO | V2-M1 | SDK | PROPOSED | 1 | 1 | 4 | 4 | none |
-| V2-M1-SENSE-001 | V2_REPO | V2-M1 | SENSE | PROPOSED | 1 | 1 | 5 | 5 | none |
+| V2-M1-MIND-001 | V2_REPO | V2-M1 | MIND | PROPOSED | 1 | 1 | 5 | 5 | v2/milestones/V2-M1/COMPLETION_RECORD.md |
+| V2-M1-MOTION-001 | V2_REPO | V2-M1 | MOTION | PROPOSED | 1 | 1 | 5 | 5 | v2/milestones/V2-M1/COMPLETION_RECORD.md |
+| V2-M1-SDK-001 | V2_REPO | V2-M1 | SDK | PROPOSED | 1 | 1 | 4 | 4 | v2/milestones/V2-M1/COMPLETION_RECORD.md |
+| V2-M1-SENSE-001 | V2_REPO | V2-M1 | SENSE | PROPOSED | 1 | 1 | 5 | 5 | v2/milestones/V2-M1/COMPLETION_RECORD.md |
 | V2-M2-MOTION-001 | V2_REPO | V2-M2 | MOTION | CLOSED | 1 | 1 | 5 | 5 | none |
 | V2-M2-MOTION-002 | V2_REPO | V2-M2 | MOTION | CLOSED | 1 | 1 | 8 | 8 | none |
 | V2-M2-MOTION-003 | V2_REPO | V2-M2 | MOTION | CLOSED | 1 | 1 | 6 | 6 | none |
@@ -164,9 +164,9 @@ Rows: PRE_V2 5, V2_REPO 51.
 | V2-M7-SENSE-001 | V2_REPO | V2-M7 | SENSE | PROPOSED | 2 | 2 | 9 | 9 | none |
 | V2-M8-SENSE-001 | V2_REPO | V2-M8 | SENSE | CLOSED | 2 | 2 | 11 | 11 | none |
 | V2-M0-COMMUNITY-001 | V2_REPO | V2-M0 | COMMUNITY | PROPOSED | 0 | 0 | - | - | v2/milestones/V2-M0/COMPLETION_RECORD.md |
-| V2-M1-COMMUNITY-001 | V2_REPO | V2-M1 | COMMUNITY | PROPOSED | 0 | 0 | - | - | none |
-| V2-M1-SKILL-001 | V2_REPO | V2-M1 | SKILL | PROPOSED | 0 | 0 | - | - | none |
-| V2-M1-STUDIO-001 | V2_REPO | V2-M1 | STUDIO | PROPOSED | 0 | 0 | - | - | none |
+| V2-M1-COMMUNITY-001 | V2_REPO | V2-M1 | COMMUNITY | PROPOSED | 0 | 0 | - | - | v2/milestones/V2-M1/COMPLETION_RECORD.md |
+| V2-M1-SKILL-001 | V2_REPO | V2-M1 | SKILL | PROPOSED | 0 | 0 | - | - | v2/milestones/V2-M1/COMPLETION_RECORD.md |
+| V2-M1-STUDIO-001 | V2_REPO | V2-M1 | STUDIO | PROPOSED | 0 | 0 | - | - | v2/milestones/V2-M1/COMPLETION_RECORD.md |
 | V2-M2-CORE-001 | V2_REPO | V2-M2 | CORE | PROPOSED | 0 | 0 | - | - | none |
 | V2-M2-MIND-001 | V2_REPO | V2-M2 | MIND | PROPOSED | 0 | 0 | - | - | none |
 | V2-M2-SIM-001 | V2_REPO | V2-M2 | SIM | PROPOSED | 0 | 0 | - | - | none |
@@ -375,7 +375,6 @@ Open items derived from the program records. Owners and due dates appear only wh
 | # | Item | Why it matters | Recorded owner | Record |
 |---|---|---|---|---|
 | 1 | PD-002: Define P6 LAB & ROBOT reopening criteria | Say who can reopen mechanical work, what safety and mechanical readiness evidence is required, and whether P7 and P8 physical acceptance depend on V2-M6. | Dinesh; due NO_DUE_DATE_RECORDED | v2/planning/PENDING_DECISIONS.md |
-| 2 | M1 schedule health is AMBER | 24 day(s) to target, 47.5% complete (under 75%). 5 open task(s), listed under Open work or in STATUS_DETAIL.md | UNASSIGNED; due NO_DUE_DATE_RECORDED | v2/planning/milestones.json |
 
 ## What changed
 
@@ -444,7 +443,7 @@ Program start 2026-09-14 and a horizon ending 2027-10-14 are owner-approved (D-0
 | Milestone | Phase | Target | Schedule status | Closed |
 |---|---|---|---|---|
 | V2-M0 | P0 FOUNDATION | 2026-11-08 | APPROVED | yes |
-| V2-M1 | P1 STUDIO | 2026-12-31 | APPROVED | no |
+| V2-M1 | P1 STUDIO | 2026-12-31 | APPROVED | yes |
 | V2-M2 | P2 BUILD & ARTIFACT | 2027-02-15 | APPROVED | no |
 | V2-M3 | P3 CONTROL PLANE | 2027-04-15 | APPROVED | no |
 | V2-M4 | P4 BOOKING & COMMERCIAL | 2027-05-31 | APPROVED | no |
@@ -498,7 +497,7 @@ Source: v2/tracking/demo_register.json. Each mapping is an owner-approved record
 ### SW-DEMO-02 SDK / Build (software)
 
 - Mapped baselined scope: 100.0% (23/23 weight)
-- Milestone context: target V2-M2 52.7% (59/112 weight, GREEN); upstream V2-M1 47.5% (19/40 weight, AMBER); 1 mapped task(s) allocated after the target milestone
+- Milestone context: target V2-M2 52.7% (59/112 weight, GREEN); upstream V2-M1 47.5% (19/40 weight, GREEN); 1 mapped task(s) allocated after the target milestone
 - Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
 - Execution: NOT_STARTED
 - Note: Pilot mapping (SDK / Build). Accepted tasks are candidate evidence, not demo acceptance.

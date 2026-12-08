@@ -630,8 +630,8 @@
           "upstream": [
             {
               "accepted": 19,
-              "execution": "IN_PROGRESS",
-              "health": "AMBER",
+              "execution": "CLOSED",
+              "health": "GREEN",
               "known": true,
               "milestone": "V2-M1",
               "share": 47.5,
@@ -1567,7 +1567,7 @@
     {
       "accepted_weight": 5,
       "class": "V2_REPO",
-      "closure": "none",
+      "closure": "v2/milestones/V2-M1/COMPLETION_RECORD.md",
       "credited": 1,
       "milestone": "V2-M1-MIND-001",
       "program_milestone": "V2-M1",
@@ -1579,7 +1579,7 @@
     {
       "accepted_weight": 5,
       "class": "V2_REPO",
-      "closure": "none",
+      "closure": "v2/milestones/V2-M1/COMPLETION_RECORD.md",
       "credited": 1,
       "milestone": "V2-M1-MOTION-001",
       "program_milestone": "V2-M1",
@@ -1591,7 +1591,7 @@
     {
       "accepted_weight": 4,
       "class": "V2_REPO",
-      "closure": "none",
+      "closure": "v2/milestones/V2-M1/COMPLETION_RECORD.md",
       "credited": 1,
       "milestone": "V2-M1-SDK-001",
       "program_milestone": "V2-M1",
@@ -1603,7 +1603,7 @@
     {
       "accepted_weight": 5,
       "class": "V2_REPO",
-      "closure": "none",
+      "closure": "v2/milestones/V2-M1/COMPLETION_RECORD.md",
       "credited": 1,
       "milestone": "V2-M1-SENSE-001",
       "program_milestone": "V2-M1",
@@ -1747,7 +1747,7 @@
     {
       "accepted_weight": null,
       "class": "V2_REPO",
-      "closure": "none",
+      "closure": "v2/milestones/V2-M1/COMPLETION_RECORD.md",
       "credited": 0,
       "milestone": "V2-M1-COMMUNITY-001",
       "program_milestone": "V2-M1",
@@ -1759,7 +1759,7 @@
     {
       "accepted_weight": null,
       "class": "V2_REPO",
-      "closure": "none",
+      "closure": "v2/milestones/V2-M1/COMPLETION_RECORD.md",
       "credited": 0,
       "milestone": "V2-M1-SKILL-001",
       "program_milestone": "V2-M1",
@@ -1771,7 +1771,7 @@
     {
       "accepted_weight": null,
       "class": "V2_REPO",
-      "closure": "none",
+      "closure": "v2/milestones/V2-M1/COMPLETION_RECORD.md",
       "credited": 0,
       "milestone": "V2-M1-STUDIO-001",
       "program_milestone": "V2-M1",
@@ -3163,12 +3163,12 @@
         "accepted": 19,
         "blocking_decisions": [],
         "days_left": 24,
-        "execution": "IN_PROGRESS",
-        "health": "AMBER",
+        "execution": "CLOSED",
+        "health": "GREEN",
         "milestone": "M1",
         "open_predecessors": [],
         "reasons": [
-          "24 day(s) to target, 47.5% complete (under 75%)"
+          "closed"
         ],
         "sequence": "OK",
         "share": 47.5,
@@ -3184,18 +3184,14 @@
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M2",
-        "open_predecessors": [
-          "M1"
-        ],
+        "open_predecessors": [],
         "reasons": [],
-        "sequence": "WAIVED",
+        "sequence": "OK",
         "share": 52.67857142857143,
         "target_date": "2027-02-15",
         "title": "BUILD & ARTIFACT",
         "total": 112,
-        "waiver": [
-          "D-112"
-        ]
+        "waiver": []
       },
       {
         "accepted": 5,
@@ -3318,10 +3314,10 @@
         ]
       }
     ],
-    "next": "M1",
+    "next": "M2",
     "overall": {
-      "health": "AMBER",
-      "reason": "M1: 24 day(s) to target, 47.5% complete (under 75%)"
+      "health": "GREEN",
+      "reason": "no evaluated condition fired"
     },
     "rule": {
       "amber_days": 45,
@@ -3352,14 +3348,10 @@
         "M1"
       ],
       "milestone": "M2",
-      "open_predecessors": [
-        "M1"
-      ],
+      "open_predecessors": [],
       "started": true,
-      "status": "WAIVED",
-      "waiver": [
-        "D-112"
-      ]
+      "status": "OK",
+      "waiver": []
     },
     {
       "depends_on": [
@@ -5458,7 +5450,7 @@
         "target_date": "2026-11-08"
       },
       {
-        "closed": false,
+        "closed": true,
         "id": "V2-M1",
         "phase": "P1 STUDIO",
         "schedule_status": "APPROVED",
