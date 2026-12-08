@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-07T02:59:57Z (freshness of sources is judged at this time)
+- Generated at: 2026-12-08T02:39:44Z (freshness of sources is judged at this time)
 - Baseline version: 18 (APPROVED)
 - Accepted engineering progress (active baseline only): 100.0% (249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
 - Execution reported complete: 61/61 tasks (repo-reported; not acceptance)
@@ -33,18 +33,18 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-07T02:59:57Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-08T02:39:44Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | FRESH | 2026-12-07T02:26:22Z (0h ago) | 4556408 | 01007c9 | 2 commit(s) | STATUS_ONLY |
-| COMMUNITY | FRESH | 2026-12-07T02:26:22Z (0h ago) | 0b85b11 | 210f312 | 2 commit(s) | STATUS_ONLY |
-| CORE | FRESH | 2026-12-07T02:26:22Z (0h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | FRESH | 2026-12-07T02:26:22Z (0h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
-| MOTION | FRESH | 2026-12-07T02:26:22Z (0h ago) | 5fd4d15 | f48cce9 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/TASKS.md, status/status.json |
-| SDK | FRESH | 2026-12-07T02:26:22Z (0h ago) | 3c85112 | 6191dcb | 8 commit(s) | OTHER FILES (review): planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, planning/TASKS.md, planning/milestones/V2-M4-SDK-001/MILESTONE.md |
-| SENSE | FRESH | 2026-12-07T02:26:22Z (0h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
-| SKILL | FRESH | 2026-12-07T02:26:22Z (0h ago) | 67a8d1c | 93c64c2 | 2 commit(s) | STATUS_ONLY |
+| CI_DEV_INFRA | WARN | 2026-12-07T02:26:22Z (24h ago) | 4556408 | 01007c9 | 2 commit(s) | STATUS_ONLY |
+| COMMUNITY | WARN | 2026-12-07T02:26:22Z (24h ago) | 0b85b11 | 210f312 | 2 commit(s) | STATUS_ONLY |
+| CORE | WARN | 2026-12-07T02:26:22Z (24h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | WARN | 2026-12-07T02:26:22Z (24h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
+| MOTION | WARN | 2026-12-07T02:26:22Z (24h ago) | 5fd4d15 | f48cce9 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/TASKS.md, status/status.json |
+| SDK | WARN | 2026-12-07T02:26:22Z (24h ago) | 3c85112 | 6191dcb | 8 commit(s) | OTHER FILES (review): planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, planning/TASKS.md, planning/milestones/V2-M4-SDK-001/MILESTONE.md |
+| SENSE | WARN | 2026-12-07T02:26:22Z (24h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
+| SKILL | WARN | 2026-12-07T02:26:22Z (24h ago) | 67a8d1c | 93c64c2 | 2 commit(s) | STATUS_ONLY |
 
 ## Workstreams
 
@@ -472,7 +472,7 @@ Order only. Start and end dates, durations and percent complete are TBD in [v2/R
 | Warnings | 21 |
 | Workstreams registered / baselined | 26 / 8 |
 | Workstreams with no status source (UNVERIFIED) | 18 |
-| Source freshness | FRESH 8 |
+| Source freshness | WARN 8 |
 
 No status source, so no evidence and no credit (not zero progress): ACTUATION_CONTROLS, ACT_EMB, ACT_INT, ACT_L, ACT_M, ACT_S, CONNECT, CONTROL_PLANE, CONTROL_PLANE_API, DEVICE_ENDPOINT, EDUCATION_APPLICATIONS, ELECTRICAL_POWER, INTEGRATION_SOFTWARE_VALIDATION, MANUFACTURING_FLEET, MECHANICAL, NEXUS_EDGE, SIM, STUDIO.
 
