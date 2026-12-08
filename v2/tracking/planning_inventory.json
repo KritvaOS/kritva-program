@@ -635,22 +635,22 @@
       "credit_eligible": false,
       "source": {
         "repo": "KritvaOS/kritva-sim",
-        "commit": "4df3a9c32dd60479aac37cc09900dfcce73f50d9",
+        "commit": "2f1f4ad70b44dac10f3ee5700f211f172bb936d2",
         "path": "planning/TASKS.md",
-        "sha256": "ec0fee1e09381e12684e8b337ce1aaaebe7f31943aa99f5b3402f79f0e50cff8"
+        "sha256": "817dea0ac31732a904cdc12e34691e300fa4072ef88abe7a68d9db76d76cff19"
       },
       "tasks": [
         {
           "task_id": "KOS-SIM-001",
           "title": "Inventory existing simulation assets and define ownership boundaries",
           "recorded_status": "NOT_RECORDED",
-          "status_authority": "SIM task register labels PROPOSED; no execution status or program acceptance recorded"
+          "status_authority": "SIM task register labels ACCEPTED (owner accepted 2026-12-08, see the KOS-SIM-001 acceptance record in DECISIONS.md); no program credit or baseline weight recorded"
         },
         {
           "task_id": "KOS-SIM-002",
           "title": "Define portable scenario and replay record contract",
           "recorded_status": "NOT_RECORDED",
-          "status_authority": "SIM task register labels PROPOSED; no execution status or program acceptance recorded"
+          "status_authority": "SIM task register labels ACCEPTED (owner accepted 2026-12-08, see the KOS-SIM-002 acceptance record in DECISIONS.md); no program credit or baseline weight recorded"
         },
         {
           "task_id": "KOS-SIM-003",
