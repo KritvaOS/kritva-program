@@ -602,12 +602,6 @@
       },
       "tasks": [
         {
-          "task_id": "KOS-STUDIO-001",
-          "title": "Studio scope and architecture",
-          "recorded_status": "NOT_RECORDED",
-          "status_authority": "Studio owner (Dinesh); the source labels the task COMPLETE with program acceptance pending (plan and architecture direction approved 2026-11-29, D-171; evidence in planning/tasks/KOS-STUDIO-001/EVIDENCE.md); see the KOS-STUDIO-001 acceptance record in DECISIONS.md"
-        },
-        {
           "task_id": "KOS-STUDIO-002",
           "title": "Workspace and project lifecycle",
           "recorded_status": "NOT_RECORDED",

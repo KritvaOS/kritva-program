@@ -33,18 +33,19 @@ D-151 re-homed six D-109 SDK rows from Community to the SDK repository (IDs and 
 
 | Subset | Rows | Point | Low | High |
 |---|---:|---:|---:|---:|
-| Original planning rows | 20 | 107 | 84 | 131 |
-| Approved child rows | 26 | 121 | 95 | 147 |
+| Original planning rows | 18 | 98 | 77 | 120 |
+| Approved child rows | 24 | 113 | 89 | 137 |
 | New SDK planning rows (D-153) | 5 | 25 | 18 | 33 |
-| New Studio planning rows (D-170) | 3 | 14 | 11 | 19 |
+| New Studio planning rows (D-170) | 2 | 10 | 8 | 14 |
 | New Community planning row (D-201) | 1 | 5 | 4 | 6 |
-| Counted planning register | 55 | 272 | 212 | 336 |
+| Counted planning register | 50 | 251 | 196 | 310 |
 | Retired parents (not counted) | 14 | - | - | - |
 | Moved to the baseline in v11 (D-117, not counted) | 10 | 34 | 24 | 44 |
 | Of those, descoped and removed from baseline v12 (D-119, not counted) | 1 | 2 | 1 | 3 |
 | Moved to the baseline in v13 (D-125, not counted) | 1 | 5 | 4 | 6 |
 | Moved to the baseline in v16 (D-155, not counted) | 4 | 18 | 14 | 23 |
 | Moved to the baseline in v17 (D-161, not counted) | 1 | 5 | 4 | 6 |
+| Moved to the baseline in v19 (D-220, not counted) | 5 | 21 | 16 | 26 |
 
 V2 baseline (v11, once frozen) is separate: 101 V2 weight, 54 accepted, 23 task rows, because the ten M0 rows above moved from this register into the baseline (D-117). Total plan weight 101 + 241 = 342 [280-405], unchanged by the move; baseline v12 (D-119) then removes the descoped Community task (weight 2), so the V2 baseline is 99 and the total 99 + 241 = 340; provisional accepted share 54/342 = 15.8% [13.3-19.3%]. These measures are never blended with the historical 155/171 (90.64%, PRE_V2 plus V2).
 
@@ -53,14 +54,14 @@ V2 baseline (v11, once frozen) is separate: 101 V2 weight, 54 accepted, 23 task 
 | Milestone | Rows | Point | Low | High | V2 baseline | Accepted |
 |---|---:|---:|---:|---:|---:|---:|
 | M0 | 0 | 0 | 0 | 0 | 32 | 0 |
-| M1 | 5 | 21 | 16 | 26 | 19 | 10 |
+| M1 | 0 | 0 | 0 | 0 | 40 | 10 |
 | M2 | 11 | 53 | 42 | 65 | 46 | 19 |
 | M3 | 13 | 64 | 48 | 83 | 5 | 0 |
 | M4 | 4 | 18 | 14 | 22 | 0 | 0 |
 | M5 | 11 | 58 | 45 | 71 | 5 | 5 |
 | M7 | 4 | 17 | 13 | 21 | 9 | 9 |
 | M8 | 7 | 41 | 34 | 48 | 11 | 11 |
-| Total | 55 | 272 | 212 | 336 | 127 | 54 |
+| Total | 50 | 251 | 196 | 310 | 148 | 54 |
 
 M6 is excluded (HOLD). M4 reuses the ID as Developer Experience and Ecosystem.
 
@@ -84,14 +85,14 @@ Milestone titles used by this plan (status views show these titles). Booking and
 |---|---:|---:|---:|---:|
 | Program | 1 | 5 | 4 | 6 |
 | Core | 2 | 11 | 9 | 13 |
-| Community | 23 | 107 | 84 | 130 |
+| Community | 20 | 95 | 75 | 115 |
 | Sense | 0 | 0 | 0 | 0 |
 | Mind | 8 | 45 | 35 | 55 |
 | Motion | 2 | 12 | 10 | 14 |
-| Skill | 5 | 26 | 20 | 33 |
+| Skill | 4 | 21 | 16 | 27 |
 | SDK | 9 | 43 | 32 | 55 |
-| Studio | 5 | 23 | 18 | 30 |
-| Total | 55 | 272 | 212 | 336 |
+| Studio | 4 | 19 | 15 | 25 |
+| Total | 50 | 251 | 196 | 310 |
 
 ## 4. Column definitions
 
@@ -99,14 +100,13 @@ Milestone titles used by this plan (status views show these titles). Booking and
 
 Titles and execution statuses are register-friendly summaries. Before relying on one that mirrors an existing repository task (KOS-MIND-001, 002, 004 to 008; KOS-SKILL-001), check that repository's own task file.
 
-## 5. Original planning rows (20)
+## 5. Original planning rows (18)
 
 | record_type | id | repo | milestone | title | parent_id | weight_point | low | high | plan_state | execution_status | credit | counted | dependencies |
 |---|---|---|---|---|---|---:|---:|---:|---|---|---:|---|---|
 | PLANNING_TASK | PROPOSED-NEW-PROGRAM-002 | Program | M8 | Production governance and release readiness |  | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: none |
 | PLANNING_TASK | PROPOSED-NEW-CORE-002 | Core | M2 | Core build and artifact integration |  | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: none |
 | PLANNING_TASK | PROPOSED-NEW-CORE-003 | Core | M8 | Core release and security review |  | 6 | 5 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-CORE-002 |
-| PLANNING_TASK | PROPOSED-NEW-COMMUNITY-002 | Community | M1 | Cross-capability architecture documentation |  | 4 | 3 | 5 | APPROVED_PLAN | COMPLETE | 0 | true | PROPOSED: none |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-006 | Community | M3 | Control Plane service conformance |  | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-005-02 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-015 | Community | M7 | Live and results public documentation |  | 3 | 2 | 4 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-014-02 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-017 | Community | M8 | Community release and security review |  | 6 | 5 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-016-02 |
@@ -118,18 +118,15 @@ Titles and execution statuses are register-friendly summaries. Before relying on
 | PLANNING_TASK | KOS-MIND-008 | Mind | M8 | Mind production readiness and release review |  | 6 | 5 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: KOS-MIND-007 |
 | PLANNING_TASK | PROPOSED-NEW-MOTION-002 | Motion | M5 | Motion simulated execution integration |  | 6 | 5 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: none |
 | PLANNING_TASK | PROPOSED-NEW-MOTION-003 | Motion | M8 | Motion production and security review |  | 6 | 5 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-MOTION-002 |
-| PLANNING_TASK | KOS-SKILL-001 | Skill | M1 | Skill foundational contract and capability integration |  | 5 | 4 | 6 | APPROVED_PLAN | IN_PROGRESS | 0 | true | PROPOSED: none |
 | PLANNING_TASK | PROPOSED-NEW-SKILL-002 | Skill | M2 | Skill build and package integration |  | 4 | 3 | 5 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: KOS-SKILL-001 |
 | PLANNING_TASK | PROPOSED-NEW-SKILL-003 | Skill | M3 | Skill Control Plane registration and consumption |  | 5 | 3 | 8 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-SKILL-002 |
 | PLANNING_TASK | PROPOSED-NEW-SKILL-004 | Skill | M5 | Skill runtime execution against simulated capabilities |  | 6 | 5 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-SKILL-003 |
 | PLANNING_TASK | PROPOSED-NEW-SKILL-005 | Skill | M8 | Skill production readiness and release review |  | 6 | 5 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-SKILL-004 |
 
-## 6. Child rows (26)
+## 6. Child rows (24)
 
 | record_type | id | repo | milestone | title | parent_id | weight_point | low | high | plan_state | execution_status | credit | counted | dependencies |
 |---|---|---|---|---|---|---:|---:|---:|---|---|---:|---|---|
-| PLANNING_TASK | PROPOSED-NEW-COMMUNITY-018-01 | Community | M1 | Capability contract inventory and compatibility matrix | PROPOSED-NEW-COMMUNITY-018 | 4 | 3 | 5 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-002 |
-| PLANNING_TASK | PROPOSED-NEW-COMMUNITY-018-02 | Community | M1 | Automated version and pin compatibility checks | PROPOSED-NEW-COMMUNITY-018 | 4 | 3 | 5 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-018-01 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-003-01 | Community | M2 | Build artifact handoff specification and metadata | PROPOSED-NEW-COMMUNITY-003 | 4 | 3 | 5 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-018-02 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-003-02 | Community | M2 | Reproducible integration build and artifact hash | PROPOSED-NEW-COMMUNITY-003 | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-003-01 |
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-004-01 | Community | M2 | Simulator artifact interface and manifest | PROPOSED-NEW-COMMUNITY-004 | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-COMMUNITY-003-02 |
@@ -246,7 +243,6 @@ Three planning rows added by D-170 for the kritva-studio tasks KOS-STUDIO-001, 0
 
 | record_type | id | repo | milestone | title | parent_id | weight_point | low | high | plan_state | execution_status | credit | counted | dependencies |
 |---|---|---|---|---|---|---:|---:|---:|---|---|---:|---|---|
-| PLANNING_TASK | PROPOSED-NEW-STUDIO-001 | Studio | M1 | Studio scope and architecture |  | 4 | 3 | 5 | APPROVED_PLAN | COMPLETE | 0 | true | PROPOSED: none |
 | PLANNING_TASK | PROPOSED-NEW-STUDIO-002 | Studio | M2 | Workspace and project lifecycle |  | 5 | 4 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-STUDIO-001 |
 | PLANNING_TASK | PROPOSED-NEW-STUDIO-003 | Studio | M3 | Capability discovery and integration (conditional on approved contracts and the SDK boundary; unapproved capabilities stay blocked or deferred) |  | 5 | 4 | 7 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: PROPOSED-NEW-STUDIO-001 |
 
@@ -257,3 +253,15 @@ One planning row added by D-201 for the Community-owned Sense-to-Motion simulati
 | record_type | id | repo | milestone | title | parent_id | weight_point | low | high | plan_state | execution_status | credit | counted | dependencies |
 |---|---|---|---|---|---|---:|---:|---:|---|---|---:|---|---|
 | PLANNING_TASK | PROPOSED-NEW-COMMUNITY-019 | Community | M5 | Sense-to-Motion simulation harness in kritvaos-community (software and simulation only) |  | 5 | 4 | 6 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: kritva-sense tag v0.2.0 and kritva-motion v0.1.0 preview tag (D-190) |
+
+## 16. Rows moved to the baseline in v19 (D-220)
+
+Five planning rows were removed from the counted register when baseline v19 added them as baseline tasks under three new repository milestones, so no weight is counted twice. 21 weight [16-26] moved; total plan weight is unchanged. No D-109 row is replaced or retired. Credit is 0 until each task is reported COMPLETE by its exact task ID with evidence and approved.
+
+| Baseline task | Former register row | Repo | Baseline milestone | Weight | Range |
+|---|---|---|---|---:|---|
+| PROPOSED-NEW-COMMUNITY-002 | PROPOSED-NEW-COMMUNITY-002 | Community | V2-M1-COMMUNITY-001 | 4 | 3-5 |
+| PROPOSED-NEW-COMMUNITY-018-01 | PROPOSED-NEW-COMMUNITY-018-01 | Community | V2-M1-COMMUNITY-001 | 4 | 3-5 |
+| PROPOSED-NEW-COMMUNITY-018-02 | PROPOSED-NEW-COMMUNITY-018-02 | Community | V2-M1-COMMUNITY-001 | 4 | 3-5 |
+| KOS-SKILL-001 | KOS-SKILL-001 | Skill | V2-M1-SKILL-001 | 5 | 4-6 |
+| KOS-STUDIO-001 | PROPOSED-NEW-STUDIO-001 | Studio | V2-M1-STUDIO-001 | 4 | 3-5 |
