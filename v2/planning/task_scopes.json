@@ -1,7 +1,7 @@
 {
   "_note": "Task scope registry (D-164). UNREVIEWED entries are unclassifiable and fail closed. Validate with: python3 tools/task_scopes.py --check",
   "schema_version": "1.0",
-  "baseline_version": 18,
+  "baseline_version": 19,
   "repos": {
     "CORE": {
       "review": "REVIEWED",
@@ -891,6 +891,51 @@
         "tests/test_demo_register.py",
         "v2/tracking/demo_register.json",
         "v2/demos/"
+      ]
+    },
+    "PROPOSED-NEW-COMMUNITY-002": {
+      "workstream_id": "COMMUNITY",
+      "review": "REVIEWED",
+      "paths": [
+        "docs/architecture/CROSS_CAPABILITY_ARCHITECTURE.md",
+        "planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-002/"
+      ]
+    },
+    "PROPOSED-NEW-COMMUNITY-018-01": {
+      "workstream_id": "COMMUNITY",
+      "review": "UNREVIEWED",
+      "paths": [
+        "planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/"
+      ]
+    },
+    "PROPOSED-NEW-COMMUNITY-018-02": {
+      "workstream_id": "COMMUNITY",
+      "review": "UNREVIEWED",
+      "paths": [
+        "planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-02/"
+      ]
+    },
+    "KOS-SKILL-001": {
+      "workstream_id": "SKILL",
+      "review": "REVIEWED",
+      "paths": [
+        "contract/",
+        "docs/architecture/",
+        "docs/design/MIND_SKILL_INTERFACE.md",
+        "ACCEPTANCE_CRITERIA.md",
+        "tasks/KOS-SKILL-001/"
+      ]
+    },
+    "KOS-STUDIO-001": {
+      "workstream_id": "STUDIO",
+      "review": "REVIEWED",
+      "paths": [
+        "ARCHITECTURE.md",
+        "REQUIREMENTS.md",
+        "planning/IMPLEMENTATION_PLAN.md",
+        "planning/OPEN_DECISIONS.md",
+        "planning/dependencies/CONTRACT_DEPENDENCY_REGISTER.md",
+        "planning/tasks/KOS-STUDIO-001/"
       ]
     }
   }

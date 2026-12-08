@@ -1,6 +1,6 @@
 {
   "_note": "Baseline v2 (amendment approved by Dinesh 2026-10-17, D-022): baseline v1 plus KRP-ENG-001. Task IDs and weights of the 30 v1 tasks are unchanged. Core R02..R09 are intentionally not seeded.json (PLANNING_ONLY). Engineering repos cannot alter this file; changes need a decision entry and a baseline_version increment. Gates are first-class records (D-016); phase is null (unmapped) until the owner assigns P0-P8.",
-  "baseline_version": 18,
+  "baseline_version": 19,
   "baseline_approved": true,
   "mechanical_hold_reopened_by_decision": null,
   "phases": [
@@ -114,6 +114,18 @@
     {
       "id": "V2-M3-SDK-001",
       "workstream_id": "SDK"
+    },
+    {
+      "id": "V2-M1-COMMUNITY-001",
+      "workstream_id": "COMMUNITY"
+    },
+    {
+      "id": "V2-M1-SKILL-001",
+      "workstream_id": "SKILL"
+    },
+    {
+      "id": "V2-M1-STUDIO-001",
+      "workstream_id": "STUDIO"
     }
   ],
   "tasks": [
@@ -726,6 +738,56 @@
       "requires_physical": false,
       "phase": null,
       "weight_rationale": "Owner decision (D-NEXT+1): weight 5, proposed by Claude and reviewed with an external AI reviewer (advisory only). Four PRs deliver one capability: demo register and validator with tests; a display-only reporting module integrated into consolidate_status.py with a read-only currency_impact exposure and generated STATUS_VIEW/STATUS_DETAIL sections; and two owner-approved pilot mappings (Sense + Motion, SDK / Build) bound by mapping hash. Display-only, so it cannot change credit, baseline, approvals or gates. Above the weight-3 tooling tasks KRP-ENG-001 and KRP-M0-004 because it adds a new module, data file and approval concept; below the 7-8 product-code tasks."
+    },
+    {
+      "id": "PROPOSED-NEW-COMMUNITY-002",
+      "workstream_id": "COMMUNITY",
+      "milestone_id": "V2-M1-COMMUNITY-001",
+      "title": "Cross-capability architecture documentation",
+      "weight": 4,
+      "requires_physical": false,
+      "phase": null,
+      "weight_rationale": "Register row PROPOSED-NEW-COMMUNITY-002 (4 [3-5], D-109 plan register; mapped to V2-M1-COMMUNITY-001 by D-217) moved into the baseline unchanged: cross-capability architecture documentation (accepted by the owner, D-218). Initial planning estimate, not a recorded engineering estimate; scale 1-8. Documentation and tooling only; no hardware."
+    },
+    {
+      "id": "PROPOSED-NEW-COMMUNITY-018-01",
+      "workstream_id": "COMMUNITY",
+      "milestone_id": "V2-M1-COMMUNITY-001",
+      "title": "Capability contract inventory and compatibility matrix",
+      "weight": 4,
+      "requires_physical": false,
+      "phase": null,
+      "weight_rationale": "Register row PROPOSED-NEW-COMMUNITY-018-01 (4 [3-5], D-109 plan register; mapped to V2-M1-COMMUNITY-001 by D-217) moved into the baseline unchanged: capability contract inventory and compatibility matrix (not yet authorized to start). Initial planning estimate, not a recorded engineering estimate; scale 1-8. Documentation and tooling only; no hardware."
+    },
+    {
+      "id": "PROPOSED-NEW-COMMUNITY-018-02",
+      "workstream_id": "COMMUNITY",
+      "milestone_id": "V2-M1-COMMUNITY-001",
+      "title": "Automated version and pin compatibility checks",
+      "weight": 4,
+      "requires_physical": false,
+      "phase": null,
+      "weight_rationale": "Register row PROPOSED-NEW-COMMUNITY-018-02 (4 [3-5], D-109 plan register; mapped to V2-M1-COMMUNITY-001 by D-217) moved into the baseline unchanged: automated version and pin compatibility checks (not yet authorized to start). Initial planning estimate, not a recorded engineering estimate; scale 1-8. Documentation and tooling only; no hardware."
+    },
+    {
+      "id": "KOS-SKILL-001",
+      "workstream_id": "SKILL",
+      "milestone_id": "V2-M1-SKILL-001",
+      "title": "Skill manifest and execution contract",
+      "weight": 5,
+      "requires_physical": false,
+      "phase": null,
+      "weight_rationale": "Register row KOS-SKILL-001 (5 [4-6], D-109 plan register, title there 'Skill foundational contract and capability integration') moved into the baseline unchanged, under the kritva-skill task title. Criteria AC-001 to AC-006 approved by D-209; the owner chose on 2026-12-08 to revise them to specification-level evidence before acceptance. Initial planning estimate; scale 1-8. Specification only; no runtime, no hardware."
+    },
+    {
+      "id": "KOS-STUDIO-001",
+      "workstream_id": "STUDIO",
+      "milestone_id": "V2-M1-STUDIO-001",
+      "title": "Studio scope and architecture",
+      "weight": 4,
+      "requires_physical": false,
+      "phase": null,
+      "weight_rationale": "Register row PROPOSED-NEW-STUDIO-001 (4 [3-5], D-170) moved into the baseline unchanged as the kritva-studio task KOS-STUDIO-001 (accepted by the owner, D-219). Initial planning estimate; scale 1-8. Documentation only; no implementation."
     }
   ],
   "gates": [
@@ -799,9 +861,9 @@
   ],
   "approval": {
     "approver": "Dinesh",
-    "approved_at": "2026-11-29T17:47:17Z",
-    "canonical_commit": "6607a2163e722c997c5b5e0ad67df97159c461fe",
-    "baseline_sha256": "5289fb74a48dc7947d78a27fa6f95ffb2c31ad166746781ea28ae95b6474f1dc",
-    "reason": "Baseline v18 (D-178): KRP-ENG-002 (weight 5) added under KRP-ENG; 60 weights unchanged; no credit changes"
+    "approved_at": "2026-12-08T18:20:44Z",
+    "canonical_commit": "2c8b66a70e1c275e581314d3df4b78ece9e42b3f",
+    "baseline_sha256": "4a3224aa258ef4978293268689cec24597516f6c3a8d6eb862caf06e0eb1843c",
+    "reason": "Baseline v19 (D-220): five open V2-M1 rows added (21 weight); 61 v18 weights unchanged; no credit changes"
   }
 }

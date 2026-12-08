@@ -2,7 +2,7 @@
 
 # Kritva Program Status (generated)
 
-Snapshot generated 2026-12-08T17:57:06Z from committed data. Baseline v18 (APPROVED). Validation: 0 error(s), 21 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
+Snapshot generated 2026-12-08T18:20:44Z from committed data. Baseline v19 (APPROVED). Validation: 0 error(s), 26 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
 
 Views are snapshots of the records, not approvals, schedule commitments or forecasts. Progress is one weight-based figure; estimated effort and repository readiness are reported separately and are not mixed into it.
 
@@ -10,8 +10,8 @@ Views are snapshots of the records, not approvals, schedule commitments or forec
 
 | Schedule health | Program progress | Active baseline progress | Next milestone |
 |---|---|---|---|
-| **GREEN** | **47.8%** | **100.0%** | **M2 BUILD & ARTIFACT: 52.7%** |
-| no evaluated condition fired | 249 / 521 weight, 61 / 116 tasks | 249 / 249 baselined weight | Target 2027-02-15, 69 day(s) left |
+| **GREEN** | **47.8%** | **92.22%** | **M2 BUILD & ARTIFACT: 52.7%** |
+| no evaluated condition fired | 249 / 521 weight, 61 / 116 tasks | 249 / 270 baselined weight | Target 2027-02-15, 69 day(s) left |
 
 ## Period highlights
 
@@ -26,13 +26,13 @@ Program completion: 47.8%  (249 / 521 weight)
 ██████████░░░░░░░░░░
 ```
 
-Accepted weight across completed Foundation work and accepted V2 baseline tasks, divided by total Foundation weight, V2 baseline weight and owner-approved V2 planning weight. Planning-only tasks are in the denominator but earn no credit until they are baselined and accepted. Plan estimate range 42.6% to 54.0% (total weight 461 to 585). Tasks accepted: 61 of 116.
+Accepted weight across completed Foundation work and accepted V2 baseline tasks, divided by total Foundation weight, V2 baseline weight and owner-approved V2 planning weight. Planning-only tasks are in the denominator but earn no credit until they are baselined and accepted. Plan estimate range 42.9% to 53.4% (total weight 466 to 580). Tasks accepted: 61 of 116.
 
 | Component | Accepted / total weight | Tasks accepted / total | What it is |
 |---|---|---|---|
 | Completed Foundation (PRE_V2) | 109 / 109 | 32 / 32 | Core R1.0, Community I2-I4 and the program CI task, completed before the V2 plan |
-| V2 baselined | 140 / 140 | 29 / 29 | Approved baseline tasks (Sense, Motion) |
-| V2 approved planning scope (not baselined) | 0 / 272 | 0 / 55 | Owner-approved scope not yet in the baseline; not necessarily ready to execute; no credit until baselined and accepted |
+| V2 baselined | 140 / 161 | 29 / 34 | Approved baseline tasks (Sense, Motion) |
+| V2 approved planning scope (not baselined) | 0 / 251 | 0 / 50 | Owner-approved scope not yet in the baseline; not necessarily ready to execute; no credit until baselined and accepted |
 | **Total** | **249 / 521** | **61 / 116** | **47.8%** |
 
 Moving approved-plan tasks into the baseline later changes which row they sit in, not the total or the percentage. Credit comes only from baselined tasks with an approval, a completed task and CI evidence. Plan weights are estimates. Physical validation (V2-M6) is on HOLD and excluded; mechanical, actuator, enterprise and raas work are outside this view.
@@ -111,25 +111,25 @@ Task-level detail for every cell is in [STATUS_DETAIL.md](STATUS_DETAIL.md) (Pla
 
 ## Open work: M1 STUDIO
 
-M1 is the earliest milestone with open tasks: 19 of 40 weight accepted, 9 tasks (4 baselined, 5 approved plan rows), 4 credited. Each task needs to be baselined, completed and backed by CI evidence before it earns credit.
+M1 is the earliest milestone with open tasks: 19 of 40 weight accepted, 9 tasks (9 baselined, 0 approved plan rows), 4 credited. Each task needs to be baselined, completed and backed by CI evidence before it earns credit.
 
 | Repository | Task | Title | Weight | Status |
 |---|---|---|---|---|
-| Community | PROPOSED-NEW-COMMUNITY-002 | Cross-capability architecture documentation | 4 | COMPLETE |
-| Community | PROPOSED-NEW-COMMUNITY-018-01 | Capability contract inventory and compatibility matrix | 4 | NOT_STARTED |
-| Community | PROPOSED-NEW-COMMUNITY-018-02 | Automated version and pin compatibility checks | 4 | NOT_STARTED |
+| Community | PROPOSED-NEW-COMMUNITY-002 | Cross-capability architecture documentation | 4 | NOT_REPORTED |
+| Community | PROPOSED-NEW-COMMUNITY-018-01 | Capability contract inventory and compatibility matrix | 4 | NOT_REPORTED |
+| Community | PROPOSED-NEW-COMMUNITY-018-02 | Automated version and pin compatibility checks | 4 | NOT_REPORTED |
 | Sense | KOS-SENSE-001 | Sense architecture and data contract | 5 | COMPLETE (credited) |
 | Mind | KOS-MIND-001 | Mind foundational contract and schema work | 5 | COMPLETE (credited) |
 | Motion | KOS-MOTION-001 | Motion command and state contract | 5 | COMPLETE (credited) |
-| Skill | KOS-SKILL-001 | Skill foundational contract and capability integration | 5 | IN_PROGRESS |
-| Studio | PROPOSED-NEW-STUDIO-001 | Studio scope and architecture | 4 | COMPLETE |
+| Skill | KOS-SKILL-001 | Skill manifest and execution contract | 5 | NOT_REPORTED |
+| Studio | KOS-STUDIO-001 | Studio scope and architecture | 4 | NOT_REPORTED |
 | Sdk | KOS-SDK-001 | Python-first SDK architecture and developer API design | 4 | COMPLETE (credited) |
 
 Weights add up to 40. Every milestone's tasks are listed in [STATUS_DETAIL.md](STATUS_DETAIL.md).
 
 ## Notes on the total
 
-The previously displayed 100.0% (249/249) used the same accepted weight but a narrower denominator: it excluded the 272 points of approved V2 planning scope not yet baselined. The consolidated measure includes that scope, giving 249/521 (47.8%).
+The previously displayed 92.22% (249/270) used the same accepted weight but a narrower denominator: it excluded the 251 points of approved V2 planning scope not yet baselined. The consolidated measure includes that scope, giving 249/521 (47.8%).
 
 Consolidated program completion is a reporting aggregate across Foundation and V2 scope. It does not merge their baselines, alter task ownership, transfer credit between phases, or make planning-only tasks credit-eligible. Promoting planning tasks into a later baseline changes their classification, not the denominator or the accepted credit.
 
@@ -140,7 +140,7 @@ Community I3/I4 software implementation credit is included in Foundation (PRE_V2
 | Check | Value |
 |---|---|
 | Validation errors | 0 |
-| Warnings | 21 (18 workstreams with no status source) |
+| Warnings | 26 (18 workstreams with no status source) |
 | Source freshness | WARN 8 |
 
 Details: [STATUS_DETAIL.md](STATUS_DETAIL.md).
