@@ -14500,6 +14500,21 @@
         "https://github.com/KritvaOS/kritva-studio/actions/runs/48123947490"
       ],
       "rationale": "AC-001 to AC-008 met per EVIDENCE.md at 9b38cf9; accepted in D-219; planning-check run 48123947490 PASS"
+    },
+    {
+      "approval_id": "A911",
+      "task_id": "KOS-SKILL-001",
+      "baseline_version": 20,
+      "source_repo": "KritvaOS/kritva-skill",
+      "source_commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-12-09T17:55:59Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-skill/actions/runs/48364583325"
+      ],
+      "rationale": "Owner accepted KOS-SKILL-001 under criteria v2 (D-226)"
     }
   ]
 }

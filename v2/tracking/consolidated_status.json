@@ -131,9 +131,9 @@
       "weighted": true
     },
     "V2-M1-SKILL-001": {
-      "accepted_weight": 0,
-      "complete": 0,
-      "credited": 0,
+      "accepted_weight": 5,
+      "complete": 1,
+      "credited": 1,
       "tasks": 1,
       "weight": 5,
       "weighted": true
@@ -237,9 +237,9 @@
   },
   "by_phase": {
     "UNMAPPED": {
-      "accepted_weight": 257,
-      "complete": 63,
-      "credited": 63,
+      "accepted_weight": 262,
+      "complete": 64,
+      "credited": 64,
       "tasks": 70,
       "weight": 288,
       "weighted": true
@@ -311,9 +311,9 @@
       "weighted": true
     },
     "SKILL": {
-      "accepted_weight": 3,
-      "complete": 1,
-      "credited": 1,
+      "accepted_weight": 8,
+      "complete": 2,
+      "credited": 2,
       "tasks": 2,
       "weight": 8,
       "weighted": true
@@ -329,16 +329,15 @@
   },
   "changes": {
     "items": [
-      "Accepted progress: 253/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 257/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
-      "Credited tasks: added KOS-STUDIO-001",
-      "Warnings: 28 -> 26"
+      "Accepted progress: 257/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 262/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
+      "Credited tasks: added KOS-SKILL-001"
     ],
-    "recorded_at": "2026-12-09T17:17:58Z",
-    "since": "2026-12-09T16:36:27Z"
+    "recorded_at": "2026-12-09T17:55:59Z",
+    "since": "2026-12-09T17:17:58Z"
   },
   "consolidated_facts": {
-    "accepted": 257,
-    "tasks_accepted": 63,
+    "accepted": 262,
+    "tasks_accepted": 64,
     "tasks_total": 119,
     "total": 534
   },
@@ -713,12 +712,12 @@
           },
           "upstream": [
             {
-              "accepted": 27,
+              "accepted": 32,
               "execution": "CLOSED",
               "health": "GREEN",
               "known": true,
               "milestone": "V2-M1",
-              "share": 67.5,
+              "share": 80.0,
               "total": 40
             }
           ]
@@ -1401,8 +1400,7 @@
   },
   "errors": [],
   "evidence_health": [
-    "KOS-SIM-001, KOS-SIM-002, KOS-SIM-003, KOS-SIM-004, PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02: no current report from the owning workstream",
-    "KOS-SKILL-001: the repo reports no commit-bound CI evidence"
+    "KOS-SIM-001, KOS-SIM-002, KOS-SIM-003, KOS-SIM-004, PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02: no current report from the owning workstream"
   ],
   "gates": [
     {
@@ -1500,22 +1498,22 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-12-09T17:17:58Z",
+  "generated_at": "2026-12-09T17:58:02Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 70,
-      "tasks_with_github_verified_run": 63,
-      "tasks_with_verified_evidence": 63
+      "tasks_with_github_verified_run": 64,
+      "tasks_with_verified_evidence": 64
     },
     "execution_complete": {
       "note": "reported by repos; not acceptance",
-      "tasks_complete": 63,
+      "tasks_complete": 64,
       "tasks_total": 70
     },
     "release_readiness": {
       "open_release_gates": [],
       "state": "NOT_READY",
-      "uncredited_tasks": 7
+      "uncredited_tasks": 6
     }
   },
   "milestone_alignment": [
@@ -1712,10 +1710,10 @@
       "workstream": "SENSE"
     },
     {
-      "accepted_weight": 0,
+      "accepted_weight": 5,
       "class": "V2_REPO",
       "closure": "v2/milestones/V2-M1/COMPLETION_RECORD.md",
-      "credited": 0,
+      "credited": 1,
       "milestone": "V2-M1-SKILL-001",
       "program_milestone": "V2-M1",
       "status": "PROPOSED",
@@ -2194,16 +2192,16 @@
   ],
   "period": {
     "from": {
-      "accepted": 253,
-      "tasks_accepted": 62,
+      "accepted": 257,
+      "tasks_accepted": 63,
       "tasks_total": 119,
       "total": 534
     },
-    "recorded_at": "2026-12-09T17:17:58Z",
-    "since": "2026-12-09T16:36:27Z",
+    "recorded_at": "2026-12-09T17:55:59Z",
+    "since": "2026-12-09T17:17:58Z",
     "to": {
-      "accepted": 257,
-      "tasks_accepted": 63,
+      "accepted": 262,
+      "tasks_accepted": 64,
       "tasks_total": 119,
       "total": 534
     }
@@ -2257,7 +2255,7 @@
         "rows": 0
       },
       "M1": {
-        "accepted": 27,
+        "accepted": 32,
         "baseline": 40,
         "high": 0,
         "low": 0,
@@ -2395,8 +2393,8 @@
         "rows": 0
       },
       "Skill": {
-        "accepted": 3,
-        "accepted_tasks": 1,
+        "accepted": 8,
+        "accepted_tasks": 2,
         "baseline": 8,
         "baseline_tasks": 2,
         "high": 27,
@@ -2653,7 +2651,7 @@
           "rows": 0
         },
         "M1": {
-          "accepted": 0,
+          "accepted": 5,
           "baseline": 5,
           "point": 0,
           "rows": 0
@@ -3118,7 +3116,7 @@
       "M7": "LIVE & RESULTS",
       "M8": "PRODUCTION"
     },
-    "v2_accepted_weight": 148,
+    "v2_accepted_weight": 153,
     "v2_baseline_weight": 179
   },
   "program_status": {
@@ -3154,8 +3152,8 @@
     "source": "v2/tracking/STATUS.md"
   },
   "progress": {
-    "accepted_progress_pct": 89.24,
-    "basis": "257/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)"
+    "accepted_progress_pct": 90.97,
+    "basis": "262/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)"
   },
   "registered_no_weight": [
     {
@@ -3212,7 +3210,7 @@
         "waiver": []
       },
       {
-        "accepted": 27,
+        "accepted": 32,
         "blocking_decisions": [],
         "days_left": 22,
         "execution": "CLOSED",
@@ -3223,7 +3221,7 @@
           "closed"
         ],
         "sequence": "OK",
-        "share": 67.5,
+        "share": 80.0,
         "target_date": "2026-12-31",
         "title": "STUDIO",
         "total": 40,
@@ -3480,23 +3478,28 @@
     "rows": [
       {
         "age_hours": 0,
-        "ahead_by": 14,
+        "ahead_by": 20,
         "changed_files": [
           "sources/CI_DEV_INFRA.json",
           "sources/MANIFEST.json",
           "sources/SKILL.json",
+          "sources/STUDIO.json",
           "status/README.md",
           "status/status.json",
           "v2/DECISIONS.md",
+          "v2/planning/task_scopes.json",
           "v2/proposals/D003_SCOPE_CLARIFICATION.md",
           "v2/tracking/STATUS_DETAIL.md",
           "v2/tracking/STATUS_VIEW.md",
+          "v2/tracking/approvals.json",
           "v2/tracking/consolidated_status.json",
-          "v2/tracking/run_verification.json"
+          "v2/tracking/evidence_map_proposal.json",
+          "v2/tracking/run_verification.json",
+          "v2/tracking/sources.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-09T17:17:28Z",
-        "fetched_head": "7532e5d800de292cd4ba1123dc308889c5fdf354",
+        "fetched_at": "2026-12-09T17:55:30Z",
+        "fetched_head": "e84f0e8a17cd471bbfde436a48597f23a37f041c",
         "freshness": "FRESH",
         "gap_kind": "OTHER_FILES",
         "relation": "AHEAD",
@@ -3512,7 +3515,7 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-09T17:17:28Z",
+        "fetched_at": "2026-12-09T17:55:30Z",
         "fetched_head": "ec5d3a4c9405df4d725819a1ce979ae4bbef720f",
         "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
@@ -3529,7 +3532,7 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-09T17:17:28Z",
+        "fetched_at": "2026-12-09T17:55:30Z",
         "fetched_head": "42253f9d9a81dd0823d383895d3c3f34d9a236bd",
         "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
@@ -3549,7 +3552,7 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-09T17:17:28Z",
+        "fetched_at": "2026-12-09T17:55:30Z",
         "fetched_head": "f7160641b1096f4eb529b4f850ff2ad2bd1c132e",
         "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
@@ -3568,7 +3571,7 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-09T17:17:28Z",
+        "fetched_at": "2026-12-09T17:55:30Z",
         "fetched_head": "5fd4d15c38e2b926325b7f972415c7eb851c5001",
         "freshness": "FRESH",
         "gap_kind": "OTHER_FILES",
@@ -3598,7 +3601,7 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-09T17:17:28Z",
+        "fetched_at": "2026-12-09T17:55:30Z",
         "fetched_head": "3c85112a37138fc1f6b639977b1d50938d6702bd",
         "freshness": "FRESH",
         "gap_kind": "OTHER_FILES",
@@ -3618,7 +3621,7 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-09T17:17:28Z",
+        "fetched_at": "2026-12-09T17:55:30Z",
         "fetched_head": "44ab5e12d6f082fcc8858f4c7959fe8129f19a31",
         "freshness": "FRESH",
         "gap_kind": "OTHER_FILES",
@@ -3632,18 +3635,19 @@
         "age_hours": 0,
         "ahead_by": 2,
         "changed_files": [
+          "planning/TASKS.md",
           "status/README.md",
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-09T17:17:28Z",
-        "fetched_head": "47ea6b6795c93523ecb9e434157b371335f624b7",
+        "fetched_at": "2026-12-09T17:55:30Z",
+        "fetched_head": "54ac9fa0d08f83cd29205ac53ad4577af04590d3",
         "freshness": "FRESH",
-        "gap_kind": "STATUS_ONLY",
+        "gap_kind": "OTHER_FILES",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-skill",
-        "report_source_commit": "18c7f15749eb31ae4face0b02ad61e40cc7617c2",
-        "status_only": true,
+        "report_source_commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
+        "status_only": false,
         "workstream_id": "SKILL"
       },
       {
@@ -3658,7 +3662,7 @@
           "status/status.schema.json.sha256"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-09T17:17:28Z",
+        "fetched_at": "2026-12-09T17:55:30Z",
         "fetched_head": "b46ff9f6a1ffd1acfe2d95e04882878e082ea5d3",
         "freshness": "FRESH",
         "gap_kind": "OTHER_FILES",
@@ -3728,6 +3732,7 @@
       "KOS-SENSE-009",
       "KOS-SENSE-010",
       "KOS-SENSE-M0-001",
+      "KOS-SKILL-001",
       "KOS-SKILL-M0-001",
       "KOS-STUDIO-001",
       "KRP-ENG-001",
@@ -3748,8 +3753,8 @@
     },
     "pending_decisions": 1,
     "pending_reviews": 0,
-    "progress": "257/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
-    "progress_pct": 89.24,
+    "progress": "262/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
+    "progress_pct": 90.97,
     "readiness": {},
     "warnings": 26
   },
@@ -5413,24 +5418,30 @@
       "workstream_id": "SIM"
     },
     {
-      "acceptance": "NOT_RUN",
+      "acceptance": "PASS",
       "blocked_by": [],
-      "credit": false,
-      "credit_reason": "no central approval recorded",
-      "evidence_class": null,
-      "evidence_run": null,
-      "evidence_state": "NO_EVIDENCE_REPORTED",
-      "evidence_verified": false,
-      "execution": "IN_PROGRESS",
+      "credit": true,
+      "credit_reason": "weight 5 x approval A911 (PASS, APPROVED) on commit 3d974a4 with PASS evidence",
+      "evidence_class": "OWN",
+      "evidence_run": "48364583325",
+      "evidence_state": "VERIFIED",
+      "evidence_verified": true,
+      "execution": "COMPLETE",
       "git_sync": "SYNCED",
       "milestone_id": "V2-M1-SKILL-001",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
-      "reported_evidence": null,
-      "run_verified": null,
-      "task_commit": null,
+      "reported_evidence": {
+        "class": "OWN",
+        "commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
+        "github_verified": true,
+        "run": "48364583325",
+        "task_commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084"
+      },
+      "run_verified": true,
+      "task_commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
       "task_id": "KOS-SKILL-001",
-      "tested_commit": null,
+      "tested_commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
       "title": "Skill manifest and execution contract",
       "weight": 5,
       "workstream_id": "SKILL"
@@ -6025,7 +6036,7 @@
       "tasks_reported": 0
     },
     {
-      "commit": "18c7f15749eb31ae4face0b02ad61e40cc7617c2",
+      "commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
       "id": "SKILL",
       "repo": "KritvaOS/kritva-skill",
       "source_state": "OK",

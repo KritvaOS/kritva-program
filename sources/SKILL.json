@@ -4,7 +4,7 @@
   "repo": "KritvaOS/kritva-skill",
   "source": {
     "branch": "main",
-    "commit": "18c7f15749eb31ae4face0b02ad61e40cc7617c2",
+    "commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
     "tag": null
   },
   "tasks": [
@@ -36,21 +36,48 @@
     },
     {
       "task_id": "KOS-SKILL-001",
-      "execution": "IN_PROGRESS",
+      "execution": "COMPLETE",
       "git_sync": "SYNCED",
       "readiness": "IMPLEMENTABLE",
       "evidence": [
         {
           "type": "software",
-          "uri": "tasks/KOS-SKILL-001/COMPLETION_RECORD.md",
-          "description": "Preview-package evidence record for the D-195 path (a merged evidence record, not a task-completion record; the specification package merged in pull requests 36 and 37). KOS-SKILL-001 remains IN_PROGRESS: the record is not completion, acceptance or credit",
-          "commit": null,
+          "uri": "tasks/KOS-SKILL-001/EVIDENCE.md",
+          "description": "Evidence against criteria version 2 (approved by kritva-program D-225): AC-001 to AC-006 and AC-V2-1 to AC-V2-3 all MET on contract 0.1.1-draft (PR #43). Accepted by the owner (kritva-program D-226; interim roles of D-047, not independent). Specification-level evidence only: the contract stays a PROPOSED draft and executable conformance belongs to KOS-SKILL-002",
+          "commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
           "ci_run": null,
           "report_sha256": null,
           "result": null
+        },
+        {
+          "type": "software",
+          "uri": "https://github.com/KritvaOS/kritva-skill/actions/runs/48364583325",
+          "description": "secret-scan CI run 48364583325 PASS on merge commit 3d974a4 (kritva-skill PR #44), the commit that carries the criteria version 2 evidence package",
+          "commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
+          "ci_run": "48364583325",
+          "report_sha256": null,
+          "result": "PASS"
+        },
+        {
+          "type": "software",
+          "uri": "https://github.com/KritvaOS/kritva-skill/actions/runs/48364583331",
+          "description": "readme-check CI run 48364583331 PASS on merge commit 3d974a4 (kritva-skill PR #44), the commit that carries the criteria version 2 evidence package",
+          "commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
+          "ci_run": "48364583331",
+          "report_sha256": null,
+          "result": "PASS"
+        },
+        {
+          "type": "software",
+          "uri": "https://github.com/KritvaOS/kritva-skill/actions/runs/48364583273",
+          "description": "progress-check CI run 48364583273 PASS on merge commit 3d974a4 (kritva-skill PR #44), the commit that carries the criteria version 2 evidence package",
+          "commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
+          "ci_run": "48364583273",
+          "report_sha256": null,
+          "result": "PASS"
         }
       ]
     }
   ],
-  "updated_at": "2026-12-09T03:19:23Z"
+  "updated_at": "2026-12-09T18:00:00Z"
 }
