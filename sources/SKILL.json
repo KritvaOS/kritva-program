@@ -4,7 +4,7 @@
   "repo": "KritvaOS/kritva-skill",
   "source": {
     "branch": "main",
-    "commit": "93c64c29de49c2ab66941fc5a471796d4abd14ca",
+    "commit": "18c7f15749eb31ae4face0b02ad61e40cc7617c2",
     "tag": null
   },
   "tasks": [
@@ -33,7 +33,24 @@
           "result": "PASS"
         }
       ]
+    },
+    {
+      "task_id": "KOS-SKILL-001",
+      "execution": "IN_PROGRESS",
+      "git_sync": "SYNCED",
+      "readiness": "IMPLEMENTABLE",
+      "evidence": [
+        {
+          "type": "software",
+          "uri": "tasks/KOS-SKILL-001/COMPLETION_RECORD.md",
+          "description": "Preview-package evidence record for the D-195 path (a merged evidence record, not a task-completion record; the specification package merged in pull requests 36 and 37). KOS-SKILL-001 remains IN_PROGRESS: the record is not completion, acceptance or credit",
+          "commit": null,
+          "ci_run": null,
+          "report_sha256": null,
+          "result": null
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-05T16:33:49Z"
+  "updated_at": "2026-12-09T03:19:23Z"
 }
