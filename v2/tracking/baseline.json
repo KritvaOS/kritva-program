@@ -1,6 +1,6 @@
 {
   "_note": "Baseline v2 (amendment approved by Dinesh 2026-10-17, D-022): baseline v1 plus KRP-ENG-001. Task IDs and weights of the 30 v1 tasks are unchanged. Core R02..R09 are intentionally not seeded.json (PLANNING_ONLY). Engineering repos cannot alter this file; changes need a decision entry and a baseline_version increment. Gates are first-class records (D-016); phase is null (unmapped) until the owner assigns P0-P8.",
-  "baseline_version": 19,
+  "baseline_version": 20,
   "baseline_approved": true,
   "mechanical_hold_reopened_by_decision": null,
   "phases": [
@@ -126,6 +126,10 @@
     {
       "id": "V2-M1-STUDIO-001",
       "workstream_id": "STUDIO"
+    },
+    {
+      "id": "V2-M2-SIM-001",
+      "workstream_id": "SIM"
     }
   ],
   "tasks": [
@@ -788,6 +792,46 @@
       "requires_physical": false,
       "phase": null,
       "weight_rationale": "Register row PROPOSED-NEW-STUDIO-001 (4 [3-5], D-170) moved into the baseline unchanged as the kritva-studio task KOS-STUDIO-001 (accepted by the owner, D-219). Initial planning estimate; scale 1-8. Documentation only; no implementation."
+    },
+    {
+      "id": "KOS-SIM-001",
+      "workstream_id": "SIM",
+      "milestone_id": "V2-M2-SIM-001",
+      "title": "Inventory existing simulation assets and define ownership boundaries",
+      "weight": 3,
+      "requires_physical": false,
+      "phase": null,
+      "weight_rationale": "D-208 planning estimate 3 (kritva-sim planning/TASKS.md; the four tasks total the 18-point estimate, range 14-22) moved into the baseline unchanged (accepted by the owner, D-214). Initial planning estimate, not a recorded engineering estimate; scale 1-8. Contracts, fixtures and conformance only; no simulator backend, no hardware."
+    },
+    {
+      "id": "KOS-SIM-002",
+      "workstream_id": "SIM",
+      "milestone_id": "V2-M2-SIM-001",
+      "title": "Define portable scenario and replay record contract",
+      "weight": 5,
+      "requires_physical": false,
+      "phase": null,
+      "weight_rationale": "D-208 planning estimate 5 (kritva-sim planning/TASKS.md; the four tasks total the 18-point estimate, range 14-22) moved into the baseline unchanged (accepted by the owner, D-215). Initial planning estimate, not a recorded engineering estimate; scale 1-8. Contracts, fixtures and conformance only; no simulator backend, no hardware."
+    },
+    {
+      "id": "KOS-SIM-003",
+      "workstream_id": "SIM",
+      "milestone_id": "V2-M2-SIM-001",
+      "title": "Define simulation artifact interface, manifest and versioning",
+      "weight": 5,
+      "requires_physical": false,
+      "phase": null,
+      "weight_rationale": "D-208 planning estimate 5 (kritva-sim planning/TASKS.md; the four tasks total the 18-point estimate, range 14-22) moved into the baseline unchanged (accepted by the owner, D-221). Initial planning estimate, not a recorded engineering estimate; scale 1-8. Contracts, fixtures and conformance only; no simulator backend, no hardware."
+    },
+    {
+      "id": "KOS-SIM-004",
+      "workstream_id": "SIM",
+      "milestone_id": "V2-M2-SIM-001",
+      "title": "Develop contract conformance suite and reference fixtures",
+      "weight": 5,
+      "requires_physical": false,
+      "phase": null,
+      "weight_rationale": "D-208 planning estimate 5 (kritva-sim planning/TASKS.md; the four tasks total the 18-point estimate, range 14-22) moved into the baseline unchanged (accepted by the owner, D-221). Initial planning estimate, not a recorded engineering estimate; scale 1-8. Contracts, fixtures and conformance only; no simulator backend, no hardware."
     }
   ],
   "gates": [
@@ -861,9 +905,9 @@
   ],
   "approval": {
     "approver": "Dinesh",
-    "approved_at": "2026-12-08T18:20:44Z",
-    "canonical_commit": "2c8b66a70e1c275e581314d3df4b78ece9e42b3f",
-    "baseline_sha256": "4a3224aa258ef4978293268689cec24597516f6c3a8d6eb862caf06e0eb1843c",
-    "reason": "Baseline v19 (D-220): five open V2-M1 rows added (21 weight); 61 v18 weights unchanged; no credit changes"
+    "approved_at": "2026-12-09T02:58:15Z",
+    "canonical_commit": "42244953a1697673e24285c128f431eeb4156f3c",
+    "baseline_sha256": "56077b31cfc0ac3560e2b8885c7c5616e404cd66d4801a836e9a9a3d7fb51843",
+    "reason": "Baseline v20 (D-222): four accepted KOS-SIM tasks added (18 weight); 66 v19 weights unchanged; no credit changes"
   }
 }

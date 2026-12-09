@@ -68,9 +68,9 @@ class RegisterTests(unittest.TestCase):
     def test_counts_and_totals(self):
         planned = [r for r in self.rows if r["record_type"] == "PLANNING_TASK"]
         retired = [r for r in self.rows if r["record_type"] == "RETIRED_PARENT"]
-        self.assertEqual(len(planned), 50)
+        self.assertEqual(len(planned), 49)
         self.assertEqual(len(retired), 14)
-        self.assertEqual((sum(int(r["weight_point"]) for r in planned), sum(int(r["low"]) for r in planned), sum(int(r["high"]) for r in planned)), (251, 196, 310))
+        self.assertEqual((sum(int(r["weight_point"]) for r in planned), sum(int(r["low"]) for r in planned), sum(int(r["high"]) for r in planned)), (246, 192, 304))
 
     def test_summary_matches_baseline_split(self):
         base = {"by_milestone": {"V2-M1-SENSE-001": {"weight": 5, "accepted_weight": 5, "weighted": True},
@@ -78,9 +78,9 @@ class RegisterTests(unittest.TestCase):
                                  "KOS-I2": {"weight": 18, "accepted_weight": 18, "weighted": True}}}
         s = plan_register.summary(self.rows, base)
         self.assertEqual((s["v2_baseline_weight"], s["v2_accepted_weight"]), (24, 19))
-        self.assertEqual(s["point"], 251)
+        self.assertEqual(s["point"], 246)
         self.assertEqual(s["by_milestone"]["M2"]["baseline"], 19)
-        self.assertEqual(sum(v["point"] for v in s["by_repo"].values()), 251)
+        self.assertEqual(sum(v["point"] for v in s["by_repo"].values()), 246)
 
     def test_sdk_rows_are_registered_with_planning_only_weight(self):
         sdk = [r for r in self.rows if r["record_type"] == "PLANNING_TASK" and r["repo"] == "SDK"]
