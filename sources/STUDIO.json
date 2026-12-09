@@ -1,0 +1,57 @@
+{
+  "schema_version": "2.0",
+  "workstream_id": "STUDIO",
+  "repo": "KritvaOS/kritva-studio",
+  "source": {
+    "branch": "main",
+    "commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
+    "tag": null
+  },
+  "tasks": [
+    {
+      "task_id": "KOS-STUDIO-001",
+      "execution": "COMPLETE",
+      "git_sync": "SYNCED",
+      "readiness": "IMPLEMENTABLE",
+      "evidence": [
+        {
+          "type": "software",
+          "uri": "planning/tasks/KOS-STUDIO-001/EVIDENCE.md",
+          "description": "Evidence against AC-001 to AC-008 (all MET); accepted by the owner in kritva-program D-219 (reference only, not completion proof)",
+          "commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
+          "ci_run": null,
+          "report_sha256": null,
+          "result": null
+        },
+        {
+          "type": "software",
+          "uri": "https://github.com/KritvaOS/kritva-studio/actions/runs/48123947490",
+          "description": "planning-check: PASS on main commit 9b38cf9 (Merge pull request #17, KOS-STUDIO-001 evidence package): planning records, task statuses and their program pins",
+          "commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
+          "ci_run": "https://github.com/KritvaOS/kritva-studio/actions/runs/48123947490",
+          "report_sha256": null,
+          "result": "PASS"
+        },
+        {
+          "type": "software",
+          "uri": "https://github.com/KritvaOS/kritva-studio/actions/runs/48123947453",
+          "description": "readme-check: PASS on main commit 9b38cf9 (Merge pull request #17, KOS-STUDIO-001 evidence package): README standard",
+          "commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
+          "ci_run": "https://github.com/KritvaOS/kritva-studio/actions/runs/48123947453",
+          "report_sha256": null,
+          "result": "PASS"
+        },
+        {
+          "type": "software",
+          "uri": "https://github.com/KritvaOS/kritva-studio/actions/runs/48123947684",
+          "description": "secret-scan: PASS on main commit 9b38cf9 (Merge pull request #17, KOS-STUDIO-001 evidence package): no secrets in the tree",
+          "commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
+          "ci_run": "https://github.com/KritvaOS/kritva-studio/actions/runs/48123947684",
+          "report_sha256": null,
+          "result": "PASS"
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-09T16:45:07Z"
+}

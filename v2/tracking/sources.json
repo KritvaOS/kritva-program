@@ -44,6 +44,11 @@
       "workstream_id": "SDK",
       "repo": "KritvaOS/kritva-sdk",
       "ref": "main"
+    },
+    {
+      "workstream_id": "STUDIO",
+      "repo": "KritvaOS/kritva-studio",
+      "ref": "main"
     }
   ],
   "require_run_verification": true
