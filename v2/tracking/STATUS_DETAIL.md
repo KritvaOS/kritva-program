@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-09T02:30:17Z (freshness of sources is judged at this time)
+- Generated at: 2026-12-09T02:51:54Z (freshness of sources is judged at this time)
 - Baseline version: 19 (APPROVED)
 - Accepted engineering progress (active baseline only): 82.59% (223/270 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
 - Execution reported complete: 55/66 tasks (repo-reported; not acceptance)
@@ -33,18 +33,18 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-09T02:30:17Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-09T02:51:54Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | FRESH | 2026-12-08T18:41:28Z (7h ago) | 3730e79 | 01007c9 | 63 commit(s) | OTHER FILES (review): Makefile, sources/CI_DEV_INFRA.json, sources/COMMUNITY.json, sources/MANIFEST.json, status/README.md |
-| COMMUNITY | FRESH | 2026-12-08T18:41:28Z (7h ago) | ec5d3a4 | 775cce2 | 2 commit(s) | STATUS_ONLY |
-| CORE | FRESH | 2026-12-08T18:41:28Z (7h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | FRESH | 2026-12-08T18:41:28Z (7h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
-| MOTION | FRESH | 2026-12-08T18:41:28Z (7h ago) | 5fd4d15 | f48cce9 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/TASKS.md, status/status.json |
-| SDK | FRESH | 2026-12-08T18:41:28Z (7h ago) | 3c85112 | 6191dcb | 8 commit(s) | OTHER FILES (review): planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, planning/TASKS.md, planning/milestones/V2-M4-SDK-001/MILESTONE.md |
-| SENSE | FRESH | 2026-12-08T18:41:28Z (7h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
-| SKILL | FRESH | 2026-12-08T18:41:28Z (7h ago) | 18c7f15 | 93c64c2 | 18 commit(s) | OTHER FILES (review): ACCEPTANCE_CRITERIA.md, README.md, contract/CONFORMANCE_TEST_PLAN.md, contract/ERROR_CODES.md, contract/README.md |
+| CI_DEV_INFRA | FRESH | 2026-12-08T18:41:28Z (8h ago) | 3730e79 | 01007c9 | 63 commit(s) | OTHER FILES (review): Makefile, sources/CI_DEV_INFRA.json, sources/COMMUNITY.json, sources/MANIFEST.json, status/README.md |
+| COMMUNITY | FRESH | 2026-12-08T18:41:28Z (8h ago) | ec5d3a4 | 775cce2 | 2 commit(s) | STATUS_ONLY |
+| CORE | FRESH | 2026-12-08T18:41:28Z (8h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | FRESH | 2026-12-08T18:41:28Z (8h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
+| MOTION | FRESH | 2026-12-08T18:41:28Z (8h ago) | 5fd4d15 | f48cce9 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/TASKS.md, status/status.json |
+| SDK | FRESH | 2026-12-08T18:41:28Z (8h ago) | 3c85112 | 6191dcb | 8 commit(s) | OTHER FILES (review): planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, planning/TASKS.md, planning/milestones/V2-M4-SDK-001/MILESTONE.md |
+| SENSE | FRESH | 2026-12-08T18:41:28Z (8h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
+| SKILL | FRESH | 2026-12-08T18:41:28Z (8h ago) | 18c7f15 | 93c64c2 | 18 commit(s) | OTHER FILES (review): ACCEPTANCE_CRITERIA.md, README.md, contract/CONFORMANCE_TEST_PLAN.md, contract/ERROR_CODES.md, contract/README.md |
 
 ## Workstreams
 
