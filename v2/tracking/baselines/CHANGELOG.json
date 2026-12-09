@@ -171,5 +171,14 @@
     "canonical_commit": "2c8b66a70e1c275e581314d3df4b78ece9e42b3f",
     "reason": "Baseline v19 (D-220): five open V2-M1 rows added (21 weight); 61 v18 weights unchanged; no credit changes",
     "baseline_sha256": "4a3224aa258ef4978293268689cec24597516f6c3a8d6eb862caf06e0eb1843c"
+  },
+  {
+    "from_version": 19,
+    "to_version": 20,
+    "approver": "Dinesh",
+    "approved_at": "2026-12-09T02:58:15Z",
+    "canonical_commit": "42244953a1697673e24285c128f431eeb4156f3c",
+    "reason": "Baseline v20 (D-222): four accepted KOS-SIM tasks added (18 weight); 66 v19 weights unchanged; no credit changes",
+    "baseline_sha256": "56077b31cfc0ac3560e2b8885c7c5616e404cd66d4801a836e9a9a3d7fb51843"
   }
 ]

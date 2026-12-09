@@ -6,13 +6,13 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-09T02:51:54Z (freshness of sources is judged at this time)
-- Baseline version: 19 (APPROVED)
-- Accepted engineering progress (active baseline only): 82.59% (223/270 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
-- Execution reported complete: 55/66 tasks (repo-reported; not acceptance)
-- Credited tasks: 54/66; blocked by open gates: 0 (none)
-- Evidence coverage: 55/66 tasks with approved, verified evidence; 54 with the CI run confirmed against GitHub (policy: required for credit)
-- Release readiness: NOT_READY (open release gates: none; uncredited tasks: 12)
+- Generated at: 2026-12-09T02:58:16Z (freshness of sources is judged at this time)
+- Baseline version: 20 (APPROVED)
+- Accepted engineering progress (active baseline only): 77.43% (223/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
+- Execution reported complete: 55/70 tasks (repo-reported; not acceptance)
+- Credited tasks: 54/70; blocked by open gates: 0 (none)
+- Evidence coverage: 55/70 tasks with approved, verified evidence; 54 with the CI run confirmed against GitHub (policy: required for credit)
+- Release readiness: NOT_READY (open release gates: none; uncredited tasks: 16)
 - Schedule: NOT TRACKED here. Effort and capability are owner estimates in their own section, separate from progress
 - Evidence classes of credited tasks: MILESTONE 39, OWN 14, RERUN 1
 - Evidence qualification: MILESTONE-class tasks were validated by a CI run on a LATER commit ("accepted as of" that commit), not by a run on the task's own commit; the tested commit is shown per task. UNSPECIFIED means the evidence class is not recorded. Open safety gates keep gated tasks at zero credit and release readiness NOT_READY. Credit reflects approval and CI evidence, not physical validation or safety sign-off.
@@ -33,7 +33,7 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-09T02:51:54Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-09T02:58:16Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
@@ -75,7 +75,7 @@ BASELINED means approved baseline tasks exist. NOT BASELINED is neither zero pro
 | NEXUS_EDGE | UNVERIFIED | NOT BASELINED | UNVERIFIED | 0 | ------- |
 | SDK | KritvaOS/kritva-sdk | BASELINED (4 tasks) | OK | 4 | 6191dcb |
 | SENSE | KritvaOS/kritva-sense | BASELINED (11 tasks) | OK | 11 | f33b67b |
-| SIM | KritvaOS/kritva-sim | NOT BASELINED | UNVERIFIED | 0 | ------- |
+| SIM | KritvaOS/kritva-sim | BASELINED (4 tasks) | UNVERIFIED | 0 | ------- |
 | SKILL | KritvaOS/kritva-skill | BASELINED (2 tasks) | OK | 1 | 93c64c2 |
 | STUDIO | KritvaOS/kritva-studio | BASELINED (1 tasks) | UNVERIFIED | 0 | ------- |
 
@@ -85,7 +85,7 @@ No approved task-to-phase mapping exists (baseline tasks have no phase), so ever
 
 | Group | Tasks | Execution complete | Credited | Weight | Accepted weight |
 |---|---|---|---|---|---|
-| UNMAPPED | 66 | 55 | 54 | 270 | 223 |
+| UNMAPPED | 70 | 55 | 54 | 288 | 223 |
 
 ## Rollup by workstream
 
@@ -98,6 +98,7 @@ No approved task-to-phase mapping exists (baseline tasks have no phase), so ever
 | MOTION | 6 | 6 | 6 | 34 | 34 |
 | SDK | 4 | 4 | 4 | 23 | 23 |
 | SENSE | 11 | 11 | 11 | 52 | 52 |
+| SIM | 4 | 0 | 0 | 18 | 0 |
 | SKILL | 2 | 0 | 0 | 8 | 0 |
 | STUDIO | 1 | 0 | 0 | 4 | 0 |
 
@@ -129,6 +130,7 @@ No approved task-to-phase mapping exists (baseline tasks have no phase), so ever
 | V2-M2-MOTION-004 | 1 | 1 | 1 | 7 | 7 |
 | V2-M2-SDK-001 | 2 | 2 | 2 | 14 | 14 |
 | V2-M2-SENSE-001 | 4 | 4 | 4 | 19 | 19 |
+| V2-M2-SIM-001 | 4 | 0 | 0 | 18 | 0 |
 | V2-M3-SDK-001 | 1 | 1 | 1 | 5 | 5 |
 | V2-M5-SENSE-001 | 1 | 1 | 1 | 5 | 5 |
 | V2-M7-SENSE-001 | 2 | 2 | 2 | 9 | 9 |
@@ -166,6 +168,7 @@ Rows: PRE_V2 5, V2_REPO 51.
 | V2-M2-MOTION-004 | V2_REPO | V2-M2 | MOTION | CLOSED | 1 | 1 | 7 | 7 | none |
 | V2-M2-SDK-001 | V2_REPO | V2-M2 | SDK | PROPOSED | 2 | 2 | 14 | 14 | none |
 | V2-M2-SENSE-001 | V2_REPO | V2-M2 | SENSE | CLOSED | 4 | 4 | 19 | 19 | none |
+| V2-M2-SIM-001 | V2_REPO | V2-M2 | SIM | PROPOSED | 4 | 0 | 18 | 0 | none |
 | V2-M3-SDK-001 | V2_REPO | V2-M3 | SDK | PROPOSED | 1 | 1 | 5 | 5 | none |
 | V2-M5-SENSE-001 | V2_REPO | V2-M5 | SENSE | PROPOSED | 1 | 1 | 5 | 5 | none |
 | V2-M7-SENSE-001 | V2_REPO | V2-M7 | SENSE | PROPOSED | 2 | 2 | 9 | 9 | none |
@@ -173,7 +176,6 @@ Rows: PRE_V2 5, V2_REPO 51.
 | V2-M0-COMMUNITY-001 | V2_REPO | V2-M0 | COMMUNITY | PROPOSED | 0 | 0 | - | - | v2/milestones/V2-M0/COMPLETION_RECORD.md |
 | V2-M2-CORE-001 | V2_REPO | V2-M2 | CORE | PROPOSED | 0 | 0 | - | - | none |
 | V2-M2-MIND-001 | V2_REPO | V2-M2 | MIND | PROPOSED | 0 | 0 | - | - | none |
-| V2-M2-SIM-001 | V2_REPO | V2-M2 | SIM | PROPOSED | 0 | 0 | - | - | none |
 | V2-M2-SKILL-001 | V2_REPO | V2-M2 | SKILL | PROPOSED | 0 | 0 | - | - | none |
 | V2-M2-STUDIO-001 | V2_REPO | V2-M2 | STUDIO | PROPOSED | 0 | 0 | - | - | none |
 | V2-M3-COMMUNITY-001 | V2_REPO | V2-M3 | COMMUNITY | PROPOSED | 0 | 0 | - | - | none |
@@ -203,60 +205,64 @@ Rows: PRE_V2 5, V2_REPO 51.
 
 | Task | Workstream | Weight | Execution | Acceptance | Credit | Evidence (class, tested commit, task commit, run) | Run checked | Why |
 |---|---|---|---|---|---|---|---|---|
-| I2-001 | COMMUNITY | 4 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task 150d211), run 38158709895 | yes | weight 4 x approval A786 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I2-002 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task e2851fd), run 38158709895 | yes | weight 3 x approval A787 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I2-003 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task ae0de75), run 38158709895 | yes | weight 3 x approval A788 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I2-004 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task bfa2b29), run 38158709895 | yes | weight 3 x approval A789 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I2-005 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task e8ad793), run 38158709895 | yes | weight 3 x approval A790 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I2-006 | COMMUNITY | 2 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task 69521ef), run 38158709895 | yes | weight 2 x approval A791 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I3-001 | COMMUNITY | 4 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task 39780cc), run 38158709895 | yes | weight 4 x approval A792 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I3-002 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task a7e08e5), run 38158709895 | yes | weight 3 x approval A793 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I3-003 | COMMUNITY | 4 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task 97ab518), run 38158709895 | yes | weight 4 x approval A794 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I3-004 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task f980675), run 38158709895 | yes | weight 3 x approval A795 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I3-005 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task cd1a35c), run 38158709895 | yes | weight 3 x approval A796 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I3-006 | COMMUNITY | 4 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task 46b91fa), run 38158709895 | yes | weight 4 x approval A797 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I3-007 | COMMUNITY | 2 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task d8cd315), run 38158709895 | yes | weight 2 x approval A798 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I4-001 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: d2f8936 (task d2f8936), run 37253855540 | yes | weight 4 x approval A799 (PASS, APPROVED) on commit d2f8936 with PASS evidence |
-| I4-002 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: 52218f4 (task 52218f4), run 37256868535 | yes | weight 4 x approval A800 (PASS, APPROVED) on commit 52218f4 with PASS evidence |
-| I4-003 | COMMUNITY | 3 | COMPLETE | PASS | yes | OWN: c40fbb2 (task c40fbb2), run 37347653023 | yes | weight 3 x approval A801 (PASS, APPROVED) on commit c40fbb2 with PASS evidence |
-| I4-004 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: 3c535b6 (task 3c535b6), run 37405212290 | yes | weight 4 x approval A802 (PASS, APPROVED) on commit 3c535b6 with PASS evidence |
-| I4-005 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: a690520 (task a690520), run 37407633177 | yes | weight 4 x approval A803 (PASS, APPROVED) on commit a690520 with PASS evidence |
-| I4-006 | COMMUNITY | 5 | COMPLETE | PASS | yes | OWN: 94aa01d (task 94aa01d), run 37497496804 | yes | weight 5 x approval A804 (PASS, APPROVED) on commit 94aa01d with PASS evidence |
-| I4-007 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: cd51be8 (task cd51be8), run 37507901354 | yes | weight 4 x approval A805 (PASS, APPROVED) on commit cd51be8 with PASS evidence |
-| I4-008 | COMMUNITY | 2 | COMPLETE | PASS | yes | RERUN: 79f4daf (task 79f4daf), run 37561636952 | yes | weight 2 x approval A806 (PASS, APPROVED) on commit 79f4daf with PASS evidence |
-| KF-CORE-M0-001 | CORE | 5 | COMPLETE | PASS | yes | MILESTONE: 0b30a99 (task 71a82e9), run 42398261494 | yes | weight 5 x approval A831 (PASS, APPROVED) on commit 0b30a99 with PASS evidence |
-| KF-CORE-R10-001 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task 1dba571), run 37192914607 | yes | weight 3 x approval A807 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KF-CORE-R10-002 | CORE | 4 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task bbe10b6), run 37192914607 | yes | weight 4 x approval A808 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KF-CORE-R10-003 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task 559d75f), run 37192914607 | yes | weight 3 x approval A809 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KF-CORE-R10-004 | CORE | 4 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task a121c24), run 37192914607 | yes | weight 4 x approval A810 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KF-CORE-R10-005 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task 2882cd2), run 37192914607 | yes | weight 3 x approval A811 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KF-CORE-R10-006 | CORE | 4 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task b44b14b), run 37192914607 | yes | weight 4 x approval A812 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KF-CORE-R10-007 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task f212e46), run 37192914607 | yes | weight 3 x approval A813 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KF-CORE-R10-008 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task c0edf1f), run 37192914607 | yes | weight 3 x approval A814 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KF-CORE-R10-009 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task af16847), run 37192914607 | yes | weight 3 x approval A815 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KOS-MIND-001 | MIND | 5 | COMPLETE | PASS | yes | OWN: 8cc3329 (task 8cc3329), run 42219290884 | yes | weight 5 x approval A838 (PASS, APPROVED) on commit 8cc3329 with PASS evidence |
-| KOS-MIND-M0-001 | MIND | 3 | COMPLETE | PASS | yes | MILESTONE: 564c4e0 (task 564c4e0), run 42385456931 | yes | weight 3 x approval A828 (PASS, APPROVED) on commit 564c4e0 with PASS evidence |
-| KOS-MOTION-001 | MOTION | 5 | COMPLETE | PASS | yes | OWN: 3b9e12b (task 3b9e12b), run 41876610087 | yes | weight 5 x approval A816 (PASS, APPROVED) on commit 3b9e12b with PASS evidence |
-| KOS-MOTION-002 | MOTION | 5 | COMPLETE | PASS | yes | OWN: 77319b4 (task 77319b4), run 42252338614 | yes | weight 5 x approval A817 (PASS, APPROVED) on commit 77319b4 with PASS evidence |
-| KOS-MOTION-003 | MOTION | 8 | COMPLETE | PASS | yes | OWN: 1acb437 (task 1acb437), run 42605983509 | yes | weight 8 x approval A837 (PASS, APPROVED) on commit 1acb437 with PASS evidence |
-| KOS-MOTION-004 | MOTION | 7 | COMPLETE | PASS | yes | OWN: 6824bc8 (task 6824bc8), run 43742271912 | yes | weight 7 x approval A841 (PASS, APPROVED) on commit 6824bc8 with PASS evidence |
-| KOS-MOTION-005 | MOTION | 6 | COMPLETE | PASS | yes | OWN: 1d4f433 (task 1d4f433), run 43695411353 | yes | weight 6 x approval A840 (PASS, APPROVED) on commit 1d4f433 with PASS evidence |
-| KOS-MOTION-M0-001 | MOTION | 3 | COMPLETE | PASS | yes | MILESTONE: 44b733d (task 44b733d), run 42385668763 | yes | weight 3 x approval A829 (PASS, APPROVED) on commit 44b733d with PASS evidence |
-| KOS-SDK-001 | SDK | 4 | COMPLETE | PASS | yes | MILESTONE: 645f984 (task 6350403), run 45928403191 | yes | weight 4 x approval A842 (PASS, APPROVED) on commit 645f984 with PASS evidence |
-| KOS-SDK-002 | SDK | 8 | COMPLETE | PASS | yes | MILESTONE: 645f984 (task f6eb25b), run 45928403191 | yes | weight 8 x approval A843 (PASS, APPROVED) on commit 645f984 with PASS evidence |
-| KOS-SDK-003 | SDK | 6 | COMPLETE | PASS | yes | MILESTONE: 645f984 (task 77c00e1), run 45928403191 | yes | weight 6 x approval A844 (PASS, APPROVED) on commit 645f984 with PASS evidence |
-| KOS-SDK-005 | SDK | 5 | COMPLETE | PASS | yes | OWN: 3505859 (task 3505859), run 46100977556 | yes | weight 5 x approval A845 (PASS, APPROVED) on commit 3505859 with PASS evidence |
-| KOS-SENSE-001 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: e949b9f (task 2f332fc), run 40994325092 | yes | weight 5 x approval A818 (PASS, APPROVED) on commit e949b9f with PASS evidence |
-| KOS-SENSE-002 | SENSE | 4 | COMPLETE | PASS | yes | MILESTONE: e949b9f (task 3b2df51), run 40994325092 | yes | weight 4 x approval A819 (PASS, APPROVED) on commit e949b9f with PASS evidence |
-| KOS-SENSE-003 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: c92e841 (task 52963d6), run 41267842700 | yes | weight 5 x approval A820 (PASS, APPROVED) on commit c92e841 with PASS evidence |
-| KOS-SENSE-004 | SENSE | 4 | COMPLETE | PASS | yes | MILESTONE: 82b3174 (task b976ba3), run 41275942226 | yes | weight 4 x approval A821 (PASS, APPROVED) on commit 82b3174 with PASS evidence |
-| KOS-SENSE-005 | SENSE | 4 | COMPLETE | PASS | yes | MILESTONE: 0bee5ed (task 540c389), run 41278515695 | yes | weight 4 x approval A822 (PASS, APPROVED) on commit 0bee5ed with PASS evidence |
-| KOS-SENSE-006 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: 67590bc (task 536d3c9), run 41289421496 | yes | weight 5 x approval A823 (PASS, APPROVED) on commit 67590bc with PASS evidence |
-| KOS-SENSE-007 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: 5f1aa7a (task f068ecd), run 41292919590 | yes | weight 5 x approval A824 (PASS, APPROVED) on commit 5f1aa7a with PASS evidence |
-| KOS-SENSE-008 | SENSE | 6 | COMPLETE | PASS | yes | MILESTONE: a8dfb5a (task 80237dd), run 41298259048 | yes | weight 6 x approval A825 (PASS, APPROVED) on commit a8dfb5a with PASS evidence |
-| KOS-SENSE-009 | SENSE | 6 | COMPLETE | PASS | yes | MILESTONE: 55191ab (task 8e8fe8f), run 41761323273 | yes | weight 6 x approval A826 (PASS, APPROVED) on commit 55191ab with PASS evidence |
-| KOS-SENSE-010 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: a072cee (task d775dd6), run 43139244187 | yes | weight 5 x approval A839 (PASS, APPROVED) on commit a072cee with PASS evidence |
-| KOS-SENSE-M0-001 | SENSE | 3 | COMPLETE | PASS | yes | MILESTONE: ddf9518 (task ddf9518), run 42329065787 | yes | weight 3 x approval A827 (PASS, APPROVED) on commit ddf9518 with PASS evidence |
+| I2-001 | COMMUNITY | 4 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task 150d211), run 38158709895 | yes | weight 4 x approval A848 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I2-002 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task e2851fd), run 38158709895 | yes | weight 3 x approval A849 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I2-003 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task ae0de75), run 38158709895 | yes | weight 3 x approval A850 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I2-004 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task bfa2b29), run 38158709895 | yes | weight 3 x approval A851 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I2-005 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task e8ad793), run 38158709895 | yes | weight 3 x approval A852 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I2-006 | COMMUNITY | 2 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task 69521ef), run 38158709895 | yes | weight 2 x approval A853 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I3-001 | COMMUNITY | 4 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task 39780cc), run 38158709895 | yes | weight 4 x approval A854 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I3-002 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task a7e08e5), run 38158709895 | yes | weight 3 x approval A855 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I3-003 | COMMUNITY | 4 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task 97ab518), run 38158709895 | yes | weight 4 x approval A856 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I3-004 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task f980675), run 38158709895 | yes | weight 3 x approval A857 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I3-005 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task cd1a35c), run 38158709895 | yes | weight 3 x approval A858 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I3-006 | COMMUNITY | 4 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task 46b91fa), run 38158709895 | yes | weight 4 x approval A859 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I3-007 | COMMUNITY | 2 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task d8cd315), run 38158709895 | yes | weight 2 x approval A860 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I4-001 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: d2f8936 (task d2f8936), run 37253855540 | yes | weight 4 x approval A861 (PASS, APPROVED) on commit d2f8936 with PASS evidence |
+| I4-002 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: 52218f4 (task 52218f4), run 37256868535 | yes | weight 4 x approval A862 (PASS, APPROVED) on commit 52218f4 with PASS evidence |
+| I4-003 | COMMUNITY | 3 | COMPLETE | PASS | yes | OWN: c40fbb2 (task c40fbb2), run 37347653023 | yes | weight 3 x approval A863 (PASS, APPROVED) on commit c40fbb2 with PASS evidence |
+| I4-004 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: 3c535b6 (task 3c535b6), run 37405212290 | yes | weight 4 x approval A864 (PASS, APPROVED) on commit 3c535b6 with PASS evidence |
+| I4-005 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: a690520 (task a690520), run 37407633177 | yes | weight 4 x approval A865 (PASS, APPROVED) on commit a690520 with PASS evidence |
+| I4-006 | COMMUNITY | 5 | COMPLETE | PASS | yes | OWN: 94aa01d (task 94aa01d), run 37497496804 | yes | weight 5 x approval A866 (PASS, APPROVED) on commit 94aa01d with PASS evidence |
+| I4-007 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: cd51be8 (task cd51be8), run 37507901354 | yes | weight 4 x approval A867 (PASS, APPROVED) on commit cd51be8 with PASS evidence |
+| I4-008 | COMMUNITY | 2 | COMPLETE | PASS | yes | RERUN: 79f4daf (task 79f4daf), run 37561636952 | yes | weight 2 x approval A868 (PASS, APPROVED) on commit 79f4daf with PASS evidence |
+| KF-CORE-M0-001 | CORE | 5 | COMPLETE | PASS | yes | MILESTONE: 0b30a99 (task 71a82e9), run 42398261494 | yes | weight 5 x approval A893 (PASS, APPROVED) on commit 0b30a99 with PASS evidence |
+| KF-CORE-R10-001 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task 1dba571), run 37192914607 | yes | weight 3 x approval A869 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KF-CORE-R10-002 | CORE | 4 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task bbe10b6), run 37192914607 | yes | weight 4 x approval A870 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KF-CORE-R10-003 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task 559d75f), run 37192914607 | yes | weight 3 x approval A871 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KF-CORE-R10-004 | CORE | 4 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task a121c24), run 37192914607 | yes | weight 4 x approval A872 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KF-CORE-R10-005 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task 2882cd2), run 37192914607 | yes | weight 3 x approval A873 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KF-CORE-R10-006 | CORE | 4 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task b44b14b), run 37192914607 | yes | weight 4 x approval A874 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KF-CORE-R10-007 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task f212e46), run 37192914607 | yes | weight 3 x approval A875 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KF-CORE-R10-008 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task c0edf1f), run 37192914607 | yes | weight 3 x approval A876 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KF-CORE-R10-009 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task af16847), run 37192914607 | yes | weight 3 x approval A877 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KOS-MIND-001 | MIND | 5 | COMPLETE | PASS | yes | OWN: 8cc3329 (task 8cc3329), run 42219290884 | yes | weight 5 x approval A900 (PASS, APPROVED) on commit 8cc3329 with PASS evidence |
+| KOS-MIND-M0-001 | MIND | 3 | COMPLETE | PASS | yes | MILESTONE: 564c4e0 (task 564c4e0), run 42385456931 | yes | weight 3 x approval A890 (PASS, APPROVED) on commit 564c4e0 with PASS evidence |
+| KOS-MOTION-001 | MOTION | 5 | COMPLETE | PASS | yes | OWN: 3b9e12b (task 3b9e12b), run 41876610087 | yes | weight 5 x approval A878 (PASS, APPROVED) on commit 3b9e12b with PASS evidence |
+| KOS-MOTION-002 | MOTION | 5 | COMPLETE | PASS | yes | OWN: 77319b4 (task 77319b4), run 42252338614 | yes | weight 5 x approval A879 (PASS, APPROVED) on commit 77319b4 with PASS evidence |
+| KOS-MOTION-003 | MOTION | 8 | COMPLETE | PASS | yes | OWN: 1acb437 (task 1acb437), run 42605983509 | yes | weight 8 x approval A899 (PASS, APPROVED) on commit 1acb437 with PASS evidence |
+| KOS-MOTION-004 | MOTION | 7 | COMPLETE | PASS | yes | OWN: 6824bc8 (task 6824bc8), run 43742271912 | yes | weight 7 x approval A903 (PASS, APPROVED) on commit 6824bc8 with PASS evidence |
+| KOS-MOTION-005 | MOTION | 6 | COMPLETE | PASS | yes | OWN: 1d4f433 (task 1d4f433), run 43695411353 | yes | weight 6 x approval A902 (PASS, APPROVED) on commit 1d4f433 with PASS evidence |
+| KOS-MOTION-M0-001 | MOTION | 3 | COMPLETE | PASS | yes | MILESTONE: 44b733d (task 44b733d), run 42385668763 | yes | weight 3 x approval A891 (PASS, APPROVED) on commit 44b733d with PASS evidence |
+| KOS-SDK-001 | SDK | 4 | COMPLETE | PASS | yes | MILESTONE: 645f984 (task 6350403), run 45928403191 | yes | weight 4 x approval A904 (PASS, APPROVED) on commit 645f984 with PASS evidence |
+| KOS-SDK-002 | SDK | 8 | COMPLETE | PASS | yes | MILESTONE: 645f984 (task f6eb25b), run 45928403191 | yes | weight 8 x approval A905 (PASS, APPROVED) on commit 645f984 with PASS evidence |
+| KOS-SDK-003 | SDK | 6 | COMPLETE | PASS | yes | MILESTONE: 645f984 (task 77c00e1), run 45928403191 | yes | weight 6 x approval A906 (PASS, APPROVED) on commit 645f984 with PASS evidence |
+| KOS-SDK-005 | SDK | 5 | COMPLETE | PASS | yes | OWN: 3505859 (task 3505859), run 46100977556 | yes | weight 5 x approval A907 (PASS, APPROVED) on commit 3505859 with PASS evidence |
+| KOS-SENSE-001 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: e949b9f (task 2f332fc), run 40994325092 | yes | weight 5 x approval A880 (PASS, APPROVED) on commit e949b9f with PASS evidence |
+| KOS-SENSE-002 | SENSE | 4 | COMPLETE | PASS | yes | MILESTONE: e949b9f (task 3b2df51), run 40994325092 | yes | weight 4 x approval A881 (PASS, APPROVED) on commit e949b9f with PASS evidence |
+| KOS-SENSE-003 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: c92e841 (task 52963d6), run 41267842700 | yes | weight 5 x approval A882 (PASS, APPROVED) on commit c92e841 with PASS evidence |
+| KOS-SENSE-004 | SENSE | 4 | COMPLETE | PASS | yes | MILESTONE: 82b3174 (task b976ba3), run 41275942226 | yes | weight 4 x approval A883 (PASS, APPROVED) on commit 82b3174 with PASS evidence |
+| KOS-SENSE-005 | SENSE | 4 | COMPLETE | PASS | yes | MILESTONE: 0bee5ed (task 540c389), run 41278515695 | yes | weight 4 x approval A884 (PASS, APPROVED) on commit 0bee5ed with PASS evidence |
+| KOS-SENSE-006 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: 67590bc (task 536d3c9), run 41289421496 | yes | weight 5 x approval A885 (PASS, APPROVED) on commit 67590bc with PASS evidence |
+| KOS-SENSE-007 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: 5f1aa7a (task f068ecd), run 41292919590 | yes | weight 5 x approval A886 (PASS, APPROVED) on commit 5f1aa7a with PASS evidence |
+| KOS-SENSE-008 | SENSE | 6 | COMPLETE | PASS | yes | MILESTONE: a8dfb5a (task 80237dd), run 41298259048 | yes | weight 6 x approval A887 (PASS, APPROVED) on commit a8dfb5a with PASS evidence |
+| KOS-SENSE-009 | SENSE | 6 | COMPLETE | PASS | yes | MILESTONE: 55191ab (task 8e8fe8f), run 41761323273 | yes | weight 6 x approval A888 (PASS, APPROVED) on commit 55191ab with PASS evidence |
+| KOS-SENSE-010 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: a072cee (task d775dd6), run 43139244187 | yes | weight 5 x approval A901 (PASS, APPROVED) on commit a072cee with PASS evidence |
+| KOS-SENSE-M0-001 | SENSE | 3 | COMPLETE | PASS | yes | MILESTONE: ddf9518 (task ddf9518), run 42329065787 | yes | weight 3 x approval A889 (PASS, APPROVED) on commit ddf9518 with PASS evidence |
+| KOS-SIM-001 | SIM | 3 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
+| KOS-SIM-002 | SIM | 5 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
+| KOS-SIM-003 | SIM | 5 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
+| KOS-SIM-004 | SIM | 5 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
 | KOS-SKILL-001 | SKILL | 5 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
 | KOS-SKILL-M0-001 | SKILL | 3 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
 | KOS-STUDIO-001 | STUDIO | 4 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
@@ -285,7 +291,7 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 
 ## Evidence health
 
-- KOS-SKILL-001, KOS-SKILL-M0-001, KOS-STUDIO-001, KRP-ENG-001, KRP-ENG-002, KRP-M0-001, KRP-M0-002, KRP-M0-003, KRP-M0-004, PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02: no current report from the owning workstream
+- KOS-SIM-001, KOS-SIM-002, KOS-SIM-003, KOS-SIM-004, KOS-SKILL-001, KOS-SKILL-M0-001, KOS-STUDIO-001, KRP-ENG-001, KRP-ENG-002, KRP-M0-001, KRP-M0-002, KRP-M0-003, KRP-M0-004, PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02: no current report from the owning workstream
 - PROPOSED-NEW-COMMUNITY-002: the cited CI run is not verified against GitHub; zero credit
 
 ## Warnings
@@ -304,6 +310,10 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 - EDUCATION_APPLICATIONS: no status source (UNVERIFIED)
 - ELECTRICAL_POWER: no status source (UNVERIFIED)
 - INTEGRATION_SOFTWARE_VALIDATION: no status source (UNVERIFIED)
+- KOS-SIM-001: not reported by SIM (no credit)
+- KOS-SIM-002: not reported by SIM (no credit)
+- KOS-SIM-003: not reported by SIM (no credit)
+- KOS-SIM-004: not reported by SIM (no credit)
 - KOS-SKILL-001: not reported by SKILL (no credit)
 - KOS-SKILL-M0-001: not reported by SKILL (no credit)
 - KOS-STUDIO-001: not reported by STUDIO (no credit)
@@ -330,7 +340,7 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 
 | Measure | Value | Scope and basis |
 |---|---|---|
-| Accepted engineering progress | 82.59% (223/270 weight) | Frozen baseline v19: only the 66 baselined tasks (completed Foundation work and V2 baseline tasks). Approval- and CI-evidence-credited. Baselined tasks only; the whole-program figure including approved plan scope is in STATUS_VIEW.md |
+| Accepted engineering progress | 77.43% (223/288 weight) | Frozen baseline v20: only the 70 baselined tasks (completed Foundation work and V2 baseline tasks). Approval- and CI-evidence-credited. Baselined tasks only; the whole-program figure including approved plan scope is in STATUS_VIEW.md |
 | Program phase (P0-P8) | P1 STUDIO (P0 closed, D-118; later milestones started under recorded waivers; P6 on HOLD) | Manual status in v2/tracking/STATUS.md, as of 2026-12-06; it may lag this report and is not derived from the engineering baseline |
 
 
@@ -343,7 +353,6 @@ Approved plan rows (no credit). Weights are planning estimates. Status is the ex
 | M2 | Core | PROPOSED-NEW-CORE-002 | Core build and artifact integration | 5 | NOT_STARTED |
 | M2 | Community | PROPOSED-NEW-COMMUNITY-003-01 | Build artifact handoff specification and metadata | 4 | NOT_STARTED |
 | M2 | Community | PROPOSED-NEW-COMMUNITY-003-02 | Reproducible integration build and artifact hash | 5 | NOT_STARTED |
-| M2 | Community | PROPOSED-NEW-COMMUNITY-004-01 | Simulator artifact interface and manifest | 5 | NOT_STARTED |
 | M2 | Community | PROPOSED-NEW-COMMUNITY-004-02 | Deterministic simulator artifact handoff tests | 4 | NOT_STARTED |
 | M2 | Mind | KOS-MIND-002 | Mind validation and semantics implementation | 5 | IN_PROGRESS |
 | M2 | Mind | KOS-MIND-004 | Mind capability and contract integration | 6 | NOT_STARTED |
@@ -401,49 +410,49 @@ Open items derived from the program records. Owners and due dates appear only wh
 
 ## What changed
 
-Compared with the snapshot generated 2026-12-08T18:20:44Z (recorded 2026-12-08T18:41:58Z). The record is replaced only when a tracked fact changes.
+Compared with the snapshot generated 2026-12-09T02:51:54Z (recorded 2026-12-09T02:58:16Z). The record is replaced only when a tracked fact changes.
 
-- Accepted progress: 249/270 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 223/270 weight (WAIVED, FAIL, stale, gated or missing earn no credit)
-- Credited tasks: removed KOS-SKILL-M0-001, KRP-ENG-001, KRP-ENG-002, KRP-M0-001, KRP-M0-002, KRP-M0-003, KRP-M0-004
-- Warnings: 26 -> 35
+- Accepted progress: 223/270 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 223/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)
+- Warnings: 35 -> 39
 
 ## Approved plan by milestone and repository (owner-approved; no credit; not the baseline)
 
 Source: [SEVEN_REPO_PLAN_REGISTER.md](../planning/SEVEN_REPO_PLAN_REGISTER.md), recorded as an owner-approved planning record in D-109. Planning weights are estimates, not baseline weights: they earn no credit and are not part of the 155/171 figure above. Each row below keeps the V2 baseline and the approved plan in separate columns.
 
-V2 baseline weight 161 (122 accepted). Approved plan 50 rows, 251 [196-310] (14 retired parents not counted). Total V2 plan weight 412 [357-471]; provisional accepted share 122/412 = 29.6% [25.9%-34.2%].
+V2 baseline weight 179 (122 accepted). Approved plan 49 rows, 246 [192-304] (14 retired parents not counted). Total V2 plan weight 425 [371-483]; provisional accepted share 122/425 = 28.7% [25.3%-32.9%].
 
 | Milestone | V2 baseline weight | Accepted weight | Plan rows | Plan weight [low-high] | Total plan weight |
 |---|---|---|---|---|---|
 | M0 | 32 | 14 | 0 | 0 [0-0] | 32 |
 | M1 | 40 | 19 | 0 | 0 [0-0] | 40 |
-| M2 | 59 | 59 | 11 | 53 [42-65] | 112 |
+| M2 | 77 | 59 | 10 | 48 [38-59] | 125 |
 | M3 | 5 | 5 | 13 | 64 [48-83] | 69 |
 | M4 | 0 | 0 | 4 | 18 [14-22] | 18 |
 | M5 | 5 | 5 | 11 | 58 [45-71] | 63 |
 | M7 | 9 | 9 | 4 | 17 [13-21] | 26 |
 | M8 | 11 | 11 | 7 | 41 [34-48] | 52 |
-| Total | 161 | 122 | 50 | 251 [196-310] | 412 |
+| Total | 179 | 122 | 49 | 246 [192-304] | 425 |
 
 | Repository | Plan rows | Plan weight [low-high] |
 |---|---|---|
 | Program | 1 | 5 [4-6] |
 | Core | 2 | 11 [9-13] |
-| Community | 20 | 95 [75-115] |
+| Community | 19 | 90 [71-109] |
 | Sense | 0 | 0 [0-0] |
 | Mind | 8 | 45 [35-55] |
 | Motion | 2 | 12 [10-14] |
 | Skill | 4 | 21 [16-27] |
 | SDK | 9 | 43 [32-55] |
 | Studio | 4 | 19 [15-25] |
-| Total | 50 | 251 [196-310] |
+| Sim | 0 | 0 [0-0] |
+| Total | 49 | 246 [192-304] |
 
 V2-M6 (physical validation) is on HOLD and excluded. Mechanical, actuator, kritva-enterprise_program and kritva-raas work are outside this plan.
 
 ## Accepted engineering progress by workstream
 
 ```text
-223/270 weight  █████████████████████████░░░░░  82.59%
+223/288 weight  ███████████████████████░░░░░░░  77.43%
 ```
 
 | Workstream | Accepted / baseline weight | Share | Tasks credited / baselined |
@@ -454,6 +463,7 @@ V2-M6 (physical validation) is on HOLD and excluded. Mechanical, actuator, kritv
 | MOTION | 34/34 | 100.0% | 6/6 |
 | CI_DEV_INFRA | 0/23 | 0.0% | 0/6 |
 | SDK | 23/23 | 100.0% | 4/4 |
+| SIM | 0/18 | 0.0% | 0/4 |
 | MIND | 8/8 | 100.0% | 2/2 |
 | SKILL | 0/8 | 0.0% | 0/2 |
 | STUDIO | 0/4 | 0.0% | 0/1 |
@@ -493,8 +503,8 @@ Order only. Start and end dates, durations and percent complete are TBD in [v2/R
 | Measure | Value |
 |---|---|
 | Validation errors | 0 |
-| Warnings | 35 |
-| Workstreams registered / baselined | 26 / 9 |
+| Warnings | 39 |
+| Workstreams registered / baselined | 26 / 10 |
 | Workstreams with no status source (UNVERIFIED) | 18 |
 | Source freshness | FRESH 8 |
 
@@ -503,6 +513,10 @@ No status source, so no evidence and no credit (not zero progress): ACTUATION_CO
 Other warnings:
 
 - CI_DEV_INFRA: 6 task(s) changed since the report and earn no credit until it is refreshed: KRP-ENG-001, KRP-ENG-002, KRP-M0-001, KRP-M0-002, KRP-M0-003, KRP-M0-004
+- KOS-SIM-001: not reported by SIM (no credit)
+- KOS-SIM-002: not reported by SIM (no credit)
+- KOS-SIM-003: not reported by SIM (no credit)
+- KOS-SIM-004: not reported by SIM (no credit)
 - KOS-SKILL-001: not reported by SKILL (no credit)
 - KOS-SKILL-M0-001: not reported by SKILL (no credit)
 - KOS-STUDIO-001: not reported by STUDIO (no credit)
@@ -535,7 +549,7 @@ Source: v2/tracking/demo_register.json. Each mapping is an owner-approved record
 ### SW-DEMO-02 SDK / Build (software)
 
 - Mapped baselined scope: 100.0% (23/23 weight)
-- Milestone context: target V2-M2 52.7% (59/112 weight, GREEN); upstream V2-M1 47.5% (19/40 weight, GREEN); 1 mapped task(s) allocated after the target milestone
+- Milestone context: target V2-M2 47.2% (59/125 weight, GREEN); upstream V2-M1 47.5% (19/40 weight, GREEN); 1 mapped task(s) allocated after the target milestone
 - Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
 - Execution: NOT_STARTED
 - Note: Pilot mapping (SDK / Build). Accepted tasks are candidate evidence, not demo acceptance.

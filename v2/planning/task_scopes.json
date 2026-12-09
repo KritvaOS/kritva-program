@@ -1,7 +1,7 @@
 {
   "_note": "Task scope registry (D-164). UNREVIEWED entries are unclassifiable and fail closed. Validate with: python3 tools/task_scopes.py --check",
   "schema_version": "1.0",
-  "baseline_version": 19,
+  "baseline_version": 20,
   "repos": {
     "CORE": {
       "review": "REVIEWED",
@@ -936,6 +936,45 @@
         "planning/OPEN_DECISIONS.md",
         "planning/dependencies/CONTRACT_DEPENDENCY_REGISTER.md",
         "planning/tasks/KOS-STUDIO-001/"
+      ]
+    },
+    "KOS-SIM-001": {
+      "workstream_id": "SIM",
+      "review": "UNREVIEWED",
+      "paths": [
+        "planning/KOS-SIM-001/",
+        "ARCHITECTURE.md"
+      ]
+    },
+    "KOS-SIM-002": {
+      "workstream_id": "SIM",
+      "review": "UNREVIEWED",
+      "paths": [
+        "contract/SCENARIO_RECORD_CONTRACT.md",
+        "contract/scenario-record.schema.json",
+        "examples/valid/",
+        "examples/invalid/",
+        "examples/invalid-rule/",
+        "planning/KOS-SIM-002/"
+      ]
+    },
+    "KOS-SIM-003": {
+      "workstream_id": "SIM",
+      "review": "UNREVIEWED",
+      "paths": [
+        "contract/ARTIFACT_INTERFACE_CONTRACT.md",
+        "contract/artifact-manifest.schema.json",
+        "examples/artifact/",
+        "planning/KOS-SIM-003/"
+      ]
+    },
+    "KOS-SIM-004": {
+      "workstream_id": "SIM",
+      "review": "UNREVIEWED",
+      "paths": [
+        "conformance/",
+        ".github/workflows/conformance.yml",
+        "planning/KOS-SIM-004/"
       ]
     }
   }
