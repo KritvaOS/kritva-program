@@ -2,21 +2,23 @@
   "_note": "Written by tools/refresh_sources.py. Records which revision each committed source copy was fetched from. STATUS_ONLY means the commits between the report's inspected commit and the fetched head touch only the status path; STATUS_TOOLING also touches the repo's own status generator and its test; OTHER_FILES means review the listed files. It is a freshness aid, not acceptance.",
   "sources": {
     "CI_DEV_INFRA": {
-      "ahead_by": 10,
+      "ahead_by": 14,
       "changed_files": [
         "sources/CI_DEV_INFRA.json",
         "sources/MANIFEST.json",
+        "sources/SKILL.json",
         "status/README.md",
         "status/status.json",
         "v2/DECISIONS.md",
         "v2/proposals/D003_SCOPE_CLARIFICATION.md",
         "v2/tracking/STATUS_DETAIL.md",
         "v2/tracking/STATUS_VIEW.md",
-        "v2/tracking/consolidated_status.json"
+        "v2/tracking/consolidated_status.json",
+        "v2/tracking/run_verification.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2026-12-09T16:35:54Z",
-      "fetched_head": "0bb670dd785d14adeae7132cd08fd932e274417a",
+      "fetched_at": "2026-12-09T17:17:28Z",
+      "fetched_head": "7532e5d800de292cd4ba1123dc308889c5fdf354",
       "gap_kind": "OTHER_FILES",
       "impact": {
         "affected": {},
@@ -28,7 +30,7 @@
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2026-12-09T16:35:54Z",
+      "last_attempt_at": "2026-12-09T17:17:28Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritva-program",
@@ -44,7 +46,7 @@
         "status/status.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2026-12-09T16:35:54Z",
+      "fetched_at": "2026-12-09T17:17:28Z",
       "fetched_head": "ec5d3a4c9405df4d725819a1ce979ae4bbef720f",
       "gap_kind": "STATUS_ONLY",
       "impact": {
@@ -57,7 +59,7 @@
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2026-12-09T16:35:54Z",
+      "last_attempt_at": "2026-12-09T17:17:28Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritvaos-community",
@@ -73,7 +75,7 @@
         "status/status.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2026-12-09T16:35:54Z",
+      "fetched_at": "2026-12-09T17:17:28Z",
       "fetched_head": "42253f9d9a81dd0823d383895d3c3f34d9a236bd",
       "gap_kind": "STATUS_ONLY",
       "impact": {
@@ -86,7 +88,7 @@
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2026-12-09T16:35:54Z",
+      "last_attempt_at": "2026-12-09T17:17:28Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritva-core",
@@ -105,7 +107,7 @@
         "status/status.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2026-12-09T16:35:54Z",
+      "fetched_at": "2026-12-09T17:17:28Z",
       "fetched_head": "f7160641b1096f4eb529b4f850ff2ad2bd1c132e",
       "gap_kind": "STATUS_ONLY",
       "impact": {
@@ -118,7 +120,7 @@
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2026-12-09T16:35:54Z",
+      "last_attempt_at": "2026-12-09T17:17:28Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritva-mind",
@@ -136,7 +138,7 @@
         "status/status.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2026-12-09T16:35:54Z",
+      "fetched_at": "2026-12-09T17:17:28Z",
       "fetched_head": "5fd4d15c38e2b926325b7f972415c7eb851c5001",
       "gap_kind": "OTHER_FILES",
       "impact": {
@@ -149,7 +151,7 @@
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2026-12-09T16:35:54Z",
+      "last_attempt_at": "2026-12-09T17:17:28Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritva-motion",
@@ -178,7 +180,7 @@
         "status/status.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2026-12-09T16:35:54Z",
+      "fetched_at": "2026-12-09T17:17:28Z",
       "fetched_head": "3c85112a37138fc1f6b639977b1d50938d6702bd",
       "gap_kind": "OTHER_FILES",
       "impact": {
@@ -191,7 +193,7 @@
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2026-12-09T16:35:54Z",
+      "last_attempt_at": "2026-12-09T17:17:28Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritva-sdk",
@@ -210,7 +212,7 @@
         "status/status.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2026-12-09T16:35:54Z",
+      "fetched_at": "2026-12-09T17:17:28Z",
       "fetched_head": "44ab5e12d6f082fcc8858f4c7959fe8129f19a31",
       "gap_kind": "OTHER_FILES",
       "impact": {
@@ -223,7 +225,7 @@
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2026-12-09T16:35:54Z",
+      "last_attempt_at": "2026-12-09T17:17:28Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritva-sense",
@@ -240,7 +242,7 @@
         "status/status.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2026-12-09T16:35:54Z",
+      "fetched_at": "2026-12-09T17:17:28Z",
       "fetched_head": "47ea6b6795c93523ecb9e434157b371335f624b7",
       "gap_kind": "STATUS_ONLY",
       "impact": {
@@ -253,7 +255,7 @@
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2026-12-09T16:35:54Z",
+      "last_attempt_at": "2026-12-09T17:17:28Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritva-skill",
@@ -262,6 +264,40 @@
       "state": "FETCHED",
       "status_only": true,
       "tasks": 2
+    },
+    "STUDIO": {
+      "ahead_by": 2,
+      "changed_files": [
+        "README.md",
+        "planning/FOLLOW_UPS.md",
+        "status/README.md",
+        "status/status.json",
+        "status/status.schema.json",
+        "status/status.schema.json.sha256"
+      ],
+      "changed_files_truncated": false,
+      "fetched_at": "2026-12-09T17:17:28Z",
+      "fetched_head": "b46ff9f6a1ffd1acfe2d95e04882878e082ea5d3",
+      "gap_kind": "OTHER_FILES",
+      "impact": {
+        "affected": {},
+        "basis": "task_scopes",
+        "registry_baseline_version": 20,
+        "summary": {
+          "AFFECTED": 0,
+          "CURRENT": 1,
+          "UNKNOWN": 0
+        }
+      },
+      "last_attempt_at": "2026-12-09T17:17:28Z",
+      "ref": "main",
+      "relation": "AHEAD",
+      "repo": "KritvaOS/kritva-studio",
+      "report_source_commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
+      "report_updated_at": "2026-12-09T16:45:07Z",
+      "state": "FETCHED",
+      "status_only": false,
+      "tasks": 1
     }
   },
   "stale_hours": 72,

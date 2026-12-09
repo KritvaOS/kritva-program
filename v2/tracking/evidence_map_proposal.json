@@ -1799,6 +1799,23 @@
       },
       "task_files_changed_after": null,
       "review_flags": []
+    },
+    {
+      "task_id": "KOS-STUDIO-001",
+      "workstream_id": "STUDIO",
+      "task_commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
+      "task_subject": "Merge pull request #17 from KritvaOS/docs/studio-001-evidence",
+      "mode": "OWN",
+      "evidence": {
+        "commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
+        "ci_run": 48123947490,
+        "result": "PASS",
+        "kind": "CI_RUN",
+        "url": "https://github.com/KritvaOS/kritva-studio/actions/runs/48123947490",
+        "workflow": "planning-check"
+      },
+      "task_files_changed_after": null,
+      "review_flags": []
     }
   ],
   "unmapped": []
