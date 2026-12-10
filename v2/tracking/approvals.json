@@ -14515,6 +14515,66 @@
         "https://github.com/KritvaOS/kritva-skill/actions/runs/48364583325"
       ],
       "rationale": "Owner accepted KOS-SKILL-001 under criteria v2 (D-226)"
+    },
+    {
+      "approval_id": "A912",
+      "task_id": "KOS-SIM-001",
+      "baseline_version": 20,
+      "source_repo": "KritvaOS/kritva-sim",
+      "source_commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-12-10T02:16:14Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sim/actions/runs/48219865424"
+      ],
+      "rationale": "Owner accepted KOS-SIM-001 to 004 (D-214, D-215, D-221). kritva-sim reports all four COMPLETE in status/status.json; CI evidence is the conformance push run 48219865424 on 542ea539e48048005bebc0e29f1f9b9aa3b0ffff (25 unit tests, 82 of 82 conformance results). Scope lists reviewed by the Owner."
+    },
+    {
+      "approval_id": "A913",
+      "task_id": "KOS-SIM-002",
+      "baseline_version": 20,
+      "source_repo": "KritvaOS/kritva-sim",
+      "source_commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-12-10T02:16:14Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sim/actions/runs/48219865424"
+      ],
+      "rationale": "Owner accepted KOS-SIM-001 to 004 (D-214, D-215, D-221). kritva-sim reports all four COMPLETE in status/status.json; CI evidence is the conformance push run 48219865424 on 542ea539e48048005bebc0e29f1f9b9aa3b0ffff (25 unit tests, 82 of 82 conformance results). Scope lists reviewed by the Owner."
+    },
+    {
+      "approval_id": "A914",
+      "task_id": "KOS-SIM-003",
+      "baseline_version": 20,
+      "source_repo": "KritvaOS/kritva-sim",
+      "source_commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-12-10T02:16:14Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sim/actions/runs/48219865424"
+      ],
+      "rationale": "Owner accepted KOS-SIM-001 to 004 (D-214, D-215, D-221). kritva-sim reports all four COMPLETE in status/status.json; CI evidence is the conformance push run 48219865424 on 542ea539e48048005bebc0e29f1f9b9aa3b0ffff (25 unit tests, 82 of 82 conformance results). Scope lists reviewed by the Owner."
+    },
+    {
+      "approval_id": "A915",
+      "task_id": "KOS-SIM-004",
+      "baseline_version": 20,
+      "source_repo": "KritvaOS/kritva-sim",
+      "source_commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+      "review_status": "APPROVED",
+      "acceptance": "PASS",
+      "approver": "Dinesh",
+      "approved_at": "2026-12-10T02:16:14Z",
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-sim/actions/runs/48219865424"
+      ],
+      "rationale": "Owner accepted KOS-SIM-001 to 004 (D-214, D-215, D-221). kritva-sim reports all four COMPLETE in status/status.json; CI evidence is the conformance push run 48219865424 on 542ea539e48048005bebc0e29f1f9b9aa3b0ffff (25 unit tests, 82 of 82 conformance results). Scope lists reviewed by the Owner."
     }
   ]
 }

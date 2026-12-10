@@ -1833,6 +1833,82 @@
       },
       "task_files_changed_after": null,
       "review_flags": []
+    },
+    {
+      "task_id": "KOS-SIM-001",
+      "workstream_id": "SIM",
+      "task_commit": "fe18406d2775d87bd2ca7eedd856327ed35f90e7",
+      "task_subject": "docs(sim): add ARCHITECTURE.md and apply KOS-SIM-001 review notes",
+      "mode": "MILESTONE",
+      "evidence": {
+        "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+        "ci_run": 48219865424,
+        "result": "PASS",
+        "kind": "CI_RUN",
+        "url": "https://github.com/KritvaOS/kritva-sim/actions/runs/48219865424",
+        "workflow": "conformance"
+      },
+      "task_files_changed_after": null,
+      "review_flags": [
+        "MILESTONE_LEVEL_ACCEPTED_AS_OF_COMMIT"
+      ]
+    },
+    {
+      "task_id": "KOS-SIM-002",
+      "workstream_id": "SIM",
+      "task_commit": "f78a64bddd75990ca0214d18a904a756e12c1a37",
+      "task_subject": "docs(planning): record KOS-SIM-003 and KOS-SIM-004 acceptance",
+      "mode": "MILESTONE",
+      "evidence": {
+        "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+        "ci_run": 48219865424,
+        "result": "PASS",
+        "kind": "CI_RUN",
+        "url": "https://github.com/KritvaOS/kritva-sim/actions/runs/48219865424",
+        "workflow": "conformance"
+      },
+      "task_files_changed_after": null,
+      "review_flags": [
+        "MILESTONE_LEVEL_ACCEPTED_AS_OF_COMMIT"
+      ]
+    },
+    {
+      "task_id": "KOS-SIM-003",
+      "workstream_id": "SIM",
+      "task_commit": "f78a64bddd75990ca0214d18a904a756e12c1a37",
+      "task_subject": "docs(planning): record KOS-SIM-003 and KOS-SIM-004 acceptance",
+      "mode": "MILESTONE",
+      "evidence": {
+        "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+        "ci_run": 48219865424,
+        "result": "PASS",
+        "kind": "CI_RUN",
+        "url": "https://github.com/KritvaOS/kritva-sim/actions/runs/48219865424",
+        "workflow": "conformance"
+      },
+      "task_files_changed_after": null,
+      "review_flags": [
+        "MILESTONE_LEVEL_ACCEPTED_AS_OF_COMMIT"
+      ]
+    },
+    {
+      "task_id": "KOS-SIM-004",
+      "workstream_id": "SIM",
+      "task_commit": "9ee0d189db50ca1345d3ef5ac446a71c49074087",
+      "task_subject": "feat(status): add the program status machinery and a push trigger",
+      "mode": "MILESTONE",
+      "evidence": {
+        "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+        "ci_run": 48219865424,
+        "result": "PASS",
+        "kind": "CI_RUN",
+        "url": "https://github.com/KritvaOS/kritva-sim/actions/runs/48219865424",
+        "workflow": "conformance"
+      },
+      "task_files_changed_after": null,
+      "review_flags": [
+        "MILESTONE_LEVEL_ACCEPTED_AS_OF_COMMIT"
+      ]
     }
   ],
   "unmapped": []
