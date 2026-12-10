@@ -195,9 +195,9 @@
       "weighted": true
     },
     "V2-M2-SIM-001": {
-      "accepted_weight": 0,
+      "accepted_weight": 18,
       "complete": 4,
-      "credited": 0,
+      "credited": 4,
       "tasks": 4,
       "weight": 18,
       "weighted": true
@@ -237,9 +237,9 @@
   },
   "by_phase": {
     "UNMAPPED": {
-      "accepted_weight": 259,
+      "accepted_weight": 277,
       "complete": 67,
-      "credited": 63,
+      "credited": 67,
       "tasks": 70,
       "weight": 288,
       "weighted": true
@@ -303,9 +303,9 @@
       "weighted": true
     },
     "SIM": {
-      "accepted_weight": 0,
+      "accepted_weight": 18,
       "complete": 4,
-      "credited": 0,
+      "credited": 4,
       "tasks": 4,
       "weight": 18,
       "weighted": true
@@ -329,14 +329,16 @@
   },
   "changes": {
     "items": [
-      "Warnings: 24 -> 28"
+      "Accepted progress: 259/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 277/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
+      "Credited tasks: added KOS-SIM-001, KOS-SIM-002, KOS-SIM-003, KOS-SIM-004",
+      "Warnings: 28 -> 24"
     ],
-    "recorded_at": "2026-12-10T02:16:14Z",
-    "since": "2026-12-10T02:02:00Z"
+    "recorded_at": "2026-12-10T02:35:33Z",
+    "since": "2026-12-10T02:24:57Z"
   },
   "consolidated_facts": {
-    "accepted": 259,
-    "tasks_accepted": 63,
+    "accepted": 277,
+    "tasks_accepted": 67,
     "tasks_total": 119,
     "total": 534
   },
@@ -701,12 +703,12 @@
         ],
         "milestone_context": {
           "target": {
-            "accepted": 59,
+            "accepted": 77,
             "execution": "IN_PROGRESS",
             "health": "GREEN",
             "known": true,
             "milestone": "V2-M2",
-            "share": 47.2,
+            "share": 61.6,
             "total": 125
           },
           "upstream": [
@@ -1399,7 +1401,6 @@
   },
   "errors": [],
   "evidence_health": [
-    "KOS-SIM-001, KOS-SIM-002, KOS-SIM-003, KOS-SIM-004: the cited CI run is not verified against GitHub; zero credit",
     "KRP-ENG-001, PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02: no current report from the owning workstream"
   ],
   "gates": [
@@ -1498,11 +1499,11 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-12-10T02:24:57Z",
+  "generated_at": "2026-12-10T02:37:15Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 70,
-      "tasks_with_github_verified_run": 63,
+      "tasks_with_github_verified_run": 67,
       "tasks_with_verified_evidence": 67
     },
     "execution_complete": {
@@ -1513,7 +1514,7 @@
     "release_readiness": {
       "open_release_gates": [],
       "state": "NOT_READY",
-      "uncredited_tasks": 7
+      "uncredited_tasks": 3
     }
   },
   "milestone_alignment": [
@@ -1806,10 +1807,10 @@
       "workstream": "SENSE"
     },
     {
-      "accepted_weight": 0,
+      "accepted_weight": 18,
       "class": "V2_REPO",
       "closure": "none",
-      "credited": 0,
+      "credited": 4,
       "milestone": "V2-M2-SIM-001",
       "program_milestone": "V2-M2",
       "status": "PROPOSED",
@@ -2192,16 +2193,16 @@
   ],
   "period": {
     "from": {
-      "accepted": 262,
-      "tasks_accepted": 64,
+      "accepted": 259,
+      "tasks_accepted": 63,
       "tasks_total": 119,
       "total": 534
     },
-    "recorded_at": "2026-12-10T02:02:00Z",
-    "since": "2026-12-09T17:58:02Z",
+    "recorded_at": "2026-12-10T02:35:33Z",
+    "since": "2026-12-10T02:24:57Z",
     "to": {
-      "accepted": 259,
-      "tasks_accepted": 63,
+      "accepted": 277,
+      "tasks_accepted": 67,
       "tasks_total": 119,
       "total": 534
     }
@@ -2263,7 +2264,7 @@
         "rows": 0
       },
       "M2": {
-        "accepted": 59,
+        "accepted": 77,
         "baseline": 77,
         "high": 59,
         "low": 38,
@@ -2383,8 +2384,8 @@
         "rows": 0
       },
       "Sim": {
-        "accepted": 0,
-        "accepted_tasks": 0,
+        "accepted": 18,
+        "accepted_tasks": 4,
         "baseline": 18,
         "baseline_tasks": 4,
         "high": 0,
@@ -2637,7 +2638,7 @@
       },
       "Sim": {
         "M2": {
-          "accepted": 0,
+          "accepted": 18,
           "baseline": 18,
           "point": 0,
           "rows": 0
@@ -3116,7 +3117,7 @@
       "M7": "LIVE & RESULTS",
       "M8": "PRODUCTION"
     },
-    "v2_accepted_weight": 153,
+    "v2_accepted_weight": 171,
     "v2_baseline_weight": 179
   },
   "program_status": {
@@ -3152,8 +3153,8 @@
     "source": "v2/tracking/STATUS.md"
   },
   "progress": {
-    "accepted_progress_pct": 89.93,
-    "basis": "259/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)"
+    "accepted_progress_pct": 96.18,
+    "basis": "277/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)"
   },
   "registered_no_weight": [
     {
@@ -3228,7 +3229,7 @@
         "waiver": []
       },
       {
-        "accepted": 59,
+        "accepted": 77,
         "blocking_decisions": [],
         "days_left": 67,
         "execution": "IN_PROGRESS",
@@ -3237,7 +3238,7 @@
         "open_predecessors": [],
         "reasons": [],
         "sequence": "OK",
-        "share": 47.199999999999996,
+        "share": 61.6,
         "target_date": "2027-02-15",
         "title": "BUILD & ARTIFACT",
         "total": 125,
@@ -3499,7 +3500,7 @@
           "v2/tracking/sources.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:01:22Z",
+        "fetched_at": "2026-12-10T02:35:06Z",
         "fetched_head": "718b874e433277ccbc1bee14e263116229e4ee6c",
         "freshness": "FRESH",
         "gap_kind": "OTHER_FILES",
@@ -3520,7 +3521,7 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:01:22Z",
+        "fetched_at": "2026-12-10T02:35:06Z",
         "fetched_head": "54399173d880ae39ed4406f00119b8d7f13f1c50",
         "freshness": "FRESH",
         "gap_kind": "OTHER_FILES",
@@ -3537,7 +3538,7 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:01:22Z",
+        "fetched_at": "2026-12-10T02:35:06Z",
         "fetched_head": "42253f9d9a81dd0823d383895d3c3f34d9a236bd",
         "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
@@ -3557,7 +3558,7 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:01:22Z",
+        "fetched_at": "2026-12-10T02:35:06Z",
         "fetched_head": "f7160641b1096f4eb529b4f850ff2ad2bd1c132e",
         "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
@@ -3576,7 +3577,7 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:01:22Z",
+        "fetched_at": "2026-12-10T02:35:06Z",
         "fetched_head": "5fd4d15c38e2b926325b7f972415c7eb851c5001",
         "freshness": "FRESH",
         "gap_kind": "OTHER_FILES",
@@ -3606,7 +3607,7 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:01:22Z",
+        "fetched_at": "2026-12-10T02:35:06Z",
         "fetched_head": "3c85112a37138fc1f6b639977b1d50938d6702bd",
         "freshness": "FRESH",
         "gap_kind": "OTHER_FILES",
@@ -3626,7 +3627,7 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:01:22Z",
+        "fetched_at": "2026-12-10T02:35:06Z",
         "fetched_head": "44ab5e12d6f082fcc8858f4c7959fe8129f19a31",
         "freshness": "FRESH",
         "gap_kind": "OTHER_FILES",
@@ -3643,13 +3644,13 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:01:22Z",
-        "fetched_head": "f38e29eeceb275ed09f2d07903e56159a74f7911",
+        "fetched_at": "2026-12-10T02:35:06Z",
+        "fetched_head": "1c43e66a2ef32a1b490f523411139dfabff10cb5",
         "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-sim",
-        "report_source_commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+        "report_source_commit": "f38e29eeceb275ed09f2d07903e56159a74f7911",
         "status_only": true,
         "workstream_id": "SIM"
       },
@@ -3662,7 +3663,7 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:01:22Z",
+        "fetched_at": "2026-12-10T02:35:06Z",
         "fetched_head": "54ac9fa0d08f83cd29205ac53ad4577af04590d3",
         "freshness": "FRESH",
         "gap_kind": "OTHER_FILES",
@@ -3684,7 +3685,7 @@
           "status/status.schema.json.sha256"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:01:22Z",
+        "fetched_at": "2026-12-10T02:35:06Z",
         "fetched_head": "b46ff9f6a1ffd1acfe2d95e04882878e082ea5d3",
         "freshness": "FRESH",
         "gap_kind": "OTHER_FILES",
@@ -3754,6 +3755,10 @@
       "KOS-SENSE-009",
       "KOS-SENSE-010",
       "KOS-SENSE-M0-001",
+      "KOS-SIM-001",
+      "KOS-SIM-002",
+      "KOS-SIM-003",
+      "KOS-SIM-004",
       "KOS-SKILL-001",
       "KOS-SKILL-M0-001",
       "KOS-STUDIO-001",
@@ -3774,10 +3779,10 @@
     },
     "pending_decisions": 1,
     "pending_reviews": 0,
-    "progress": "259/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
-    "progress_pct": 89.93,
+    "progress": "277/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
+    "progress_pct": 96.18,
     "readiness": {},
-    "warnings": 28
+    "warnings": 24
   },
   "tasks": [
     {
@@ -5349,11 +5354,11 @@
     {
       "acceptance": "PASS",
       "blocked_by": [],
-      "credit": false,
-      "credit_reason": "CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description",
+      "credit": true,
+      "credit_reason": "weight 3 x approval A912 (PASS, APPROVED) on commit 542ea53 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "48219865424",
-      "evidence_state": "RUN_NOT_VERIFIED",
+      "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
       "git_sync": "SYNCED",
@@ -5363,11 +5368,11 @@
       "reported_evidence": {
         "class": "MILESTONE",
         "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
-        "github_verified": false,
+        "github_verified": true,
         "run": "48219865424",
         "task_commit": "fe18406d2775d87bd2ca7eedd856327ed35f90e7"
       },
-      "run_verified": false,
+      "run_verified": true,
       "task_commit": "fe18406d2775d87bd2ca7eedd856327ed35f90e7",
       "task_id": "KOS-SIM-001",
       "tested_commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
@@ -5378,11 +5383,11 @@
     {
       "acceptance": "PASS",
       "blocked_by": [],
-      "credit": false,
-      "credit_reason": "CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description",
+      "credit": true,
+      "credit_reason": "weight 5 x approval A913 (PASS, APPROVED) on commit 542ea53 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "48219865424",
-      "evidence_state": "RUN_NOT_VERIFIED",
+      "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
       "git_sync": "SYNCED",
@@ -5392,11 +5397,11 @@
       "reported_evidence": {
         "class": "MILESTONE",
         "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
-        "github_verified": false,
+        "github_verified": true,
         "run": "48219865424",
         "task_commit": "f78a64bddd75990ca0214d18a904a756e12c1a37"
       },
-      "run_verified": false,
+      "run_verified": true,
       "task_commit": "f78a64bddd75990ca0214d18a904a756e12c1a37",
       "task_id": "KOS-SIM-002",
       "tested_commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
@@ -5407,11 +5412,11 @@
     {
       "acceptance": "PASS",
       "blocked_by": [],
-      "credit": false,
-      "credit_reason": "CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description",
+      "credit": true,
+      "credit_reason": "weight 5 x approval A914 (PASS, APPROVED) on commit 542ea53 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "48219865424",
-      "evidence_state": "RUN_NOT_VERIFIED",
+      "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
       "git_sync": "SYNCED",
@@ -5421,11 +5426,11 @@
       "reported_evidence": {
         "class": "MILESTONE",
         "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
-        "github_verified": false,
+        "github_verified": true,
         "run": "48219865424",
         "task_commit": "f78a64bddd75990ca0214d18a904a756e12c1a37"
       },
-      "run_verified": false,
+      "run_verified": true,
       "task_commit": "f78a64bddd75990ca0214d18a904a756e12c1a37",
       "task_id": "KOS-SIM-003",
       "tested_commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
@@ -5436,11 +5441,11 @@
     {
       "acceptance": "PASS",
       "blocked_by": [],
-      "credit": false,
-      "credit_reason": "CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description",
+      "credit": true,
+      "credit_reason": "weight 5 x approval A915 (PASS, APPROVED) on commit 542ea53 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "48219865424",
-      "evidence_state": "RUN_NOT_VERIFIED",
+      "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
       "git_sync": "SYNCED",
@@ -5450,11 +5455,11 @@
       "reported_evidence": {
         "class": "MILESTONE",
         "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
-        "github_verified": false,
+        "github_verified": true,
         "run": "48219865424",
         "task_commit": "9ee0d189db50ca1345d3ef5ac446a71c49074087"
       },
-      "run_verified": false,
+      "run_verified": true,
       "task_commit": "9ee0d189db50ca1345d3ef5ac446a71c49074087",
       "task_id": "KOS-SIM-004",
       "tested_commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
@@ -5893,10 +5898,6 @@
     "EDUCATION_APPLICATIONS: no status source (UNVERIFIED)",
     "ELECTRICAL_POWER: no status source (UNVERIFIED)",
     "INTEGRATION_SOFTWARE_VALIDATION: no status source (UNVERIFIED)",
-    "KOS-SIM-001: CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description; no credit",
-    "KOS-SIM-002: CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description; no credit",
-    "KOS-SIM-003: CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description; no credit",
-    "KOS-SIM-004: CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description; no credit",
     "KRP-ENG-001: not reported by CI_DEV_INFRA (no credit)",
     "MANUFACTURING_FLEET: no status source (UNVERIFIED)",
     "MECHANICAL: no status source (UNVERIFIED)",
@@ -6070,7 +6071,7 @@
       "tasks_reported": 11
     },
     {
-      "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+      "commit": "f38e29eeceb275ed09f2d07903e56159a74f7911",
       "id": "SIM",
       "repo": "KritvaOS/kritva-sim",
       "source_state": "OK",
