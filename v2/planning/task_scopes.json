@@ -108,6 +108,13 @@
         "Makefile",
         "scripts/"
       ]
+    },
+    "SIM": {
+      "review": "REVIEWED",
+      "shared_paths": [
+        ".github/workflows/",
+        "Makefile"
+      ]
     }
   },
   "tasks": {
@@ -948,7 +955,7 @@
     },
     "KOS-SIM-001": {
       "workstream_id": "SIM",
-      "review": "UNREVIEWED",
+      "review": "REVIEWED",
       "paths": [
         "planning/KOS-SIM-001/",
         "ARCHITECTURE.md"
@@ -956,7 +963,7 @@
     },
     "KOS-SIM-002": {
       "workstream_id": "SIM",
-      "review": "UNREVIEWED",
+      "review": "REVIEWED",
       "paths": [
         "contract/SCENARIO_RECORD_CONTRACT.md",
         "contract/scenario-record.schema.json",
@@ -968,7 +975,7 @@
     },
     "KOS-SIM-003": {
       "workstream_id": "SIM",
-      "review": "UNREVIEWED",
+      "review": "REVIEWED",
       "paths": [
         "contract/ARTIFACT_INTERFACE_CONTRACT.md",
         "contract/artifact-manifest.schema.json",
@@ -978,7 +985,7 @@
     },
     "KOS-SIM-004": {
       "workstream_id": "SIM",
-      "review": "UNREVIEWED",
+      "review": "REVIEWED",
       "paths": [
         "conformance/",
         ".github/workflows/conformance.yml",

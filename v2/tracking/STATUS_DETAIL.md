@@ -6,15 +6,15 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-09T17:58:02Z (freshness of sources is judged at this time)
+- Generated at: 2026-12-10T02:37:15Z (freshness of sources is judged at this time)
 - Baseline version: 20 (APPROVED)
-- Accepted engineering progress (active baseline only): 90.97% (262/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
-- Execution reported complete: 64/70 tasks (repo-reported; not acceptance)
-- Credited tasks: 64/70; blocked by open gates: 0 (none)
-- Evidence coverage: 64/70 tasks with approved, verified evidence; 64 with the CI run confirmed against GitHub (policy: required for credit)
-- Release readiness: NOT_READY (open release gates: none; uncredited tasks: 6)
+- Accepted engineering progress (active baseline only): 96.18% (277/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
+- Execution reported complete: 67/70 tasks (repo-reported; not acceptance)
+- Credited tasks: 67/70; blocked by open gates: 0 (none)
+- Evidence coverage: 67/70 tasks with approved, verified evidence; 67 with the CI run confirmed against GitHub (policy: required for credit)
+- Release readiness: NOT_READY (open release gates: none; uncredited tasks: 3)
 - Schedule: NOT TRACKED here. Effort and capability are owner estimates in their own section, separate from progress
-- Evidence classes of credited tasks: MILESTONE 40, OWN 23, RERUN 1
+- Evidence classes of credited tasks: MILESTONE 44, OWN 22, RERUN 1
 - Evidence qualification: MILESTONE-class tasks were validated by a CI run on a LATER commit ("accepted as of" that commit), not by a run on the task's own commit; the tested commit is shown per task. UNSPECIFIED means the evidence class is not recorded. Open safety gates keep gated tasks at zero credit and release readiness NOT_READY. Credit reflects approval and CI evidence, not physical validation or safety sign-off.
 
 ## Program phase status (manual; separate scope from the engineering baseline)
@@ -33,19 +33,20 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-09T17:58:02Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-10T02:37:15Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | FRESH | 2026-12-09T17:55:30Z (0h ago) | e84f0e8 | 3e5439f | 20 commit(s) | OTHER FILES (review): sources/CI_DEV_INFRA.json, sources/MANIFEST.json, sources/SKILL.json, sources/STUDIO.json, status/README.md |
-| COMMUNITY | FRESH | 2026-12-09T17:55:30Z (0h ago) | ec5d3a4 | 775cce2 | 2 commit(s) | STATUS_ONLY |
-| CORE | FRESH | 2026-12-09T17:55:30Z (0h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | FRESH | 2026-12-09T17:55:30Z (0h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
-| MOTION | FRESH | 2026-12-09T17:55:30Z (0h ago) | 5fd4d15 | f48cce9 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/TASKS.md, status/status.json |
-| SDK | FRESH | 2026-12-09T17:55:30Z (0h ago) | 3c85112 | 6191dcb | 8 commit(s) | OTHER FILES (review): planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, planning/TASKS.md, planning/milestones/V2-M4-SDK-001/MILESTONE.md |
-| SENSE | FRESH | 2026-12-09T17:55:30Z (0h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
-| SKILL | FRESH | 2026-12-09T17:55:30Z (0h ago) | 54ac9fa | 3d974a4 | 2 commit(s) | OTHER FILES (review): planning/TASKS.md, status/README.md, status/status.json |
-| STUDIO | FRESH | 2026-12-09T17:55:30Z (0h ago) | b46ff9f | 9b38cf9 | 2 commit(s) | OTHER FILES (review): README.md, planning/FOLLOW_UPS.md, status/README.md, status/status.json, status/status.schema.json |
+| CI_DEV_INFRA | FRESH | 2026-12-10T02:35:06Z (0h ago) | 718b874 | 3e5439f | 24 commit(s) | OTHER FILES (review): scripts/security/__pycache__/check_commit_format.cpython-313.pyc, sources/CI_DEV_INFRA.json, sources/MANIFEST.json, sources/SKILL.json, sources/STUDIO.json |
+| COMMUNITY | FRESH | 2026-12-10T02:35:06Z (0h ago) | 5439917 | 775cce2 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/ACCEPTANCE_CRITERIA.md, planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/TASK.md, planning/milestones/V2-M1/TASKS.md, status/status.json |
+| CORE | FRESH | 2026-12-10T02:35:06Z (0h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | FRESH | 2026-12-10T02:35:06Z (0h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
+| MOTION | FRESH | 2026-12-10T02:35:06Z (0h ago) | 5fd4d15 | f48cce9 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/TASKS.md, status/status.json |
+| SDK | FRESH | 2026-12-10T02:35:06Z (0h ago) | 3c85112 | 6191dcb | 8 commit(s) | OTHER FILES (review): planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, planning/TASKS.md, planning/milestones/V2-M4-SDK-001/MILESTONE.md |
+| SENSE | FRESH | 2026-12-10T02:35:06Z (0h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
+| SIM | FRESH | 2026-12-10T02:35:06Z (0h ago) | 1c43e66 | f38e29e | 2 commit(s) | STATUS_ONLY |
+| SKILL | FRESH | 2026-12-10T02:35:06Z (0h ago) | 54ac9fa | 3d974a4 | 2 commit(s) | OTHER FILES (review): planning/TASKS.md, status/README.md, status/status.json |
+| STUDIO | FRESH | 2026-12-10T02:35:06Z (0h ago) | b46ff9f | 9b38cf9 | 2 commit(s) | OTHER FILES (review): README.md, planning/FOLLOW_UPS.md, status/README.md, status/status.json, status/status.schema.json |
 
 ## Workstreams
 
@@ -76,7 +77,7 @@ BASELINED means approved baseline tasks exist. NOT BASELINED is neither zero pro
 | NEXUS_EDGE | UNVERIFIED | NOT BASELINED | UNVERIFIED | 0 | ------- |
 | SDK | KritvaOS/kritva-sdk | BASELINED (4 tasks) | OK | 4 | 6191dcb |
 | SENSE | KritvaOS/kritva-sense | BASELINED (11 tasks) | OK | 11 | f33b67b |
-| SIM | KritvaOS/kritva-sim | BASELINED (4 tasks) | UNVERIFIED | 0 | ------- |
+| SIM | KritvaOS/kritva-sim | BASELINED (4 tasks) | OK | 4 | f38e29e |
 | SKILL | KritvaOS/kritva-skill | BASELINED (2 tasks) | OK | 2 | 3d974a4 |
 | STUDIO | KritvaOS/kritva-studio | BASELINED (1 tasks) | OK | 1 | 9b38cf9 |
 
@@ -86,20 +87,20 @@ No approved task-to-phase mapping exists (baseline tasks have no phase), so ever
 
 | Group | Tasks | Execution complete | Credited | Weight | Accepted weight |
 |---|---|---|---|---|---|
-| UNMAPPED | 70 | 64 | 64 | 288 | 262 |
+| UNMAPPED | 70 | 67 | 67 | 288 | 277 |
 
 ## Rollup by workstream
 
 | Group | Tasks | Execution complete | Credited | Weight | Accepted weight |
 |---|---|---|---|---|---|
-| CI_DEV_INFRA | 6 | 6 | 6 | 23 | 23 |
+| CI_DEV_INFRA | 6 | 5 | 5 | 23 | 20 |
 | COMMUNITY | 24 | 22 | 22 | 83 | 75 |
 | CORE | 10 | 10 | 10 | 35 | 35 |
 | MIND | 2 | 2 | 2 | 8 | 8 |
 | MOTION | 6 | 6 | 6 | 34 | 34 |
 | SDK | 4 | 4 | 4 | 23 | 23 |
 | SENSE | 11 | 11 | 11 | 52 | 52 |
-| SIM | 4 | 0 | 0 | 18 | 0 |
+| SIM | 4 | 4 | 4 | 18 | 18 |
 | SKILL | 2 | 2 | 2 | 8 | 8 |
 | STUDIO | 1 | 1 | 1 | 4 | 4 |
 
@@ -111,7 +112,7 @@ No approved task-to-phase mapping exists (baseline tasks have no phase), so ever
 | KOS-I2 | 6 | 6 | 6 | 18 | 18 |
 | KOS-I3 | 7 | 7 | 7 | 23 | 23 |
 | KOS-I4 | 8 | 8 | 8 | 30 | 30 |
-| KRP-ENG | 2 | 2 | 2 | 8 | 8 |
+| KRP-ENG | 2 | 1 | 1 | 8 | 5 |
 | V2-M0-CORE-001 | 1 | 1 | 1 | 5 | 5 |
 | V2-M0-MIND-001 | 1 | 1 | 1 | 3 | 3 |
 | V2-M0-MOTION-001 | 1 | 1 | 1 | 3 | 3 |
@@ -131,7 +132,7 @@ No approved task-to-phase mapping exists (baseline tasks have no phase), so ever
 | V2-M2-MOTION-004 | 1 | 1 | 1 | 7 | 7 |
 | V2-M2-SDK-001 | 2 | 2 | 2 | 14 | 14 |
 | V2-M2-SENSE-001 | 4 | 4 | 4 | 19 | 19 |
-| V2-M2-SIM-001 | 4 | 0 | 0 | 18 | 0 |
+| V2-M2-SIM-001 | 4 | 4 | 4 | 18 | 18 |
 | V2-M3-SDK-001 | 1 | 1 | 1 | 5 | 5 |
 | V2-M5-SENSE-001 | 1 | 1 | 1 | 5 | 5 |
 | V2-M7-SENSE-001 | 2 | 2 | 2 | 9 | 9 |
@@ -149,7 +150,7 @@ Rows: PRE_V2 5, V2_REPO 51.
 | KOS-I2 | PRE_V2 | - | COMMUNITY | - | 6 | 6 | 18 | 18 | - |
 | KOS-I3 | PRE_V2 | - | COMMUNITY | - | 7 | 7 | 23 | 23 | - |
 | KOS-I4 | PRE_V2 | - | COMMUNITY | - | 8 | 8 | 30 | 30 | - |
-| KRP-ENG | PRE_V2 | - | CI_DEV_INFRA | - | 2 | 2 | 8 | 8 | - |
+| KRP-ENG | PRE_V2 | - | CI_DEV_INFRA | - | 2 | 1 | 8 | 5 | - |
 | V2-M0-CORE-001 | V2_REPO | V2-M0 | CORE | PROPOSED | 1 | 1 | 5 | 5 | v2/milestones/V2-M0/COMPLETION_RECORD.md |
 | V2-M0-MIND-001 | V2_REPO | V2-M0 | MIND | PROPOSED | 1 | 1 | 3 | 3 | v2/milestones/V2-M0/COMPLETION_RECORD.md |
 | V2-M0-MOTION-001 | V2_REPO | V2-M0 | MOTION | PROPOSED | 1 | 1 | 3 | 3 | v2/milestones/V2-M0/COMPLETION_RECORD.md |
@@ -169,7 +170,7 @@ Rows: PRE_V2 5, V2_REPO 51.
 | V2-M2-MOTION-004 | V2_REPO | V2-M2 | MOTION | CLOSED | 1 | 1 | 7 | 7 | none |
 | V2-M2-SDK-001 | V2_REPO | V2-M2 | SDK | PROPOSED | 2 | 2 | 14 | 14 | none |
 | V2-M2-SENSE-001 | V2_REPO | V2-M2 | SENSE | CLOSED | 4 | 4 | 19 | 19 | none |
-| V2-M2-SIM-001 | V2_REPO | V2-M2 | SIM | PROPOSED | 4 | 0 | 18 | 0 | none |
+| V2-M2-SIM-001 | V2_REPO | V2-M2 | SIM | PROPOSED | 4 | 4 | 18 | 18 | none |
 | V2-M3-SDK-001 | V2_REPO | V2-M3 | SDK | PROPOSED | 1 | 1 | 5 | 5 | none |
 | V2-M5-SENSE-001 | V2_REPO | V2-M5 | SENSE | PROPOSED | 1 | 1 | 5 | 5 | none |
 | V2-M7-SENSE-001 | V2_REPO | V2-M7 | SENSE | PROPOSED | 2 | 2 | 9 | 9 | none |
@@ -260,14 +261,14 @@ Rows: PRE_V2 5, V2_REPO 51.
 | KOS-SENSE-009 | SENSE | 6 | COMPLETE | PASS | yes | MILESTONE: 55191ab (task 8e8fe8f), run 41761323273 | yes | weight 6 x approval A888 (PASS, APPROVED) on commit 55191ab with PASS evidence |
 | KOS-SENSE-010 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: a072cee (task d775dd6), run 43139244187 | yes | weight 5 x approval A901 (PASS, APPROVED) on commit a072cee with PASS evidence |
 | KOS-SENSE-M0-001 | SENSE | 3 | COMPLETE | PASS | yes | MILESTONE: ddf9518 (task ddf9518), run 42329065787 | yes | weight 3 x approval A889 (PASS, APPROVED) on commit ddf9518 with PASS evidence |
-| KOS-SIM-001 | SIM | 3 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
-| KOS-SIM-002 | SIM | 5 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
-| KOS-SIM-003 | SIM | 5 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
-| KOS-SIM-004 | SIM | 5 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
+| KOS-SIM-001 | SIM | 3 | COMPLETE | PASS | yes | MILESTONE: 542ea53 (task fe18406), run 48219865424 | yes | weight 3 x approval A912 (PASS, APPROVED) on commit 542ea53 with PASS evidence |
+| KOS-SIM-002 | SIM | 5 | COMPLETE | PASS | yes | MILESTONE: 542ea53 (task f78a64b), run 48219865424 | yes | weight 5 x approval A913 (PASS, APPROVED) on commit 542ea53 with PASS evidence |
+| KOS-SIM-003 | SIM | 5 | COMPLETE | PASS | yes | MILESTONE: 542ea53 (task f78a64b), run 48219865424 | yes | weight 5 x approval A914 (PASS, APPROVED) on commit 542ea53 with PASS evidence |
+| KOS-SIM-004 | SIM | 5 | COMPLETE | PASS | yes | MILESTONE: 542ea53 (task 9ee0d18), run 48219865424 | yes | weight 5 x approval A915 (PASS, APPROVED) on commit 542ea53 with PASS evidence |
 | KOS-SKILL-001 | SKILL | 5 | COMPLETE | PASS | yes | OWN: 3d974a4 (task 3d974a4), run 48364583325 | yes | weight 5 x approval A911 (PASS, APPROVED) on commit 3d974a4 with PASS evidence |
 | KOS-SKILL-M0-001 | SKILL | 3 | COMPLETE | PASS | yes | MILESTONE: c171920 (task c171920), run 41598873743 | yes | weight 3 x approval A892 (PASS, APPROVED) on commit c171920 with PASS evidence |
 | KOS-STUDIO-001 | STUDIO | 4 | COMPLETE | PASS | yes | OWN: 9b38cf9 (task 9b38cf9), run 48123947490 | yes | weight 4 x approval A910 (PASS, APPROVED) on commit 9b38cf9 with PASS evidence |
-| KRP-ENG-001 | CI_DEV_INFRA | 3 | COMPLETE | PASS | yes | OWN: 0b0f180 (task befdc8d), run 42479226279 | yes | weight 3 x approval A898 (PASS, APPROVED) on commit 0b0f180 with PASS evidence |
+| KRP-ENG-001 | CI_DEV_INFRA | 3 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
 | KRP-ENG-002 | CI_DEV_INFRA | 5 | COMPLETE | PASS | yes | OWN: de8264f (task 82a6b93), run 46344219194 | yes | weight 5 x approval A908 (PASS, APPROVED) on commit de8264f with PASS evidence |
 | KRP-M0-001 | CI_DEV_INFRA | 5 | COMPLETE | PASS | yes | OWN: f4ec001 (task f4ec001), run 42461232903 | yes | weight 5 x approval A894 (PASS, APPROVED) on commit f4ec001 with PASS evidence |
 | KRP-M0-002 | CI_DEV_INFRA | 4 | COMPLETE | PASS | yes | OWN: f4ec001 (task dc24f6a), run 42461232903 | yes | weight 4 x approval A895 (PASS, APPROVED) on commit f4ec001 with PASS evidence |
@@ -292,7 +293,7 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 
 ## Evidence health
 
-- KOS-SIM-001, KOS-SIM-002, KOS-SIM-003, KOS-SIM-004, PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02: no current report from the owning workstream
+- KRP-ENG-001, PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02: no current report from the owning workstream
 
 ## Warnings
 
@@ -302,6 +303,8 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 - ACT_L: no status source (UNVERIFIED)
 - ACT_M: no status source (UNVERIFIED)
 - ACT_S: no status source (UNVERIFIED)
+- CI_DEV_INFRA: 1 task(s) changed since the report and earn no credit until it is refreshed: KRP-ENG-001
+- COMMUNITY: 2 task(s) changed since the report and earn no credit until it is refreshed: PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02
 - CONNECT: no status source (UNVERIFIED)
 - CONTROL_PLANE: no status source (UNVERIFIED)
 - CONTROL_PLANE_API: no status source (UNVERIFIED)
@@ -309,16 +312,12 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 - EDUCATION_APPLICATIONS: no status source (UNVERIFIED)
 - ELECTRICAL_POWER: no status source (UNVERIFIED)
 - INTEGRATION_SOFTWARE_VALIDATION: no status source (UNVERIFIED)
-- KOS-SIM-001: not reported by SIM (no credit)
-- KOS-SIM-002: not reported by SIM (no credit)
-- KOS-SIM-003: not reported by SIM (no credit)
-- KOS-SIM-004: not reported by SIM (no credit)
+- KRP-ENG-001: not reported by CI_DEV_INFRA (no credit)
 - MANUFACTURING_FLEET: no status source (UNVERIFIED)
 - MECHANICAL: no status source (UNVERIFIED)
 - NEXUS_EDGE: no status source (UNVERIFIED)
 - PROPOSED-NEW-COMMUNITY-018-01: not reported by COMMUNITY (no credit)
 - PROPOSED-NEW-COMMUNITY-018-02: not reported by COMMUNITY (no credit)
-- SIM: no status source (UNVERIFIED)
 - gate GATE-KOS-CI-001: closure C011 reviewed 8256ba3, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)
 - gate GATE-KOS-I3-SAFETY: closure C014 reviewed b62cc2e, but none of the 7 approved in-scope task(s) rest on it (e.g. I3-001 on 8256ba3); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)
 - gate GATE-KOS-I4-SAFETY: closure C015 reviewed b62cc2e, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)
@@ -327,7 +326,7 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 
 | Measure | Value | Scope and basis |
 |---|---|---|
-| Accepted engineering progress | 90.97% (262/288 weight) | Frozen baseline v20: only the 70 baselined tasks (completed Foundation work and V2 baseline tasks). Approval- and CI-evidence-credited. Baselined tasks only; the whole-program figure including approved plan scope is in STATUS_VIEW.md |
+| Accepted engineering progress | 96.18% (277/288 weight) | Frozen baseline v20: only the 70 baselined tasks (completed Foundation work and V2 baseline tasks). Approval- and CI-evidence-credited. Baselined tasks only; the whole-program figure including approved plan scope is in STATUS_VIEW.md |
 | Program phase (P0-P8) | P1 STUDIO (P0 closed, D-118; later milestones started under recorded waivers; P6 on HOLD) | Manual status in v2/tracking/STATUS.md, as of 2026-12-06; it may lag this report and is not derived from the engineering baseline |
 
 
@@ -397,28 +396,29 @@ Open items derived from the program records. Owners and due dates appear only wh
 
 ## What changed
 
-Compared with the snapshot generated 2026-12-09T17:17:58Z (recorded 2026-12-09T17:55:59Z). The record is replaced only when a tracked fact changes.
+Compared with the snapshot generated 2026-12-10T02:24:57Z (recorded 2026-12-10T02:35:33Z). The record is replaced only when a tracked fact changes.
 
-- Accepted progress: 257/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 262/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)
-- Credited tasks: added KOS-SKILL-001
+- Accepted progress: 259/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 277/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)
+- Credited tasks: added KOS-SIM-001, KOS-SIM-002, KOS-SIM-003, KOS-SIM-004
+- Warnings: 28 -> 24
 
 ## Approved plan by milestone and repository (owner-approved; no credit; not the baseline)
 
 Source: [SEVEN_REPO_PLAN_REGISTER.md](../planning/SEVEN_REPO_PLAN_REGISTER.md), recorded as an owner-approved planning record in D-109. Planning weights are estimates, not baseline weights: they earn no credit and are not part of the 155/171 figure above. Each row below keeps the V2 baseline and the approved plan in separate columns.
 
-V2 baseline weight 179 (153 accepted). Approved plan 49 rows, 246 [192-304] (14 retired parents not counted). Total V2 plan weight 425 [371-483]; provisional accepted share 153/425 = 36.0% [31.7%-41.2%].
+V2 baseline weight 179 (171 accepted). Approved plan 49 rows, 246 [192-304] (14 retired parents not counted). Total V2 plan weight 425 [371-483]; provisional accepted share 171/425 = 40.2% [35.4%-46.1%].
 
 | Milestone | V2 baseline weight | Accepted weight | Plan rows | Plan weight [low-high] | Total plan weight |
 |---|---|---|---|---|---|
 | M0 | 32 | 32 | 0 | 0 [0-0] | 32 |
 | M1 | 40 | 32 | 0 | 0 [0-0] | 40 |
-| M2 | 77 | 59 | 10 | 48 [38-59] | 125 |
+| M2 | 77 | 77 | 10 | 48 [38-59] | 125 |
 | M3 | 5 | 5 | 13 | 64 [48-83] | 69 |
 | M4 | 0 | 0 | 4 | 18 [14-22] | 18 |
 | M5 | 5 | 5 | 11 | 58 [45-71] | 63 |
 | M7 | 9 | 9 | 4 | 17 [13-21] | 26 |
 | M8 | 11 | 11 | 7 | 41 [34-48] | 52 |
-| Total | 179 | 153 | 49 | 246 [192-304] | 425 |
+| Total | 179 | 171 | 49 | 246 [192-304] | 425 |
 
 | Repository | Plan rows | Plan weight [low-high] |
 |---|---|---|
@@ -439,7 +439,7 @@ V2-M6 (physical validation) is on HOLD and excluded. Mechanical, actuator, kritv
 ## Accepted engineering progress by workstream
 
 ```text
-262/288 weight  ███████████████████████████░░░  90.97%
+277/288 weight  █████████████████████████████░  96.18%
 ```
 
 | Workstream | Accepted / baseline weight | Share | Tasks credited / baselined |
@@ -448,9 +448,9 @@ V2-M6 (physical validation) is on HOLD and excluded. Mechanical, actuator, kritv
 | SENSE | 52/52 | 100.0% | 11/11 |
 | CORE | 35/35 | 100.0% | 10/10 |
 | MOTION | 34/34 | 100.0% | 6/6 |
-| CI_DEV_INFRA | 23/23 | 100.0% | 6/6 |
+| CI_DEV_INFRA | 20/23 | 87.0% | 5/6 |
 | SDK | 23/23 | 100.0% | 4/4 |
-| SIM | 0/18 | 0.0% | 0/4 |
+| SIM | 18/18 | 100.0% | 4/4 |
 | MIND | 8/8 | 100.0% | 2/2 |
 | SKILL | 8/8 | 100.0% | 2/2 |
 | STUDIO | 4/4 | 100.0% | 1/1 |
@@ -490,19 +490,18 @@ Order only. Start and end dates, durations and percent complete are TBD in [v2/R
 | Measure | Value |
 |---|---|
 | Validation errors | 0 |
-| Warnings | 26 |
+| Warnings | 24 |
 | Workstreams registered / baselined | 26 / 10 |
-| Workstreams with no status source (UNVERIFIED) | 17 |
-| Source freshness | FRESH 9 |
+| Workstreams with no status source (UNVERIFIED) | 16 |
+| Source freshness | FRESH 10 |
 
-No status source, so no evidence and no credit (not zero progress): ACTUATION_CONTROLS, ACT_EMB, ACT_INT, ACT_L, ACT_M, ACT_S, CONNECT, CONTROL_PLANE, CONTROL_PLANE_API, DEVICE_ENDPOINT, EDUCATION_APPLICATIONS, ELECTRICAL_POWER, INTEGRATION_SOFTWARE_VALIDATION, MANUFACTURING_FLEET, MECHANICAL, NEXUS_EDGE, SIM.
+No status source, so no evidence and no credit (not zero progress): ACTUATION_CONTROLS, ACT_EMB, ACT_INT, ACT_L, ACT_M, ACT_S, CONNECT, CONTROL_PLANE, CONTROL_PLANE_API, DEVICE_ENDPOINT, EDUCATION_APPLICATIONS, ELECTRICAL_POWER, INTEGRATION_SOFTWARE_VALIDATION, MANUFACTURING_FLEET, MECHANICAL, NEXUS_EDGE.
 
 Other warnings:
 
-- KOS-SIM-001: not reported by SIM (no credit)
-- KOS-SIM-002: not reported by SIM (no credit)
-- KOS-SIM-003: not reported by SIM (no credit)
-- KOS-SIM-004: not reported by SIM (no credit)
+- CI_DEV_INFRA: 1 task(s) changed since the report and earn no credit until it is refreshed: KRP-ENG-001
+- COMMUNITY: 2 task(s) changed since the report and earn no credit until it is refreshed: PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02
+- KRP-ENG-001: not reported by CI_DEV_INFRA (no credit)
 - PROPOSED-NEW-COMMUNITY-018-01: not reported by COMMUNITY (no credit)
 - PROPOSED-NEW-COMMUNITY-018-02: not reported by COMMUNITY (no credit)
 - gate GATE-KOS-CI-001: closure C011 reviewed 8256ba3, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)
@@ -524,7 +523,7 @@ Source: v2/tracking/demo_register.json. Each mapping is an owner-approved record
 ### SW-DEMO-02 SDK / Build (software)
 
 - Mapped baselined scope: 100.0% (23/23 weight)
-- Milestone context: target V2-M2 47.2% (59/125 weight, GREEN); upstream V2-M1 80.0% (32/40 weight, GREEN); 1 mapped task(s) allocated after the target milestone
+- Milestone context: target V2-M2 61.6% (77/125 weight, GREEN); upstream V2-M1 80.0% (32/40 weight, GREEN); 1 mapped task(s) allocated after the target milestone
 - Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
 - Execution: NOT_STARTED
 - Note: Pilot mapping (SDK / Build). Accepted tasks are candidate evidence, not demo acceptance.

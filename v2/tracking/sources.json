@@ -49,6 +49,11 @@
       "workstream_id": "STUDIO",
       "repo": "KritvaOS/kritva-studio",
       "ref": "main"
+    },
+    {
+      "workstream_id": "SIM",
+      "repo": "KritvaOS/kritva-sim",
+      "ref": "main"
     }
   ],
   "require_run_verification": true
