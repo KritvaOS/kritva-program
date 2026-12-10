@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-10T02:20:06Z (freshness of sources is judged at this time)
+- Generated at: 2026-12-10T02:24:57Z (freshness of sources is judged at this time)
 - Baseline version: 20 (APPROVED)
 - Accepted engineering progress (active baseline only): 89.93% (259/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
 - Execution reported complete: 67/70 tasks (repo-reported; not acceptance)
@@ -33,7 +33,7 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-10T02:20:06Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-10T02:24:57Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
@@ -261,10 +261,10 @@ Rows: PRE_V2 5, V2_REPO 51.
 | KOS-SENSE-009 | SENSE | 6 | COMPLETE | PASS | yes | MILESTONE: 55191ab (task 8e8fe8f), run 41761323273 | yes | weight 6 x approval A888 (PASS, APPROVED) on commit 55191ab with PASS evidence |
 | KOS-SENSE-010 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: a072cee (task d775dd6), run 43139244187 | yes | weight 5 x approval A901 (PASS, APPROVED) on commit a072cee with PASS evidence |
 | KOS-SENSE-M0-001 | SENSE | 3 | COMPLETE | PASS | yes | MILESTONE: ddf9518 (task ddf9518), run 42329065787 | yes | weight 3 x approval A889 (PASS, APPROVED) on commit ddf9518 with PASS evidence |
-| KOS-SIM-001 | SIM | 3 | COMPLETE | PASS | no | MILESTONE: 542ea53 (task fe18406), run 48219865424 | NO | CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs) |
-| KOS-SIM-002 | SIM | 5 | COMPLETE | PASS | no | MILESTONE: 542ea53 (task f78a64b), run 48219865424 | NO | CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs) |
-| KOS-SIM-003 | SIM | 5 | COMPLETE | PASS | no | MILESTONE: 542ea53 (task f78a64b), run 48219865424 | NO | CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs) |
-| KOS-SIM-004 | SIM | 5 | COMPLETE | PASS | no | MILESTONE: 542ea53 (task 9ee0d18), run 48219865424 | NO | CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs) |
+| KOS-SIM-001 | SIM | 3 | COMPLETE | PASS | no | MILESTONE: 542ea53 (task fe18406), run 48219865424 | NO | CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description |
+| KOS-SIM-002 | SIM | 5 | COMPLETE | PASS | no | MILESTONE: 542ea53 (task f78a64b), run 48219865424 | NO | CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description |
+| KOS-SIM-003 | SIM | 5 | COMPLETE | PASS | no | MILESTONE: 542ea53 (task f78a64b), run 48219865424 | NO | CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description |
+| KOS-SIM-004 | SIM | 5 | COMPLETE | PASS | no | MILESTONE: 542ea53 (task 9ee0d18), run 48219865424 | NO | CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description |
 | KOS-SKILL-001 | SKILL | 5 | COMPLETE | PASS | yes | OWN: 3d974a4 (task 3d974a4), run 48364583325 | yes | weight 5 x approval A911 (PASS, APPROVED) on commit 3d974a4 with PASS evidence |
 | KOS-SKILL-M0-001 | SKILL | 3 | COMPLETE | PASS | yes | MILESTONE: c171920 (task c171920), run 41598873743 | yes | weight 3 x approval A892 (PASS, APPROVED) on commit c171920 with PASS evidence |
 | KOS-STUDIO-001 | STUDIO | 4 | COMPLETE | PASS | yes | OWN: 9b38cf9 (task 9b38cf9), run 48123947490 | yes | weight 4 x approval A910 (PASS, APPROVED) on commit 9b38cf9 with PASS evidence |
@@ -313,10 +313,10 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 - EDUCATION_APPLICATIONS: no status source (UNVERIFIED)
 - ELECTRICAL_POWER: no status source (UNVERIFIED)
 - INTEGRATION_SOFTWARE_VALIDATION: no status source (UNVERIFIED)
-- KOS-SIM-001: CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs); no credit
-- KOS-SIM-002: CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs); no credit
-- KOS-SIM-003: CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs); no credit
-- KOS-SIM-004: CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs); no credit
+- KOS-SIM-001: CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description; no credit
+- KOS-SIM-002: CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description; no credit
+- KOS-SIM-003: CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description; no credit
+- KOS-SIM-004: CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description; no credit
 - KRP-ENG-001: not reported by CI_DEV_INFRA (no credit)
 - MANUFACTURING_FLEET: no status source (UNVERIFIED)
 - MECHANICAL: no status source (UNVERIFIED)
@@ -504,10 +504,10 @@ Other warnings:
 
 - CI_DEV_INFRA: 1 task(s) changed since the report and earn no credit until it is refreshed: KRP-ENG-001
 - COMMUNITY: 2 task(s) changed since the report and earn no credit until it is refreshed: PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02
-- KOS-SIM-001: CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs); no credit
-- KOS-SIM-002: CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs); no credit
-- KOS-SIM-003: CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs); no credit
-- KOS-SIM-004: CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs); no credit
+- KOS-SIM-001: CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description; no credit
+- KOS-SIM-002: CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description; no credit
+- KOS-SIM-003: CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description; no credit
+- KOS-SIM-004: CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description; no credit
 - KRP-ENG-001: not reported by CI_DEV_INFRA (no credit)
 - PROPOSED-NEW-COMMUNITY-018-01: not reported by COMMUNITY (no credit)
 - PROPOSED-NEW-COMMUNITY-018-02: not reported by COMMUNITY (no credit)

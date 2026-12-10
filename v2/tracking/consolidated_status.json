@@ -1498,7 +1498,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-12-10T02:20:06Z",
+  "generated_at": "2026-12-10T02:24:57Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 70,
@@ -5350,7 +5350,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": false,
-      "credit_reason": "CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs)",
+      "credit_reason": "CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description",
       "evidence_class": "MILESTONE",
       "evidence_run": "48219865424",
       "evidence_state": "RUN_NOT_VERIFIED",
@@ -5363,7 +5363,7 @@
       "reported_evidence": {
         "class": "MILESTONE",
         "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
-        "github_verified": null,
+        "github_verified": false,
         "run": "48219865424",
         "task_commit": "fe18406d2775d87bd2ca7eedd856327ed35f90e7"
       },
@@ -5379,7 +5379,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": false,
-      "credit_reason": "CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs)",
+      "credit_reason": "CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description",
       "evidence_class": "MILESTONE",
       "evidence_run": "48219865424",
       "evidence_state": "RUN_NOT_VERIFIED",
@@ -5392,7 +5392,7 @@
       "reported_evidence": {
         "class": "MILESTONE",
         "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
-        "github_verified": null,
+        "github_verified": false,
         "run": "48219865424",
         "task_commit": "f78a64bddd75990ca0214d18a904a756e12c1a37"
       },
@@ -5408,7 +5408,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": false,
-      "credit_reason": "CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs)",
+      "credit_reason": "CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description",
       "evidence_class": "MILESTONE",
       "evidence_run": "48219865424",
       "evidence_state": "RUN_NOT_VERIFIED",
@@ -5421,7 +5421,7 @@
       "reported_evidence": {
         "class": "MILESTONE",
         "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
-        "github_verified": null,
+        "github_verified": false,
         "run": "48219865424",
         "task_commit": "f78a64bddd75990ca0214d18a904a756e12c1a37"
       },
@@ -5437,7 +5437,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": false,
-      "credit_reason": "CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs)",
+      "credit_reason": "CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description",
       "evidence_class": "MILESTONE",
       "evidence_run": "48219865424",
       "evidence_state": "RUN_NOT_VERIFIED",
@@ -5450,7 +5450,7 @@
       "reported_evidence": {
         "class": "MILESTONE",
         "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
-        "github_verified": null,
+        "github_verified": false,
         "run": "48219865424",
         "task_commit": "9ee0d189db50ca1345d3ef5ac446a71c49074087"
       },
@@ -5893,10 +5893,10 @@
     "EDUCATION_APPLICATIONS: no status source (UNVERIFIED)",
     "ELECTRICAL_POWER: no status source (UNVERIFIED)",
     "INTEGRATION_SOFTWARE_VALIDATION: no status source (UNVERIFIED)",
-    "KOS-SIM-001: CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs); no credit",
-    "KOS-SIM-002: CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs); no credit",
-    "KOS-SIM-003: CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs); no credit",
-    "KOS-SIM-004: CI run 48219865424 not verified against GitHub: no verified GitHub record for the run (run --verify-runs); no credit",
+    "KOS-SIM-001: CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description; no credit",
+    "KOS-SIM-002: CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description; no credit",
+    "KOS-SIM-003: CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description; no credit",
+    "KOS-SIM-004: CI run 48219865424 not verified against GitHub: workflow 'conformance' does not match the evidence description; no credit",
     "KRP-ENG-001: not reported by CI_DEV_INFRA (no credit)",
     "MANUFACTURING_FLEET: no status source (UNVERIFIED)",
     "MECHANICAL: no status source (UNVERIFIED)",
