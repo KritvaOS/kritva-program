@@ -5,11 +5,11 @@
 | Document ID | KOS-PLAN-MOTION-006-001 |
 | Repository | `KritvaOS/kritva-program` |
 | Document Type | Plan |
-| Status | PROPOSED on 2026-11-17, awaiting the owner's decisions below. Nothing here is approved, baselined or credited |
+| Status | PROPOSED on 2026-11-17; version 0.2 (2026-12-13) adds the scope in section "Additions in version 0.2" and is approved by D-233 when its pull request merges. Approval is not a baseline: nothing here is baselined or credited |
 | Owner | Dinesh (program owner) |
 | Reviewer / Approver | Dinesh |
-| Version | 0.1 |
-| Last Updated | 2026-11-17 |
+| Version | 0.2 |
+| Last Updated | 2026-12-13 |
 | Authority | REFERENCE: it governs no baseline, weight, approval or gate. A decision record will state any approval |
 | Review | Interim D-047 role, not independent. The plan was cross-checked in an external audit round with ChatGPT; that is a second opinion, not an independent safety review |
 | Related Tasks / Milestones | KOS-MOTION-001 to 005 (all accepted; KOS-MOTION-004 credited in D-136), V2-M2-MOTION-004 (closed, D-137) |
@@ -84,6 +84,21 @@ The final counts are set in PR-05. The manifest gate stays as it is, and DEFERRE
 | PR-05 | Schemas, error codes, conformance plan, manifest, new tests, relabelled goldens, independent-oracle property tests | CT-HIS, CT-EV |
 | PR-06 | Full verification, review record and acceptance record, no tag | none |
 
+## Additions in version 0.2 (2026-12-13)
+
+Version 0.2 adds four deliverables from the joint review kritva-motion#76 and the Architecture Gap Closure Proposal v1.1 (kritva-program D-228, gaps 2, 3 and 6). They were aligned between Claude and ChatGPT on 2026-12-13, advisory only. They are contract clarification and conformance work, consistent with the purpose above, and do not change the engine, stores or driver. Security-dependent work stays out of scope: section 16 stays PROVISIONAL until the Core security contract (D-230, PROPOSED-NEW-CORE-004) is released and pinned, and CT-AUTH-01, 02, 03, 04 and 06 stay DEFERRED.
+
+| # | Deliverable | Content | Evidence |
+|---|---|---|---|
+| A1 | Motion disposition record for kritva-motion#76 | A section in the next contract revision, in the form of kritva-skill `contract/SKILL_CONTRACT.md` section 11, giving every #76 finding one disposition and its contract or conformance reference, and cross-checking compatibility with Skill section 7.2.1 rules 1 to 7. The closed issue is not a substitute for this record | Disposition table; a manifest test that every finding is dispositioned |
+| A2 | Client liveness for v0.1.x | The execution timeout plus the finite termination bound is the client-liveness rule; no client lease. The contract states when the execution timeout starts, whether the termination-confirmation bound is added to it, which terminal outcome is guaranteed within the combined bound, and what a client may conclude when its connection is lost before it receives that outcome. A lease is reconsidered when concurrent or coordinated dispatch is introduced | Conformance IDs with tests that show the bounded terminal outcome, not only that a timeout field exists |
+| A3 | Restart | After a Motion restart every joint is `control_state` UNKNOWN until a confirmed stop or a fresh authoritative backend report establishes the state (consistent with sections 2.4(c) and 13.3). UNKNOWN is not stopped, idle or safe to command; the contract lists the operations rejected while a joint is UNKNOWN | Conformance IDs with tests that reject each unsafe assumption |
+| A4 | Valid-from | Recorded as not needed in v0.1.x, with its rationale (`deadline_ms` bounds the latest start; earliest start has no current consumer), and closed | Disposition entry |
+
+External dependencies, not owned here: overload behaviour (D-228 gap AG-04, timing profiles) and the software E-stop signal (gap AG-03, Community safety view). Motion owns its own execution semantics when those signals affect an active command and records the dependency; the Community views do not by themselves show Motion conformance or physical E-stop effectiveness. After this task closes, kritva-skill section 7.2.1 is re-checked against the revised Motion text and fixtures and the result is recorded.
+
+The deliverables join the delivery plan as follows: A1 and A4 in PR-01 (dispositions), A2 and A3 in PR-03 (termination and recovery) with their tests in PR-05. The weight recommendation in decision 3 is revised to 8 [7-9] for the added scope.
+
 ## Top risks (PR-01 must settle them)
 
 1. Misclassifying the version or compatibility effect of a change under section 1.2.
@@ -96,7 +111,7 @@ The final counts are set in PR-05. The manifest gate stays as it is, and DEFERRE
 |---|---|---|
 | 1 | Approve KOS-MOTION-006 as the next Motion task | Approve, with option A above |
 | 2 | Dependency | Depends on KOS-MOTION-001 to 005 (all accepted) |
-| 3 | Weight in the next baseline | 6, an initial planning estimate comparable to KOS-MOTION-005 (six PRs, documents and tests). The owner may set 5 to 8; the weight takes effect only through the owner-run freeze |
+| 3 | Weight in the next baseline | 8 [7-9] in version 0.2 (version 0.1: 6, comparable to KOS-MOTION-005), for the four added deliverables. The weight takes effect only through the owner-run freeze |
 | 4 | Contract version | Decide after the PR-01 classification; do not fix `v0.2.0-draft` in advance |
 | 5 | I-27, I-34, I-35, I-36 | Clarify the contract; defer the matching IDs if the runtime does not yet conform |
 | 6 | I-32, I-37 to I-39, I-40, I-41, I-44, I-45, I-46 | Clarify as listed in the delivery plan |
@@ -110,5 +125,8 @@ The final counts are set in PR-05. The manifest gate stays as it is, and DEFERRE
 | 14 | Start | Approve the proposal, baseline the task in v16, then approve PR-01 by merging it. Implementation starts only after both |
 
 ## Next steps after the owner's decisions
+
+Version 0.2: D-233 approves this proposal; the decision numbers and the baseline version named below are the 2026-11-17 plan and are superseded by the next free numbers at the time of the freeze.
+
 
 A decision record (next free number D-139) states the approval. A new baseline version adds the task with its weight and milestone; the approvals ledger, `evidence_choices` and the status sources follow the pattern used for KOS-MOTION-004. Until then kritva-motion reports the task as planning inventory with no weight and no credit.
