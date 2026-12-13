@@ -6,6 +6,7 @@
            the trailing [TASK-ID] is optional, and if present it must be one of the footer IDs
   footer   Task: <TASK-ID>  or  Tasks: <ID>, <ID>   exactly one footer line; IDs are upper-case segments joined by hyphens
            Tasks: None (reason)   for a docs or chore commit that implements no task (record corrections)
+           Tasks: None (qualification follow-up (no registered task)) for test(qualification) evidence-only commits
   rejects  missing, malformed or duplicated Task/Tasks lines, AI session trailers (Claude-Session, session links)
   allows   ordinary Git metadata, Acceptance/Tests/Security-Gates/Evidence trailers, Co-Authored-By and Signed-off-by,
            and merge commits ("Merge ...")
@@ -32,6 +33,7 @@ NONE = re.compile(r"^Tasks?: None \(\S.*\)$")
 TASKISH = re.compile(r"^\s*tasks?\s*:", re.IGNORECASE)
 TASK = FOOTER  # kept for callers that match a single footer line
 NONE_TYPES = ("docs", "chore")
+QUALIFICATION_NONE_FOOTER = "Tasks: None (qualification follow-up (no registered task))"
 SESSION = (re.compile(r"^\s*claude-session\s*:", re.IGNORECASE | re.MULTILINE), re.compile(r"claude\.ai/code/session", re.IGNORECASE))
 
 
@@ -67,14 +69,19 @@ def problems(message, registry=None):
     if bad:
         out.append(f"malformed Task footer: {bad[0]!r}")
     if not footers:
-        out.append("missing Task: footer (use 'Tasks: None (reason)' on a docs or chore commit that implements no task)")
+        out.append("missing Task: footer (use 'Tasks: None (reason)' on docs/chore commits, or the exact qualification evidence-only exception)")
     if len(footers) > 1:
         out.append("more than one Task: footer")
     ids = task_ids(message)
     if declares_none(message):
         mt = re.match(r"^([a-z]+)", core)
-        if not mt or mt.group(1) not in NONE_TYPES:
-            out.append("'Tasks: None' is only for docs or chore commits")
+        qualification_exception = (
+            core.startswith("test(qualification):")
+            and len(footers) == 1
+            and footers[0] == QUALIFICATION_NONE_FOOTER
+        )
+        if (not mt or mt.group(1) not in NONE_TYPES) and not qualification_exception:
+            out.append("'Tasks: None' is only for docs/chore commits or the exact test(qualification) evidence-only exception")
         if sfx:
             out.append("a subject [TASK-ID] cannot go with 'Tasks: None'")
     if sfx and ids and sfx.group(1) not in ids:
