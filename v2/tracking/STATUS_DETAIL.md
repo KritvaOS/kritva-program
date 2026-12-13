@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-10T02:37:15Z (freshness of sources is judged at this time)
+- Generated at: 2026-12-13T17:32:20Z (freshness of sources is judged at this time)
 - Baseline version: 20 (APPROVED)
 - Accepted engineering progress (active baseline only): 96.18% (277/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
 - Execution reported complete: 67/70 tasks (repo-reported; not acceptance)
@@ -33,20 +33,20 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-10T02:37:15Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-13T17:32:20Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | FRESH | 2026-12-10T02:35:06Z (0h ago) | 718b874 | 3e5439f | 24 commit(s) | OTHER FILES (review): scripts/security/__pycache__/check_commit_format.cpython-313.pyc, sources/CI_DEV_INFRA.json, sources/MANIFEST.json, sources/SKILL.json, sources/STUDIO.json |
-| COMMUNITY | FRESH | 2026-12-10T02:35:06Z (0h ago) | 5439917 | 775cce2 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/ACCEPTANCE_CRITERIA.md, planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/TASK.md, planning/milestones/V2-M1/TASKS.md, status/status.json |
-| CORE | FRESH | 2026-12-10T02:35:06Z (0h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | FRESH | 2026-12-10T02:35:06Z (0h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
-| MOTION | FRESH | 2026-12-10T02:35:06Z (0h ago) | 5fd4d15 | f48cce9 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/TASKS.md, status/status.json |
-| SDK | FRESH | 2026-12-10T02:35:06Z (0h ago) | 3c85112 | 6191dcb | 8 commit(s) | OTHER FILES (review): planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, planning/TASKS.md, planning/milestones/V2-M4-SDK-001/MILESTONE.md |
-| SENSE | FRESH | 2026-12-10T02:35:06Z (0h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
-| SIM | FRESH | 2026-12-10T02:35:06Z (0h ago) | 1c43e66 | f38e29e | 2 commit(s) | STATUS_ONLY |
-| SKILL | FRESH | 2026-12-10T02:35:06Z (0h ago) | 54ac9fa | 3d974a4 | 2 commit(s) | OTHER FILES (review): planning/TASKS.md, status/README.md, status/status.json |
-| STUDIO | FRESH | 2026-12-10T02:35:06Z (0h ago) | b46ff9f | 9b38cf9 | 2 commit(s) | OTHER FILES (review): README.md, planning/FOLLOW_UPS.md, status/README.md, status/status.json, status/status.schema.json |
+| CI_DEV_INFRA | STALE | 2026-12-10T02:35:06Z (86h ago) | 718b874 | 3e5439f | 24 commit(s) | OTHER FILES (review): scripts/security/__pycache__/check_commit_format.cpython-313.pyc, sources/CI_DEV_INFRA.json, sources/MANIFEST.json, sources/SKILL.json, sources/STUDIO.json |
+| COMMUNITY | STALE | 2026-12-10T02:35:06Z (86h ago) | 5439917 | 775cce2 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/ACCEPTANCE_CRITERIA.md, planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/TASK.md, planning/milestones/V2-M1/TASKS.md, status/status.json |
+| CORE | STALE | 2026-12-10T02:35:06Z (86h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | STALE | 2026-12-10T02:35:06Z (86h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
+| MOTION | STALE | 2026-12-10T02:35:06Z (86h ago) | 5fd4d15 | f48cce9 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/TASKS.md, status/status.json |
+| SDK | STALE | 2026-12-10T02:35:06Z (86h ago) | 3c85112 | 6191dcb | 8 commit(s) | OTHER FILES (review): planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, planning/TASKS.md, planning/milestones/V2-M4-SDK-001/MILESTONE.md |
+| SENSE | STALE | 2026-12-10T02:35:06Z (86h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
+| SIM | STALE | 2026-12-10T02:35:06Z (86h ago) | 1c43e66 | f38e29e | 2 commit(s) | STATUS_ONLY |
+| SKILL | STALE | 2026-12-10T02:35:06Z (86h ago) | 54ac9fa | 3d974a4 | 2 commit(s) | OTHER FILES (review): planning/TASKS.md, status/README.md, status/status.json |
+| STUDIO | STALE | 2026-12-10T02:35:06Z (86h ago) | b46ff9f | 9b38cf9 | 2 commit(s) | OTHER FILES (review): README.md, planning/FOLLOW_UPS.md, status/README.md, status/status.json, status/status.schema.json |
 
 ## Workstreams
 
@@ -304,10 +304,13 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 - ACT_M: no status source (UNVERIFIED)
 - ACT_S: no status source (UNVERIFIED)
 - CI_DEV_INFRA: 1 task(s) changed since the report and earn no credit until it is refreshed: KRP-ENG-001
+- CI_DEV_INFRA: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
 - COMMUNITY: 2 task(s) changed since the report and earn no credit until it is refreshed: PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02
+- COMMUNITY: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
 - CONNECT: no status source (UNVERIFIED)
 - CONTROL_PLANE: no status source (UNVERIFIED)
 - CONTROL_PLANE_API: no status source (UNVERIFIED)
+- CORE: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
 - DEVICE_ENDPOINT: no status source (UNVERIFIED)
 - EDUCATION_APPLICATIONS: no status source (UNVERIFIED)
 - ELECTRICAL_POWER: no status source (UNVERIFIED)
@@ -315,9 +318,16 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 - KRP-ENG-001: not reported by CI_DEV_INFRA (no credit)
 - MANUFACTURING_FLEET: no status source (UNVERIFIED)
 - MECHANICAL: no status source (UNVERIFIED)
+- MIND: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
+- MOTION: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
 - NEXUS_EDGE: no status source (UNVERIFIED)
 - PROPOSED-NEW-COMMUNITY-018-01: not reported by COMMUNITY (no credit)
 - PROPOSED-NEW-COMMUNITY-018-02: not reported by COMMUNITY (no credit)
+- SDK: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
+- SENSE: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
+- SIM: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
+- SKILL: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
+- STUDIO: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
 - gate GATE-KOS-CI-001: closure C011 reviewed 8256ba3, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)
 - gate GATE-KOS-I3-SAFETY: closure C014 reviewed b62cc2e, but none of the 7 approved in-scope task(s) rest on it (e.g. I3-001 on 8256ba3); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)
 - gate GATE-KOS-I4-SAFETY: closure C015 reviewed b62cc2e, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)
@@ -344,8 +354,10 @@ Approved plan rows (no credit). Weights are planning estimates. Status is the ex
 | M2 | Mind | KOS-MIND-004 | Mind capability and contract integration | 6 | NOT_STARTED |
 | M2 | Mind | PROPOSED-NEW-MIND-003-01 | Context lifecycle model | 5 | NOT_STARTED |
 | M2 | Mind | PROPOSED-NEW-MIND-003-02 | Edge and Hybrid context conformance fixtures | 5 | NOT_STARTED |
+| M2 | Mind | PROPOSED-NEW-MIND-009 | Mind SEMANTICS section 4 wording and shared version-constraint fixtures (kritva-mind#48 items 4 and 6) | 2 | NOT_STARTED |
 | M2 | Skill | PROPOSED-NEW-SKILL-002 | Skill build and package integration | 4 | NOT_STARTED |
 | M2 | Studio | PROPOSED-NEW-STUDIO-002 | Workspace and project lifecycle | 5 | NOT_STARTED |
+| M3 | Core | PROPOSED-NEW-CORE-004 | Platform security contract, interface only (D-230) | 8 | NOT_STARTED |
 | M3 | Community | PROPOSED-NEW-COMMUNITY-006 | Control Plane service conformance | 5 | NOT_STARTED |
 | M3 | Community | PROPOSED-NEW-COMMUNITY-007-01 | Control Plane API resource model and versioning | 5 | NOT_STARTED |
 | M3 | Community | PROPOSED-NEW-COMMUNITY-007-02 | API schema validation and compatibility fixtures | 4 | NOT_STARTED |
@@ -396,43 +408,41 @@ Open items derived from the program records. Owners and due dates appear only wh
 
 ## What changed
 
-Compared with the snapshot generated 2026-12-10T02:24:57Z (recorded 2026-12-10T02:35:33Z). The record is replaced only when a tracked fact changes.
+Compared with the snapshot generated 2026-12-10T02:37:15Z (recorded 2026-12-13T17:32:20Z). The record is replaced only when a tracked fact changes.
 
-- Accepted progress: 259/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 277/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)
-- Credited tasks: added KOS-SIM-001, KOS-SIM-002, KOS-SIM-003, KOS-SIM-004
-- Warnings: 28 -> 24
+- Warnings: 24 -> 34
 
 ## Approved plan by milestone and repository (owner-approved; no credit; not the baseline)
 
 Source: [SEVEN_REPO_PLAN_REGISTER.md](../planning/SEVEN_REPO_PLAN_REGISTER.md), recorded as an owner-approved planning record in D-109. Planning weights are estimates, not baseline weights: they earn no credit and are not part of the 155/171 figure above. Each row below keeps the V2 baseline and the approved plan in separate columns.
 
-V2 baseline weight 179 (171 accepted). Approved plan 49 rows, 246 [192-304] (14 retired parents not counted). Total V2 plan weight 425 [371-483]; provisional accepted share 171/425 = 40.2% [35.4%-46.1%].
+V2 baseline weight 179 (171 accepted). Approved plan 51 rows, 256 [199-317] (14 retired parents not counted). Total V2 plan weight 435 [378-496]; provisional accepted share 171/435 = 39.3% [34.5%-45.2%].
 
 | Milestone | V2 baseline weight | Accepted weight | Plan rows | Plan weight [low-high] | Total plan weight |
 |---|---|---|---|---|---|
 | M0 | 32 | 32 | 0 | 0 [0-0] | 32 |
 | M1 | 40 | 32 | 0 | 0 [0-0] | 40 |
-| M2 | 77 | 77 | 10 | 48 [38-59] | 125 |
-| M3 | 5 | 5 | 13 | 64 [48-83] | 69 |
+| M2 | 77 | 77 | 11 | 50 [39-62] | 127 |
+| M3 | 5 | 5 | 14 | 72 [54-93] | 77 |
 | M4 | 0 | 0 | 4 | 18 [14-22] | 18 |
 | M5 | 5 | 5 | 11 | 58 [45-71] | 63 |
 | M7 | 9 | 9 | 4 | 17 [13-21] | 26 |
 | M8 | 11 | 11 | 7 | 41 [34-48] | 52 |
-| Total | 179 | 171 | 49 | 246 [192-304] | 425 |
+| Total | 179 | 171 | 51 | 256 [199-317] | 435 |
 
 | Repository | Plan rows | Plan weight [low-high] |
 |---|---|---|
 | Program | 1 | 5 [4-6] |
-| Core | 2 | 11 [9-13] |
+| Core | 3 | 19 [15-23] |
 | Community | 19 | 90 [71-109] |
 | Sense | 0 | 0 [0-0] |
-| Mind | 8 | 45 [35-55] |
+| Mind | 9 | 47 [36-58] |
 | Motion | 2 | 12 [10-14] |
 | Skill | 4 | 21 [16-27] |
 | SDK | 9 | 43 [32-55] |
 | Studio | 4 | 19 [15-25] |
 | Sim | 0 | 0 [0-0] |
-| Total | 49 | 246 [192-304] |
+| Total | 51 | 256 [199-317] |
 
 V2-M6 (physical validation) is on HOLD and excluded. Mechanical, actuator, kritva-enterprise_program and kritva-raas work are outside this plan.
 
@@ -490,20 +500,30 @@ Order only. Start and end dates, durations and percent complete are TBD in [v2/R
 | Measure | Value |
 |---|---|
 | Validation errors | 0 |
-| Warnings | 24 |
+| Warnings | 34 |
 | Workstreams registered / baselined | 26 / 10 |
 | Workstreams with no status source (UNVERIFIED) | 16 |
-| Source freshness | FRESH 10 |
+| Source freshness | STALE 10 |
 
 No status source, so no evidence and no credit (not zero progress): ACTUATION_CONTROLS, ACT_EMB, ACT_INT, ACT_L, ACT_M, ACT_S, CONNECT, CONTROL_PLANE, CONTROL_PLANE_API, DEVICE_ENDPOINT, EDUCATION_APPLICATIONS, ELECTRICAL_POWER, INTEGRATION_SOFTWARE_VALIDATION, MANUFACTURING_FLEET, MECHANICAL, NEXUS_EDGE.
 
 Other warnings:
 
 - CI_DEV_INFRA: 1 task(s) changed since the report and earn no credit until it is refreshed: KRP-ENG-001
+- CI_DEV_INFRA: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
 - COMMUNITY: 2 task(s) changed since the report and earn no credit until it is refreshed: PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02
+- COMMUNITY: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
+- CORE: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
 - KRP-ENG-001: not reported by CI_DEV_INFRA (no credit)
+- MIND: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
+- MOTION: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
 - PROPOSED-NEW-COMMUNITY-018-01: not reported by COMMUNITY (no credit)
 - PROPOSED-NEW-COMMUNITY-018-02: not reported by COMMUNITY (no credit)
+- SDK: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
+- SENSE: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
+- SIM: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
+- SKILL: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
+- STUDIO: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
 - gate GATE-KOS-CI-001: closure C011 reviewed 8256ba3, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)
 - gate GATE-KOS-I3-SAFETY: closure C014 reviewed b62cc2e, but none of the 7 approved in-scope task(s) rest on it (e.g. I3-001 on 8256ba3); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)
 - gate GATE-KOS-I4-SAFETY: closure C015 reviewed b62cc2e, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)
@@ -523,7 +543,7 @@ Source: v2/tracking/demo_register.json. Each mapping is an owner-approved record
 ### SW-DEMO-02 SDK / Build (software)
 
 - Mapped baselined scope: 100.0% (23/23 weight)
-- Milestone context: target V2-M2 61.6% (77/125 weight, GREEN); upstream V2-M1 80.0% (32/40 weight, GREEN); 1 mapped task(s) allocated after the target milestone
+- Milestone context: target V2-M2 60.6% (77/127 weight, GREEN); upstream V2-M1 80.0% (32/40 weight, GREEN); 1 mapped task(s) allocated after the target milestone
 - Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
 - Execution: NOT_STARTED
 - Note: Pilot mapping (SDK / Build). Accepted tasks are candidate evidence, not demo acceptance.
@@ -563,7 +583,7 @@ Dependency matrix by repository and repository milestone (derived from the basel
 ### SW-DEMO-05 Robotics Runtime (software)
 
 - Mapped baselined scope: 100.0% of baselined scope (86/86 weight); 1 required planning tasks, not counted (est. weight 5)
-- Milestone context: target V2-M5 7.9% (5/63 weight, GREEN); upstream V2-M3 7.2% (5/69 weight, GREEN); 4 mapped task(s) allocated after the target milestone
+- Milestone context: target V2-M5 7.9% (5/63 weight, GREEN); upstream V2-M3 6.5% (5/77 weight, GREEN); 4 mapped task(s) allocated after the target milestone
 - Readiness: declared NOT_ASSESSED, effective NOT_ASSESSED
 - Execution: NOT_STARTED
 - Note: Pilot mapping v2 (Sense + Motion, plus the Community harness planning task). Accepted tasks are candidate evidence, not demo acceptance.

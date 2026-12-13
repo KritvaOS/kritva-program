@@ -38,7 +38,8 @@ D-151 re-homed six D-109 SDK rows from Community to the SDK repository (IDs and 
 | New SDK planning rows (D-153) | 5 | 25 | 18 | 33 |
 | New Studio planning rows (D-170) | 2 | 10 | 8 | 14 |
 | New Community planning row (D-201) | 1 | 5 | 4 | 6 |
-| Counted planning register | 49 | 246 | 192 | 304 |
+| New Core and Mind planning rows (D-232, D-234) | 2 | 10 | 7 | 13 |
+| Counted planning register | 51 | 256 | 199 | 317 |
 | Retired parents (not counted) | 14 | - | - | - |
 | Moved to the baseline in v11 (D-117, not counted) | 10 | 34 | 24 | 44 |
 | Of those, descoped and removed from baseline v12 (D-119, not counted) | 1 | 2 | 1 | 3 |
@@ -56,13 +57,13 @@ V2 baseline (v11, once frozen) is separate: 101 V2 weight, 54 accepted, 23 task 
 |---|---:|---:|---:|---:|---:|---:|
 | M0 | 0 | 0 | 0 | 0 | 32 | 0 |
 | M1 | 0 | 0 | 0 | 0 | 40 | 10 |
-| M2 | 10 | 48 | 38 | 59 | 64 | 19 |
-| M3 | 13 | 64 | 48 | 83 | 5 | 0 |
+| M2 | 11 | 50 | 39 | 62 | 64 | 19 |
+| M3 | 14 | 72 | 54 | 93 | 5 | 0 |
 | M4 | 4 | 18 | 14 | 22 | 0 | 0 |
 | M5 | 11 | 58 | 45 | 71 | 5 | 5 |
 | M7 | 4 | 17 | 13 | 21 | 9 | 9 |
 | M8 | 7 | 41 | 34 | 48 | 11 | 11 |
-| Total | 49 | 246 | 192 | 304 | 166 | 54 |
+| Total | 51 | 256 | 199 | 317 | 166 | 54 |
 
 M6 is excluded (HOLD). M4 reuses the ID as Developer Experience and Ecosystem.
 
@@ -85,15 +86,15 @@ Milestone titles used by this plan (status views show these titles). Booking and
 | Repository | Rows | Point | Low | High |
 |---|---:|---:|---:|---:|
 | Program | 1 | 5 | 4 | 6 |
-| Core | 2 | 11 | 9 | 13 |
+| Core | 3 | 19 | 15 | 23 |
 | Community | 19 | 90 | 71 | 109 |
 | Sense | 0 | 0 | 0 | 0 |
-| Mind | 8 | 45 | 35 | 55 |
+| Mind | 9 | 47 | 36 | 58 |
 | Motion | 2 | 12 | 10 | 14 |
 | Skill | 4 | 21 | 16 | 27 |
 | SDK | 9 | 43 | 32 | 55 |
 | Studio | 4 | 19 | 15 | 25 |
-| Total | 49 | 246 | 192 | 304 |
+| Total | 51 | 256 | 199 | 317 |
 
 ## 4. Column definitions
 
@@ -171,7 +172,7 @@ Titles and execution statuses are register-friendly summaries. Before relying on
 | RETIRED_PARENT | PROPOSED-NEW-COMMUNITY-018 | Community | M1 | Cross-capability compatibility matrix and version pins |  |  |  |  | DECOMPOSED_REPLACED | NOT_COUNTED | 0 | false |  |
 | RETIRED_PARENT | KOS-MIND-003 | Mind | M2 | Context lifecycle and Edge/Hybrid conformance |  |  |  |  | DECOMPOSED_REPLACED | NOT_COUNTED | 0 | false | KOS-MIND-001 accepted |
 
-## 8. Baseline reference (not one of the 49 planning rows)
+## 8. Baseline reference (not one of the 51 planning rows)
 
 KOS-MOTION-003, milestone V2-M2-MOTION-002, baseline weight 8 (baseline v10, D-108). Credit 0. It is already inside the V2 baseline and must not be added to the 241 planning points. Motion's main task register has no row for it and Motion has not reported it. Execution status is pending verification of the start record on the branch `docs/start-kos-motion-003`: NOT_STARTED (or READY) if the record only prepares the work, IN_PROGRESS only after the record is merged and says the work started.
 
@@ -273,3 +274,12 @@ One planning row was removed from the counted register when baseline v20 added K
 | Retired row | Replaced by | Repo | Weight | Range |
 |---|---|---|---:|---|
 | PROPOSED-NEW-COMMUNITY-004-01 | KOS-SIM-003 | Community | 5 | 4-6 |
+
+## 18. New Core and Mind planning rows (D-232, D-234)
+
+Two planning rows added on 2026-12-13 from the Architecture Gap Closure work (D-228, D-230), after alignment with ChatGPT, advisory only. PROPOSED-NEW-CORE-004 is the interface-only platform security contract directed by D-230; D-232 authorizes its design phase only, and implementation waits for a later Owner approval of the design record and criteria. PROPOSED-NEW-MIND-009 is the register row for kritva-mind task KOS-MIND-009 (the two Mind items left by the joint review kritva-mind#48), authorized by D-234. 10 weight [7-13] is new; the Owner approves it when he merges the D-232 to D-234 pull request. Both rows are APPROVED_PLAN with credit 0: planning weight is not implementation progress and earns no credit before an approved baseline task, approval and accepted evidence (D-109).
+
+| record_type | id | repo | milestone | title | parent_id | weight_point | low | high | plan_state | execution_status | credit | counted | dependencies |
+|---|---|---|---|---|---|---:|---:|---:|---|---|---:|---|---|
+| PLANNING_TASK | PROPOSED-NEW-CORE-004 | Core | M3 | Platform security contract, interface only (D-230) |  | 8 | 6 | 10 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: none |
+| PLANNING_TASK | PROPOSED-NEW-MIND-009 | Mind | M2 | Mind SEMANTICS section 4 wording and shared version-constraint fixtures (kritva-mind#48 items 4 and 6) |  | 2 | 1 | 3 | APPROVED_PLAN | NOT_STARTED | 0 | true | PROPOSED: none |
