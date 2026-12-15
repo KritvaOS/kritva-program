@@ -39,7 +39,8 @@ REPOS := \
 	kritva-actuator-embedded \
 	kritva-actuator-s \
 	kritva-actuator-m \
-	kritva-actuator-l
+	kritva-actuator-l \
+	kritva-sim
 
 .DEFAULT_GOAL := help
 .PHONY: help all sync git_sync test regen verify readme_check pr_open pr_watch pr_land pr_check ship merge
@@ -102,10 +103,10 @@ merge: ## Merge a PR you pushed yourself in another repo: gate, checks, --admin 
 # keeps going after a failure, prints a summary, fixes nothing and never fetches or installs anything.
 # Not mirrored: secret-scan (gitleaks), the PR gate's remote rules and the scheduled source refresh.
 # PREFLIGHT_BASE is the branch the commits are compared with; run "git fetch origin" first.
-.PHONY: preflight preflight-commits inventory-check example-status-check commit-tests hooks-install preflight-hook-on preflight-hook-off
+.PHONY: preflight preflight-commits conflict-markers inventory-check example-status-check commit-tests hooks-install preflight-hook-on preflight-hook-off
 
 PREFLIGHT_BASE ?= origin/main
-PREFLIGHT_STEPS := test verify inventory-check example-status-check readme_check commit-tests preflight-commits
+PREFLIGHT_STEPS := test verify inventory-check example-status-check readme_check commit-tests preflight-commits conflict-markers
 
 preflight: ## Run the CI checks locally and report every failure (PREFLIGHT_BASE=origin/main)
 	@fail=""; \
@@ -125,8 +126,13 @@ preflight-commits: ## Check the commit messages since PREFLIGHT_BASE (same as th
 	@git rev-parse --verify --quiet "$(PREFLIGHT_BASE)^{commit}" >/dev/null || { echo "[preflight-commits] $(PREFLIGHT_BASE) not found. Run: git fetch origin"; exit 2; }
 	@python3 scripts/security/check_commit_messages.py --range "$(PREFLIGHT_BASE)..HEAD"
 
-commit-tests: ## Run the commit-message checker tests (same as the commit-message-check workflow)
+conflict-markers: ## Check the files changed since PREFLIGHT_BASE for merge-conflict markers (same as the commit-message-check workflow)
+	@git rev-parse --verify --quiet "$(PREFLIGHT_BASE)^{commit}" >/dev/null || { echo "[conflict-markers] $(PREFLIGHT_BASE) not found. Run: git fetch origin"; exit 2; }
+	@git diff --name-only --diff-filter=AMR -z "$(PREFLIGHT_BASE)...HEAD" | xargs -0 -r python3 scripts/security/check_conflict_markers.py
+
+commit-tests: ## Run the commit-message and conflict-marker checker tests (same as the commit-message-check workflow)
 	@python3 -m unittest discover -s tests/commit_message_check
+	@python3 scripts/security/test_check_conflict_markers.py
 
 inventory-check: ## Check the planning inventory (same as the status workflow)
 	@python3 tools/check_planning_inventory.py .

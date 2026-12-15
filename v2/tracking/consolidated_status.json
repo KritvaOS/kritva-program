@@ -1,6 +1,6 @@
 {
   "baseline_approved": true,
-  "baseline_version": 18,
+  "baseline_version": 20,
   "by_milestone": {
     "KF-CORE-R10": {
       "accepted_weight": 30,
@@ -35,9 +35,9 @@
       "weighted": true
     },
     "KRP-ENG": {
-      "accepted_weight": 8,
-      "complete": 2,
-      "credited": 2,
+      "accepted_weight": 5,
+      "complete": 1,
+      "credited": 1,
       "tasks": 2,
       "weight": 8,
       "weighted": true
@@ -90,6 +90,14 @@
       "weight": 3,
       "weighted": true
     },
+    "V2-M1-COMMUNITY-001": {
+      "accepted_weight": 4,
+      "complete": 1,
+      "credited": 1,
+      "tasks": 3,
+      "weight": 12,
+      "weighted": true
+    },
     "V2-M1-MIND-001": {
       "accepted_weight": 5,
       "complete": 1,
@@ -120,6 +128,22 @@
       "credited": 1,
       "tasks": 1,
       "weight": 5,
+      "weighted": true
+    },
+    "V2-M1-SKILL-001": {
+      "accepted_weight": 5,
+      "complete": 1,
+      "credited": 1,
+      "tasks": 1,
+      "weight": 5,
+      "weighted": true
+    },
+    "V2-M1-STUDIO-001": {
+      "accepted_weight": 4,
+      "complete": 1,
+      "credited": 1,
+      "tasks": 1,
+      "weight": 4,
       "weighted": true
     },
     "V2-M2-MOTION-001": {
@@ -170,6 +194,14 @@
       "weight": 19,
       "weighted": true
     },
+    "V2-M2-SIM-001": {
+      "accepted_weight": 18,
+      "complete": 4,
+      "credited": 4,
+      "tasks": 4,
+      "weight": 18,
+      "weighted": true
+    },
     "V2-M3-SDK-001": {
       "accepted_weight": 5,
       "complete": 1,
@@ -205,29 +237,29 @@
   },
   "by_phase": {
     "UNMAPPED": {
-      "accepted_weight": 249,
-      "complete": 61,
-      "credited": 61,
-      "tasks": 61,
-      "weight": 249,
+      "accepted_weight": 277,
+      "complete": 67,
+      "credited": 67,
+      "tasks": 70,
+      "weight": 288,
       "weighted": true
     }
   },
   "by_workstream": {
     "CI_DEV_INFRA": {
-      "accepted_weight": 23,
-      "complete": 6,
-      "credited": 6,
+      "accepted_weight": 20,
+      "complete": 5,
+      "credited": 5,
       "tasks": 6,
       "weight": 23,
       "weighted": true
     },
     "COMMUNITY": {
-      "accepted_weight": 71,
-      "complete": 21,
-      "credited": 21,
-      "tasks": 21,
-      "weight": 71,
+      "accepted_weight": 75,
+      "complete": 22,
+      "credited": 22,
+      "tasks": 24,
+      "weight": 83,
       "weighted": true
     },
     "CORE": {
@@ -270,29 +302,43 @@
       "weight": 52,
       "weighted": true
     },
+    "SIM": {
+      "accepted_weight": 18,
+      "complete": 4,
+      "credited": 4,
+      "tasks": 4,
+      "weight": 18,
+      "weighted": true
+    },
     "SKILL": {
-      "accepted_weight": 3,
+      "accepted_weight": 8,
+      "complete": 2,
+      "credited": 2,
+      "tasks": 2,
+      "weight": 8,
+      "weighted": true
+    },
+    "STUDIO": {
+      "accepted_weight": 4,
       "complete": 1,
       "credited": 1,
       "tasks": 1,
-      "weight": 3,
+      "weight": 4,
       "weighted": true
     }
   },
   "changes": {
     "items": [
-      "Accepted progress: 238/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
-      "Credited tasks: added KRP-ENG-002, KRP-M0-003, KRP-M0-004",
-      "Warnings: 25 -> 21"
+      "Warnings: 24 -> 34"
     ],
-    "recorded_at": "2026-12-05T17:29:10Z",
-    "since": "2026-12-05T16:43:54Z"
+    "recorded_at": "2026-12-13T17:32:20Z",
+    "since": "2026-12-10T02:37:15Z"
   },
   "consolidated_facts": {
-    "accepted": 249,
-    "tasks_accepted": 61,
-    "tasks_total": 115,
-    "total": 516
+    "accepted": 277,
+    "tasks_accepted": 67,
+    "tasks_total": 121,
+    "total": 544
   },
   "currency_impact": {
     "rule": "commit-gap",
@@ -513,13 +559,37 @@
         "reason": "nothing in the task's scope changed since the report",
         "state": "CURRENT"
       },
+      "KOS-SIM-001": {
+        "reason": "nothing in the task's scope changed since the report",
+        "state": "CURRENT"
+      },
+      "KOS-SIM-002": {
+        "reason": "nothing in the task's scope changed since the report",
+        "state": "CURRENT"
+      },
+      "KOS-SIM-003": {
+        "reason": "nothing in the task's scope changed since the report",
+        "state": "CURRENT"
+      },
+      "KOS-SIM-004": {
+        "reason": "nothing in the task's scope changed since the report",
+        "state": "CURRENT"
+      },
+      "KOS-SKILL-001": {
+        "reason": "nothing in the task's scope changed since the report",
+        "state": "CURRENT"
+      },
       "KOS-SKILL-M0-001": {
         "reason": "nothing in the task's scope changed since the report",
         "state": "CURRENT"
       },
-      "KRP-ENG-001": {
+      "KOS-STUDIO-001": {
         "reason": "nothing in the task's scope changed since the report",
         "state": "CURRENT"
+      },
+      "KRP-ENG-001": {
+        "reason": "changed inside the task's scope, or unknown, since the report",
+        "state": "AFFECTED"
       },
       "KRP-ENG-002": {
         "reason": "nothing in the task's scope changed since the report",
@@ -540,6 +610,18 @@
       "KRP-M0-004": {
         "reason": "nothing in the task's scope changed since the report",
         "state": "CURRENT"
+      },
+      "PROPOSED-NEW-COMMUNITY-002": {
+        "reason": "nothing in the task's scope changed since the report",
+        "state": "CURRENT"
+      },
+      "PROPOSED-NEW-COMMUNITY-018-01": {
+        "reason": "changed inside the task's scope, or unknown, since the report",
+        "state": "AFFECTED"
+      },
+      "PROPOSED-NEW-COMMUNITY-018-02": {
+        "reason": "changed inside the task's scope, or unknown, since the report",
+        "state": "AFFECTED"
       }
     }
   },
@@ -619,22 +701,22 @@
         ],
         "milestone_context": {
           "target": {
-            "accepted": 59,
+            "accepted": 77,
             "execution": "IN_PROGRESS",
             "health": "GREEN",
             "known": true,
             "milestone": "V2-M2",
-            "share": 52.7,
-            "total": 112
+            "share": 60.6,
+            "total": 127
           },
           "upstream": [
             {
-              "accepted": 19,
-              "execution": "IN_PROGRESS",
-              "health": "AMBER",
+              "accepted": 32,
+              "execution": "CLOSED",
+              "health": "GREEN",
               "known": true,
               "milestone": "V2-M1",
-              "share": 47.5,
+              "share": 80.0,
               "total": 40
             }
           ]
@@ -750,9 +832,9 @@
         "id": "SW-DEMO-05",
         "kind": "software",
         "mapping": {
-          "approved_by_decision": "D-180",
-          "mapping_hash": "87d6c172bca2b5bbffbbeb34598007d65cc01061ee7b05d2aae44e8f0e3744eb",
-          "mapping_version": 1,
+          "approved_by_decision": "D-203",
+          "mapping_hash": "054cac79fed4c10d53feec6af1922af1c6db617794e894c892d9453e753fee22",
+          "mapping_version": 2,
           "target_milestone": "V2-M5",
           "upstream_milestones": [
             "V2-M3"
@@ -905,8 +987,8 @@
             "health": "GREEN",
             "known": true,
             "milestone": "V2-M5",
-            "share": 8.6,
-            "total": 58
+            "share": 7.9,
+            "total": 63
           },
           "upstream": [
             {
@@ -915,14 +997,16 @@
               "health": "GREEN",
               "known": true,
               "milestone": "V2-M3",
-              "share": 7.2,
-              "total": 69
+              "share": 6.5,
+              "total": 77
             }
           ]
         },
-        "note": "Pilot mapping (Sense + Motion). Accepted tasks are candidate evidence, not demo acceptance.",
-        "planning_est_weight": 0,
-        "planning_tasks": [],
+        "note": "Pilot mapping v2 (Sense + Motion, plus the Community harness planning task). Accepted tasks are candidate evidence, not demo acceptance.",
+        "planning_est_weight": 5,
+        "planning_tasks": [
+          "PROPOSED-NEW-COMMUNITY-019"
+        ],
         "problems": [],
         "progress": {
           "accepted_weight": 86,
@@ -930,13 +1014,15 @@
           "credited_tasks": 17,
           "mapped_weight": 86,
           "pct": 100.0,
-          "scope": "all",
+          "scope": "baselined",
           "tasks_after_target": 4,
           "tasks_allocation_unknown": 0
         },
         "readiness_declared": "NOT_ASSESSED",
         "readiness_effective": "NOT_ASSESSED",
-        "ready_blockers": [],
+        "ready_blockers": [
+          "PROPOSED-NEW-COMMUNITY-019 is not baselined"
+        ],
         "tasks": [
           {
             "allocation": "BEFORE_TARGET",
@@ -1312,7 +1398,9 @@
     "problems": []
   },
   "errors": [],
-  "evidence_health": [],
+  "evidence_health": [
+    "KRP-ENG-001, PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02: no current report from the owning workstream"
+  ],
   "gates": [
     {
       "approval_required": true,
@@ -1409,22 +1497,22 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-12-06T09:20:13Z",
+  "generated_at": "2026-12-13T17:32:20Z",
   "measures": {
     "evidence_coverage": {
-      "tasks_total": 61,
-      "tasks_with_github_verified_run": 61,
-      "tasks_with_verified_evidence": 61
+      "tasks_total": 70,
+      "tasks_with_github_verified_run": 67,
+      "tasks_with_verified_evidence": 67
     },
     "execution_complete": {
       "note": "reported by repos; not acceptance",
-      "tasks_complete": 61,
-      "tasks_total": 61
+      "tasks_complete": 67,
+      "tasks_total": 70
     },
     "release_readiness": {
       "open_release_gates": [],
-      "state": "READY",
-      "uncredited_tasks": 0
+      "state": "NOT_READY",
+      "uncredited_tasks": 3
     }
   },
   "milestone_alignment": [
@@ -1477,10 +1565,10 @@
       "workstream": "COMMUNITY"
     },
     {
-      "accepted_weight": 8,
+      "accepted_weight": 5,
       "class": "PRE_V2",
       "closure": "-",
-      "credited": 2,
+      "credited": 1,
       "milestone": "KRP-ENG",
       "program_milestone": "-",
       "status": "-",
@@ -1561,9 +1649,21 @@
       "workstream": "SKILL"
     },
     {
+      "accepted_weight": 4,
+      "class": "V2_REPO",
+      "closure": "v2/milestones/V2-M1/COMPLETION_RECORD.md",
+      "credited": 1,
+      "milestone": "V2-M1-COMMUNITY-001",
+      "program_milestone": "V2-M1",
+      "status": "PROPOSED",
+      "tasks": 3,
+      "weight": 12,
+      "workstream": "COMMUNITY"
+    },
+    {
       "accepted_weight": 5,
       "class": "V2_REPO",
-      "closure": "none",
+      "closure": "v2/milestones/V2-M1/COMPLETION_RECORD.md",
       "credited": 1,
       "milestone": "V2-M1-MIND-001",
       "program_milestone": "V2-M1",
@@ -1575,7 +1675,7 @@
     {
       "accepted_weight": 5,
       "class": "V2_REPO",
-      "closure": "none",
+      "closure": "v2/milestones/V2-M1/COMPLETION_RECORD.md",
       "credited": 1,
       "milestone": "V2-M1-MOTION-001",
       "program_milestone": "V2-M1",
@@ -1587,7 +1687,7 @@
     {
       "accepted_weight": 4,
       "class": "V2_REPO",
-      "closure": "none",
+      "closure": "v2/milestones/V2-M1/COMPLETION_RECORD.md",
       "credited": 1,
       "milestone": "V2-M1-SDK-001",
       "program_milestone": "V2-M1",
@@ -1599,7 +1699,7 @@
     {
       "accepted_weight": 5,
       "class": "V2_REPO",
-      "closure": "none",
+      "closure": "v2/milestones/V2-M1/COMPLETION_RECORD.md",
       "credited": 1,
       "milestone": "V2-M1-SENSE-001",
       "program_milestone": "V2-M1",
@@ -1607,6 +1707,30 @@
       "tasks": 1,
       "weight": 5,
       "workstream": "SENSE"
+    },
+    {
+      "accepted_weight": 5,
+      "class": "V2_REPO",
+      "closure": "v2/milestones/V2-M1/COMPLETION_RECORD.md",
+      "credited": 1,
+      "milestone": "V2-M1-SKILL-001",
+      "program_milestone": "V2-M1",
+      "status": "PROPOSED",
+      "tasks": 1,
+      "weight": 5,
+      "workstream": "SKILL"
+    },
+    {
+      "accepted_weight": 4,
+      "class": "V2_REPO",
+      "closure": "v2/milestones/V2-M1/COMPLETION_RECORD.md",
+      "credited": 1,
+      "milestone": "V2-M1-STUDIO-001",
+      "program_milestone": "V2-M1",
+      "status": "PROPOSED",
+      "tasks": 1,
+      "weight": 4,
+      "workstream": "STUDIO"
     },
     {
       "accepted_weight": 5,
@@ -1681,6 +1805,18 @@
       "workstream": "SENSE"
     },
     {
+      "accepted_weight": 18,
+      "class": "V2_REPO",
+      "closure": "none",
+      "credited": 4,
+      "milestone": "V2-M2-SIM-001",
+      "program_milestone": "V2-M2",
+      "status": "PROPOSED",
+      "tasks": 4,
+      "weight": 18,
+      "workstream": "SIM"
+    },
+    {
       "accepted_weight": 5,
       "class": "V2_REPO",
       "closure": "none",
@@ -1739,42 +1875,6 @@
       "tasks": 0,
       "weight": null,
       "workstream": "COMMUNITY"
-    },
-    {
-      "accepted_weight": null,
-      "class": "V2_REPO",
-      "closure": "none",
-      "credited": 0,
-      "milestone": "V2-M1-COMMUNITY-001",
-      "program_milestone": "V2-M1",
-      "status": "PROPOSED",
-      "tasks": 0,
-      "weight": null,
-      "workstream": "COMMUNITY"
-    },
-    {
-      "accepted_weight": null,
-      "class": "V2_REPO",
-      "closure": "none",
-      "credited": 0,
-      "milestone": "V2-M1-SKILL-001",
-      "program_milestone": "V2-M1",
-      "status": "PROPOSED",
-      "tasks": 0,
-      "weight": null,
-      "workstream": "SKILL"
-    },
-    {
-      "accepted_weight": null,
-      "class": "V2_REPO",
-      "closure": "none",
-      "credited": 0,
-      "milestone": "V2-M1-STUDIO-001",
-      "program_milestone": "V2-M1",
-      "status": "PROPOSED",
-      "tasks": 0,
-      "weight": null,
-      "workstream": "STUDIO"
     },
     {
       "accepted_weight": null,
@@ -2091,18 +2191,18 @@
   ],
   "period": {
     "from": {
-      "accepted": 238,
-      "tasks_accepted": 58,
-      "tasks_total": 115,
-      "total": 516
+      "accepted": 277,
+      "tasks_accepted": 67,
+      "tasks_total": 119,
+      "total": 534
     },
-    "recorded_at": "2026-12-05T17:29:10Z",
-    "since": "2026-12-05T16:43:54Z",
+    "recorded_at": "2026-12-13T17:32:20Z",
+    "since": "2026-12-10T02:37:15Z",
     "to": {
-      "accepted": 249,
-      "tasks_accepted": 61,
-      "tasks_total": 115,
-      "total": 516
+      "accepted": 277,
+      "tasks_accepted": 67,
+      "tasks_total": 121,
+      "total": 544
     }
   },
   "phase_sequence": [
@@ -2154,28 +2254,28 @@
         "rows": 0
       },
       "M1": {
-        "accepted": 19,
-        "baseline": 19,
-        "high": 26,
-        "low": 16,
-        "point": 21,
-        "rows": 5
+        "accepted": 32,
+        "baseline": 40,
+        "high": 0,
+        "low": 0,
+        "point": 0,
+        "rows": 0
       },
       "M2": {
-        "accepted": 59,
-        "baseline": 59,
-        "high": 65,
-        "low": 42,
-        "point": 53,
+        "accepted": 77,
+        "baseline": 77,
+        "high": 62,
+        "low": 39,
+        "point": 50,
         "rows": 11
       },
       "M3": {
         "accepted": 5,
         "baseline": 5,
-        "high": 83,
-        "low": 48,
-        "point": 64,
-        "rows": 13
+        "high": 93,
+        "low": 54,
+        "point": 72,
+        "rows": 14
       },
       "M4": {
         "accepted": 0,
@@ -2188,10 +2288,10 @@
       "M5": {
         "accepted": 5,
         "baseline": 5,
-        "high": 65,
-        "low": 41,
-        "point": 53,
-        "rows": 10
+        "high": 71,
+        "low": 45,
+        "point": 58,
+        "rows": 11
       },
       "M7": {
         "accepted": 9,
@@ -2212,34 +2312,34 @@
     },
     "by_repo": {
       "Community": {
-        "accepted": 0,
-        "accepted_tasks": 0,
-        "baseline": 0,
-        "baseline_tasks": 0,
-        "high": 124,
-        "low": 80,
-        "point": 102,
-        "rows": 22
+        "accepted": 4,
+        "accepted_tasks": 1,
+        "baseline": 12,
+        "baseline_tasks": 3,
+        "high": 109,
+        "low": 71,
+        "point": 90,
+        "rows": 19
       },
       "Core": {
         "accepted": 5,
         "accepted_tasks": 1,
         "baseline": 5,
         "baseline_tasks": 1,
-        "high": 13,
-        "low": 9,
-        "point": 11,
-        "rows": 2
+        "high": 23,
+        "low": 15,
+        "point": 19,
+        "rows": 3
       },
       "Mind": {
         "accepted": 8,
         "accepted_tasks": 2,
         "baseline": 8,
         "baseline_tasks": 2,
-        "high": 55,
-        "low": 35,
-        "point": 45,
-        "rows": 8
+        "high": 58,
+        "low": 36,
+        "point": 47,
+        "rows": 9
       },
       "Motion": {
         "accepted": 34,
@@ -2281,43 +2381,53 @@
         "point": 0,
         "rows": 0
       },
+      "Sim": {
+        "accepted": 18,
+        "accepted_tasks": 4,
+        "baseline": 18,
+        "baseline_tasks": 4,
+        "high": 0,
+        "low": 0,
+        "point": 0,
+        "rows": 0
+      },
       "Skill": {
-        "accepted": 3,
-        "accepted_tasks": 1,
-        "baseline": 3,
-        "baseline_tasks": 1,
-        "high": 33,
-        "low": 20,
-        "point": 26,
-        "rows": 5
+        "accepted": 8,
+        "accepted_tasks": 2,
+        "baseline": 8,
+        "baseline_tasks": 2,
+        "high": 27,
+        "low": 16,
+        "point": 21,
+        "rows": 4
       },
       "Studio": {
-        "accepted": 0,
-        "accepted_tasks": 0,
-        "baseline": 0,
-        "baseline_tasks": 0,
-        "high": 30,
-        "low": 18,
-        "point": 23,
-        "rows": 5
+        "accepted": 4,
+        "accepted_tasks": 1,
+        "baseline": 4,
+        "baseline_tasks": 1,
+        "high": 25,
+        "low": 15,
+        "point": 19,
+        "rows": 4
       }
     },
     "file": "v2/planning/SEVEN_REPO_PLAN_REGISTER.md",
-    "high": 330,
-    "low": 208,
+    "high": 317,
+    "low": 199,
     "matrix": {
       "Community": {
         "M1": {
-          "accepted": 0,
-          "baseline": 0,
-          "point": 12,
-          "rows": 3
+          "accepted": 4,
+          "baseline": 12,
+          "point": 0,
+          "rows": 0
         },
         "M2": {
           "accepted": 0,
           "baseline": 0,
-          "point": 18,
-          "rows": 4
+          "point": 13,
+          "rows": 3
         },
         "M3": {
           "accepted": 0,
@@ -2328,8 +2438,8 @@
         "M5": {
           "accepted": 0,
           "baseline": 0,
-          "point": 10,
-          "rows": 2
+          "point": 15,
+          "rows": 3
         },
         "M7": {
           "accepted": 0,
@@ -2357,6 +2467,12 @@
           "point": 5,
           "rows": 1
         },
+        "M3": {
+          "accepted": 0,
+          "baseline": 0,
+          "point": 8,
+          "rows": 1
+        },
         "M8": {
           "accepted": 0,
           "baseline": 0,
@@ -2380,8 +2496,8 @@
         "M2": {
           "accepted": 0,
           "baseline": 0,
-          "point": 21,
-          "rows": 4
+          "point": 23,
+          "rows": 5
         },
         "M5": {
           "accepted": 0,
@@ -2524,6 +2640,14 @@
           "rows": 0
         }
       },
+      "Sim": {
+        "M2": {
+          "accepted": 18,
+          "baseline": 18,
+          "point": 0,
+          "rows": 0
+        }
+      },
       "Skill": {
         "M0": {
           "accepted": 3,
@@ -2532,10 +2656,10 @@
           "rows": 0
         },
         "M1": {
-          "accepted": 0,
-          "baseline": 0,
-          "point": 5,
-          "rows": 1
+          "accepted": 5,
+          "baseline": 5,
+          "point": 0,
+          "rows": 0
         },
         "M2": {
           "accepted": 0,
@@ -2564,10 +2688,10 @@
       },
       "Studio": {
         "M1": {
-          "accepted": 0,
-          "baseline": 0,
-          "point": 4,
-          "rows": 1
+          "accepted": 4,
+          "baseline": 4,
+          "point": 0,
+          "rows": 0
         },
         "M2": {
           "accepted": 0,
@@ -2589,9 +2713,9 @@
         }
       }
     },
-    "point": 267,
+    "point": 256,
     "retired_parents": 14,
-    "rows": 54,
+    "rows": 51,
     "tasks": [
       {
         "id": "PROPOSED-NEW-PROGRAM-002",
@@ -2616,14 +2740,6 @@
         "status": "NOT_STARTED",
         "title": "Core release and security review",
         "weight": 6
-      },
-      {
-        "id": "PROPOSED-NEW-COMMUNITY-002",
-        "milestone": "M1",
-        "repo": "Community",
-        "status": "NOT_STARTED",
-        "title": "Cross-capability architecture documentation",
-        "weight": 4
       },
       {
         "id": "PROPOSED-NEW-COMMUNITY-006",
@@ -2714,14 +2830,6 @@
         "weight": 6
       },
       {
-        "id": "KOS-SKILL-001",
-        "milestone": "M1",
-        "repo": "Skill",
-        "status": "IN_PROGRESS",
-        "title": "Skill foundational contract and capability integration",
-        "weight": 5
-      },
-      {
         "id": "PROPOSED-NEW-SKILL-002",
         "milestone": "M2",
         "repo": "Skill",
@@ -2754,22 +2862,6 @@
         "weight": 6
       },
       {
-        "id": "PROPOSED-NEW-COMMUNITY-018-01",
-        "milestone": "M1",
-        "repo": "Community",
-        "status": "NOT_STARTED",
-        "title": "Capability contract inventory and compatibility matrix",
-        "weight": 4
-      },
-      {
-        "id": "PROPOSED-NEW-COMMUNITY-018-02",
-        "milestone": "M1",
-        "repo": "Community",
-        "status": "NOT_STARTED",
-        "title": "Automated version and pin compatibility checks",
-        "weight": 4
-      },
-      {
         "id": "PROPOSED-NEW-COMMUNITY-003-01",
         "milestone": "M2",
         "repo": "Community",
@@ -2783,14 +2875,6 @@
         "repo": "Community",
         "status": "NOT_STARTED",
         "title": "Reproducible integration build and artifact hash",
-        "weight": 5
-      },
-      {
-        "id": "PROPOSED-NEW-COMMUNITY-004-01",
-        "milestone": "M2",
-        "repo": "Community",
-        "status": "NOT_STARTED",
-        "title": "Simulator artifact interface and manifest",
         "weight": 5
       },
       {
@@ -2886,7 +2970,7 @@
         "milestone": "M4",
         "repo": "SDK",
         "status": "NOT_STARTED",
-        "title": "SDK developer API and CLI",
+        "title": "SDK Python developer API (CLI is owned by Studio, D-201)",
         "weight": 4
       },
       {
@@ -3002,14 +3086,6 @@
         "weight": 6
       },
       {
-        "id": "PROPOSED-NEW-STUDIO-001",
-        "milestone": "M1",
-        "repo": "Studio",
-        "status": "NOT_STARTED",
-        "title": "Studio scope and architecture",
-        "weight": 4
-      },
-      {
         "id": "PROPOSED-NEW-STUDIO-002",
         "milestone": "M2",
         "repo": "Studio",
@@ -3024,6 +3100,30 @@
         "status": "NOT_STARTED",
         "title": "Capability discovery and integration (conditional on approved contracts and the SDK boundary; unapproved capabilities stay blocked or deferred)",
         "weight": 5
+      },
+      {
+        "id": "PROPOSED-NEW-COMMUNITY-019",
+        "milestone": "M5",
+        "repo": "Community",
+        "status": "NOT_STARTED",
+        "title": "Sense-to-Motion simulation harness in kritvaos-community (software and simulation only)",
+        "weight": 5
+      },
+      {
+        "id": "PROPOSED-NEW-CORE-004",
+        "milestone": "M3",
+        "repo": "Core",
+        "status": "NOT_STARTED",
+        "title": "Platform security contract, interface only (D-230)",
+        "weight": 8
+      },
+      {
+        "id": "PROPOSED-NEW-MIND-009",
+        "milestone": "M2",
+        "repo": "Mind",
+        "status": "NOT_STARTED",
+        "title": "Mind SEMANTICS section 4 wording and shared version-constraint fixtures (kritva-mind#48 items 4 and 6)",
+        "weight": 2
       }
     ],
     "titles": {
@@ -3037,8 +3137,8 @@
       "M7": "LIVE & RESULTS",
       "M8": "PRODUCTION"
     },
-    "v2_accepted_weight": 140,
-    "v2_baseline_weight": 140
+    "v2_accepted_weight": 171,
+    "v2_baseline_weight": 179
   },
   "program_status": {
     "accepted_progress": "see STATUS_VIEW.md (figures are generated there and deliberately not copied here, so they cannot drift)",
@@ -3073,8 +3173,8 @@
     "source": "v2/tracking/STATUS.md"
   },
   "progress": {
-    "accepted_progress_pct": 100.0,
-    "basis": "249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)"
+    "accepted_progress_pct": 96.18,
+    "basis": "277/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)"
   },
   "registered_no_weight": [
     {
@@ -3110,12 +3210,12 @@
   ],
   "require_run_verification": true,
   "schedule": {
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-13",
     "milestones": [
       {
         "accepted": 32,
         "blocking_decisions": [],
-        "days_left": -28,
+        "days_left": -35,
         "execution": "CLOSED",
         "health": "GREEN",
         "milestone": "M0",
@@ -3131,47 +3231,43 @@
         "waiver": []
       },
       {
-        "accepted": 19,
+        "accepted": 32,
         "blocking_decisions": [],
-        "days_left": 25,
-        "execution": "IN_PROGRESS",
-        "health": "AMBER",
+        "days_left": 18,
+        "execution": "CLOSED",
+        "health": "GREEN",
         "milestone": "M1",
         "open_predecessors": [],
         "reasons": [
-          "25 day(s) to target, 47.5% complete (under 75%)"
+          "closed"
         ],
         "sequence": "OK",
-        "share": 47.5,
+        "share": 80.0,
         "target_date": "2026-12-31",
         "title": "STUDIO",
         "total": 40,
         "waiver": []
       },
       {
-        "accepted": 59,
+        "accepted": 77,
         "blocking_decisions": [],
-        "days_left": 71,
+        "days_left": 64,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M2",
-        "open_predecessors": [
-          "M1"
-        ],
+        "open_predecessors": [],
         "reasons": [],
-        "sequence": "WAIVED",
-        "share": 52.67857142857143,
+        "sequence": "OK",
+        "share": 60.629921259842526,
         "target_date": "2027-02-15",
         "title": "BUILD & ARTIFACT",
-        "total": 112,
-        "waiver": [
-          "D-112"
-        ]
+        "total": 127,
+        "waiver": []
       },
       {
         "accepted": 5,
         "blocking_decisions": [],
-        "days_left": 130,
+        "days_left": 123,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M3",
@@ -3180,10 +3276,10 @@
         ],
         "reasons": [],
         "sequence": "WAIVED",
-        "share": 7.246376811594203,
+        "share": 6.493506493506493,
         "target_date": "2027-04-15",
         "title": "CONTROL PLANE",
-        "total": 69,
+        "total": 77,
         "waiver": [
           "D-161"
         ]
@@ -3191,7 +3287,7 @@
       {
         "accepted": 0,
         "blocking_decisions": [],
-        "days_left": 176,
+        "days_left": 169,
         "execution": "NOT_STARTED",
         "health": "GREEN",
         "milestone": "M4",
@@ -3209,7 +3305,7 @@
       {
         "accepted": 5,
         "blocking_decisions": [],
-        "days_left": 222,
+        "days_left": 215,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M5",
@@ -3218,10 +3314,10 @@
         ],
         "reasons": [],
         "sequence": "WAIVED",
-        "share": 8.620689655172415,
+        "share": 7.936507936507936,
         "target_date": "2027-07-16",
         "title": "EXECUTION",
-        "total": 58,
+        "total": 63,
         "waiver": [
           "D-112"
         ]
@@ -3250,7 +3346,7 @@
       {
         "accepted": 9,
         "blocking_decisions": [],
-        "days_left": 283,
+        "days_left": 276,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M7",
@@ -3271,7 +3367,7 @@
       {
         "accepted": 11,
         "blocking_decisions": [],
-        "days_left": 312,
+        "days_left": 305,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M8",
@@ -3289,10 +3385,10 @@
         ]
       }
     ],
-    "next": "M1",
+    "next": "M2",
     "overall": {
-      "health": "AMBER",
-      "reason": "M1: 25 day(s) to target, 47.5% complete (under 75%)"
+      "health": "GREEN",
+      "reason": "no evaluated condition fired"
     },
     "rule": {
       "amber_days": 45,
@@ -3323,14 +3419,10 @@
         "M1"
       ],
       "milestone": "M2",
-      "open_predecessors": [
-        "M1"
-      ],
+      "open_predecessors": [],
       "started": true,
-      "status": "WAIVED",
-      "waiver": [
-        "D-112"
-      ]
+      "status": "OK",
+      "waiver": []
     },
     {
       "depends_on": [
@@ -3406,50 +3498,69 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 0,
-        "ahead_by": 2,
+        "age_hours": 86,
+        "ahead_by": 24,
         "changed_files": [
+          "scripts/security/__pycache__/check_commit_format.cpython-313.pyc",
+          "sources/CI_DEV_INFRA.json",
+          "sources/MANIFEST.json",
+          "sources/SKILL.json",
+          "sources/STUDIO.json",
           "status/README.md",
-          "status/status.json"
+          "status/status.json",
+          "v2/DECISIONS.md",
+          "v2/planning/task_scopes.json",
+          "v2/proposals/D003_SCOPE_CLARIFICATION.md",
+          "v2/tracking/STATUS_DETAIL.md",
+          "v2/tracking/STATUS_VIEW.md",
+          "v2/tracking/approvals.json",
+          "v2/tracking/consolidated_status.json",
+          "v2/tracking/evidence_map_proposal.json",
+          "v2/tracking/run_verification.json",
+          "v2/tracking/sources.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-06T09:19:53Z",
-        "fetched_head": "2120493cf65c48b4472fc3394da26ae5618cc3d9",
-        "freshness": "FRESH",
-        "gap_kind": "STATUS_ONLY",
+        "fetched_at": "2026-12-10T02:35:06Z",
+        "fetched_head": "718b874e433277ccbc1bee14e263116229e4ee6c",
+        "freshness": "STALE",
+        "gap_kind": "OTHER_FILES",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-program",
-        "report_source_commit": "ebff920819c89c5de45c5c4f740a0a8d06489b2b",
-        "status_only": true,
+        "report_source_commit": "3e5439f56533bd7aa1704a789a58ef6eb01bd4ee",
+        "status_only": false,
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 0,
-        "ahead_by": 2,
+        "age_hours": 86,
+        "ahead_by": 4,
         "changed_files": [
+          "planning/MILESTONE.md",
+          "planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/ACCEPTANCE_CRITERIA.md",
+          "planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/TASK.md",
+          "planning/milestones/V2-M1/TASKS.md",
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-06T09:19:53Z",
-        "fetched_head": "957b6b685ed1a445eb85bb83db1a29d69dd8f719",
-        "freshness": "FRESH",
-        "gap_kind": "STATUS_ONLY",
+        "fetched_at": "2026-12-10T02:35:06Z",
+        "fetched_head": "54399173d880ae39ed4406f00119b8d7f13f1c50",
+        "freshness": "STALE",
+        "gap_kind": "OTHER_FILES",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritvaos-community",
-        "report_source_commit": "ad8e0999d81d2d2d133bf825735545191b89885b",
-        "status_only": true,
+        "report_source_commit": "775cce2edc4e17551872637e263e7d6e54e6b5aa",
+        "status_only": false,
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 0,
+        "age_hours": 86,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-06T09:19:53Z",
+        "fetched_at": "2026-12-10T02:35:06Z",
         "fetched_head": "42253f9d9a81dd0823d383895d3c3f34d9a236bd",
-        "freshness": "FRESH",
+        "freshness": "STALE",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-core",
@@ -3458,7 +3569,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 0,
+        "age_hours": 86,
         "ahead_by": 6,
         "changed_files": [
           "status/README.md",
@@ -3467,9 +3578,9 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-06T09:19:53Z",
+        "fetched_at": "2026-12-10T02:35:06Z",
         "fetched_head": "f7160641b1096f4eb529b4f850ff2ad2bd1c132e",
-        "freshness": "FRESH",
+        "freshness": "STALE",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-mind",
@@ -3478,42 +3589,56 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 0,
-        "ahead_by": 2,
+        "age_hours": 86,
+        "ahead_by": 4,
         "changed_files": [
+          "planning/MILESTONE.md",
+          "planning/TASKS.md",
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-06T09:19:53Z",
-        "fetched_head": "4e53d02b9cc296f259a8858771bc971802bc912b",
-        "freshness": "FRESH",
-        "gap_kind": "STATUS_ONLY",
+        "fetched_at": "2026-12-10T02:35:06Z",
+        "fetched_head": "5fd4d15c38e2b926325b7f972415c7eb851c5001",
+        "freshness": "STALE",
+        "gap_kind": "OTHER_FILES",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-motion",
         "report_source_commit": "f48cce9117fd8913b2f5d3b269ec03dc6cd3d5ce",
-        "status_only": true,
+        "status_only": false,
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 0,
-        "ahead_by": 4,
+        "age_hours": 86,
+        "ahead_by": 8,
         "changed_files": [
+          "planning/CHANGELOG.md",
+          "planning/MILESTONE.md",
+          "planning/MILESTONE_STATUS.md",
+          "planning/TASKS.md",
+          "planning/milestones/V2-M4-SDK-001/MILESTONE.md",
+          "planning/milestones/V2-M4-SDK-001/tasks/KOS-SDK-010/ACCEPTANCE_CRITERIA.md",
+          "planning/milestones/V2-M4-SDK-001/tasks/KOS-SDK-010/TASK.md",
+          "planning/milestones/V2-M4-SDK-001/tasks/KOS-SDK-011/ACCEPTANCE_CRITERIA.md",
+          "planning/milestones/V2-M4-SDK-001/tasks/KOS-SDK-011/TASK.md",
+          "planning/milestones/V2-M5-SDK-001/MILESTONE.md",
+          "planning/milestones/V2-M5-SDK-001/tasks/KOS-SDK-006/ACCEPTANCE_CRITERIA.md",
+          "planning/milestones/V2-M5-SDK-001/tasks/KOS-SDK-006/TASK.md",
           "status/README.md",
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-06T09:19:53Z",
-        "fetched_head": "25d034c0c00a494bba889c82357d0811eb6b63d7",
-        "freshness": "FRESH",
-        "gap_kind": "STATUS_ONLY",
+        "fetched_at": "2026-12-10T02:35:06Z",
+        "fetched_head": "3c85112a37138fc1f6b639977b1d50938d6702bd",
+        "freshness": "STALE",
+        "gap_kind": "OTHER_FILES",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-sdk",
         "report_source_commit": "6191dcbef0c0b717ba86e719098a2fa657677aa7",
-        "status_only": true,
+        "status_only": false,
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 0,
+        "age_hours": 86,
         "ahead_by": 4,
         "changed_files": [
           "README.md",
@@ -3522,9 +3647,9 @@
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-06T09:19:53Z",
+        "fetched_at": "2026-12-10T02:35:06Z",
         "fetched_head": "44ab5e12d6f082fcc8858f4c7959fe8129f19a31",
-        "freshness": "FRESH",
+        "freshness": "STALE",
         "gap_kind": "OTHER_FILES",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-sense",
@@ -3533,21 +3658,62 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 0,
+        "age_hours": 86,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-06T09:19:53Z",
-        "fetched_head": "67a8d1cfc42271d7427e5f98d0c982910eca4c98",
-        "freshness": "FRESH",
+        "fetched_at": "2026-12-10T02:35:06Z",
+        "fetched_head": "1c43e66a2ef32a1b490f523411139dfabff10cb5",
+        "freshness": "STALE",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
-        "repo": "KritvaOS/kritva-skill",
-        "report_source_commit": "93c64c29de49c2ab66941fc5a471796d4abd14ca",
+        "repo": "KritvaOS/kritva-sim",
+        "report_source_commit": "f38e29eeceb275ed09f2d07903e56159a74f7911",
         "status_only": true,
+        "workstream_id": "SIM"
+      },
+      {
+        "age_hours": 86,
+        "ahead_by": 2,
+        "changed_files": [
+          "planning/TASKS.md",
+          "status/README.md",
+          "status/status.json"
+        ],
+        "fetch_state": "FETCHED",
+        "fetched_at": "2026-12-10T02:35:06Z",
+        "fetched_head": "54ac9fa0d08f83cd29205ac53ad4577af04590d3",
+        "freshness": "STALE",
+        "gap_kind": "OTHER_FILES",
+        "relation": "AHEAD",
+        "repo": "KritvaOS/kritva-skill",
+        "report_source_commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
+        "status_only": false,
         "workstream_id": "SKILL"
+      },
+      {
+        "age_hours": 86,
+        "ahead_by": 2,
+        "changed_files": [
+          "README.md",
+          "planning/FOLLOW_UPS.md",
+          "status/README.md",
+          "status/status.json",
+          "status/status.schema.json",
+          "status/status.schema.json.sha256"
+        ],
+        "fetch_state": "FETCHED",
+        "fetched_at": "2026-12-10T02:35:06Z",
+        "fetched_head": "b46ff9f6a1ffd1acfe2d95e04882878e082ea5d3",
+        "freshness": "STALE",
+        "gap_kind": "OTHER_FILES",
+        "relation": "AHEAD",
+        "repo": "KritvaOS/kritva-studio",
+        "report_source_commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
+        "status_only": false,
+        "workstream_id": "STUDIO"
       }
     ],
     "stale_hours": 72,
@@ -3609,13 +3775,19 @@
       "KOS-SENSE-009",
       "KOS-SENSE-010",
       "KOS-SENSE-M0-001",
+      "KOS-SIM-001",
+      "KOS-SIM-002",
+      "KOS-SIM-003",
+      "KOS-SIM-004",
+      "KOS-SKILL-001",
       "KOS-SKILL-M0-001",
-      "KRP-ENG-001",
+      "KOS-STUDIO-001",
       "KRP-ENG-002",
       "KRP-M0-001",
       "KRP-M0-002",
       "KRP-M0-003",
-      "KRP-M0-004"
+      "KRP-M0-004",
+      "PROPOSED-NEW-COMMUNITY-002"
     ],
     "effort_completed": null,
     "effort_remaining": null,
@@ -3625,25 +3797,25 @@
       "GATE-KOS-I3-SAFETY": "CLOSED",
       "GATE-KOS-I4-SAFETY": "CLOSED"
     },
-    "pending_decisions": 2,
+    "pending_decisions": 1,
     "pending_reviews": 0,
-    "progress": "249/249 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
-    "progress_pct": 100.0,
+    "progress": "277/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
+    "progress_pct": 96.18,
     "readiness": {},
-    "warnings": 21
+    "warnings": 34
   },
   "tasks": [
     {
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A725 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
+      "credit_reason": "weight 4 x approval A848 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "38158709895",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I2",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -3666,13 +3838,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A726 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
+      "credit_reason": "weight 3 x approval A849 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "38158709895",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I2",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -3695,13 +3867,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A727 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
+      "credit_reason": "weight 3 x approval A850 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "38158709895",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I2",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -3724,13 +3896,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A728 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
+      "credit_reason": "weight 3 x approval A851 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "38158709895",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I2",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -3753,13 +3925,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A729 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
+      "credit_reason": "weight 3 x approval A852 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "38158709895",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I2",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -3782,13 +3954,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 2 x approval A730 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
+      "credit_reason": "weight 2 x approval A853 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "38158709895",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I2",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -3811,13 +3983,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A731 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
+      "credit_reason": "weight 4 x approval A854 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "38158709895",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I3",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -3840,13 +4012,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A732 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
+      "credit_reason": "weight 3 x approval A855 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "38158709895",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I3",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -3869,13 +4041,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A733 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
+      "credit_reason": "weight 4 x approval A856 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "38158709895",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I3",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -3898,13 +4070,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A734 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
+      "credit_reason": "weight 3 x approval A857 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "38158709895",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I3",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -3927,13 +4099,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A735 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
+      "credit_reason": "weight 3 x approval A858 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "38158709895",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I3",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -3956,13 +4128,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A736 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
+      "credit_reason": "weight 4 x approval A859 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "38158709895",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I3",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -3985,13 +4157,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 2 x approval A737 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
+      "credit_reason": "weight 2 x approval A860 (PASS, APPROVED) on commit 8256ba3 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "38158709895",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I3",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4014,13 +4186,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A738 (PASS, APPROVED) on commit d2f8936 with PASS evidence",
+      "credit_reason": "weight 4 x approval A861 (PASS, APPROVED) on commit d2f8936 with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "37253855540",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I4",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4043,13 +4215,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A739 (PASS, APPROVED) on commit 52218f4 with PASS evidence",
+      "credit_reason": "weight 4 x approval A862 (PASS, APPROVED) on commit 52218f4 with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "37256868535",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I4",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4072,13 +4244,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A740 (PASS, APPROVED) on commit c40fbb2 with PASS evidence",
+      "credit_reason": "weight 3 x approval A863 (PASS, APPROVED) on commit c40fbb2 with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "37347653023",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I4",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4101,13 +4273,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A741 (PASS, APPROVED) on commit 3c535b6 with PASS evidence",
+      "credit_reason": "weight 4 x approval A864 (PASS, APPROVED) on commit 3c535b6 with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "37405212290",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I4",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4130,13 +4302,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A742 (PASS, APPROVED) on commit a690520 with PASS evidence",
+      "credit_reason": "weight 4 x approval A865 (PASS, APPROVED) on commit a690520 with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "37407633177",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I4",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4159,13 +4331,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 5 x approval A743 (PASS, APPROVED) on commit 94aa01d with PASS evidence",
+      "credit_reason": "weight 5 x approval A866 (PASS, APPROVED) on commit 94aa01d with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "37497496804",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I4",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4188,13 +4360,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A744 (PASS, APPROVED) on commit cd51be8 with PASS evidence",
+      "credit_reason": "weight 4 x approval A867 (PASS, APPROVED) on commit cd51be8 with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "37507901354",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I4",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4217,13 +4389,13 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 2 x approval A745 (PASS, APPROVED) on commit 79f4daf with PASS evidence",
+      "credit_reason": "weight 2 x approval A868 (PASS, APPROVED) on commit 79f4daf with PASS evidence",
       "evidence_class": "RERUN",
       "evidence_run": "37561636952",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "SYNCED",
+      "git_sync": "NOT_COMMITTED",
       "milestone_id": "KOS-I4",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4246,7 +4418,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 5 x approval A770 (PASS, APPROVED) on commit 0b30a99 with PASS evidence",
+      "credit_reason": "weight 5 x approval A893 (PASS, APPROVED) on commit 0b30a99 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "42398261494",
       "evidence_state": "VERIFIED",
@@ -4275,7 +4447,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A746 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
+      "credit_reason": "weight 3 x approval A869 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "37192914607",
       "evidence_state": "VERIFIED",
@@ -4304,7 +4476,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A747 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
+      "credit_reason": "weight 4 x approval A870 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "37192914607",
       "evidence_state": "VERIFIED",
@@ -4333,7 +4505,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A748 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
+      "credit_reason": "weight 3 x approval A871 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "37192914607",
       "evidence_state": "VERIFIED",
@@ -4362,7 +4534,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A749 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
+      "credit_reason": "weight 4 x approval A872 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "37192914607",
       "evidence_state": "VERIFIED",
@@ -4391,7 +4563,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A750 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
+      "credit_reason": "weight 3 x approval A873 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "37192914607",
       "evidence_state": "VERIFIED",
@@ -4420,7 +4592,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A751 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
+      "credit_reason": "weight 4 x approval A874 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "37192914607",
       "evidence_state": "VERIFIED",
@@ -4449,7 +4621,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A752 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
+      "credit_reason": "weight 3 x approval A875 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "37192914607",
       "evidence_state": "VERIFIED",
@@ -4478,7 +4650,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A753 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
+      "credit_reason": "weight 3 x approval A876 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "37192914607",
       "evidence_state": "VERIFIED",
@@ -4507,7 +4679,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A754 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
+      "credit_reason": "weight 3 x approval A877 (PASS, APPROVED) on commit 4acce3b with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "37192914607",
       "evidence_state": "VERIFIED",
@@ -4536,7 +4708,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 5 x approval A777 (PASS, APPROVED) on commit 8cc3329 with PASS evidence",
+      "credit_reason": "weight 5 x approval A900 (PASS, APPROVED) on commit 8cc3329 with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "42219290884",
       "evidence_state": "VERIFIED",
@@ -4565,7 +4737,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A767 (PASS, APPROVED) on commit 564c4e0 with PASS evidence",
+      "credit_reason": "weight 3 x approval A890 (PASS, APPROVED) on commit 564c4e0 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "42385456931",
       "evidence_state": "VERIFIED",
@@ -4594,7 +4766,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 5 x approval A755 (PASS, APPROVED) on commit 3b9e12b with PASS evidence",
+      "credit_reason": "weight 5 x approval A878 (PASS, APPROVED) on commit 3b9e12b with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "41876610087",
       "evidence_state": "VERIFIED",
@@ -4623,7 +4795,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 5 x approval A756 (PASS, APPROVED) on commit 77319b4 with PASS evidence",
+      "credit_reason": "weight 5 x approval A879 (PASS, APPROVED) on commit 77319b4 with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "42252338614",
       "evidence_state": "VERIFIED",
@@ -4652,7 +4824,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 8 x approval A776 (PASS, APPROVED) on commit 1acb437 with PASS evidence",
+      "credit_reason": "weight 8 x approval A899 (PASS, APPROVED) on commit 1acb437 with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "42605983509",
       "evidence_state": "VERIFIED",
@@ -4681,7 +4853,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 7 x approval A780 (PASS, APPROVED) on commit 6824bc8 with PASS evidence",
+      "credit_reason": "weight 7 x approval A903 (PASS, APPROVED) on commit 6824bc8 with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "43742271912",
       "evidence_state": "VERIFIED",
@@ -4710,7 +4882,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 6 x approval A779 (PASS, APPROVED) on commit 1d4f433 with PASS evidence",
+      "credit_reason": "weight 6 x approval A902 (PASS, APPROVED) on commit 1d4f433 with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "43695411353",
       "evidence_state": "VERIFIED",
@@ -4739,7 +4911,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A768 (PASS, APPROVED) on commit 44b733d with PASS evidence",
+      "credit_reason": "weight 3 x approval A891 (PASS, APPROVED) on commit 44b733d with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "42385668763",
       "evidence_state": "VERIFIED",
@@ -4768,7 +4940,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A781 (PASS, APPROVED) on commit 645f984 with PASS evidence",
+      "credit_reason": "weight 4 x approval A904 (PASS, APPROVED) on commit 645f984 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "45928403191",
       "evidence_state": "VERIFIED",
@@ -4797,7 +4969,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 8 x approval A782 (PASS, APPROVED) on commit 645f984 with PASS evidence",
+      "credit_reason": "weight 8 x approval A905 (PASS, APPROVED) on commit 645f984 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "45928403191",
       "evidence_state": "VERIFIED",
@@ -4826,7 +4998,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 6 x approval A783 (PASS, APPROVED) on commit 645f984 with PASS evidence",
+      "credit_reason": "weight 6 x approval A906 (PASS, APPROVED) on commit 645f984 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "45928403191",
       "evidence_state": "VERIFIED",
@@ -4855,7 +5027,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 5 x approval A784 (PASS, APPROVED) on commit 3505859 with PASS evidence",
+      "credit_reason": "weight 5 x approval A907 (PASS, APPROVED) on commit 3505859 with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "46100977556",
       "evidence_state": "VERIFIED",
@@ -4884,7 +5056,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 5 x approval A757 (PASS, APPROVED) on commit e949b9f with PASS evidence",
+      "credit_reason": "weight 5 x approval A880 (PASS, APPROVED) on commit e949b9f with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "40994325092",
       "evidence_state": "VERIFIED",
@@ -4913,7 +5085,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A758 (PASS, APPROVED) on commit e949b9f with PASS evidence",
+      "credit_reason": "weight 4 x approval A881 (PASS, APPROVED) on commit e949b9f with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "40994325092",
       "evidence_state": "VERIFIED",
@@ -4942,7 +5114,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 5 x approval A759 (PASS, APPROVED) on commit c92e841 with PASS evidence",
+      "credit_reason": "weight 5 x approval A882 (PASS, APPROVED) on commit c92e841 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "41267842700",
       "evidence_state": "VERIFIED",
@@ -4971,7 +5143,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A760 (PASS, APPROVED) on commit 82b3174 with PASS evidence",
+      "credit_reason": "weight 4 x approval A883 (PASS, APPROVED) on commit 82b3174 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "41275942226",
       "evidence_state": "VERIFIED",
@@ -5000,7 +5172,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A761 (PASS, APPROVED) on commit 0bee5ed with PASS evidence",
+      "credit_reason": "weight 4 x approval A884 (PASS, APPROVED) on commit 0bee5ed with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "41278515695",
       "evidence_state": "VERIFIED",
@@ -5029,7 +5201,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 5 x approval A762 (PASS, APPROVED) on commit 67590bc with PASS evidence",
+      "credit_reason": "weight 5 x approval A885 (PASS, APPROVED) on commit 67590bc with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "41289421496",
       "evidence_state": "VERIFIED",
@@ -5058,7 +5230,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 5 x approval A763 (PASS, APPROVED) on commit 5f1aa7a with PASS evidence",
+      "credit_reason": "weight 5 x approval A886 (PASS, APPROVED) on commit 5f1aa7a with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "41292919590",
       "evidence_state": "VERIFIED",
@@ -5087,7 +5259,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 6 x approval A764 (PASS, APPROVED) on commit a8dfb5a with PASS evidence",
+      "credit_reason": "weight 6 x approval A887 (PASS, APPROVED) on commit a8dfb5a with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "41298259048",
       "evidence_state": "VERIFIED",
@@ -5116,7 +5288,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 6 x approval A765 (PASS, APPROVED) on commit 55191ab with PASS evidence",
+      "credit_reason": "weight 6 x approval A888 (PASS, APPROVED) on commit 55191ab with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "41761323273",
       "evidence_state": "VERIFIED",
@@ -5145,7 +5317,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 5 x approval A778 (PASS, APPROVED) on commit a072cee with PASS evidence",
+      "credit_reason": "weight 5 x approval A901 (PASS, APPROVED) on commit a072cee with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "43139244187",
       "evidence_state": "VERIFIED",
@@ -5174,7 +5346,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A766 (PASS, APPROVED) on commit ddf9518 with PASS evidence",
+      "credit_reason": "weight 3 x approval A889 (PASS, APPROVED) on commit ddf9518 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "42329065787",
       "evidence_state": "VERIFIED",
@@ -5203,7 +5375,152 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A769 (PASS, APPROVED) on commit c171920 with PASS evidence",
+      "credit_reason": "weight 3 x approval A912 (PASS, APPROVED) on commit 542ea53 with PASS evidence",
+      "evidence_class": "MILESTONE",
+      "evidence_run": "48219865424",
+      "evidence_state": "VERIFIED",
+      "evidence_verified": true,
+      "execution": "COMPLETE",
+      "git_sync": "SYNCED",
+      "milestone_id": "V2-M2-SIM-001",
+      "phase": null,
+      "readiness": "IMPLEMENTABLE",
+      "reported_evidence": {
+        "class": "MILESTONE",
+        "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+        "github_verified": true,
+        "run": "48219865424",
+        "task_commit": "fe18406d2775d87bd2ca7eedd856327ed35f90e7"
+      },
+      "run_verified": true,
+      "task_commit": "fe18406d2775d87bd2ca7eedd856327ed35f90e7",
+      "task_id": "KOS-SIM-001",
+      "tested_commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+      "title": "Inventory existing simulation assets and define ownership boundaries",
+      "weight": 3,
+      "workstream_id": "SIM"
+    },
+    {
+      "acceptance": "PASS",
+      "blocked_by": [],
+      "credit": true,
+      "credit_reason": "weight 5 x approval A913 (PASS, APPROVED) on commit 542ea53 with PASS evidence",
+      "evidence_class": "MILESTONE",
+      "evidence_run": "48219865424",
+      "evidence_state": "VERIFIED",
+      "evidence_verified": true,
+      "execution": "COMPLETE",
+      "git_sync": "SYNCED",
+      "milestone_id": "V2-M2-SIM-001",
+      "phase": null,
+      "readiness": "IMPLEMENTABLE",
+      "reported_evidence": {
+        "class": "MILESTONE",
+        "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+        "github_verified": true,
+        "run": "48219865424",
+        "task_commit": "f78a64bddd75990ca0214d18a904a756e12c1a37"
+      },
+      "run_verified": true,
+      "task_commit": "f78a64bddd75990ca0214d18a904a756e12c1a37",
+      "task_id": "KOS-SIM-002",
+      "tested_commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+      "title": "Define portable scenario and replay record contract",
+      "weight": 5,
+      "workstream_id": "SIM"
+    },
+    {
+      "acceptance": "PASS",
+      "blocked_by": [],
+      "credit": true,
+      "credit_reason": "weight 5 x approval A914 (PASS, APPROVED) on commit 542ea53 with PASS evidence",
+      "evidence_class": "MILESTONE",
+      "evidence_run": "48219865424",
+      "evidence_state": "VERIFIED",
+      "evidence_verified": true,
+      "execution": "COMPLETE",
+      "git_sync": "SYNCED",
+      "milestone_id": "V2-M2-SIM-001",
+      "phase": null,
+      "readiness": "IMPLEMENTABLE",
+      "reported_evidence": {
+        "class": "MILESTONE",
+        "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+        "github_verified": true,
+        "run": "48219865424",
+        "task_commit": "f78a64bddd75990ca0214d18a904a756e12c1a37"
+      },
+      "run_verified": true,
+      "task_commit": "f78a64bddd75990ca0214d18a904a756e12c1a37",
+      "task_id": "KOS-SIM-003",
+      "tested_commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+      "title": "Define simulation artifact interface, manifest and versioning",
+      "weight": 5,
+      "workstream_id": "SIM"
+    },
+    {
+      "acceptance": "PASS",
+      "blocked_by": [],
+      "credit": true,
+      "credit_reason": "weight 5 x approval A915 (PASS, APPROVED) on commit 542ea53 with PASS evidence",
+      "evidence_class": "MILESTONE",
+      "evidence_run": "48219865424",
+      "evidence_state": "VERIFIED",
+      "evidence_verified": true,
+      "execution": "COMPLETE",
+      "git_sync": "SYNCED",
+      "milestone_id": "V2-M2-SIM-001",
+      "phase": null,
+      "readiness": "IMPLEMENTABLE",
+      "reported_evidence": {
+        "class": "MILESTONE",
+        "commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+        "github_verified": true,
+        "run": "48219865424",
+        "task_commit": "9ee0d189db50ca1345d3ef5ac446a71c49074087"
+      },
+      "run_verified": true,
+      "task_commit": "9ee0d189db50ca1345d3ef5ac446a71c49074087",
+      "task_id": "KOS-SIM-004",
+      "tested_commit": "542ea539e48048005bebc0e29f1f9b9aa3b0ffff",
+      "title": "Develop contract conformance suite and reference fixtures",
+      "weight": 5,
+      "workstream_id": "SIM"
+    },
+    {
+      "acceptance": "PASS",
+      "blocked_by": [],
+      "credit": true,
+      "credit_reason": "weight 5 x approval A911 (PASS, APPROVED) on commit 3d974a4 with PASS evidence",
+      "evidence_class": "OWN",
+      "evidence_run": "48364583325",
+      "evidence_state": "VERIFIED",
+      "evidence_verified": true,
+      "execution": "COMPLETE",
+      "git_sync": "SYNCED",
+      "milestone_id": "V2-M1-SKILL-001",
+      "phase": null,
+      "readiness": "IMPLEMENTABLE",
+      "reported_evidence": {
+        "class": "OWN",
+        "commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
+        "github_verified": true,
+        "run": "48364583325",
+        "task_commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084"
+      },
+      "run_verified": true,
+      "task_commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
+      "task_id": "KOS-SKILL-001",
+      "tested_commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
+      "title": "Skill manifest and execution contract",
+      "weight": 5,
+      "workstream_id": "SKILL"
+    },
+    {
+      "acceptance": "PASS",
+      "blocked_by": [],
+      "credit": true,
+      "credit_reason": "weight 3 x approval A892 (PASS, APPROVED) on commit c171920 with PASS evidence",
       "evidence_class": "MILESTONE",
       "evidence_run": "41598873743",
       "evidence_state": "VERIFIED",
@@ -5232,27 +5549,50 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A775 (PASS, APPROVED) on commit 0b0f180 with PASS evidence",
+      "credit_reason": "weight 4 x approval A910 (PASS, APPROVED) on commit 9b38cf9 with PASS evidence",
       "evidence_class": "OWN",
-      "evidence_run": "42479226279",
+      "evidence_run": "48123947490",
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
       "git_sync": "SYNCED",
-      "milestone_id": "KRP-ENG",
+      "milestone_id": "V2-M1-STUDIO-001",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
       "reported_evidence": {
         "class": "OWN",
-        "commit": "0b0f18004de12820a5440f3bedfd2b031d3d6acd",
+        "commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
         "github_verified": true,
-        "run": "42479226279",
-        "task_commit": "befdc8dbbbb4bbc25f36d1e5527b2665f5d33ae3"
+        "run": "48123947490",
+        "task_commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1"
       },
       "run_verified": true,
-      "task_commit": "befdc8dbbbb4bbc25f36d1e5527b2665f5d33ae3",
+      "task_commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
+      "task_id": "KOS-STUDIO-001",
+      "tested_commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
+      "title": "Studio scope and architecture",
+      "weight": 4,
+      "workstream_id": "STUDIO"
+    },
+    {
+      "acceptance": "NOT_RUN",
+      "blocked_by": [],
+      "credit": false,
+      "credit_reason": "no current report from the owning workstream",
+      "evidence_class": null,
+      "evidence_run": null,
+      "evidence_state": "NO_REPORT",
+      "evidence_verified": false,
+      "execution": null,
+      "git_sync": null,
+      "milestone_id": "KRP-ENG",
+      "phase": null,
+      "readiness": null,
+      "reported_evidence": null,
+      "run_verified": null,
+      "task_commit": null,
       "task_id": "KRP-ENG-001",
-      "tested_commit": "0b0f18004de12820a5440f3bedfd2b031d3d6acd",
+      "tested_commit": null,
       "title": "Establish and enforce the Kritva repository engineering contract",
       "weight": 3,
       "workstream_id": "CI_DEV_INFRA"
@@ -5261,7 +5601,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 5 x approval A785 (PASS, APPROVED) on commit de8264f with PASS evidence",
+      "credit_reason": "weight 5 x approval A908 (PASS, APPROVED) on commit de8264f with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "46344219194",
       "evidence_state": "VERIFIED",
@@ -5290,7 +5630,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 5 x approval A771 (PASS, APPROVED) on commit f4ec001 with PASS evidence",
+      "credit_reason": "weight 5 x approval A894 (PASS, APPROVED) on commit f4ec001 with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "42461232903",
       "evidence_state": "VERIFIED",
@@ -5319,7 +5659,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 4 x approval A772 (PASS, APPROVED) on commit f4ec001 with PASS evidence",
+      "credit_reason": "weight 4 x approval A895 (PASS, APPROVED) on commit f4ec001 with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "42461232903",
       "evidence_state": "VERIFIED",
@@ -5348,7 +5688,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A773 (PASS, APPROVED) on commit f4ec001 with PASS evidence",
+      "credit_reason": "weight 3 x approval A896 (PASS, APPROVED) on commit f4ec001 with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "42461232903",
       "evidence_state": "VERIFIED",
@@ -5377,7 +5717,7 @@
       "acceptance": "PASS",
       "blocked_by": [],
       "credit": true,
-      "credit_reason": "weight 3 x approval A774 (PASS, APPROVED) on commit f4ec001 with PASS evidence",
+      "credit_reason": "weight 3 x approval A897 (PASS, APPROVED) on commit f4ec001 with PASS evidence",
       "evidence_class": "OWN",
       "evidence_run": "42461232736",
       "evidence_state": "VERIFIED",
@@ -5401,6 +5741,81 @@
       "title": "Program validation and governance checks",
       "weight": 3,
       "workstream_id": "CI_DEV_INFRA"
+    },
+    {
+      "acceptance": "PASS",
+      "blocked_by": [],
+      "credit": true,
+      "credit_reason": "weight 4 x approval A909 (PASS, APPROVED) on commit 31044d1 with PASS evidence",
+      "evidence_class": "OWN",
+      "evidence_run": "48120927286",
+      "evidence_state": "VERIFIED",
+      "evidence_verified": true,
+      "execution": "COMPLETE",
+      "git_sync": "NOT_COMMITTED",
+      "milestone_id": "V2-M1-COMMUNITY-001",
+      "phase": null,
+      "readiness": "IMPLEMENTABLE",
+      "reported_evidence": {
+        "class": "OWN",
+        "commit": "31044d10cdbab9364a61930f7323e0a25360746d",
+        "github_verified": true,
+        "run": "48120927286",
+        "task_commit": "31044d10cdbab9364a61930f7323e0a25360746d"
+      },
+      "run_verified": true,
+      "task_commit": "31044d10cdbab9364a61930f7323e0a25360746d",
+      "task_id": "PROPOSED-NEW-COMMUNITY-002",
+      "tested_commit": "31044d10cdbab9364a61930f7323e0a25360746d",
+      "title": "Cross-capability architecture documentation",
+      "weight": 4,
+      "workstream_id": "COMMUNITY"
+    },
+    {
+      "acceptance": "NOT_RUN",
+      "blocked_by": [],
+      "credit": false,
+      "credit_reason": "no current report from the owning workstream",
+      "evidence_class": null,
+      "evidence_run": null,
+      "evidence_state": "NO_REPORT",
+      "evidence_verified": false,
+      "execution": null,
+      "git_sync": null,
+      "milestone_id": "V2-M1-COMMUNITY-001",
+      "phase": null,
+      "readiness": null,
+      "reported_evidence": null,
+      "run_verified": null,
+      "task_commit": null,
+      "task_id": "PROPOSED-NEW-COMMUNITY-018-01",
+      "tested_commit": null,
+      "title": "Capability contract inventory and compatibility matrix",
+      "weight": 4,
+      "workstream_id": "COMMUNITY"
+    },
+    {
+      "acceptance": "NOT_RUN",
+      "blocked_by": [],
+      "credit": false,
+      "credit_reason": "no current report from the owning workstream",
+      "evidence_class": null,
+      "evidence_run": null,
+      "evidence_state": "NO_REPORT",
+      "evidence_verified": false,
+      "execution": null,
+      "git_sync": null,
+      "milestone_id": "V2-M1-COMMUNITY-001",
+      "phase": null,
+      "readiness": null,
+      "reported_evidence": null,
+      "run_verified": null,
+      "task_commit": null,
+      "task_id": "PROPOSED-NEW-COMMUNITY-018-02",
+      "tested_commit": null,
+      "title": "Automated version and pin compatibility checks",
+      "weight": 4,
+      "workstream_id": "COMMUNITY"
     }
   ],
   "v2_plan": {
@@ -5415,7 +5830,7 @@
         "target_date": "2026-11-08"
       },
       {
-        "closed": false,
+        "closed": true,
         "id": "V2-M1",
         "phase": "P1 STUDIO",
         "schedule_status": "APPROVED",
@@ -5481,11 +5896,11 @@
         "target_date": "2027-10-14"
       }
     ],
-    "pending_decisions": 2,
+    "pending_decisions": 1,
     "pending_reviews": 0,
     "plan_status": "PROPOSED",
     "program_start": "2026-09-14",
-    "repositories": 15
+    "repositories": 16
   },
   "warnings": [
     "ACTUATION_CONTROLS: no status source (UNVERIFIED)",
@@ -5494,18 +5909,31 @@
     "ACT_L: no status source (UNVERIFIED)",
     "ACT_M: no status source (UNVERIFIED)",
     "ACT_S: no status source (UNVERIFIED)",
+    "CI_DEV_INFRA: 1 task(s) changed since the report and earn no credit until it is refreshed: KRP-ENG-001",
+    "CI_DEV_INFRA: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
+    "COMMUNITY: 2 task(s) changed since the report and earn no credit until it is refreshed: PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02",
+    "COMMUNITY: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
     "CONNECT: no status source (UNVERIFIED)",
     "CONTROL_PLANE: no status source (UNVERIFIED)",
     "CONTROL_PLANE_API: no status source (UNVERIFIED)",
+    "CORE: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
     "DEVICE_ENDPOINT: no status source (UNVERIFIED)",
     "EDUCATION_APPLICATIONS: no status source (UNVERIFIED)",
     "ELECTRICAL_POWER: no status source (UNVERIFIED)",
     "INTEGRATION_SOFTWARE_VALIDATION: no status source (UNVERIFIED)",
+    "KRP-ENG-001: not reported by CI_DEV_INFRA (no credit)",
     "MANUFACTURING_FLEET: no status source (UNVERIFIED)",
     "MECHANICAL: no status source (UNVERIFIED)",
+    "MIND: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
+    "MOTION: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
     "NEXUS_EDGE: no status source (UNVERIFIED)",
-    "SIM: no status source (UNVERIFIED)",
-    "STUDIO: no status source (UNVERIFIED)",
+    "PROPOSED-NEW-COMMUNITY-018-01: not reported by COMMUNITY (no credit)",
+    "PROPOSED-NEW-COMMUNITY-018-02: not reported by COMMUNITY (no credit)",
+    "SDK: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
+    "SENSE: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
+    "SIM: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
+    "SKILL: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
+    "STUDIO: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
     "gate GATE-KOS-CI-001: closure C011 reviewed 8256ba3, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)",
     "gate GATE-KOS-I3-SAFETY: closure C014 reviewed b62cc2e, but none of the 7 approved in-scope task(s) rest on it (e.g. I3-001 on 8256ba3); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)",
     "gate GATE-KOS-I4-SAFETY: closure C015 reviewed b62cc2e, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)"
@@ -5554,18 +5982,18 @@
       "tasks_reported": 0
     },
     {
-      "commit": "ebff920819c89c5de45c5c4f740a0a8d06489b2b",
+      "commit": "3e5439f56533bd7aa1704a789a58ef6eb01bd4ee",
       "id": "CI_DEV_INFRA",
       "repo": "KritvaOS/kritva-program",
       "source_state": "OK",
       "tasks_reported": 6
     },
     {
-      "commit": "ad8e0999d81d2d2d133bf825735545191b89885b",
+      "commit": "775cce2edc4e17551872637e263e7d6e54e6b5aa",
       "id": "COMMUNITY",
       "repo": "KritvaOS/kritvaos-community",
       "source_state": "OK",
-      "tasks_reported": 21
+      "tasks_reported": 22
     },
     {
       "commit": "-------",
@@ -5673,25 +6101,25 @@
       "tasks_reported": 11
     },
     {
-      "commit": "-------",
+      "commit": "f38e29eeceb275ed09f2d07903e56159a74f7911",
       "id": "SIM",
-      "repo": null,
-      "source_state": "UNVERIFIED",
-      "tasks_reported": 0
+      "repo": "KritvaOS/kritva-sim",
+      "source_state": "OK",
+      "tasks_reported": 4
     },
     {
-      "commit": "93c64c29de49c2ab66941fc5a471796d4abd14ca",
+      "commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
       "id": "SKILL",
       "repo": "KritvaOS/kritva-skill",
       "source_state": "OK",
-      "tasks_reported": 1
+      "tasks_reported": 2
     },
     {
-      "commit": "-------",
+      "commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
       "id": "STUDIO",
       "repo": "KritvaOS/kritva-studio",
-      "source_state": "UNVERIFIED",
-      "tasks_reported": 0
+      "source_state": "OK",
+      "tasks_reported": 1
     }
   ]
 }

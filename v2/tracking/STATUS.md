@@ -35,7 +35,7 @@ Demo list (D-199). Mapping says whether the owner has approved a task mapping. R
 | SW-DEMO-02 | SDK / Build | Software | V2-M2 | Yes (D-181) | NOT_ASSESSED | NOT_STARTED |
 | SW-DEMO-03 | Control Plane | Software | Not confirmed | No | NOT_ASSESSED | NOT_STARTED |
 | SW-DEMO-04 | Developer Experience | Software | V2-M4 | No | NOT_ASSESSED | NOT_STARTED |
-| SW-DEMO-05 | Robotics Runtime | Software | V2-M5 | Yes (D-180) | NOT_ASSESSED | NOT_STARTED |
+| SW-DEMO-05 | Robotics Runtime | Software | V2-M5 | Yes (D-203, v2) | NOT_ASSESSED | NOT_STARTED |
 | SW-DEMO-06 | Mind / Skill | Software | Not confirmed | No | NOT_ASSESSED | NOT_STARTED |
 | SW-DEMO-07 | Simulation | Software | Not confirmed | No | NOT_ASSESSED | NOT_STARTED |
 | SW-DEMO-08 | Integrated Platform | Software | Not confirmed | No | NOT_ASSESSED | NOT_STARTED |

@@ -891,6 +891,50 @@
         "adopted": true,
         "basis": "D-070 (owner decision 2026-10-19); D-053 format enforced in commit-message-check"
       }
+    },
+    {
+      "repo_id": "kritva-sim",
+      "code": "SIM",
+      "github_repo": "KritvaOS/kritva-sim",
+      "sequence": 76,
+      "depends_on": [
+        "kritva-motion",
+        "kritva-sense",
+        "kritvaos-community"
+      ],
+      "workstream_id": "SIM",
+      "task_prefix": "KOS-SIM",
+      "kind": "contract",
+      "baselined": false,
+      "required_approvals": [
+        "REPO_CODE_OWNER",
+        "ARCHITECTURE_REVIEWER"
+      ],
+      "required_github_checks": [],
+      "local_gates": [],
+      "release_policy": {
+        "tag_format": "vMAJOR.MINOR.PATCH",
+        "annotated": true,
+        "requires_completion_record": true
+      },
+      "phase_milestones": [
+        "V2-M2"
+      ],
+      "on_hold": false,
+      "protected_paths": [
+        ".github/",
+        "SECURITY.md",
+        "LICENSE",
+        "planning/"
+      ],
+      "task_registry": {
+        "type": "repo-tasks-md",
+        "path": "planning/TASKS.md"
+      },
+      "commit_standard": {
+        "adopted": false,
+        "basis": "New repository; governance and commit-message checks not yet verified as installed."
+      }
     }
   ],
   "people": {

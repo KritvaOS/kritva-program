@@ -48,7 +48,7 @@
     {
       "id": "SIM",
       "name": "Sim",
-      "repo": null
+      "repo": "KritvaOS/kritva-sim"
     },
     {
       "id": "SDK",

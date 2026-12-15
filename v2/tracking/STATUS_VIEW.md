@@ -2,7 +2,7 @@
 
 # Kritva Program Status (generated)
 
-Snapshot generated 2026-12-06T09:20:13Z from committed data. Baseline v18 (APPROVED). Validation: 0 error(s), 21 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
+Snapshot generated 2026-12-13T17:32:20Z from committed data. Baseline v20 (APPROVED). Validation: 0 error(s), 34 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
 
 Views are snapshots of the records, not approvals, schedule commitments or forecasts. Progress is one weight-based figure; estimated effort and repository readiness are reported separately and are not mixed into it.
 
@@ -10,30 +10,30 @@ Views are snapshots of the records, not approvals, schedule commitments or forec
 
 | Schedule health | Program progress | Active baseline progress | Next milestone |
 |---|---|---|---|
-| **AMBER** | **48.3%** | **100.0%** | **M1 STUDIO: 47.5%** |
-| M1: 25 day(s) to target, 47.5% complete (under 75%) | 249 / 516 weight, 61 / 115 tasks | 249 / 249 baselined weight | Target 2026-12-31, 25 day(s) left |
+| **GREEN** | **50.9%** | **96.18%** | **M2 BUILD & ARTIFACT: 60.6%** |
+| no evaluated condition fired | 277 / 544 weight, 67 / 121 tasks | 277 / 288 baselined weight | Target 2027-02-15, 64 day(s) left |
 
 ## Period highlights
 
-- **Since the last recorded snapshot:** Accepted weight +11 (238 to 249), total scope +0 (516 to 516), share +2.2 points (46.1% to 48.3%); tasks accepted +3 (58 to 61). Compared with the snapshot generated 2026-12-05T16:43:54Z.
-- **Next:** M1 has 5 open task(s) (1 IN_PROGRESS, 4 NOT_STARTED). Task list under Open work below.
-- **Risks:** M1 AMBER (25 day(s) to target, 47.5% complete (under 75%)). 5 milestone(s) started before a predecessor closed under recorded waivers (a sequence flag, not scored as risk); 18 workstream(s) have no status source.
+- **Since the last recorded snapshot:** Accepted weight +0 (277 to 277), total scope +10 (534 to 544), share -1.0 points (51.9% to 50.9%); tasks accepted +0 (67 to 67). The share fell because total scope grew faster than accepted weight, not because accepted work was lost. Compared with the snapshot generated 2026-12-10T02:37:15Z.
+- **Next:** M2 has 11 open task(s) (1 IN_PROGRESS, 10 NOT_STARTED). Task list under Open work below.
+- **Risks:** no milestone is AMBER or RED under the evaluated rules. 4 milestone(s) started before a predecessor closed under recorded waivers (a sequence flag, not scored as risk); 16 workstream(s) have no status source.
 
 ## Program progress at a glance
 
 ```text
-Program completion: 48.3%  (249 / 516 weight)
+Program completion: 50.9%  (277 / 544 weight)
 ██████████░░░░░░░░░░
 ```
 
-Accepted weight across completed Foundation work and accepted V2 baseline tasks, divided by total Foundation weight, V2 baseline weight and owner-approved V2 planning weight. Planning-only tasks are in the denominator but earn no credit until they are baselined and accepted. Plan estimate range 43.0% to 54.5% (total weight 457 to 579). Tasks accepted: 61 of 115.
+Accepted weight across completed Foundation work and accepted V2 baseline tasks, divided by total Foundation weight, V2 baseline weight and owner-approved V2 planning weight. Planning-only tasks are in the denominator but earn no credit until they are baselined and accepted. Plan estimate range 45.8% to 56.9% (total weight 487 to 605). Tasks accepted: 67 of 121.
 
 | Component | Accepted / total weight | Tasks accepted / total | What it is |
 |---|---|---|---|
-| Completed Foundation (PRE_V2) | 109 / 109 | 32 / 32 | Core R1.0, Community I2-I4 and the program CI task, completed before the V2 plan |
-| V2 baselined | 140 / 140 | 29 / 29 | Approved baseline tasks (Sense, Motion) |
-| V2 approved planning scope (not baselined) | 0 / 267 | 0 / 54 | Owner-approved scope not yet in the baseline; not necessarily ready to execute; no credit until baselined and accepted |
-| **Total** | **249 / 516** | **61 / 115** | **48.3%** |
+| Completed Foundation (PRE_V2) | 106 / 109 | 31 / 32 | Core R1.0, Community I2-I4 and the program CI task, completed before the V2 plan |
+| V2 baselined | 171 / 179 | 36 / 38 | Approved baseline tasks (Sense, Motion) |
+| V2 approved planning scope (not baselined) | 0 / 256 | 0 / 51 | Owner-approved scope not yet in the baseline; not necessarily ready to execute; no credit until baselined and accepted |
+| **Total** | **277 / 544** | **67 / 121** | **50.9%** |
 
 Moving approved-plan tasks into the baseline later changes which row they sit in, not the total or the percentage. Credit comes only from baselined tasks with an approval, a completed task and CI evidence. Plan weights are estimates. Physical validation (V2-M6) is on HOLD and excluded; mechanical, actuator, enterprise and raas work are outside this view.
 
@@ -43,19 +43,19 @@ Accepted weight over total weight (completed foundation, V2 baseline and approve
 
 | Milestone | Title | Target | Days left | Execution | Sequence | Schedule health | Progress | Accepted / total weight | Share | Tasks accepted / total |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Foundation (PRE_V2) | Completed before V2 | done | n/a | CLOSED | n/a | n/a | `████████████████████` | 109 / 109 | 100.0% | 32 / 32 |
+| Foundation (PRE_V2) | Completed before V2 | done | n/a | CLOSED | n/a | n/a | `███████████████████░` | 106 / 109 | 97.2% | 31 / 32 |
 | M0 | FOUNDATION | 2026-11-08 | closed | CLOSED | OK | GREEN | `████████████████████` | 32 / 32 | 100.0% | 9 / 9 |
-| M1 | STUDIO | 2026-12-31 | 25 | IN_PROGRESS | OK | AMBER | `██████████░░░░░░░░░░` | 19 / 40 | 47.5% | 4 / 9 |
-| M2 | BUILD & ARTIFACT | 2027-02-15 | 71 | IN_PROGRESS | WAIVED | GREEN | `███████████░░░░░░░░░` | 59 / 112 | 52.7% | 10 / 21 |
-| M3 | CONTROL PLANE | 2027-04-15 | 130 | IN_PROGRESS | WAIVED | GREEN | `█░░░░░░░░░░░░░░░░░░░` | 5 / 69 | 7.2% | 1 / 14 |
-| M4 | DEVELOPER EXPERIENCE & ECOSYSTEM | 2027-05-31 | 176 | NOT_STARTED | OK | GREEN | `░░░░░░░░░░░░░░░░░░░░` | 0 / 18 | 0.0% | 0 / 4 |
-| M5 | EXECUTION | 2027-07-16 | 222 | IN_PROGRESS | WAIVED | GREEN | `██░░░░░░░░░░░░░░░░░░` | 5 / 58 | 8.6% | 1 / 11 |
+| M1 | STUDIO | 2026-12-31 | closed | CLOSED | OK | GREEN | `████████████████░░░░` | 32 / 40 | 80.0% | 7 / 9 |
+| M2 | BUILD & ARTIFACT | 2027-02-15 | 64 | IN_PROGRESS | OK | GREEN | `████████████░░░░░░░░` | 77 / 127 | 60.6% | 14 / 25 |
+| M3 | CONTROL PLANE | 2027-04-15 | 123 | IN_PROGRESS | WAIVED | GREEN | `█░░░░░░░░░░░░░░░░░░░` | 5 / 77 | 6.5% | 1 / 15 |
+| M4 | DEVELOPER EXPERIENCE & ECOSYSTEM | 2027-05-31 | 169 | NOT_STARTED | OK | GREEN | `░░░░░░░░░░░░░░░░░░░░` | 0 / 18 | 0.0% | 0 / 4 |
+| M5 | EXECUTION | 2027-07-16 | 215 | IN_PROGRESS | WAIVED | GREEN | `██░░░░░░░░░░░░░░░░░░` | 5 / 63 | 7.9% | 1 / 12 |
 | M6 | LAB & ROBOT | HOLD | n/a | HOLD | n/a | HOLD | HOLD (excluded) | n/a | n/a | n/a |
-| M7 | LIVE & RESULTS | 2027-09-15 | 283 | IN_PROGRESS | WAIVED | GREEN | `███████░░░░░░░░░░░░░` | 9 / 26 | 34.6% | 2 / 6 |
-| M8 | PRODUCTION | 2027-10-14 | 312 | IN_PROGRESS | WAIVED | GREEN | `████░░░░░░░░░░░░░░░░` | 11 / 52 | 21.2% | 2 / 9 |
-| **Total** | | | | | | | `██████████░░░░░░░░░░` | **249 / 516** | **48.3%** | **61 / 115** |
+| M7 | LIVE & RESULTS | 2027-09-15 | 276 | IN_PROGRESS | WAIVED | GREEN | `███████░░░░░░░░░░░░░` | 9 / 26 | 34.6% | 2 / 6 |
+| M8 | PRODUCTION | 2027-10-14 | 305 | IN_PROGRESS | WAIVED | GREEN | `████░░░░░░░░░░░░░░░░` | 11 / 52 | 21.2% | 2 / 9 |
+| **Total** | | | | | | | `██████████░░░░░░░░░░` | **277 / 544** | **50.9%** | **67 / 121** |
 
-Target dates are the owner-approved planning dates; they are not commitments or forecasts. Rule (D-112): a milestone may not start until the milestones it depends on are closed. Closure needs a recorded completion record; closed so far: M0. Execution IN_PROGRESS means accepted weight or an in-progress plan task. Existing out-of-sequence work is grandfathered by waivers (M2 before M1 closed: D-112; M3 before M2 closed: D-161; M5 before M3 closed: D-112; M7 before M4, M5 closed: D-112; M8 before M7 closed: D-112); a new start without a waiver is a validation error. A waiver is a sequence flag, not a schedule risk.
+Target dates are the owner-approved planning dates; they are not commitments or forecasts. Rule (D-112): a milestone may not start until the milestones it depends on are closed. Closure needs a recorded completion record; closed so far: M0, M1. Execution IN_PROGRESS means accepted weight or an in-progress plan task. Existing out-of-sequence work is grandfathered by waivers (M3 before M2 closed: D-161; M5 before M3 closed: D-112; M7 before M4, M5 closed: D-112; M8 before M7 closed: D-112); a new start without a waiver is a validation error. A waiver is a sequence flag, not a schedule risk.
 
 Schedule health (owner-approved draft, 2026-11-30): AMBER when under 45 days to target and under 75% complete, or a blocking decision names the milestone; RED when the target has passed and the milestone is open; HOLD when no target date is approved; UNKNOWN when an input is missing. Critical gate failure and dependency risk are not yet defined by the owner and are not evaluated, so GREEN means no evaluated condition fired, not that no risk exists.
 
@@ -68,10 +68,8 @@ Severity: HIGH blocks a milestone, credit, a gate or a release or means a schedu
 | # | Severity | Item | Required action / why it matters | Owner and due | Record |
 |---|---|---|---|---|---|
 | 1 | HIGH | PD-002: Define P6 LAB & ROBOT reopening criteria | Say who can reopen mechanical work, what safety and mechanical readiness evidence is required, and whether P7 and P8 physical acceptance depend on V2-M6. | Dinesh; due NO_DUE_DATE_RECORDED | v2/planning/PENDING_DECISIONS.md |
-| 2 | MEDIUM | M1 schedule health is AMBER | 25 day(s) to target, 47.5% complete (under 75%). 5 open task(s), listed under Open work or in STATUS_DETAIL.md | UNASSIGNED; due NO_DUE_DATE_RECORDED | v2/planning/milestones.json |
 
 All blocking and schedule items are shown.
-Pending decisions that do not block a milestone: PD-020 (see [PENDING_DECISIONS.md](../planning/PENDING_DECISIONS.md)).
 
 ## Repositories
 
@@ -79,16 +77,17 @@ Task and weight totals combine completed Foundation (PRE_V2) work, V2 baseline t
 
 | Repository | Accepted tasks / total tasks | Accepted weight / total weight | Completion |
 |---|---|---|---|
-| Program | 6 / 7 | 23 / 28 | `████████████████░░░░` 82.1% |
-| Core | 10 / 12 | 35 / 46 | `███████████████░░░░░` 76.1% |
-| Community | 21 / 43 | 71 / 173 | `████████░░░░░░░░░░░░` 41.0% |
+| Program | 5 / 7 | 20 / 28 | `██████████████░░░░░░` 71.4% |
+| Core | 10 / 13 | 35 / 54 | `█████████████░░░░░░░` 64.8% |
+| Community | 22 / 43 | 75 / 173 | `█████████░░░░░░░░░░░` 43.4% |
 | Sense | 11 / 11 | 52 / 52 | `████████████████████` 100.0% |
-| Mind | 2 / 10 | 8 / 53 | `███░░░░░░░░░░░░░░░░░` 15.1% |
+| Mind | 2 / 11 | 8 / 55 | `███░░░░░░░░░░░░░░░░░` 14.5% |
 | Motion | 6 / 8 | 34 / 46 | `███████████████░░░░░` 73.9% |
-| Skill | 1 / 6 | 3 / 29 | `██░░░░░░░░░░░░░░░░░░` 10.3% |
+| Skill | 2 / 6 | 8 / 29 | `██████░░░░░░░░░░░░░░` 27.6% |
 | SDK | 4 / 13 | 23 / 66 | `███████░░░░░░░░░░░░░` 34.8% |
-| Studio | 0 / 5 | 0 / 23 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
-| **Total** | **61 / 115** | **249 / 516** | `██████████░░░░░░░░░░` **48.3%** |
+| Studio | 1 / 5 | 4 / 23 | `███░░░░░░░░░░░░░░░░░` 17.4% |
+| Sim | 4 / 4 | 18 / 18 | `████████████████████` 100.0% |
+| **Total** | **67 / 121** | **277 / 544** | `██████████░░░░░░░░░░` **50.9%** |
 
 Registered in the planning inventory with no plan-register rows yet: kritva-actuator (7 planning tasks), kritva-actuator-embedded (10 planning tasks), kritva-actuator-l (8 planning tasks), kritva-actuator-m (8 planning tasks), kritva-actuator-s (8 planning tasks), kritva-connect (10 planning tasks). They are NOT BASELINED and UNVERIFIED, carry no weight and no credit, and are not part of the totals above; see STATUS_DETAIL.md.
 
@@ -98,40 +97,41 @@ Each cell is accepted / total weight (share). A dot means no work planned for th
 
 | Repository | Foundation (PRE_V2) | M0 | M1 | M2 | M3 | M4 | M5 | M7 | M8 | All |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Program | 8/8 (100%) | 15/15 (100%) | · | · | · | · | · | · | 0/5 (0%) | 23/28 (82.1%) |
-| Core | 30/30 (100%) | 5/5 (100%) | · | 0/5 (0%) | · | · | · | · | 0/6 (0%) | 35/46 (76.1%) |
-| Community | 71/71 (100%) | · | 0/12 (0%) | 0/18 (0%) | 0/43 (0%) | · | 0/10 (0%) | 0/13 (0%) | 0/6 (0%) | 71/173 (41.0%) |
+| Program | 5/8 (62%) | 15/15 (100%) | · | · | · | · | · | · | 0/5 (0%) | 20/28 (71.4%) |
+| Core | 30/30 (100%) | 5/5 (100%) | · | 0/5 (0%) | 0/8 (0%) | · | · | · | 0/6 (0%) | 35/54 (64.8%) |
+| Community | 71/71 (100%) | · | 4/12 (33%) | 0/13 (0%) | 0/43 (0%) | · | 0/15 (0%) | 0/13 (0%) | 0/6 (0%) | 75/173 (43.4%) |
 | Sense | · | 3/3 (100%) | 5/5 (100%) | 19/19 (100%) | · | · | 5/5 (100%) | 9/9 (100%) | 11/11 (100%) | 52/52 (100.0%) |
-| Mind | · | 3/3 (100%) | 5/5 (100%) | 0/21 (0%) | · | · | 0/18 (0%) | · | 0/6 (0%) | 8/53 (15.1%) |
+| Mind | · | 3/3 (100%) | 5/5 (100%) | 0/23 (0%) | · | · | 0/18 (0%) | · | 0/6 (0%) | 8/55 (14.5%) |
 | Motion | · | 3/3 (100%) | 5/5 (100%) | 26/26 (100%) | · | · | 0/6 (0%) | · | 0/6 (0%) | 34/46 (73.9%) |
-| Skill | · | 3/3 (100%) | 0/5 (0%) | 0/4 (0%) | 0/5 (0%) | · | 0/6 (0%) | · | 0/6 (0%) | 3/29 (10.3%) |
+| Skill | · | 3/3 (100%) | 5/5 (100%) | 0/4 (0%) | 0/5 (0%) | · | 0/6 (0%) | · | 0/6 (0%) | 8/29 (27.6%) |
 | SDK | · | · | 4/4 (100%) | 14/14 (100%) | 5/16 (31%) | 0/9 (0%) | 0/13 (0%) | 0/4 (0%) | 0/6 (0%) | 23/66 (34.8%) |
-| Studio | · | · | 0/4 (0%) | 0/5 (0%) | 0/5 (0%) | 0/9 (0%) | · | · | · | 0/23 (0.0%) |
-| **All** | 109/109 (100%) | 32/32 (100%) | 19/40 (48%) | 59/112 (53%) | 5/69 (7%) | 0/18 (0%) | 5/58 (9%) | 9/26 (35%) | 11/52 (21%) | **249/516 (48.3%)** |
+| Studio | · | · | 4/4 (100%) | 0/5 (0%) | 0/5 (0%) | 0/9 (0%) | · | · | · | 4/23 (17.4%) |
+| Sim | · | · | · | 18/18 (100%) | · | · | · | · | · | 18/18 (100.0%) |
+| **All** | 106/109 (97%) | 32/32 (100%) | 32/40 (80%) | 77/127 (61%) | 5/77 (6%) | 0/18 (0%) | 5/63 (8%) | 9/26 (35%) | 11/52 (21%) | **277/544 (50.9%)** |
 
 Task-level detail for every cell is in [STATUS_DETAIL.md](STATUS_DETAIL.md) (Plan tasks by milestone and repository).
 
 ## Open work: M1 STUDIO
 
-M1 is the earliest milestone with open tasks: 19 of 40 weight accepted, 9 tasks (4 baselined, 5 approved plan rows), 4 credited. Each task needs to be baselined, completed and backed by CI evidence before it earns credit.
+M1 is the earliest milestone with open tasks: 32 of 40 weight accepted, 9 tasks (9 baselined, 0 approved plan rows), 7 credited. Each task needs to be baselined, completed and backed by CI evidence before it earns credit.
 
 | Repository | Task | Title | Weight | Status |
 |---|---|---|---|---|
-| Community | PROPOSED-NEW-COMMUNITY-002 | Cross-capability architecture documentation | 4 | NOT_STARTED |
-| Community | PROPOSED-NEW-COMMUNITY-018-01 | Capability contract inventory and compatibility matrix | 4 | NOT_STARTED |
-| Community | PROPOSED-NEW-COMMUNITY-018-02 | Automated version and pin compatibility checks | 4 | NOT_STARTED |
+| Community | PROPOSED-NEW-COMMUNITY-002 | Cross-capability architecture documentation | 4 | COMPLETE (credited) |
+| Community | PROPOSED-NEW-COMMUNITY-018-01 | Capability contract inventory and compatibility matrix | 4 | NOT_REPORTED |
+| Community | PROPOSED-NEW-COMMUNITY-018-02 | Automated version and pin compatibility checks | 4 | NOT_REPORTED |
 | Sense | KOS-SENSE-001 | Sense architecture and data contract | 5 | COMPLETE (credited) |
 | Mind | KOS-MIND-001 | Mind foundational contract and schema work | 5 | COMPLETE (credited) |
 | Motion | KOS-MOTION-001 | Motion command and state contract | 5 | COMPLETE (credited) |
-| Skill | KOS-SKILL-001 | Skill foundational contract and capability integration | 5 | IN_PROGRESS |
-| Studio | PROPOSED-NEW-STUDIO-001 | Studio scope and architecture | 4 | NOT_STARTED |
+| Skill | KOS-SKILL-001 | Skill manifest and execution contract | 5 | COMPLETE (credited) |
+| Studio | KOS-STUDIO-001 | Studio scope and architecture | 4 | COMPLETE (credited) |
 | Sdk | KOS-SDK-001 | Python-first SDK architecture and developer API design | 4 | COMPLETE (credited) |
 
 Weights add up to 40. Every milestone's tasks are listed in [STATUS_DETAIL.md](STATUS_DETAIL.md).
 
 ## Notes on the total
 
-The previously displayed 100.0% (249/249) used the same accepted weight but a narrower denominator: it excluded the 267 points of approved V2 planning scope not yet baselined. The consolidated measure includes that scope, giving 249/516 (48.3%).
+The previously displayed 96.18% (277/288) used the same accepted weight but a narrower denominator: it excluded the 256 points of approved V2 planning scope not yet baselined. The consolidated measure includes that scope, giving 277/544 (50.9%).
 
 Consolidated program completion is a reporting aggregate across Foundation and V2 scope. It does not merge their baselines, alter task ownership, transfer credit between phases, or make planning-only tasks credit-eligible. Promoting planning tasks into a later baseline changes their classification, not the denominator or the accepted credit.
 
@@ -142,8 +142,8 @@ Community I3/I4 software implementation credit is included in Foundation (PRE_V2
 | Check | Value |
 |---|---|
 | Validation errors | 0 |
-| Warnings | 21 (18 workstreams with no status source) |
-| Source freshness | FRESH 8 |
+| Warnings | 34 (16 workstreams with no status source) |
+| Source freshness | STALE 10 |
 
 Details: [STATUS_DETAIL.md](STATUS_DETAIL.md).
 
@@ -156,10 +156,10 @@ Display only (D-177). Mapped baselined scope is accepted baseline task weight ov
 | Demo | Mapped baselined scope | Milestone context | Readiness | Execution |
 |---|---|---|---|---|
 | SW-DEMO-01 Studio | NOT_MAPPED | n/a | NOT_ASSESSED | NOT_STARTED |
-| SW-DEMO-02 SDK / Build | 100.0% (23/23 weight) | target V2-M2 52.7% (59/112 weight, GREEN); upstream V2-M1 47.5% (19/40 weight, AMBER); 1 mapped task(s) allocated after the target milestone | NOT_ASSESSED | NOT_STARTED |
+| SW-DEMO-02 SDK / Build | 100.0% (23/23 weight) | target V2-M2 60.6% (77/127 weight, GREEN); upstream V2-M1 80.0% (32/40 weight, GREEN); 1 mapped task(s) allocated after the target milestone | NOT_ASSESSED | NOT_STARTED |
 | SW-DEMO-03 Control Plane | NOT_MAPPED | n/a | NOT_ASSESSED | NOT_STARTED |
 | SW-DEMO-04 Developer Experience | NOT_MAPPED | n/a | NOT_ASSESSED | NOT_STARTED |
-| SW-DEMO-05 Robotics Runtime | 100.0% (86/86 weight) | target V2-M5 8.6% (5/58 weight, GREEN); upstream V2-M3 7.2% (5/69 weight, GREEN); 4 mapped task(s) allocated after the target milestone | NOT_ASSESSED | NOT_STARTED |
+| SW-DEMO-05 Robotics Runtime | 100.0% of baselined scope (86/86 weight); 1 required planning tasks, not counted (est. weight 5) | target V2-M5 7.9% (5/63 weight, GREEN); upstream V2-M3 6.5% (5/77 weight, GREEN); 4 mapped task(s) allocated after the target milestone | NOT_ASSESSED | NOT_STARTED |
 | SW-DEMO-06 Mind / Skill | NOT_MAPPED | n/a | NOT_ASSESSED | NOT_STARTED |
 | SW-DEMO-07 Simulation | NOT_MAPPED | n/a | NOT_ASSESSED | NOT_STARTED |
 | SW-DEMO-08 Integrated Platform | NOT_MAPPED | n/a | NOT_ASSESSED | NOT_STARTED |

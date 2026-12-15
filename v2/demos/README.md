@@ -19,6 +19,7 @@ This folder holds human-written demo plans. It does not hold progress, readiness
 |---|---|---|---|
 | SW-DEMO-02 | SDK / Build | [PLAN.md](SW-DEMO-02/PLAN.md) | DRAFT, not owner-approved |
 | SW-DEMO-05 | Robotics Runtime | [PLAN.md](SW-DEMO-05/PLAN.md) | DRAFT, not owner-approved |
+| SW-DEMO-06 | Mind / Skill | [PLAN.md](SW-DEMO-06/PLAN.md) | DRAFT, NOT_EXECUTABLE, traceability only |
 
 ## Demos without a plan
 
@@ -27,7 +28,6 @@ This folder holds human-written demo plans. It does not hold progress, readiness
 | SW-DEMO-01 | Studio | Not mapped. Public and private design sources conflict and are not reconciled. |
 | SW-DEMO-03 | Control Plane | Not mapped. Capability ownership is open (PD-020). Needs a cross-program dependencies section. |
 | SW-DEMO-04 | Developer Experience | Not mapped. SDK-versus-Studio ownership of M4 deliverables needs an owner decision. |
-| SW-DEMO-06 | Mind / Skill | Not mapped. Not yet drafted. |
 | SW-DEMO-07 | Simulation | Not mapped. Simulation interface is unresolved, and simulation is not physical or safety validation (DEP-004). |
 | SW-DEMO-08 | Integrated Platform | Not mapped. Depends on other demos and on the private Enterprise program. |
 | HW-DEMO-01 to HW-DEMO-06 | Hardware demos | On HOLD. See [HARDWARE.md](HARDWARE.md). |

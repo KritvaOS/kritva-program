@@ -40,7 +40,9 @@ class Records(unittest.TestCase):
                 self.assertTrue(m["target_date"] and m["approval"] and "D-076" in m["approval"], m["id"])
             self.assertNotEqual(m["id"] == "V2-M6" and m["schedule_status"], "APPROVED")
             self.assertIsNone(m["owner"])
-            if m["id"] != "V2-M0":  # V2-M0 closed by D-118
+            if m["id"] == "V2-M1":  # Owner-approved closure record
+                self.assertEqual(m["closure_record"], "v2/milestones/V2-M1/COMPLETION_RECORD.md")
+            elif m["id"] != "V2-M0":  # V2-M0 closed by D-118
                 self.assertIsNone(m["closure_record"])
 
     def test_no_placeholder_tasks_and_no_weights(self):
@@ -181,13 +183,13 @@ class Pipeline(unittest.TestCase):
             for dep in by[rid]["depends_on"]:
                 self.assertLess(order.index(dep), i)
         self.assertEqual(order[0], "kritva-program")
-        self.assertEqual(len(order), 15)
+        self.assertEqual(len(order), 16)
 
 
-    def test_all_fifteen_repos_present_with_unique_codes(self):
+    def test_all_sixteen_repos_present_with_unique_codes(self):
         repos = data()["pipeline"]["repositories"]
         self.assertEqual({r["repo_id"] for r in repos} >= {"kritva-mind", "kritva-sense", "kritva-skill", "kritva-motion"}, True)
-        self.assertEqual(len({r["code"] for r in repos}), 15)
+        self.assertEqual(len({r["code"] for r in repos}), 16)
 
     def test_cycle_unknown_dep_unknown_role_unknown_check_rejected(self):
         d = copy.deepcopy(data()); d["pipeline"]["repositories"][0]["depends_on"] = ["kritva-core"]
