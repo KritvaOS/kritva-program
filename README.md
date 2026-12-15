@@ -211,6 +211,7 @@ make merge REPO=kritva-sense PR=7                                    # merge a P
 | PR pipeline manifest | `python3 scripts/pipeline/manifest.py validate` | no, run locally |
 | README standard | `make readme_check` (the workflow runs the checker's tests and the same check) | yes (`readme-check`; not a required check yet, D-067) |
 | Commit text | `python3 scripts/security/check_commit_messages.py` and `check_commit_format.py` | yes (`commit-message-check`) |
+| No merge-conflict markers in changed files | `make conflict-markers` (runs `scripts/security/check_conflict_markers.py`) | yes (`commit-message-check`) |
 | Secrets | `secret-scan` workflow | yes |
 
 Regression tests live in [tests/](tests/); a defect fixed in a tool gets a test there. This repository has no hardware, so there is no hardware validation. A check that is not run in CI is listed as such.
