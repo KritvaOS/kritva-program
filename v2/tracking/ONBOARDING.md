@@ -8,7 +8,7 @@ step is a reviewed commit. Do not create status sources for workstreams that hav
 1. The repo exists and its owning workstream ID is in `workstreams.json` with the real `repo` name.
 2. Its tasks have stable IDs recorded in the repo's own planning records (not invented here).
 3. Task IDs are verified by reading those records; unverified IDs are marked UNVERIFIED, never guessed.
-4. Mechanical stays on HOLD until the owner reopens it by decision (D-052 records the actuator reopening, owner confirmation pending).
+4. Mechanical stays on HOLD until the owner reopens it by decision (D-052 records the actuator reopening, owner confirmation recorded by D-231).
 
 ## Steps
 
@@ -24,7 +24,7 @@ step is a reviewed commit. Do not create status sources for workstreams that hav
    an example in `examples/sources/`. The consolidator rejects reports whose tasks are not in the baseline.
 5. **Evidence**: run `tools/resolve_shas.py` in the repo to get full-SHA candidates, find real CI runs or
    reports for those exact commits, record them in the repo's report, then review and approve centrally.
-6. **History**: after a successful reconciliation, `--snapshot` appends to `v2/history/`.
+6. **History**: after a successful reconciliation, `--snapshot` appends to `v2/history/` (the directory is created by the first snapshot; no snapshot is recorded in this repository yet).
 
 ## Registering an empty-report source (D-077)
 

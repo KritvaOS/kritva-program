@@ -42,7 +42,7 @@ Executive view only. Detail lives in the linked authoritative documents; do not 
 | [ROADMAP.md](ROADMAP.md) | Phase/milestone sequence and dates |
 | [DEPENDENCY_MAP.md](DEPENDENCY_MAP.md) | Provider/consumer dependencies |
 | [CRITICAL_PATH.md](CRITICAL_PATH.md) | Schedule-controlling chain |
-| [EFFORT_ACCOUNTING.md](EFFORT_ACCOUNTING.md) | Estimated vs evidence-backed effort |
+| EFFORT_ACCOUNTING.md (not yet written) | Estimated vs evidence-backed effort |
 | [RISK_REGISTER.md](RISK_REGISTER.md) | Program risks |
 | [GATE_REGISTER.md](GATE_REGISTER.md) | Phase/milestone gates |
 | [REPOSITORY_BASELINE.md](REPOSITORY_BASELINE.md) | Existing repositories and evidence |
