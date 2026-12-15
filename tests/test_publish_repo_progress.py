@@ -18,6 +18,11 @@ _spec.loader.exec_module(pr)
 DATA = json.loads((ROOT / "v2/tracking/consolidated_status.json").read_text(encoding="utf-8"))
 
 
+def _now_stamp():
+    import datetime as dt
+    return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 class Snapshots(unittest.TestCase):
     def test_every_repository_in_the_register_gets_a_snapshot(self):
         snaps = pub.build_all(DATA)
@@ -61,6 +66,8 @@ class Template(unittest.TestCase):
         (self.root / "status").mkdir(parents=True)
         (self.root / "status/status.json").write_text(json.dumps({"repo": "KritvaOS/kritva-sense"}))
         self.snap = pub.build(DATA, "Sense")
+        # Taken now, so the fixture never ages past the stale limit while the suite is in use.
+        self.snap["program"]["generated_at"] = _now_stamp()
         (self.root / "status/program_snapshot.json").write_text(json.dumps(self.snap))
 
     def tearDown(self):
@@ -105,11 +112,39 @@ class Template(unittest.TestCase):
         snap["schema_version"] = 3
         self.assertTrue(pr.validate(snap))
 
-    def test_old_snapshot_warns_but_does_not_fail(self):
+    def test_stale_limit_is_the_documented_program_value(self):
+        # One documented value (D-165): the template uses the age limit the program sets in v2/tracking/sources.json.
+        cfg = json.loads((ROOT / "v2/tracking/sources.json").read_text(encoding="utf-8"))
+        self.assertEqual(cfg["age_warning_days"], 60)
+        self.assertEqual(pr.STALE_DAYS, cfg["age_warning_days"])
+
+    def test_age_limit_boundary(self):
         import datetime as dt
-        far = dt.datetime(2027, 1, 1, tzinfo=dt.timezone.utc)
-        self.assertIn("days old", pr.age_warning(self.snap, now=far))
-        self.assertIsNone(pr.age_warning(self.snap, now=dt.datetime(2026, 11, 9, tzinfo=dt.timezone.utc)))
+        snap = copy.deepcopy(self.snap)
+        snap["program"]["generated_at"] = "2026-11-01T00:00:00Z"
+        self.assertIsNone(pr.age_warning(snap, now=dt.datetime(2026, 12, 31, tzinfo=dt.timezone.utc)))  # 60 days
+        self.assertIn("61 days old", pr.age_warning(snap, now=dt.datetime(2027, 1, 1, tzinfo=dt.timezone.utc)))
+        self.assertIsNone(pr.age_warning(snap, now=dt.datetime(2026, 11, 9, tzinfo=dt.timezone.utc)))
+
+    def test_check_fails_on_a_stale_snapshot(self):
+        # Must-fail input: a report that matches its snapshot still fails --check when the snapshot is stale.
+        snap = copy.deepcopy(self.snap)
+        snap["program"]["generated_at"] = "2026-01-01T00:00:00Z"
+        (self.root / "status/program_snapshot.json").write_text(json.dumps(snap))
+        self.assertEqual(self.run_main("--write"), 0)
+        self.assertEqual(self.run_main("--check"), 1)
+
+    def test_check_fails_when_generated_at_is_unreadable(self):
+        snap = copy.deepcopy(self.snap)
+        snap["program"]["generated_at"] = "15-12-2026"
+        (self.root / "status/program_snapshot.json").write_text(json.dumps(snap))
+        self.assertEqual(self.run_main("--write"), 0)
+        self.assertEqual(self.run_main("--check"), 1)
+
+    def test_fresh_snapshot_passes_check(self):
+        self.assertEqual(self.run_main("--write"), 0)
+        self.assertIsNone(pr.age_warning(self.snap))
+        self.assertEqual(self.run_main("--check"), 0)
 
     def test_report_keeps_the_four_states_apart(self):
         text = pr.render(self.snap)
