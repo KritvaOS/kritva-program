@@ -21,6 +21,6 @@
 
 - Phase names are frozen; see [PROGRAM_PLAN.md](PROGRAM_PLAN.md).
 - Preserve the baseline when forecasts change; record baseline, forecast, variance and trend separately.
-- Dates are set only after evidence-based effort estimates exist ([EFFORT_ACCOUNTING.md](EFFORT_ACCOUNTING.md)).
+- Dates are set only after evidence-based effort estimates exist (to be recorded in `EFFORT_ACCOUNTING.md`, not yet written).
 - The earlier M0–M12 physical-product roadmap is not the controlling roadmap; useful estimates may be reused only after review.
 - Phase exit conditions live in [GATE_REGISTER.md](GATE_REGISTER.md).

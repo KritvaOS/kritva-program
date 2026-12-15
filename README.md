@@ -123,7 +123,7 @@ Planning is not acceptance. Proposed milestones, newly drafted tasks, finished i
 | [scripts/pipeline/](scripts/pipeline/) | `ship-prs.sh`, `manifest.py`, `pr_gate.py` (report-only PR gate, D-045), `pr_check.py` (D-046) | INPUT | yes, with tests |
 | [scripts/docs/](scripts/docs/) | `check_readme.py`, the README standard check | INPUT | yes, with tests |
 | [tests/](tests/) | Unit tests for the tools | EVIDENCE | extend with changes |
-| [.github/](.github/) | Workflows (`commit-message-check`, `readme-check`, `secret-scan`, `status`), PR template and CODEOWNERS | AUTHORITATIVE | owner review |
+| [.github/](.github/) | Workflows (`commit-message-check`, `pr-acceptance-gate`, `readme-check`, `secret-scan`, `status`, `tag-policy-check`, `unit-tests`), PR template, PR gate config `kritva-gate.json` and CODEOWNERS | AUTHORITATIVE | owner review |
 
 ## 7. Program-of-Record Documents
 
