@@ -267,7 +267,10 @@ class Cli(unittest.TestCase):
             cmd = [sys.executable, str(ROOT / "scripts/pipeline/pr_gate.py"), "static", "--gate", str(gate), "--base", "main", "--head", "work", "--json", str(Path(t) / "o.json")]
             p = subprocess.run(cmd, capture_output=True, text=True, cwd=t)
             self.assertEqual(p.returncode, 0, p.stderr + p.stdout)
-            self.assertEqual(json.loads((Path(t) / "o.json").read_text())["verdict"], "APPROVE")
+            out = json.loads((Path(t) / "o.json").read_text())
+            self.assertEqual(out["verdict"], "NEEDS_HUMAN")
+            self.assertEqual({r["rule"]: r["level"] for r in out["results"] if r["rule"] in ("R06", "R07")}, {"R06": "NOT_EVALUATED", "R07": "NOT_EVALUATED"})
+            self.assertNotIn("APPROVE (static)", p.stdout)
             g("commit", "-q", "--allow-empty", "-m", "wip")
             p = subprocess.run(cmd, capture_output=True, text=True, cwd=t)
             self.assertEqual(p.returncode, 1)
@@ -277,6 +280,86 @@ class Cli(unittest.TestCase):
         md = G.markdown("o/r", SHA, run(), "static")
         self.assertIn("approves, merges and changes nothing", md)
         self.assertIn("<!-- pr-acceptance-gate -->", md)
+
+
+class StaticModeNeverApproves(unittest.TestCase):
+    """Static mode cannot see required workflows (R06) or approvals (R07), so it must not report APPROVE."""
+
+    def test_static_report_of_a_clean_pr_is_not_approve(self):
+        md = G.markdown("o/r", SHA, run(), "static")
+        self.assertIn("## PR acceptance gate: NEEDS_HUMAN (static)", md)
+        self.assertNotIn("APPROVE (static)", md)
+        self.assertIn("| R06 | NOT_EVALUATED |", md)
+        self.assertIn("| R07 | NOT_EVALUATED |", md)
+
+    def test_static_mode_results_mark_r06_and_r07_not_evaluated(self):
+        res = G.static_mode_results(run())
+        self.assertEqual(lv(res, "R06"), ["NOT_EVALUATED"])
+        self.assertEqual(lv(res, "R07"), ["NOT_EVALUATED"])
+        self.assertEqual(G.verdict(res), "NEEDS_HUMAN")
+        self.assertEqual(G.static_mode_results(res), res)  # applied once only
+
+    def test_remote_mode_can_still_approve(self):
+        m = manifest_with(["Dinesh"])
+        rem = G.remote_rules(GATE, m, pr(reviews=[{"login": "dineshannayya", "state": "APPROVED", "commit": SHA}]))
+        res = run() + [r for r in rem if r["level"] != "INFO"]
+        self.assertIn("## PR acceptance gate: APPROVE (remote)", G.markdown("o/r", SHA, res, "remote"))
+
+
+SKILL_GATE = G.gate_for(MANIFEST, "kritva-skill")
+SKILL_TASKS = "| Task | Title | Status |\n|---|---|---|\n| KOS-SKILL-001 | Contract | IN_PROGRESS |\n"
+SKILL_COMMIT = [{"sha": SHA, "message": "docs(skill): x\n\nTask: KOS-SKILL-001\n"}]
+# Changed-file lists of kritva-skill pull requests 38 and 42 (gh api repos/KritvaOS/kritva-skill/pulls/<n>/files).
+SKILL_PR_38 = [{"path": "tasks/KOS-SKILL-001/COMPLETION_RECORD.md", "status": "added"}]
+SKILL_PR_42 = [{"path": "planning/TASKS.md", "status": "modified"},
+               {"path": "tasks/KOS-SKILL-001/ACCEPTANCE_CRITERIA_v2.md", "status": "added"},
+               {"path": "tasks/KOS-SKILL-001/TASK.md", "status": "modified"}]
+# The milestone line as pull request 38 wrote it, which is not a V2-Mn-CODE-NNN id.
+SKILL_PR_38_RECORD = "# KOS-SKILL-001 Completion Record\n\n**Milestone:** `V2-M1` - Studio\n\n- merged at " + SHA + "\n"
+
+
+def run_skill(files, texts=None):
+    texts = dict({"planning/TASKS.md": SKILL_TASKS}, **(texts or {}))
+    return G.static_rules(SKILL_GATE, SKILL_COMMIT, files, lambda w, p: texts.get(p))
+
+
+class NestedCriteriaAndRecords(unittest.TestCase):
+    """R03 and R05 cover criteria and completion records below the repository root, not only the root files."""
+
+    def test_skill_pr_42_file_list_does_not_pass_r03(self):
+        res = run_skill(SKILL_PR_42)
+        self.assertEqual(lv(res, "R03"), ["NEEDS_HUMAN"])
+        self.assertIn("tasks/KOS-SKILL-001/ACCEPTANCE_CRITERIA_v2.md", [r for r in res if r["rule"] == "R03"][0]["message"])
+        self.assertNotEqual(G.verdict(res), "APPROVE")
+
+    def test_skill_pr_38_file_list_does_not_pass_r05(self):
+        res = run_skill(SKILL_PR_38, {"tasks/KOS-SKILL-001/COMPLETION_RECORD.md": SKILL_PR_38_RECORD})
+        self.assertEqual(lv(res, "R05"), ["FAIL"])
+        self.assertIn("tasks/KOS-SKILL-001/COMPLETION_RECORD.md", [r for r in res if r["rule"] == "R05"][0]["message"])
+        self.assertEqual(G.verdict(res), "REJECT")
+
+    def test_valid_nested_completion_record_needs_the_owner(self):
+        good = "# x\n\nMilestone: V2-M1-SKILL-001\n\n- merged at " + SHA + "\n"
+        res = run_skill(SKILL_PR_38, {"tasks/KOS-SKILL-001/COMPLETION_RECORD.md": good})
+        self.assertEqual(lv(res, "R05"), ["NEEDS_HUMAN"])
+
+    def test_each_changed_criteria_file_and_record_is_reported(self):
+        files = [{"path": "ACCEPTANCE_CRITERIA.md", "status": "modified"},
+                 {"path": "tasks/KOS-SKILL-001/ACCEPTANCE_CRITERIA.md", "status": "modified"},
+                 {"path": "planning/milestones/V2-M1-SDK-001/tasks/KOS-SDK-001/ACCEPTANCE_CRITERIA.md", "status": "added"},
+                 {"path": "COMPLETION_RECORD.md", "status": "modified"},
+                 {"path": "docs/x/COMPLETION_RECORD.md", "status": "added"}]
+        res = run_skill(files)
+        self.assertEqual(lv(res, "R03"), ["NEEDS_HUMAN"] * 3)
+        self.assertEqual(lv(res, "R05"), ["FAIL"] * 2)
+
+    def test_other_files_still_pass_r03_and_r05(self):
+        files = [{"path": "v2/planning/templates/ACCEPTANCE_CRITERIA.template.md", "status": "modified"},
+                 {"path": "tasks/KOS-SKILL-001/TASK.md", "status": "modified"},
+                 {"path": "docs/COMPLETION_RECORD_NOTES.md", "status": "added"}]
+        res = run_skill(files)
+        self.assertEqual(lv(res, "R03"), ["PASS"])
+        self.assertEqual(lv(res, "R05"), ["PASS"])
 
 
 class Manifest(unittest.TestCase):
