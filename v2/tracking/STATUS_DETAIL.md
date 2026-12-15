@@ -6,7 +6,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-13T17:32:20Z (freshness of sources is judged at this time)
+- Generated at: 2026-12-15T08:47:22Z (freshness of sources is judged at this time)
 - Baseline version: 20 (APPROVED)
 - Accepted engineering progress (active baseline only): 96.18% (277/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
 - Execution reported complete: 67/70 tasks (repo-reported; not acceptance)
@@ -33,20 +33,20 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-13T17:32:20Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-15T08:47:22Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | STALE | 2026-12-10T02:35:06Z (86h ago) | 718b874 | 3e5439f | 24 commit(s) | OTHER FILES (review): scripts/security/__pycache__/check_commit_format.cpython-313.pyc, sources/CI_DEV_INFRA.json, sources/MANIFEST.json, sources/SKILL.json, sources/STUDIO.json |
-| COMMUNITY | STALE | 2026-12-10T02:35:06Z (86h ago) | 5439917 | 775cce2 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/ACCEPTANCE_CRITERIA.md, planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/TASK.md, planning/milestones/V2-M1/TASKS.md, status/status.json |
-| CORE | STALE | 2026-12-10T02:35:06Z (86h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | STALE | 2026-12-10T02:35:06Z (86h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
-| MOTION | STALE | 2026-12-10T02:35:06Z (86h ago) | 5fd4d15 | f48cce9 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/TASKS.md, status/status.json |
-| SDK | STALE | 2026-12-10T02:35:06Z (86h ago) | 3c85112 | 6191dcb | 8 commit(s) | OTHER FILES (review): planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, planning/TASKS.md, planning/milestones/V2-M4-SDK-001/MILESTONE.md |
-| SENSE | STALE | 2026-12-10T02:35:06Z (86h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
-| SIM | STALE | 2026-12-10T02:35:06Z (86h ago) | 1c43e66 | f38e29e | 2 commit(s) | STATUS_ONLY |
-| SKILL | STALE | 2026-12-10T02:35:06Z (86h ago) | 54ac9fa | 3d974a4 | 2 commit(s) | OTHER FILES (review): planning/TASKS.md, status/README.md, status/status.json |
-| STUDIO | STALE | 2026-12-10T02:35:06Z (86h ago) | b46ff9f | 9b38cf9 | 2 commit(s) | OTHER FILES (review): README.md, planning/FOLLOW_UPS.md, status/README.md, status/status.json, status/status.schema.json |
+| CI_DEV_INFRA | STALE | 2026-12-10T02:35:06Z (126h ago) | 718b874 | 3e5439f | 24 commit(s) | OTHER FILES (review): scripts/security/__pycache__/check_commit_format.cpython-313.pyc, sources/CI_DEV_INFRA.json, sources/MANIFEST.json, sources/SKILL.json, sources/STUDIO.json |
+| COMMUNITY | STALE | 2026-12-10T02:35:06Z (126h ago) | 5439917 | 775cce2 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/ACCEPTANCE_CRITERIA.md, planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/TASK.md, planning/milestones/V2-M1/TASKS.md, status/status.json |
+| CORE | STALE | 2026-12-10T02:35:06Z (126h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | STALE | 2026-12-10T02:35:06Z (126h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
+| MOTION | STALE | 2026-12-10T02:35:06Z (126h ago) | 5fd4d15 | f48cce9 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/TASKS.md, status/status.json |
+| SDK | STALE | 2026-12-10T02:35:06Z (126h ago) | 3c85112 | 6191dcb | 8 commit(s) | OTHER FILES (review): planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, planning/TASKS.md, planning/milestones/V2-M4-SDK-001/MILESTONE.md |
+| SENSE | STALE | 2026-12-10T02:35:06Z (126h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
+| SIM | STALE | 2026-12-10T02:35:06Z (126h ago) | 1c43e66 | f38e29e | 2 commit(s) | STATUS_ONLY |
+| SKILL | STALE | 2026-12-10T02:35:06Z (126h ago) | 54ac9fa | 3d974a4 | 2 commit(s) | OTHER FILES (review): planning/TASKS.md, status/README.md, status/status.json |
+| STUDIO | STALE | 2026-12-10T02:35:06Z (126h ago) | b46ff9f | 9b38cf9 | 2 commit(s) | OTHER FILES (review): README.md, planning/FOLLOW_UPS.md, status/README.md, status/status.json, status/status.schema.json |
 
 ## Workstreams
 
@@ -477,7 +477,7 @@ Program start 2026-09-14 and a horizon ending 2027-10-14 are owner-approved (D-0
 | V2-M1 | P1 STUDIO | 2026-12-31 | APPROVED | yes |
 | V2-M2 | P2 BUILD & ARTIFACT | 2027-02-15 | APPROVED | no |
 | V2-M3 | P3 CONTROL PLANE | 2027-04-15 | APPROVED | no |
-| V2-M4 | P4 BOOKING & COMMERCIAL | 2027-05-31 | APPROVED | no |
+| V2-M4 | P4 DEVELOPER EXPERIENCE & ECOSYSTEM | 2027-05-31 | APPROVED | no |
 | V2-M5 | P5 EXECUTION | 2027-07-16 | APPROVED | no |
 | V2-M6 | P6 LAB & ROBOT | NO DATE (HOLD) | HOLD | no |
 | V2-M7 | P7 LIVE & RESULTS | 2027-09-15 | APPROVED | no |

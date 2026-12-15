@@ -14,7 +14,7 @@ This is a planning layer. It is not the frozen baseline: it adds no tasks, weigh
 | V2-M1 | P1 STUDIO | 2026-12-31 | APPROVED | V2-M0 | Studio scope and the capability interfaces it consumes are defined; the first platform and capability contracts (Core, Sense, Motion, Mind, Skill) are reviewed. |
 | V2-M2 | P2 BUILD & ARTIFACT | 2027-02-15 | APPROVED | V2-M1 | Versioned build and artifact flow works with reproducible metadata, integrity checks and compatibility rules; capability repositories pass contract validation with synthetic data. |
 | V2-M3 | P3 CONTROL PLANE | 2027-04-15 | APPROVED | V2-M2 | Control Plane lifecycle, job and run state, artifact references, authorisation boundaries and API contracts pass integration tests. |
-| V2-M4 | P4 BOOKING & COMMERCIAL | 2027-05-31 | APPROVED | V2-M3 | The Studio workflow model and a reproducible Studio sample-project workflow are defined and demonstrable, and the Studio CLI and the SDK Python developer API, with SDK examples, documentation and clean-environment tests, are available to a developer. |
+| V2-M4 | P4 DEVELOPER EXPERIENCE & ECOSYSTEM | 2027-05-31 | APPROVED | V2-M3 | The Studio workflow model and a reproducible Studio sample-project workflow are defined and demonstrable, and the Studio CLI and the SDK Python developer API, with SDK examples, documentation and clean-environment tests, are available to a developer. |
 | V2-M5 | P5 EXECUTION | 2027-07-16 | APPROVED | V2-M3 | Jobs execute through the defined runtime and control path against simulated labs and robots; results and failures are observable and reproducible. |
 | V2-M6 | P6 LAB & ROBOT | NO DATE (HOLD) | HOLD | V2-M5 | Physical Lab Agent and robot work. On HOLD: mechanical scope is not reopened (D-003), so no date is proposed. |
 | V2-M7 | P7 LIVE & RESULTS | 2027-09-15 | APPROVED | V2-M4, V2-M5 | Live service and result flow validated in the available environment (software scope only); physical-robot claims remain gated on V2-M6. |
@@ -103,7 +103,7 @@ Exit conditions:
 | V2-M3-SDK-001 | kritva-sdk | PROPOSED | Control Plane and capability adapters, conditional on an approved Control Plane API and approved upstream contracts; not implied to exist. |
 | V2-M3-STUDIO-001 | kritva-studio | PROPOSED | Studio capability discovery and integration contract over approved contracts (Sense 0.1.0) and the SDK boundary; draft, proposed or unavailable capabilities are shown as such and not relied on. Conditional on its upstream contracts; a planning allocation, not a delivery commitment. |
 
-### V2-M4 P4 BOOKING & COMMERCIAL
+### V2-M4 P4 DEVELOPER EXPERIENCE & ECOSYSTEM
 
 Target: 2027-05-31; schedule status APPROVED; owner UNASSIGNED; closure record none.
 
