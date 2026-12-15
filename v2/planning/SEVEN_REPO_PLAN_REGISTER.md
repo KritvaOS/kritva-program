@@ -67,12 +67,12 @@ V2 baseline (v11, once frozen) is separate: 101 V2 weight, 54 accepted, 23 task 
 
 M6 is excluded (HOLD). M4 reuses the ID as Developer Experience and Ecosystem.
 
-Milestone titles used by this plan (status views show these titles). Booking and commercial work belongs to kritva-raas, which is outside this plan, so M4 carries the Developer Experience and Ecosystem scope here. The M4 target date is carried over from the V2-M4 record and must be re-confirmed for the new scope.
+Milestone titles used by this plan (status views show these titles). Booking and commercial work belongs to kritva-raas, which is outside this plan, so M4 carries the Developer Experience and Ecosystem scope here. The M4 target date is carried over from the V2-M4 record and must be re-confirmed for the new scope. The text in brackets after M1's title only says what its progress measures (the M1 tasks are capability contracts, architecture and Studio scope documents, not Studio code); the milestone's name is still STUDIO.
 
 | Milestone | Plan title |
 |---|---|
 | M0 | FOUNDATION |
-| M1 | STUDIO |
+| M1 | STUDIO (Studio scope and capability contracts; no Studio code) |
 | M2 | BUILD & ARTIFACT |
 | M3 | CONTROL PLANE |
 | M4 | DEVELOPER EXPERIENCE & ECOSYSTEM |

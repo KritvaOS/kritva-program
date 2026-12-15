@@ -400,6 +400,11 @@ def summary(data):
             "pending_reviews": len(pr), "repositories": len(data["pipeline"]["repositories"])}
 
 
+def _title(x):
+    """The milestone's one name: its plan title where it records one (D-186), else the frozen phase name."""
+    return x.get("plan_title") or x["phase_name"]
+
+
 def _cell(x):
     return str(x).replace("|", "/").replace("\n", " ")
 
@@ -415,11 +420,11 @@ def render_milestones(data):
          "a merge, a passing CI run or a tag does not close it.", "",
          "## Top-level milestones", "", "| ID | Phase | Target | Schedule status | Depends on | Outcome |", "|---|---|---|---|---|---|"]
     for x in m["milestones"]:
-        L.append(f"| {x['id']} | {x['phase_id']} {x['phase_name']} | {x['target_date'] or 'NO DATE (HOLD)'} | {x['schedule_status']} | "
+        L.append(f"| {x['id']} | {x['phase_id']} {_title(x)} | {x['target_date'] or 'NO DATE (HOLD)'} | {x['schedule_status']} | "
                  f"{', '.join(x['depends_on']) or '-'} | {_cell(x['outcome'])} |")
     L += ["", "Dependency rule: V2-M7 and V2-M8 close only for the scope actually validated. Any criterion that needs physical-robot evidence stays blocked by V2-M6.", ""]
     for x in m["milestones"]:
-        L += [f"### {x['id']} {x['phase_id']} {x['phase_name']}", "",
+        L += [f"### {x['id']} {x['phase_id']} {_title(x)}", "",
               f"Target: {x['target_date'] or 'none (HOLD)'}; schedule status {x['schedule_status']}; owner {x['owner'] or 'UNASSIGNED'}; "
               f"closure record {x['closure_record'] or 'none'}.", "", "Exit conditions:", ""]
         L += [f"- {c}" for c in x["exit_conditions"]]

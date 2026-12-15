@@ -2,7 +2,7 @@
 
 # Kritva Program Status (generated)
 
-Snapshot generated 2026-12-13T17:32:20Z from committed data. Baseline v20 (APPROVED). Validation: 0 error(s), 34 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
+Snapshot generated 2026-12-15T08:47:22Z from committed data. Baseline v20 (APPROVED). Validation: 0 error(s), 34 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
 
 Views are snapshots of the records, not approvals, schedule commitments or forecasts. Progress is one weight-based figure; estimated effort and repository readiness are reported separately and are not mixed into it.
 
@@ -11,7 +11,7 @@ Views are snapshots of the records, not approvals, schedule commitments or forec
 | Schedule health | Program progress | Active baseline progress | Next milestone |
 |---|---|---|---|
 | **GREEN** | **50.9%** | **96.18%** | **M2 BUILD & ARTIFACT: 60.6%** |
-| no evaluated condition fired | 277 / 544 weight, 67 / 121 tasks | 277 / 288 baselined weight | Target 2027-02-15, 64 day(s) left |
+| no evaluated condition fired | 277 / 544 weight, 67 / 121 tasks | 277 / 288 baselined weight | Target 2027-02-15, 62 day(s) left |
 
 ## Period highlights
 
@@ -45,14 +45,14 @@ Accepted weight over total weight (completed foundation, V2 baseline and approve
 |---|---|---|---|---|---|---|---|---|---|---|
 | Foundation (PRE_V2) | Completed before V2 | done | n/a | CLOSED | n/a | n/a | `███████████████████░` | 106 / 109 | 97.2% | 31 / 32 |
 | M0 | FOUNDATION | 2026-11-08 | closed | CLOSED | OK | GREEN | `████████████████████` | 32 / 32 | 100.0% | 9 / 9 |
-| M1 | STUDIO | 2026-12-31 | closed | CLOSED | OK | GREEN | `████████████████░░░░` | 32 / 40 | 80.0% | 7 / 9 |
-| M2 | BUILD & ARTIFACT | 2027-02-15 | 64 | IN_PROGRESS | OK | GREEN | `████████████░░░░░░░░` | 77 / 127 | 60.6% | 14 / 25 |
-| M3 | CONTROL PLANE | 2027-04-15 | 123 | IN_PROGRESS | WAIVED | GREEN | `█░░░░░░░░░░░░░░░░░░░` | 5 / 77 | 6.5% | 1 / 15 |
-| M4 | DEVELOPER EXPERIENCE & ECOSYSTEM | 2027-05-31 | 169 | NOT_STARTED | OK | GREEN | `░░░░░░░░░░░░░░░░░░░░` | 0 / 18 | 0.0% | 0 / 4 |
-| M5 | EXECUTION | 2027-07-16 | 215 | IN_PROGRESS | WAIVED | GREEN | `██░░░░░░░░░░░░░░░░░░` | 5 / 63 | 7.9% | 1 / 12 |
+| M1 | STUDIO (Studio scope and capability contracts; no Studio code) | 2026-12-31 | closed | CLOSED | OK | GREEN | `████████████████░░░░` | 32 / 40 | 80.0% | 7 / 9 |
+| M2 | BUILD & ARTIFACT | 2027-02-15 | 62 | IN_PROGRESS | OK | GREEN | `████████████░░░░░░░░` | 77 / 127 | 60.6% | 14 / 25 |
+| M3 | CONTROL PLANE | 2027-04-15 | 121 | IN_PROGRESS | WAIVED | GREEN | `█░░░░░░░░░░░░░░░░░░░` | 5 / 77 | 6.5% | 1 / 15 |
+| M4 | DEVELOPER EXPERIENCE & ECOSYSTEM | 2027-05-31 | 167 | NOT_STARTED | OK | GREEN | `░░░░░░░░░░░░░░░░░░░░` | 0 / 18 | 0.0% | 0 / 4 |
+| M5 | EXECUTION | 2027-07-16 | 213 | IN_PROGRESS | WAIVED | GREEN | `██░░░░░░░░░░░░░░░░░░` | 5 / 63 | 7.9% | 1 / 12 |
 | M6 | LAB & ROBOT | HOLD | n/a | HOLD | n/a | HOLD | HOLD (excluded) | n/a | n/a | n/a |
-| M7 | LIVE & RESULTS | 2027-09-15 | 276 | IN_PROGRESS | WAIVED | GREEN | `███████░░░░░░░░░░░░░` | 9 / 26 | 34.6% | 2 / 6 |
-| M8 | PRODUCTION | 2027-10-14 | 305 | IN_PROGRESS | WAIVED | GREEN | `████░░░░░░░░░░░░░░░░` | 11 / 52 | 21.2% | 2 / 9 |
+| M7 | LIVE & RESULTS | 2027-09-15 | 274 | IN_PROGRESS | WAIVED | GREEN | `███████░░░░░░░░░░░░░` | 9 / 26 | 34.6% | 2 / 6 |
+| M8 | PRODUCTION | 2027-10-14 | 303 | IN_PROGRESS | WAIVED | GREEN | `████░░░░░░░░░░░░░░░░` | 11 / 52 | 21.2% | 2 / 9 |
 | **Total** | | | | | | | `██████████░░░░░░░░░░` | **277 / 544** | **50.9%** | **67 / 121** |
 
 Target dates are the owner-approved planning dates; they are not commitments or forecasts. Rule (D-112): a milestone may not start until the milestones it depends on are closed. Closure needs a recorded completion record; closed so far: M0, M1. Execution IN_PROGRESS means accepted weight or an in-progress plan task. Existing out-of-sequence work is grandfathered by waivers (M3 before M2 closed: D-161; M5 before M3 closed: D-112; M7 before M4, M5 closed: D-112; M8 before M7 closed: D-112); a new start without a waiver is a validation error. A waiver is a sequence flag, not a schedule risk.
@@ -111,7 +111,7 @@ Each cell is accepted / total weight (share). A dot means no work planned for th
 
 Task-level detail for every cell is in [STATUS_DETAIL.md](STATUS_DETAIL.md) (Plan tasks by milestone and repository).
 
-## Open work: M1 STUDIO
+## Open work: M1 STUDIO (Studio scope and capability contracts; no Studio code)
 
 M1 is the earliest milestone with open tasks: 32 of 40 weight accepted, 9 tasks (9 baselined, 0 approved plan rows), 7 credited. Each task needs to be baselined, completed and backed by CI evidence before it earns credit.
 
