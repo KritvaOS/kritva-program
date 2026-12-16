@@ -31,11 +31,11 @@ class QualificationTasklessFooter(unittest.TestCase):
         self.assertTrue(ccf.problems(message))
 
     def test_fix_security_with_registered_task_footer_is_valid(self):
-        message = "fix(security): correct commit checker validation\\n\\nTask: SEC-123\\n"
+        message = "fix(security): correct commit checker validation\n\nTask: SEC-123\n"
         self.assertEqual([], ccf.problems(message))
 
     def test_fix_security_cannot_use_taskless_footer(self):
-        message = "fix(security): correct commit checker validation\\n\\nTasks: None (policy maintenance)\\n"
+        message = "fix(security): correct commit checker validation\n\nTasks: None (policy maintenance)\n"
         self.assertTrue(any("only for docs or chore" in p for p in ccf.problems(message)))
 
     def test_docs_none_remains_valid(self):
