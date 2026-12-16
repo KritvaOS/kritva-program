@@ -34,6 +34,16 @@ def phase_names(root):
     return [[a, b.strip()] for a, b in rows] if [a for a, _ in rows] == [f"P{i}" for i in range(9)] else []
 
 
+def plan_name(title):
+    """A plan title without a trailing qualifier: 'STUDIO (what it measures)' -> 'STUDIO'. The qualifier only explains the title."""
+    return re.sub(r"\s*\([^()]*\)$", "", title or "")
+
+
+def milestone_label(m):
+    """'P4 <plan title>' when the milestone records a plan title (D-186), else its phase ('P4 <frozen phase name>')."""
+    return f"{m['phase'].split(' ', 1)[0]} {m['plan_title']}" if m.get("plan_title") else m["phase"]
+
+
 def _progress_parts(c):
     m = re.match(r"(\d+(?:\.\d+)?)/(\d+(?:\.\d+)?) weight", c["progress"].get("basis", ""))
     return (float(m.group(1)), float(m.group(2))) if m else None
@@ -266,7 +276,7 @@ def plan_lines(c):
           + "they were not derived from a recorded capacity. P6 LAB & ROBOT is on HOLD and has no date. This plan adds no tasks, weights or credit and does not change accepted progress.", "",
           "| Milestone | Phase | Target | Schedule status | Closed |", "|---|---|---|---|---|"]
     for m in vp["milestones"]:
-        L.append(f"| {m['id']} | {m['phase']} | {m['target_date'] or 'NO DATE (HOLD)'} | {m['schedule_status']} | {'yes' if m['closed'] else 'no'} |")
+        L.append(f"| {m['id']} | {milestone_label(m)} | {m['target_date'] or 'NO DATE (HOLD)'} | {m['schedule_status']} | {'yes' if m['closed'] else 'no'} |")
     L += ["", f"Pending: {vp['pending_decisions']} decisions ({vp['blocking_decisions']} blocking) and {vp['pending_reviews']} reviews. "
           "See [PENDING_DECISIONS.md](../planning/PENDING_DECISIONS.md), [PENDING_REVIEWS.md](../planning/PENDING_REVIEWS.md), "
           "[V2_MILESTONE_PLAN.md](../planning/V2_MILESTONE_PLAN.md) and the PR approval sequence in [V2_REPO_PLAN.md](../planning/V2_REPO_PLAN.md).", ""]
@@ -424,7 +434,7 @@ def milestone_table_lines(c):
             L.append(f"| M6 | {rec or 'LAB & ROBOT'} | HOLD | n/a | HOLD | n/a | HOLD | HOLD (excluded) | n/a | n/a | n/a |")
             continue
         date = m.get("target_date") or "none"
-        if titles.get(k) and rec and titles[k] != rec:
+        if titles.get(k) and rec and plan_name(titles[k]) != rec:
             if m.get("plan_title") == titles[k] and m.get("plan_date_confirmation"):
                 scope_notes.append(m)  # title difference is recorded and the date is owner-confirmed for this scope
             else:
