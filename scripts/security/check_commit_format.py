@@ -26,19 +26,19 @@ from pathlib import Path
 
 TYPES = "feat|fix|docs|refactor|test|build|ci|chore|perf|revert|security"
 ID = r"[A-Z0-9]+(?:-[A-Z0-9]+)+"
-HEADER = re.compile(rf"^({TYPES})(\([a-z0-9][a-z0-9._/-]*\))?: \S.{{0,89}}$")
-SUFFIX = re.compile(rf"\s\[({ID})\]$")
+HEADER = re.compile(rf"^({TYPES})(\\([a-z0-9][a-z0-9._/-]*\\))?: \\S.{{0,89}}$")
+SUFFIX = re.compile(rf"\\s\\[({ID})\\]$")
 FOOTER = re.compile(rf"^Tasks?: ({ID}(?:, ?{ID})*)$")
-NONE = re.compile(r"^Tasks?: None \(\S.*\)$")
-TASKISH = re.compile(r"^\s*tasks?\s*:", re.IGNORECASE)
+NONE = re.compile(r"^Tasks?: None \\(\\S.*\\)$")
+TASKISH = re.compile(r"^\\s*tasks?\\s*:", re.IGNORECASE)
 TASK = FOOTER  # kept for callers that match a single footer line
 NONE_TYPES = ("docs", "chore")
 QUALIFICATION_NONE_FOOTER = "Tasks: None (qualification follow-up (no registered task))"
-SESSION = (re.compile(r"^\s*claude-session\s*:", re.IGNORECASE | re.MULTILINE), re.compile(r"claude\.ai/code/session", re.IGNORECASE))
+SESSION = (re.compile(r"^\\s*claude-session\\s*:", re.IGNORECASE | re.MULTILINE), re.compile(r"claude\\.ai/code/session", re.IGNORECASE))
 
 
 def _footer_lines(message):
-    return [ln for ln in message.rstrip("\n").split("\n")[1:] if TASKISH.match(ln)]
+    return [ln for ln in message.rstrip("\\n").split("\\n")[1:] if TASKISH.match(ln)]
 
 
 def task_ids(message):
@@ -55,7 +55,7 @@ def declares_none(message):
 
 
 def problems(message, registry=None):
-    lines = message.rstrip("\n").split("\n")
+    lines = message.rstrip("\\n").split("\\n")
     if lines and lines[0].startswith("Merge "):
         return []
     out = []
@@ -69,7 +69,7 @@ def problems(message, registry=None):
     if bad:
         out.append(f"malformed Task footer: {bad[0]!r}")
     if not footers:
-        out.append("missing Task: footer (use 'Tasks: None (reason)' on docs/chore commits, or the exact qualification evidence-only exception)")
+        out.append("missing Task: footer (use 'Tasks: None (reason)' on docs or chore commits, or the exact qualification evidence-only exception)")
     if len(footers) > 1:
         out.append("more than one Task: footer")
     ids = task_ids(message)
@@ -81,7 +81,7 @@ def problems(message, registry=None):
             and footers[0] == QUALIFICATION_NONE_FOOTER
         )
         if (not mt or mt.group(1) not in NONE_TYPES) and not qualification_exception:
-            out.append("'Tasks: None' is only for docs/chore commits or the exact test(qualification) evidence-only exception")
+            out.append("'Tasks: None' is only for docs or chore commits (or the exact test(qualification) evidence-only exception)")
         if sfx:
             out.append("a subject [TASK-ID] cannot go with 'Tasks: None'")
     if sfx and ids and sfx.group(1) not in ids:
@@ -109,7 +109,7 @@ def commits(rev_range):
     if r.returncode:
         print(r.stderr, file=sys.stderr)
         sys.exit(2)
-    return [tuple(c.lstrip("\n").split("\x00", 1)) for c in r.stdout.split("\x01") if c.strip()]
+    return [tuple(c.lstrip("\\n").split("\\x00", 1)) for c in r.stdout.split("\\x01") if c.strip()]
 
 
 def main(argv=None):
