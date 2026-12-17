@@ -384,6 +384,19 @@ def totals(c):
             "tacc": fta + bta, "ttot": ft + bt + s["rows"]}
 
 
+def later_commit_sentence(c, lead=""):
+    """One sentence counting credited tasks by the commit their CI evidence tested (KCI-PROG-07). The relation is
+    computed per task in consolidate_status.evidence_commit from the tested and task commits, not from the class."""
+    credited = [t for t in c.get("tasks") or [] if t.get("credit")]
+    later = sum(1 for t in credited if t.get("evidence_commit") == "LATER_COMMIT")
+    own = sum(1 for t in credited if t.get("evidence_commit") == "TASK_COMMIT")
+    unknown = len(credited) - later - own
+    return (f"{lead}{later} of {len(credited)} credited task(s) rest on later-commit evidence (a CI run on a later commit "
+            f"than the task's own, which it was accepted as of; that run did not test the task's own commit); {own} on a "
+            f"run on the task's own commit; {unknown} with no task commit recorded. Commit IDs are compared, not their "
+            "order; the commits are listed per task in STATUS_DETAIL.md (Tasks).")
+
+
 def headline_lines(c):
     t = totals(c)
     L = ["## Program progress at a glance", ""]
@@ -401,7 +414,8 @@ def headline_lines(c):
           f"| **Total** | **{t['acc']} / {t['tot']}** | **{t['tacc']} / {t['ttot']}** | **{_share(t['acc'], t['tot'])}** |", "",
           "Moving approved-plan tasks into the baseline later changes which row they sit in, not the total or the percentage. "
           "Credit comes only from baselined tasks with an approval, a completed task and CI evidence. Plan weights are estimates. "
-          "Physical validation (V2-M6) is on HOLD and excluded; mechanical, actuator, enterprise and raas work are outside this view.", ""]
+          "Physical validation (V2-M6) is on HOLD and excluded; mechanical, actuator, enterprise and raas work are outside this view.", "",
+          "Evidence commit: " + later_commit_sentence(c), ""]
     return L
 
 

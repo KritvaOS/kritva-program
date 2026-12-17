@@ -15,7 +15,8 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 - Release readiness: NOT_READY (open release gates: none; uncredited tasks: 3)
 - Schedule: NOT TRACKED here. Effort and capability are owner estimates in their own section, separate from progress
 - Evidence classes of credited tasks: MILESTONE 44, OWN 22, RERUN 1
-- Evidence qualification: MILESTONE-class tasks were validated by a CI run on a LATER commit ("accepted as of" that commit), not by a run on the task's own commit; the tested commit is shown per task. UNSPECIFIED means the evidence class is not recorded. Open safety gates keep gated tasks at zero credit and release readiness NOT_READY. Credit reflects approval and CI evidence, not physical validation or safety sign-off.
+- Later-commit evidence: 44 of 67 credited task(s) rest on later-commit evidence (a CI run on a later commit than the task's own, which it was accepted as of; that run did not test the task's own commit); 23 on a run on the task's own commit; 0 with no task commit recorded. Commit IDs are compared, not their order; the commits are listed per task in STATUS_DETAIL.md (Tasks).
+- Evidence qualification: MILESTONE-class evidence is a milestone-level CI run that the task was "accepted as of"; it is usually on a later commit than the task's own, but the class alone does not say so: the Tasks table marks each task whose tested commit differs from its task commit as LATER COMMIT, whatever its class. UNSPECIFIED means the evidence class is not recorded. Open safety gates keep gated tasks at zero credit and release readiness NOT_READY. Credit reflects approval and CI evidence, not physical validation or safety sign-off.
 
 ## Program phase status (manual; separate scope from the engineering baseline)
 
@@ -205,76 +206,76 @@ Rows: PRE_V2 5, V2_REPO 51.
 
 ## Tasks
 
-| Task | Workstream | Weight | Execution | Acceptance | Credit | Evidence (class, tested commit, task commit, run) | Run checked | Why |
+| Task | Workstream | Weight | Execution | Acceptance | Credit | Evidence (class, commit relation: tested commit (task commit), run) | Run checked | Why |
 |---|---|---|---|---|---|---|---|---|
-| I2-001 | COMMUNITY | 4 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task 150d211), run 38158709895 | yes | weight 4 x approval A848 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I2-002 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task e2851fd), run 38158709895 | yes | weight 3 x approval A849 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I2-003 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task ae0de75), run 38158709895 | yes | weight 3 x approval A850 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I2-004 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task bfa2b29), run 38158709895 | yes | weight 3 x approval A851 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I2-005 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task e8ad793), run 38158709895 | yes | weight 3 x approval A852 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I2-006 | COMMUNITY | 2 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task 69521ef), run 38158709895 | yes | weight 2 x approval A853 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I3-001 | COMMUNITY | 4 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task 39780cc), run 38158709895 | yes | weight 4 x approval A854 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I3-002 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task a7e08e5), run 38158709895 | yes | weight 3 x approval A855 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I3-003 | COMMUNITY | 4 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task 97ab518), run 38158709895 | yes | weight 4 x approval A856 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I3-004 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task f980675), run 38158709895 | yes | weight 3 x approval A857 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I3-005 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task cd1a35c), run 38158709895 | yes | weight 3 x approval A858 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I3-006 | COMMUNITY | 4 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task 46b91fa), run 38158709895 | yes | weight 4 x approval A859 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I3-007 | COMMUNITY | 2 | COMPLETE | PASS | yes | MILESTONE: 8256ba3 (task d8cd315), run 38158709895 | yes | weight 2 x approval A860 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
-| I4-001 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: d2f8936 (task d2f8936), run 37253855540 | yes | weight 4 x approval A861 (PASS, APPROVED) on commit d2f8936 with PASS evidence |
-| I4-002 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: 52218f4 (task 52218f4), run 37256868535 | yes | weight 4 x approval A862 (PASS, APPROVED) on commit 52218f4 with PASS evidence |
-| I4-003 | COMMUNITY | 3 | COMPLETE | PASS | yes | OWN: c40fbb2 (task c40fbb2), run 37347653023 | yes | weight 3 x approval A863 (PASS, APPROVED) on commit c40fbb2 with PASS evidence |
-| I4-004 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: 3c535b6 (task 3c535b6), run 37405212290 | yes | weight 4 x approval A864 (PASS, APPROVED) on commit 3c535b6 with PASS evidence |
-| I4-005 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: a690520 (task a690520), run 37407633177 | yes | weight 4 x approval A865 (PASS, APPROVED) on commit a690520 with PASS evidence |
-| I4-006 | COMMUNITY | 5 | COMPLETE | PASS | yes | OWN: 94aa01d (task 94aa01d), run 37497496804 | yes | weight 5 x approval A866 (PASS, APPROVED) on commit 94aa01d with PASS evidence |
-| I4-007 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: cd51be8 (task cd51be8), run 37507901354 | yes | weight 4 x approval A867 (PASS, APPROVED) on commit cd51be8 with PASS evidence |
-| I4-008 | COMMUNITY | 2 | COMPLETE | PASS | yes | RERUN: 79f4daf (task 79f4daf), run 37561636952 | yes | weight 2 x approval A868 (PASS, APPROVED) on commit 79f4daf with PASS evidence |
-| KF-CORE-M0-001 | CORE | 5 | COMPLETE | PASS | yes | MILESTONE: 0b30a99 (task 71a82e9), run 42398261494 | yes | weight 5 x approval A893 (PASS, APPROVED) on commit 0b30a99 with PASS evidence |
-| KF-CORE-R10-001 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task 1dba571), run 37192914607 | yes | weight 3 x approval A869 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KF-CORE-R10-002 | CORE | 4 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task bbe10b6), run 37192914607 | yes | weight 4 x approval A870 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KF-CORE-R10-003 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task 559d75f), run 37192914607 | yes | weight 3 x approval A871 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KF-CORE-R10-004 | CORE | 4 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task a121c24), run 37192914607 | yes | weight 4 x approval A872 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KF-CORE-R10-005 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task 2882cd2), run 37192914607 | yes | weight 3 x approval A873 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KF-CORE-R10-006 | CORE | 4 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task b44b14b), run 37192914607 | yes | weight 4 x approval A874 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KF-CORE-R10-007 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task f212e46), run 37192914607 | yes | weight 3 x approval A875 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KF-CORE-R10-008 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task c0edf1f), run 37192914607 | yes | weight 3 x approval A876 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KF-CORE-R10-009 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE: 4acce3b (task af16847), run 37192914607 | yes | weight 3 x approval A877 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
-| KOS-MIND-001 | MIND | 5 | COMPLETE | PASS | yes | OWN: 8cc3329 (task 8cc3329), run 42219290884 | yes | weight 5 x approval A900 (PASS, APPROVED) on commit 8cc3329 with PASS evidence |
-| KOS-MIND-M0-001 | MIND | 3 | COMPLETE | PASS | yes | MILESTONE: 564c4e0 (task 564c4e0), run 42385456931 | yes | weight 3 x approval A890 (PASS, APPROVED) on commit 564c4e0 with PASS evidence |
-| KOS-MOTION-001 | MOTION | 5 | COMPLETE | PASS | yes | OWN: 3b9e12b (task 3b9e12b), run 41876610087 | yes | weight 5 x approval A878 (PASS, APPROVED) on commit 3b9e12b with PASS evidence |
-| KOS-MOTION-002 | MOTION | 5 | COMPLETE | PASS | yes | OWN: 77319b4 (task 77319b4), run 42252338614 | yes | weight 5 x approval A879 (PASS, APPROVED) on commit 77319b4 with PASS evidence |
-| KOS-MOTION-003 | MOTION | 8 | COMPLETE | PASS | yes | OWN: 1acb437 (task 1acb437), run 42605983509 | yes | weight 8 x approval A899 (PASS, APPROVED) on commit 1acb437 with PASS evidence |
-| KOS-MOTION-004 | MOTION | 7 | COMPLETE | PASS | yes | OWN: 6824bc8 (task 6824bc8), run 43742271912 | yes | weight 7 x approval A903 (PASS, APPROVED) on commit 6824bc8 with PASS evidence |
-| KOS-MOTION-005 | MOTION | 6 | COMPLETE | PASS | yes | OWN: 1d4f433 (task 1d4f433), run 43695411353 | yes | weight 6 x approval A902 (PASS, APPROVED) on commit 1d4f433 with PASS evidence |
-| KOS-MOTION-M0-001 | MOTION | 3 | COMPLETE | PASS | yes | MILESTONE: 44b733d (task 44b733d), run 42385668763 | yes | weight 3 x approval A891 (PASS, APPROVED) on commit 44b733d with PASS evidence |
-| KOS-SDK-001 | SDK | 4 | COMPLETE | PASS | yes | MILESTONE: 645f984 (task 6350403), run 45928403191 | yes | weight 4 x approval A904 (PASS, APPROVED) on commit 645f984 with PASS evidence |
-| KOS-SDK-002 | SDK | 8 | COMPLETE | PASS | yes | MILESTONE: 645f984 (task f6eb25b), run 45928403191 | yes | weight 8 x approval A905 (PASS, APPROVED) on commit 645f984 with PASS evidence |
-| KOS-SDK-003 | SDK | 6 | COMPLETE | PASS | yes | MILESTONE: 645f984 (task 77c00e1), run 45928403191 | yes | weight 6 x approval A906 (PASS, APPROVED) on commit 645f984 with PASS evidence |
-| KOS-SDK-005 | SDK | 5 | COMPLETE | PASS | yes | OWN: 3505859 (task 3505859), run 46100977556 | yes | weight 5 x approval A907 (PASS, APPROVED) on commit 3505859 with PASS evidence |
-| KOS-SENSE-001 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: e949b9f (task 2f332fc), run 40994325092 | yes | weight 5 x approval A880 (PASS, APPROVED) on commit e949b9f with PASS evidence |
-| KOS-SENSE-002 | SENSE | 4 | COMPLETE | PASS | yes | MILESTONE: e949b9f (task 3b2df51), run 40994325092 | yes | weight 4 x approval A881 (PASS, APPROVED) on commit e949b9f with PASS evidence |
-| KOS-SENSE-003 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: c92e841 (task 52963d6), run 41267842700 | yes | weight 5 x approval A882 (PASS, APPROVED) on commit c92e841 with PASS evidence |
-| KOS-SENSE-004 | SENSE | 4 | COMPLETE | PASS | yes | MILESTONE: 82b3174 (task b976ba3), run 41275942226 | yes | weight 4 x approval A883 (PASS, APPROVED) on commit 82b3174 with PASS evidence |
-| KOS-SENSE-005 | SENSE | 4 | COMPLETE | PASS | yes | MILESTONE: 0bee5ed (task 540c389), run 41278515695 | yes | weight 4 x approval A884 (PASS, APPROVED) on commit 0bee5ed with PASS evidence |
-| KOS-SENSE-006 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: 67590bc (task 536d3c9), run 41289421496 | yes | weight 5 x approval A885 (PASS, APPROVED) on commit 67590bc with PASS evidence |
-| KOS-SENSE-007 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: 5f1aa7a (task f068ecd), run 41292919590 | yes | weight 5 x approval A886 (PASS, APPROVED) on commit 5f1aa7a with PASS evidence |
-| KOS-SENSE-008 | SENSE | 6 | COMPLETE | PASS | yes | MILESTONE: a8dfb5a (task 80237dd), run 41298259048 | yes | weight 6 x approval A887 (PASS, APPROVED) on commit a8dfb5a with PASS evidence |
-| KOS-SENSE-009 | SENSE | 6 | COMPLETE | PASS | yes | MILESTONE: 55191ab (task 8e8fe8f), run 41761323273 | yes | weight 6 x approval A888 (PASS, APPROVED) on commit 55191ab with PASS evidence |
-| KOS-SENSE-010 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE: a072cee (task d775dd6), run 43139244187 | yes | weight 5 x approval A901 (PASS, APPROVED) on commit a072cee with PASS evidence |
-| KOS-SENSE-M0-001 | SENSE | 3 | COMPLETE | PASS | yes | MILESTONE: ddf9518 (task ddf9518), run 42329065787 | yes | weight 3 x approval A889 (PASS, APPROVED) on commit ddf9518 with PASS evidence |
-| KOS-SIM-001 | SIM | 3 | COMPLETE | PASS | yes | MILESTONE: 542ea53 (task fe18406), run 48219865424 | yes | weight 3 x approval A912 (PASS, APPROVED) on commit 542ea53 with PASS evidence |
-| KOS-SIM-002 | SIM | 5 | COMPLETE | PASS | yes | MILESTONE: 542ea53 (task f78a64b), run 48219865424 | yes | weight 5 x approval A913 (PASS, APPROVED) on commit 542ea53 with PASS evidence |
-| KOS-SIM-003 | SIM | 5 | COMPLETE | PASS | yes | MILESTONE: 542ea53 (task f78a64b), run 48219865424 | yes | weight 5 x approval A914 (PASS, APPROVED) on commit 542ea53 with PASS evidence |
-| KOS-SIM-004 | SIM | 5 | COMPLETE | PASS | yes | MILESTONE: 542ea53 (task 9ee0d18), run 48219865424 | yes | weight 5 x approval A915 (PASS, APPROVED) on commit 542ea53 with PASS evidence |
-| KOS-SKILL-001 | SKILL | 5 | COMPLETE | PASS | yes | OWN: 3d974a4 (task 3d974a4), run 48364583325 | yes | weight 5 x approval A911 (PASS, APPROVED) on commit 3d974a4 with PASS evidence |
-| KOS-SKILL-M0-001 | SKILL | 3 | COMPLETE | PASS | yes | MILESTONE: c171920 (task c171920), run 41598873743 | yes | weight 3 x approval A892 (PASS, APPROVED) on commit c171920 with PASS evidence |
-| KOS-STUDIO-001 | STUDIO | 4 | COMPLETE | PASS | yes | OWN: 9b38cf9 (task 9b38cf9), run 48123947490 | yes | weight 4 x approval A910 (PASS, APPROVED) on commit 9b38cf9 with PASS evidence |
+| I2-001 | COMMUNITY | 4 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 8256ba3 (task 150d211), run 38158709895 | yes | weight 4 x approval A848 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I2-002 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 8256ba3 (task e2851fd), run 38158709895 | yes | weight 3 x approval A849 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I2-003 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 8256ba3 (task ae0de75), run 38158709895 | yes | weight 3 x approval A850 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I2-004 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 8256ba3 (task bfa2b29), run 38158709895 | yes | weight 3 x approval A851 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I2-005 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 8256ba3 (task e8ad793), run 38158709895 | yes | weight 3 x approval A852 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I2-006 | COMMUNITY | 2 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 8256ba3 (task 69521ef), run 38158709895 | yes | weight 2 x approval A853 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I3-001 | COMMUNITY | 4 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 8256ba3 (task 39780cc), run 38158709895 | yes | weight 4 x approval A854 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I3-002 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 8256ba3 (task a7e08e5), run 38158709895 | yes | weight 3 x approval A855 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I3-003 | COMMUNITY | 4 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 8256ba3 (task 97ab518), run 38158709895 | yes | weight 4 x approval A856 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I3-004 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 8256ba3 (task f980675), run 38158709895 | yes | weight 3 x approval A857 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I3-005 | COMMUNITY | 3 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 8256ba3 (task cd1a35c), run 38158709895 | yes | weight 3 x approval A858 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I3-006 | COMMUNITY | 4 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 8256ba3 (task 46b91fa), run 38158709895 | yes | weight 4 x approval A859 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I3-007 | COMMUNITY | 2 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 8256ba3 (task d8cd315), run 38158709895 | yes | weight 2 x approval A860 (PASS, APPROVED) on commit 8256ba3 with PASS evidence |
+| I4-001 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN, task commit: d2f8936 (task d2f8936), run 37253855540 | yes | weight 4 x approval A861 (PASS, APPROVED) on commit d2f8936 with PASS evidence |
+| I4-002 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN, task commit: 52218f4 (task 52218f4), run 37256868535 | yes | weight 4 x approval A862 (PASS, APPROVED) on commit 52218f4 with PASS evidence |
+| I4-003 | COMMUNITY | 3 | COMPLETE | PASS | yes | OWN, task commit: c40fbb2 (task c40fbb2), run 37347653023 | yes | weight 3 x approval A863 (PASS, APPROVED) on commit c40fbb2 with PASS evidence |
+| I4-004 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN, task commit: 3c535b6 (task 3c535b6), run 37405212290 | yes | weight 4 x approval A864 (PASS, APPROVED) on commit 3c535b6 with PASS evidence |
+| I4-005 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN, task commit: a690520 (task a690520), run 37407633177 | yes | weight 4 x approval A865 (PASS, APPROVED) on commit a690520 with PASS evidence |
+| I4-006 | COMMUNITY | 5 | COMPLETE | PASS | yes | OWN, task commit: 94aa01d (task 94aa01d), run 37497496804 | yes | weight 5 x approval A866 (PASS, APPROVED) on commit 94aa01d with PASS evidence |
+| I4-007 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN, task commit: cd51be8 (task cd51be8), run 37507901354 | yes | weight 4 x approval A867 (PASS, APPROVED) on commit cd51be8 with PASS evidence |
+| I4-008 | COMMUNITY | 2 | COMPLETE | PASS | yes | RERUN, task commit: 79f4daf (task 79f4daf), run 37561636952 | yes | weight 2 x approval A868 (PASS, APPROVED) on commit 79f4daf with PASS evidence |
+| KF-CORE-M0-001 | CORE | 5 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 0b30a99 (task 71a82e9), run 42398261494 | yes | weight 5 x approval A893 (PASS, APPROVED) on commit 0b30a99 with PASS evidence |
+| KF-CORE-R10-001 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 4acce3b (task 1dba571), run 37192914607 | yes | weight 3 x approval A869 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KF-CORE-R10-002 | CORE | 4 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 4acce3b (task bbe10b6), run 37192914607 | yes | weight 4 x approval A870 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KF-CORE-R10-003 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 4acce3b (task 559d75f), run 37192914607 | yes | weight 3 x approval A871 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KF-CORE-R10-004 | CORE | 4 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 4acce3b (task a121c24), run 37192914607 | yes | weight 4 x approval A872 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KF-CORE-R10-005 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 4acce3b (task 2882cd2), run 37192914607 | yes | weight 3 x approval A873 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KF-CORE-R10-006 | CORE | 4 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 4acce3b (task b44b14b), run 37192914607 | yes | weight 4 x approval A874 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KF-CORE-R10-007 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 4acce3b (task f212e46), run 37192914607 | yes | weight 3 x approval A875 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KF-CORE-R10-008 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 4acce3b (task c0edf1f), run 37192914607 | yes | weight 3 x approval A876 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KF-CORE-R10-009 | CORE | 3 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 4acce3b (task af16847), run 37192914607 | yes | weight 3 x approval A877 (PASS, APPROVED) on commit 4acce3b with PASS evidence |
+| KOS-MIND-001 | MIND | 5 | COMPLETE | PASS | yes | OWN, task commit: 8cc3329 (task 8cc3329), run 42219290884 | yes | weight 5 x approval A900 (PASS, APPROVED) on commit 8cc3329 with PASS evidence |
+| KOS-MIND-M0-001 | MIND | 3 | COMPLETE | PASS | yes | MILESTONE, task commit: 564c4e0 (task 564c4e0), run 42385456931 | yes | weight 3 x approval A890 (PASS, APPROVED) on commit 564c4e0 with PASS evidence |
+| KOS-MOTION-001 | MOTION | 5 | COMPLETE | PASS | yes | OWN, task commit: 3b9e12b (task 3b9e12b), run 41876610087 | yes | weight 5 x approval A878 (PASS, APPROVED) on commit 3b9e12b with PASS evidence |
+| KOS-MOTION-002 | MOTION | 5 | COMPLETE | PASS | yes | OWN, task commit: 77319b4 (task 77319b4), run 42252338614 | yes | weight 5 x approval A879 (PASS, APPROVED) on commit 77319b4 with PASS evidence |
+| KOS-MOTION-003 | MOTION | 8 | COMPLETE | PASS | yes | OWN, task commit: 1acb437 (task 1acb437), run 42605983509 | yes | weight 8 x approval A899 (PASS, APPROVED) on commit 1acb437 with PASS evidence |
+| KOS-MOTION-004 | MOTION | 7 | COMPLETE | PASS | yes | OWN, task commit: 6824bc8 (task 6824bc8), run 43742271912 | yes | weight 7 x approval A903 (PASS, APPROVED) on commit 6824bc8 with PASS evidence |
+| KOS-MOTION-005 | MOTION | 6 | COMPLETE | PASS | yes | OWN, task commit: 1d4f433 (task 1d4f433), run 43695411353 | yes | weight 6 x approval A902 (PASS, APPROVED) on commit 1d4f433 with PASS evidence |
+| KOS-MOTION-M0-001 | MOTION | 3 | COMPLETE | PASS | yes | MILESTONE, task commit: 44b733d (task 44b733d), run 42385668763 | yes | weight 3 x approval A891 (PASS, APPROVED) on commit 44b733d with PASS evidence |
+| KOS-SDK-001 | SDK | 4 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 645f984 (task 6350403), run 45928403191 | yes | weight 4 x approval A904 (PASS, APPROVED) on commit 645f984 with PASS evidence |
+| KOS-SDK-002 | SDK | 8 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 645f984 (task f6eb25b), run 45928403191 | yes | weight 8 x approval A905 (PASS, APPROVED) on commit 645f984 with PASS evidence |
+| KOS-SDK-003 | SDK | 6 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 645f984 (task 77c00e1), run 45928403191 | yes | weight 6 x approval A906 (PASS, APPROVED) on commit 645f984 with PASS evidence |
+| KOS-SDK-005 | SDK | 5 | COMPLETE | PASS | yes | OWN, task commit: 3505859 (task 3505859), run 46100977556 | yes | weight 5 x approval A907 (PASS, APPROVED) on commit 3505859 with PASS evidence |
+| KOS-SENSE-001 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: e949b9f (task 2f332fc), run 40994325092 | yes | weight 5 x approval A880 (PASS, APPROVED) on commit e949b9f with PASS evidence |
+| KOS-SENSE-002 | SENSE | 4 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: e949b9f (task 3b2df51), run 40994325092 | yes | weight 4 x approval A881 (PASS, APPROVED) on commit e949b9f with PASS evidence |
+| KOS-SENSE-003 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: c92e841 (task 52963d6), run 41267842700 | yes | weight 5 x approval A882 (PASS, APPROVED) on commit c92e841 with PASS evidence |
+| KOS-SENSE-004 | SENSE | 4 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 82b3174 (task b976ba3), run 41275942226 | yes | weight 4 x approval A883 (PASS, APPROVED) on commit 82b3174 with PASS evidence |
+| KOS-SENSE-005 | SENSE | 4 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 0bee5ed (task 540c389), run 41278515695 | yes | weight 4 x approval A884 (PASS, APPROVED) on commit 0bee5ed with PASS evidence |
+| KOS-SENSE-006 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 67590bc (task 536d3c9), run 41289421496 | yes | weight 5 x approval A885 (PASS, APPROVED) on commit 67590bc with PASS evidence |
+| KOS-SENSE-007 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 5f1aa7a (task f068ecd), run 41292919590 | yes | weight 5 x approval A886 (PASS, APPROVED) on commit 5f1aa7a with PASS evidence |
+| KOS-SENSE-008 | SENSE | 6 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: a8dfb5a (task 80237dd), run 41298259048 | yes | weight 6 x approval A887 (PASS, APPROVED) on commit a8dfb5a with PASS evidence |
+| KOS-SENSE-009 | SENSE | 6 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 55191ab (task 8e8fe8f), run 41761323273 | yes | weight 6 x approval A888 (PASS, APPROVED) on commit 55191ab with PASS evidence |
+| KOS-SENSE-010 | SENSE | 5 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: a072cee (task d775dd6), run 43139244187 | yes | weight 5 x approval A901 (PASS, APPROVED) on commit a072cee with PASS evidence |
+| KOS-SENSE-M0-001 | SENSE | 3 | COMPLETE | PASS | yes | MILESTONE, task commit: ddf9518 (task ddf9518), run 42329065787 | yes | weight 3 x approval A889 (PASS, APPROVED) on commit ddf9518 with PASS evidence |
+| KOS-SIM-001 | SIM | 3 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 542ea53 (task fe18406), run 48219865424 | yes | weight 3 x approval A912 (PASS, APPROVED) on commit 542ea53 with PASS evidence |
+| KOS-SIM-002 | SIM | 5 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 542ea53 (task f78a64b), run 48219865424 | yes | weight 5 x approval A913 (PASS, APPROVED) on commit 542ea53 with PASS evidence |
+| KOS-SIM-003 | SIM | 5 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 542ea53 (task f78a64b), run 48219865424 | yes | weight 5 x approval A914 (PASS, APPROVED) on commit 542ea53 with PASS evidence |
+| KOS-SIM-004 | SIM | 5 | COMPLETE | PASS | yes | MILESTONE, LATER COMMIT: 542ea53 (task 9ee0d18), run 48219865424 | yes | weight 5 x approval A915 (PASS, APPROVED) on commit 542ea53 with PASS evidence |
+| KOS-SKILL-001 | SKILL | 5 | COMPLETE | PASS | yes | OWN, task commit: 3d974a4 (task 3d974a4), run 48364583325 | yes | weight 5 x approval A911 (PASS, APPROVED) on commit 3d974a4 with PASS evidence |
+| KOS-SKILL-M0-001 | SKILL | 3 | COMPLETE | PASS | yes | MILESTONE, task commit: c171920 (task c171920), run 41598873743 | yes | weight 3 x approval A892 (PASS, APPROVED) on commit c171920 with PASS evidence |
+| KOS-STUDIO-001 | STUDIO | 4 | COMPLETE | PASS | yes | OWN, task commit: 9b38cf9 (task 9b38cf9), run 48123947490 | yes | weight 4 x approval A910 (PASS, APPROVED) on commit 9b38cf9 with PASS evidence |
 | KRP-ENG-001 | CI_DEV_INFRA | 3 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
-| KRP-ENG-002 | CI_DEV_INFRA | 5 | COMPLETE | PASS | yes | OWN: de8264f (task 82a6b93), run 46344219194 | yes | weight 5 x approval A908 (PASS, APPROVED) on commit de8264f with PASS evidence |
-| KRP-M0-001 | CI_DEV_INFRA | 5 | COMPLETE | PASS | yes | OWN: f4ec001 (task f4ec001), run 42461232903 | yes | weight 5 x approval A894 (PASS, APPROVED) on commit f4ec001 with PASS evidence |
-| KRP-M0-002 | CI_DEV_INFRA | 4 | COMPLETE | PASS | yes | OWN: f4ec001 (task dc24f6a), run 42461232903 | yes | weight 4 x approval A895 (PASS, APPROVED) on commit f4ec001 with PASS evidence |
-| KRP-M0-003 | CI_DEV_INFRA | 3 | COMPLETE | PASS | yes | OWN: f4ec001 (task dc24f6a), run 42461232903 | yes | weight 3 x approval A896 (PASS, APPROVED) on commit f4ec001 with PASS evidence |
-| KRP-M0-004 | CI_DEV_INFRA | 3 | COMPLETE | PASS | yes | OWN: f4ec001 (task 9d0231d), run 42461232736 | yes | weight 3 x approval A897 (PASS, APPROVED) on commit f4ec001 with PASS evidence |
-| PROPOSED-NEW-COMMUNITY-002 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN: 31044d1 (task 31044d1), run 48120927286 | yes | weight 4 x approval A909 (PASS, APPROVED) on commit 31044d1 with PASS evidence |
+| KRP-ENG-002 | CI_DEV_INFRA | 5 | COMPLETE | PASS | yes | OWN, LATER COMMIT: de8264f (task 82a6b93), run 46344219194 | yes | weight 5 x approval A908 (PASS, APPROVED) on commit de8264f with PASS evidence |
+| KRP-M0-001 | CI_DEV_INFRA | 5 | COMPLETE | PASS | yes | OWN, task commit: f4ec001 (task f4ec001), run 42461232903 | yes | weight 5 x approval A894 (PASS, APPROVED) on commit f4ec001 with PASS evidence |
+| KRP-M0-002 | CI_DEV_INFRA | 4 | COMPLETE | PASS | yes | OWN, LATER COMMIT: f4ec001 (task dc24f6a), run 42461232903 | yes | weight 4 x approval A895 (PASS, APPROVED) on commit f4ec001 with PASS evidence |
+| KRP-M0-003 | CI_DEV_INFRA | 3 | COMPLETE | PASS | yes | OWN, LATER COMMIT: f4ec001 (task dc24f6a), run 42461232903 | yes | weight 3 x approval A896 (PASS, APPROVED) on commit f4ec001 with PASS evidence |
+| KRP-M0-004 | CI_DEV_INFRA | 3 | COMPLETE | PASS | yes | OWN, LATER COMMIT: f4ec001 (task 9d0231d), run 42461232736 | yes | weight 3 x approval A897 (PASS, APPROVED) on commit f4ec001 with PASS evidence |
+| PROPOSED-NEW-COMMUNITY-002 | COMMUNITY | 4 | COMPLETE | PASS | yes | OWN, task commit: 31044d1 (task 31044d1), run 48120927286 | yes | weight 4 x approval A909 (PASS, APPROVED) on commit 31044d1 with PASS evidence |
 | PROPOSED-NEW-COMMUNITY-018-01 | COMMUNITY | 4 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
 | PROPOSED-NEW-COMMUNITY-018-02 | COMMUNITY | 4 | - | NOT_RUN | no | - | - | no current report from the owning workstream |
 

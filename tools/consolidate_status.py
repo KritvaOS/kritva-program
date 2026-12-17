@@ -585,6 +585,21 @@ def has_commit_bound_evidence(t):
     return any(ev.get("commit") for ev in t["evidence"])
 
 
+def evidence_commit(tested, task):
+    """Which commit the CI evidence tested, compared with the task's own commit (KCI-PROG-07): TASK_COMMIT when they
+    are the same commit (an abbreviated ID of at least 7 characters matches its full ID), LATER_COMMIT when they differ
+    (the task was accepted as of a later commit, so the run did not test the task's own commit), NOT_RECORDED when
+    the task commit is unknown. Commit IDs are compared; their order is not checked here."""
+    if not tested:
+        return None
+    if not task:
+        return "NOT_RECORDED"
+    a, b = tested.lower(), task.lower()
+    if a == b or (min(len(a), len(b)) >= 7 and (a.startswith(b) or b.startswith(a))):
+        return "TASK_COMMIT"
+    return "LATER_COMMIT"
+
+
 def compute(base, reports, effective, reg, vr=None, require_vr=False, emap=None):
     """Per-task rows and accepted progress. Every row says WHY it has or lacks credit."""
     tasks, warnings = [], []
@@ -598,7 +613,7 @@ def compute(base, reports, effective, reg, vr=None, require_vr=False, emap=None)
                "phase": bt.get("phase"), "weight": bt.get("weight"), "execution": None, "git_sync": None,
                "readiness": None, "acceptance": "NOT_RUN", "evidence_verified": False, "credit": False,
                "blocked_by": gates_for(bt, gates), "credit_reason": "", "evidence_class": None,
-               "tested_commit": None, "task_commit": None, "evidence_run": None, "run_verified": None,
+               "tested_commit": None, "task_commit": None, "evidence_commit": None, "evidence_run": None, "run_verified": None,
                "evidence_state": "NO_REPORT", "reported_evidence": None}
         st = task_state.get(bt["id"])
         ap = effective.get(bt["id"])
@@ -642,6 +657,7 @@ def compute(base, reports, effective, reg, vr=None, require_vr=False, emap=None)
                         row["evidence_class"], row["task_commit"] = m["mode"], m.get("task_commit")
                     else:
                         row["evidence_class"] = "UNSPECIFIED"
+                    row["evidence_commit"] = evidence_commit(row["tested_commit"], row["task_commit"])
             if not base.get("baseline_approved"):
                 reason = "baseline is a DRAFT (not approved by an authorized approver)"
             elif bt.get("weight") is None:
@@ -833,10 +849,12 @@ def evidence_lines(c):
             cls[t["evidence_class"] or "UNSPECIFIED"] = cls.get(t["evidence_class"] or "UNSPECIFIED", 0) + 1
     if not cls:
         return []
-    out = ["- Evidence classes of credited tasks: " + ", ".join(f"{k} {v}" for k, v in sorted(cls.items()))]
+    out = ["- Evidence classes of credited tasks: " + ", ".join(f"{k} {v}" for k, v in sorted(cls.items())),
+           "- " + dashboard.later_commit_sentence(c, "Later-commit evidence: ")]
     if cls.get("MILESTONE") or cls.get("UNSPECIFIED"):
-        out.append("- Evidence qualification: MILESTONE-class tasks were validated by a CI run on a LATER commit "
-                   "(\"accepted as of\" that commit), not by a run on the task's own commit; the tested commit is shown per task. "
+        out.append("- Evidence qualification: MILESTONE-class evidence is a milestone-level CI run that the task was \"accepted as of\"; "
+                   "it is usually on a later commit than the task's own, but the class alone does not say so: the Tasks table marks "
+                   "each task whose tested commit differs from its task commit as LATER COMMIT, whatever its class. "
                    "UNSPECIFIED means the evidence class is not recorded. Open safety gates keep gated tasks at zero credit "
                    "and release readiness NOT_READY. Credit reflects approval and CI evidence, not physical validation or safety sign-off.")
     return out
@@ -1009,12 +1027,15 @@ def render(c):
     L += alignment_lines(c)
     L += ["", "## Tasks", ""]
     if c["tasks"]:
-        L += ["| Task | Workstream | Weight | Execution | Acceptance | Credit | Evidence (class, tested commit, task commit, run) | Run checked | Why |",
+        L += ["| Task | Workstream | Weight | Execution | Acceptance | Credit | Evidence (class, commit relation: tested commit (task commit), run) | Run checked | Why |",
               "|---|---|---|---|---|---|---|---|---|"]
         for t in c["tasks"]:
             re_ = t["reported_evidence"]
             if t["tested_commit"]:
-                ev = (f"{t['evidence_class']}: {t['tested_commit'][:7]} (task {t['task_commit'][:7] if t['task_commit'] else '-'}), run {t['evidence_run'] or '-'}")
+                rel = {"TASK_COMMIT": "task commit", "LATER_COMMIT": "LATER COMMIT", "NOT_RECORDED": "task commit not recorded"}.get(
+                    t.get("evidence_commit"), "-")
+                ev = (f"{t['evidence_class']}, {rel}: {t['tested_commit'][:7]} (task {t['task_commit'][:7] if t['task_commit'] else '-'}), "
+                      f"run {t['evidence_run'] or '-'}")
                 chk = {True: "yes", False: "NO", None: "-"}[t["run_verified"]]
             elif re_:
                 ev = (f"REPORTED, not approved: {re_['class'] or 'class not recorded'} {re_['commit'][:7]}"
