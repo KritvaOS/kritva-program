@@ -1,0 +1,25 @@
+{
+  "_note": "Copies that differ from their kritva-program template and declare no local variant. Listed copies are reported, not failed; any other drift fails. Shrink this list; add to it only in a pull request that changes a template on purpose. See tools/repo-templates/README.md.",
+  "known": [
+    {"repo": "kritva-core", "path": "scripts/progress_report.py", "tool": "progress_report.py"},
+    {"repo": "kritva-core", "path": "scripts/security/check_commit_format.py", "tool": "check_commit_format.py"},
+    {"repo": "kritva-core", "path": "scripts/security/check_commit_messages.py", "tool": "check_commit_messages.py"},
+    {"repo": "kritva-mind", "path": "scripts/progress_report.py", "tool": "progress_report.py"},
+    {"repo": "kritva-mind", "path": "scripts/security/check_commit_format.py", "tool": "check_commit_format.py"},
+    {"repo": "kritva-motion", "path": "scripts/progress_report.py", "tool": "progress_report.py"},
+    {"repo": "kritva-motion", "path": "scripts/security/check_commit_format.py", "tool": "check_commit_format.py"},
+    {"repo": "kritva-sdk", "path": "scripts/progress_report.py", "tool": "progress_report.py"},
+    {"repo": "kritva-sdk", "path": "scripts/security/check_commit_format.py", "tool": "check_commit_format.py"},
+    {"repo": "kritva-sense", "path": "scripts/progress_report.py", "tool": "progress_report.py"},
+    {"repo": "kritva-sense", "path": "scripts/security/check_commit_format.py", "tool": "check_commit_format.py"},
+    {"repo": "kritva-sim", "path": "scripts/progress_report.py", "tool": "progress_report.py"},
+    {"repo": "kritva-skill", "path": "scripts/progress_report.py", "tool": "progress_report.py"},
+    {"repo": "kritva-skill", "path": "scripts/security/check_commit_format.py", "tool": "check_commit_format.py"},
+    {"repo": "kritva-standard", "path": "scripts/security/check_commit_format.py", "tool": "check_commit_format.py"},
+    {"repo": "kritva-studio", "path": "scripts/security/check_commit_format.py", "tool": "check_commit_format.py"},
+    {"repo": "kritvaos-community", "path": "scripts/progress_report.py", "tool": "progress_report.py"},
+    {"repo": "kritvaos-community", "path": "scripts/security/check_commit_format.py", "tool": "check_commit_format.py"},
+    {"repo": "kritvaos-community", "path": "scripts/security/check_commit_messages.py", "tool": "check_commit_messages.py"},
+    {"repo": "kritvaos-community", "path": "scripts/security/check_conflict_markers.py", "tool": "check_conflict_markers.py"}
+  ]
+}
