@@ -213,6 +213,7 @@ make merge REPO=kritva-sense PR=7                                    # merge a P
 | README standard | `make readme_check` (the workflow runs the checker's tests and the same check) | yes (`readme-check`; not a required check yet, D-067) |
 | Commit text | `python3 scripts/security/check_commit_messages.py` and `check_commit_format.py` | yes (`commit-message-check`) |
 | No merge-conflict markers in changed files | `make conflict-markers` (runs `scripts/security/check_conflict_markers.py`) | yes (`commit-message-check`) |
+| Every workflow and template `uses:` pinned to a full commit SHA with a version comment | `python3 scripts/security/check_action_pins.py .github tools/ci-templates tools/repo-templates` | yes (`commit-message-check`) |
 | Secrets | `secret-scan` workflow | yes |
 | Known advisories and unpinned installs in the public repositories | `python3 scripts/supply_chain/supply_chain_audit.py` (needs pip-audit and npm) | yes (`supply-chain-audit`, weekly and manual; report only, not a required check) |
 

@@ -130,9 +130,11 @@ conflict-markers: ## Check the files changed since PREFLIGHT_BASE for merge-conf
 	@git rev-parse --verify --quiet "$(PREFLIGHT_BASE)^{commit}" >/dev/null || { echo "[conflict-markers] $(PREFLIGHT_BASE) not found. Run: git fetch origin"; exit 2; }
 	@git diff --name-only --diff-filter=AMR -z "$(PREFLIGHT_BASE)...HEAD" | xargs -0 -r python3 scripts/security/check_conflict_markers.py
 
-commit-tests: ## Run the commit-message and conflict-marker checker tests (same as the commit-message-check workflow)
+commit-tests: ## Run the commit-message, conflict-marker and action-pin checker tests and the action-pin check (same as the commit-message-check workflow)
 	@python3 -m unittest discover -s tests/commit_message_check
 	@python3 scripts/security/test_check_conflict_markers.py
+	@python3 scripts/security/test_check_action_pins.py
+	@python3 scripts/security/check_action_pins.py .github tools/ci-templates tools/repo-templates
 
 inventory-check: ## Check the planning inventory (same as the status workflow)
 	@python3 tools/check_planning_inventory.py .
