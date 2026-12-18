@@ -1,0 +1,57 @@
+# supply-chain-audit.yml: weekly report of known advisories and unpinned installs across the public KritvaOS repositories
+# Audit finding KCI-X-16 (AUD-2026-12-14-full). Report only: it opens no issue, pushes nothing and needs no secret.
+# The audit job runs pip-audit and npm audit on each public repository (cloned anonymously) and lists tag-pinned
+# actions and unhashed pip installs in the job summary. It fails when a known advisory is found (exit 1) or a check
+# could not run (exit 2). The private repositories are reported as not checked until a read-only token is configured.
+# On a pull request that changes this workflow or the script, only the self-test job runs.
+
+name: supply-chain-audit
+
+on:
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - ".github/workflows/supply-chain-audit.yml"
+      - "scripts/supply_chain/**"
+
+permissions:
+  contents: read
+
+jobs:
+  self-test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+      - name: Install pip-audit (hash-pinned)
+        run: python3 -m pip install --require-hashes --no-deps -r scripts/supply_chain/requirements-audit.txt
+      - name: Check the pip-audit install
+        run: python3 -m pip_audit --version && python3 -m pip check
+      - name: Test the audit script
+        run: python3 scripts/supply_chain/test_supply_chain_audit.py -v
+
+  audit:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+      - name: Install pip-audit (hash-pinned)
+        run: python3 -m pip install --require-hashes --no-deps -r scripts/supply_chain/requirements-audit.txt
+      - name: Test the audit script
+        run: python3 scripts/supply_chain/test_supply_chain_audit.py
+      - name: Audit the public repositories
+        run: python3 scripts/supply_chain/supply_chain_audit.py --summary "$GITHUB_STEP_SUMMARY"
