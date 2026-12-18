@@ -1,0 +1,41 @@
+# template-drift.yml: check that each downstream copy of a shared tool equals its kritva-program template
+# Audit finding KCI-X-23 (AUD-2026-12-14-full). See tools/repo-templates/README.md.
+# A copy passes when it is byte-identical to the template or declares itself a local variant. Copies listed in
+# scripts/template_drift/known_drift.json (drift that existed when the check was added) are reported, not failed;
+# new drift fails. Public repositories are read anonymously; private ones are reported as not checked.
+# Not a required check. It reads other repositories only and changes nothing.
+
+name: template-drift
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/template-drift.yml"
+      - "scripts/template_drift/**"
+      - "scripts/pipeline/pr_gate.py"
+      - "scripts/security/check_commit_format.py"
+      - "scripts/security/check_commit_messages.py"
+      - "scripts/security/check_conflict_markers.py"
+      - "tools/repo-templates/**"
+  schedule:
+    - cron: "41 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  template-drift:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+      - name: Test the drift check
+        run: python3 scripts/template_drift/test_check_template_drift.py -v
+      - name: Compare downstream copies with the templates
+        run: python3 scripts/template_drift/check_template_drift.py --summary "$GITHUB_STEP_SUMMARY"

@@ -122,8 +122,9 @@ Planning is not acceptance. Proposed milestones, newly drafted tasks, finished i
 | [scripts/security/](scripts/security/) | Commit-message check used by CI; commit-format checker | INPUT | yes, with tests |
 | [scripts/pipeline/](scripts/pipeline/) | `ship-prs.sh`, `manifest.py`, `pr_gate.py` (report-only PR gate, D-045), `pr_check.py` (D-046) | INPUT | yes, with tests |
 | [scripts/docs/](scripts/docs/) | `check_readme.py`, the README standard check | INPUT | yes, with tests |
+| [scripts/template_drift/](scripts/template_drift/) | `check_template_drift.py`: each downstream copy of a shared tool equals its template here or declares a local variant ([tools/repo-templates/README.md](tools/repo-templates/README.md)) | INPUT | yes, with tests |
 | [tests/](tests/) | Unit tests for the tools | EVIDENCE | extend with changes |
-| [.github/](.github/) | Workflows (`commit-message-check`, `pr-acceptance-gate`, `readme-check`, `secret-scan`, `status`, `tag-policy-check`, `unit-tests`), PR template, PR gate config `kritva-gate.json` and CODEOWNERS | AUTHORITATIVE | owner review |
+| [.github/](.github/) | Workflows (`commit-message-check`, `pr-acceptance-gate`, `readme-check`, `secret-scan`, `status`, `tag-policy-check`, `template-drift`, `unit-tests`), PR template, PR gate config `kritva-gate.json` and CODEOWNERS | AUTHORITATIVE | owner review |
 
 ## 7. Program-of-Record Documents
 
@@ -213,6 +214,7 @@ make merge REPO=kritva-sense PR=7                                    # merge a P
 | Commit text | `python3 scripts/security/check_commit_messages.py` and `check_commit_format.py` | yes (`commit-message-check`) |
 | No merge-conflict markers in changed files | `make conflict-markers` (runs `scripts/security/check_conflict_markers.py`) | yes (`commit-message-check`) |
 | Secrets | `secret-scan` workflow | yes |
+| Downstream copies of shared tools match their templates | `python3 scripts/template_drift/check_template_drift.py` | yes (`template-drift`, on template changes, weekly and manual; known drift is reported, new drift fails; not a required check) |
 
 Regression tests live in [tests/](tests/); a defect fixed in a tool gets a test there. This repository has no hardware, so there is no hardware validation. A check that is not run in CI is listed as such.
 
