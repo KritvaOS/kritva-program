@@ -1,241 +1,91 @@
 {
   "_note": "Shared tools whose template lives in kritva-program, and the downstream copies the template drift check compares (audit finding KCI-X-23). This lists where copies are; it is not a pin manifest (the pin manifest home is Owner decision Q-OD-04). See tools/repo-templates/README.md.",
   "marker": "kritva-template: local-variant",
-  "private_repos": [
-    "kritva-enterprise-program",
-    "kritva-raas"
-  ],
+  "private_repos": ["kritva-enterprise-program", "kritva-raas"],
   "tools": [
     {
       "name": "pr_gate.py",
       "template": "scripts/pipeline/pr_gate.py",
       "copies": [
-        {
-          "repo": "kritva-mind",
-          "path": "scripts/pipeline/pr_gate.py"
-        },
-        {
-          "repo": "kritva-motion",
-          "path": "scripts/pipeline/pr_gate.py"
-        },
-        {
-          "repo": "kritva-sdk",
-          "path": "scripts/pipeline/pr_gate.py"
-        },
-        {
-          "repo": "kritva-sense",
-          "path": "scripts/pipeline/pr_gate.py"
-        },
-        {
-          "repo": "kritva-skill",
-          "path": "scripts/pipeline/pr_gate.py"
-        }
+        {"repo": "kritva-mind", "path": "scripts/pipeline/pr_gate.py"},
+        {"repo": "kritva-motion", "path": "scripts/pipeline/pr_gate.py"},
+        {"repo": "kritva-sdk", "path": "scripts/pipeline/pr_gate.py"},
+        {"repo": "kritva-sense", "path": "scripts/pipeline/pr_gate.py"},
+        {"repo": "kritva-skill", "path": "scripts/pipeline/pr_gate.py"}
       ]
     },
     {
       "name": "progress_report.py",
       "template": "tools/repo-templates/progress_report.py",
       "copies": [
-        {
-          "repo": "kritva-core",
-          "path": "scripts/progress_report.py"
-        },
-        {
-          "repo": "kritvaos-community",
-          "path": "scripts/progress_report.py"
-        },
-        {
-          "repo": "kritva-sense",
-          "path": "scripts/progress_report.py"
-        },
-        {
-          "repo": "kritva-motion",
-          "path": "scripts/progress_report.py"
-        },
-        {
-          "repo": "kritva-mind",
-          "path": "scripts/progress_report.py"
-        },
-        {
-          "repo": "kritva-skill",
-          "path": "scripts/progress_report.py"
-        },
-        {
-          "repo": "kritva-sdk",
-          "path": "scripts/progress_report.py"
-        },
-        {
-          "repo": "kritva-sim",
-          "path": "scripts/progress_report.py"
-        }
+        {"repo": "kritva-core", "path": "scripts/progress_report.py"},
+        {"repo": "kritvaos-community", "path": "scripts/progress_report.py"},
+        {"repo": "kritva-sense", "path": "scripts/progress_report.py"},
+        {"repo": "kritva-motion", "path": "scripts/progress_report.py"},
+        {"repo": "kritva-mind", "path": "scripts/progress_report.py"},
+        {"repo": "kritva-skill", "path": "scripts/progress_report.py"},
+        {"repo": "kritva-sdk", "path": "scripts/progress_report.py"},
+        {"repo": "kritva-sim", "path": "scripts/progress_report.py"}
       ]
     },
     {
       "name": "progress-check.yml",
       "template": "tools/repo-templates/progress-check.yml",
       "copies": [
-        {
-          "repo": "kritva-core",
-          "path": ".github/workflows/progress-check.yml"
-        },
-        {
-          "repo": "kritvaos-community",
-          "path": ".github/workflows/progress-check.yml"
-        },
-        {
-          "repo": "kritva-sense",
-          "path": ".github/workflows/progress-check.yml"
-        },
-        {
-          "repo": "kritva-motion",
-          "path": ".github/workflows/progress-check.yml"
-        },
-        {
-          "repo": "kritva-mind",
-          "path": ".github/workflows/progress-check.yml"
-        },
-        {
-          "repo": "kritva-skill",
-          "path": ".github/workflows/progress-check.yml"
-        },
-        {
-          "repo": "kritva-sdk",
-          "path": ".github/workflows/progress-check.yml"
-        },
-        {
-          "repo": "kritva-sim",
-          "path": ".github/workflows/progress-check.yml"
-        }
+        {"repo": "kritva-core", "path": ".github/workflows/progress-check.yml"},
+        {"repo": "kritvaos-community", "path": ".github/workflows/progress-check.yml"},
+        {"repo": "kritva-sense", "path": ".github/workflows/progress-check.yml"},
+        {"repo": "kritva-motion", "path": ".github/workflows/progress-check.yml"},
+        {"repo": "kritva-mind", "path": ".github/workflows/progress-check.yml"},
+        {"repo": "kritva-skill", "path": ".github/workflows/progress-check.yml"},
+        {"repo": "kritva-sdk", "path": ".github/workflows/progress-check.yml"},
+        {"repo": "kritva-sim", "path": ".github/workflows/progress-check.yml"}
       ]
     },
     {
       "name": "check_commit_format.py",
       "template": "scripts/security/check_commit_format.py",
       "copies": [
-        {
-          "repo": "kritva-core",
-          "path": "scripts/security/check_commit_format.py"
-        },
-        {
-          "repo": "kritvaos-community",
-          "path": "scripts/security/check_commit_format.py"
-        },
-        {
-          "repo": "kritva-sense",
-          "path": "scripts/security/check_commit_format.py"
-        },
-        {
-          "repo": "kritva-motion",
-          "path": "scripts/security/check_commit_format.py"
-        },
-        {
-          "repo": "kritva-mind",
-          "path": "scripts/security/check_commit_format.py"
-        },
-        {
-          "repo": "kritva-skill",
-          "path": "scripts/security/check_commit_format.py"
-        },
-        {
-          "repo": "kritva-sdk",
-          "path": "scripts/security/check_commit_format.py"
-        },
-        {
-          "repo": "kritva-studio",
-          "path": "scripts/security/check_commit_format.py"
-        },
-        {
-          "repo": "kritva-standard",
-          "path": "scripts/security/check_commit_format.py"
-        }
+        {"repo": "kritva-core", "path": "scripts/security/check_commit_format.py"},
+        {"repo": "kritvaos-community", "path": "scripts/security/check_commit_format.py"},
+        {"repo": "kritva-sense", "path": "scripts/security/check_commit_format.py"},
+        {"repo": "kritva-motion", "path": "scripts/security/check_commit_format.py"},
+        {"repo": "kritva-mind", "path": "scripts/security/check_commit_format.py"},
+        {"repo": "kritva-skill", "path": "scripts/security/check_commit_format.py"},
+        {"repo": "kritva-sdk", "path": "scripts/security/check_commit_format.py"},
+        {"repo": "kritva-studio", "path": "scripts/security/check_commit_format.py"},
+        {"repo": "kritva-standard", "path": "scripts/security/check_commit_format.py"}
       ]
     },
     {
       "name": "check_commit_messages.py",
       "template": "scripts/security/check_commit_messages.py",
       "copies": [
-        {
-          "repo": "kritva-core",
-          "path": "scripts/security/check_commit_messages.py"
-        },
-        {
-          "repo": "kritvaos-community",
-          "path": "scripts/security/check_commit_messages.py"
-        },
-        {
-          "repo": "kritva-sense",
-          "path": "scripts/security/check_commit_messages.py"
-        },
-        {
-          "repo": "kritva-motion",
-          "path": "scripts/security/check_commit_messages.py"
-        },
-        {
-          "repo": "kritva-mind",
-          "path": "scripts/security/check_commit_messages.py"
-        },
-        {
-          "repo": "kritva-skill",
-          "path": "scripts/security/check_commit_messages.py"
-        },
-        {
-          "repo": "kritva-sdk",
-          "path": "scripts/security/check_commit_messages.py"
-        },
-        {
-          "repo": "kritva-studio",
-          "path": "scripts/security/check_commit_messages.py"
-        },
-        {
-          "repo": "kritva-standard",
-          "path": "scripts/security/check_commit_messages.py"
-        }
+        {"repo": "kritva-core", "path": "scripts/security/check_commit_messages.py"},
+        {"repo": "kritvaos-community", "path": "scripts/security/check_commit_messages.py"},
+        {"repo": "kritva-sense", "path": "scripts/security/check_commit_messages.py"},
+        {"repo": "kritva-motion", "path": "scripts/security/check_commit_messages.py"},
+        {"repo": "kritva-mind", "path": "scripts/security/check_commit_messages.py"},
+        {"repo": "kritva-skill", "path": "scripts/security/check_commit_messages.py"},
+        {"repo": "kritva-sdk", "path": "scripts/security/check_commit_messages.py"},
+        {"repo": "kritva-studio", "path": "scripts/security/check_commit_messages.py"},
+        {"repo": "kritva-standard", "path": "scripts/security/check_commit_messages.py"}
       ]
     },
     {
       "name": "check_conflict_markers.py",
       "template": "scripts/security/check_conflict_markers.py",
       "copies": [
-        {
-          "repo": "kritva-core",
-          "path": "scripts/vendor/check_conflict_markers.py"
-        },
-        {
-          "repo": "kritvaos-community",
-          "path": "scripts/security/check_conflict_markers.py"
-        },
-        {
-          "repo": "kritva-sense",
-          "path": "scripts/check_conflict_markers.py"
-        },
-        {
-          "repo": "kritva-motion",
-          "path": "scripts/check_conflict_markers.py"
-        },
-        {
-          "repo": "kritva-mind",
-          "path": "scripts/check_conflict_markers.py"
-        },
-        {
-          "repo": "kritva-skill",
-          "path": "scripts/check_conflict_markers.py"
-        },
-        {
-          "repo": "kritva-sdk",
-          "path": "scripts/check_conflict_markers.py"
-        },
-        {
-          "repo": "kritva-sim",
-          "path": "scripts/check_conflict_markers.py"
-        },
-        {
-          "repo": "kritva-studio",
-          "path": "scripts/security/check_conflict_markers.py"
-        },
-        {
-          "repo": "kritva-standard",
-          "path": "scripts/security/check_conflict_markers.py"
-        }
+        {"repo": "kritva-core", "path": "scripts/vendor/check_conflict_markers.py"},
+        {"repo": "kritvaos-community", "path": "scripts/security/check_conflict_markers.py"},
+        {"repo": "kritva-sense", "path": "scripts/check_conflict_markers.py"},
+        {"repo": "kritva-motion", "path": "scripts/check_conflict_markers.py"},
+        {"repo": "kritva-mind", "path": "scripts/check_conflict_markers.py"},
+        {"repo": "kritva-skill", "path": "scripts/check_conflict_markers.py"},
+        {"repo": "kritva-sdk", "path": "scripts/check_conflict_markers.py"},
+        {"repo": "kritva-sim", "path": "scripts/check_conflict_markers.py"},
+        {"repo": "kritva-studio", "path": "scripts/security/check_conflict_markers.py"},
+        {"repo": "kritva-standard", "path": "scripts/security/check_conflict_markers.py"}
       ]
     }
   ]
