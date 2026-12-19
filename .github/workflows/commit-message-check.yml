@@ -2,6 +2,8 @@
 # Security control from kritva-program decision D-032 (follow-up).
 # It also fails when a file changed by the pull request holds merge-conflict markers.
 # It also fails when a workflow or action `uses:` reference is not pinned to a full commit SHA with a version comment.
+# It also fails when a file changed by the pull request holds an email address, phone number, IPv4 address or
+# home-folder path outside the reserved forms; it reports file and line only, never the matched text.
 
 name: commit-message-check
 
@@ -35,6 +37,15 @@ jobs:
         run: |
           git rev-parse --verify --quiet "origin/$BASE_REF^{commit}" >/dev/null || { echo "base origin/$BASE_REF not fetched"; exit 2; }
           git diff --name-only --diff-filter=AMR -z "origin/$BASE_REF" HEAD | xargs -0 -r python3 scripts/security/check_conflict_markers.py
+      - name: Test the personal-data checker
+        run: python3 scripts/security/test_check_personal_data.py -v
+      - name: Check changed files for personal contact details and home-folder paths
+        shell: bash
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          git rev-parse --verify --quiet "origin/$BASE_REF^{commit}" >/dev/null || { echo "base origin/$BASE_REF not fetched"; exit 2; }
+          git diff --name-only --diff-filter=AMR -z "origin/$BASE_REF" HEAD | xargs -0 -r python3 scripts/security/check_personal_data.py
       - name: Test the action pin checker
         run: python3 scripts/security/test_check_action_pins.py -v
       - name: Check that every action is pinned to a commit SHA
