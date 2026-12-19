@@ -795,6 +795,10 @@ def milestone_alignment(base, pdata, by_milestone):
     return rows, errs, warns
 
 
+READINESS_DEFINITION = ("READY when no program gate with a RELEASE blocking effect is OPEN and every baseline task is credited; "
+                        "otherwise NOT_READY. Program-level only: not a repository's or a deliverable's readiness.")
+
+
 def measures(tasks, gates):
     """Four SEPARATE measures. They are never blended into one percentage."""
     n = len(tasks)
@@ -804,7 +808,10 @@ def measures(tasks, gates):
                                "note": "reported by repos; not acceptance"},
         "evidence_coverage": {"tasks_with_verified_evidence": sum(t["evidence_verified"] for t in tasks), "tasks_total": n,
                               "tasks_with_github_verified_run": sum(t["run_verified"] is True for t in tasks)},
+        # Program-level only (Owner decision Q-OD-03, option 1a, 2026-12-19): never a repository's or a deliverable's readiness.
         "release_readiness": {"state": "NOT_READY" if (open_release or any(not t["credit"] for t in tasks)) else "READY",
+                              "scope": "program",
+                              "definition": READINESS_DEFINITION,
                               "open_release_gates": open_release,
                               "uncredited_tasks": sum(not t["credit"] for t in tasks)},
     }
@@ -975,8 +982,10 @@ def render(c):
          f"- Evidence coverage: {m['evidence_coverage']['tasks_with_verified_evidence']}/{m['evidence_coverage']['tasks_total']} tasks with approved, verified evidence; "
          f"{m['evidence_coverage']['tasks_with_github_verified_run']} with the CI run confirmed against GitHub"
          f" (policy: {'required for credit' if c.get('require_run_verification') else 'not required'})",
-         f"- Release readiness: {m['release_readiness']['state']} (open release gates: "
-         f"{', '.join(m['release_readiness']['open_release_gates']) or 'none'}; uncredited tasks: {m['release_readiness']['uncredited_tasks']})",
+         f"- Program-level release readiness, evaluated {m['release_readiness'].get('evaluated_at') or c['generated_at']}: "
+         f"{m['release_readiness']['state']} (open release gates: "
+         f"{', '.join(m['release_readiness']['open_release_gates']) or 'none'}; uncredited baseline tasks: {m['release_readiness']['uncredited_tasks']}). "
+         "Not a repository's or a deliverable's readiness",
          "- Schedule: NOT TRACKED here. Effort and capability are owner estimates in their own section, separate from progress",
          *evidence_lines(c)]
     if ps and ps["phases"]:
@@ -1390,6 +1399,7 @@ def main():
          "by_milestone": rollup(tasks, "milestone_id"), "gates": gates,
          "evidence_health": evidence_health(tasks, out_ws, warnings),
          "errors": sorted(errors), "warnings": sorted(warnings)}
+    c["measures"]["release_readiness"]["evaluated_at"] = c["generated_at"]
     if rule != "age":
         c["currency_rule"] = rule
     c["program_status"] = program_status(root)
