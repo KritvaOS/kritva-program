@@ -119,7 +119,7 @@ Planning is not acceptance. Proposed milestones, newly drafted tasks, finished i
 | [status/](status/) | This repository's own status report (workstream CI_DEV_INFRA) | INPUT | via its generator |
 | [schema/](schema/) | `status.schema.json`, the status report schema (version 2.0) | AUTHORITATIVE | owner decision |
 | [tools/](tools/) | Consolidator and planning helpers | INPUT | yes, with tests |
-| [scripts/security/](scripts/security/) | Commit-message check used by CI; commit-format checker | INPUT | yes, with tests |
+| [scripts/security/](scripts/security/) | Commit-message check used by CI; commit-format checker; conflict-marker, action-pin and personal-data checks (`personal_data_allowlist.json` lists accepted hits by hash, no values) | INPUT | yes, with tests |
 | [scripts/pipeline/](scripts/pipeline/) | `ship-prs.sh`, `manifest.py`, `pr_gate.py` (report-only PR gate, D-045), `pr_check.py` (D-046) | INPUT | yes, with tests |
 | [scripts/docs/](scripts/docs/) | `check_readme.py`, the README standard check | INPUT | yes, with tests |
 | [scripts/supply_chain/](scripts/supply_chain/) | `supply_chain_audit.py`, the weekly supply-chain report over the public repositories, and the hash-pinned pip-audit install it uses | INPUT | yes, with tests |
@@ -214,6 +214,7 @@ make merge REPO=kritva-sense PR=7                                    # merge a P
 | README standard | `make readme_check` (the workflow runs the checker's tests and the same check) | yes (`readme-check`; not a required check yet, D-067) |
 | Commit text | `python3 scripts/security/check_commit_messages.py` and `check_commit_format.py` | yes (`commit-message-check`) |
 | No merge-conflict markers in changed files | `make conflict-markers` (runs `scripts/security/check_conflict_markers.py`) | yes (`commit-message-check`) |
+| No email address, international phone number, IPv4 address or home-folder path in changed files, outside reserved forms and the allow-list (reports file and line only; not a general personal-data or secret scan) | `make personal-data` (runs `scripts/security/check_personal_data.py`; `--all` checks every tracked file) | yes (`commit-message-check`) |
 | Every workflow and template `uses:` pinned to a full commit SHA with a version comment | `python3 scripts/security/check_action_pins.py .github tools/ci-templates tools/repo-templates` | yes (`commit-message-check`) |
 | Secrets | `secret-scan` workflow | yes |
 | Known advisories and unpinned installs in the public repositories | `python3 scripts/supply_chain/supply_chain_audit.py` (needs pip-audit and npm) | yes (`supply-chain-audit`, weekly and manual; report only, not a required check) |

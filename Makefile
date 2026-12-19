@@ -103,10 +103,10 @@ merge: ## Merge a PR you pushed yourself in another repo: gate, checks, --admin 
 # keeps going after a failure, prints a summary, fixes nothing and never fetches or installs anything.
 # Not mirrored: secret-scan (gitleaks), the PR gate's remote rules and the scheduled source refresh.
 # PREFLIGHT_BASE is the branch the commits are compared with; run "git fetch origin" first.
-.PHONY: preflight preflight-commits conflict-markers inventory-check example-status-check commit-tests hooks-install preflight-hook-on preflight-hook-off
+.PHONY: preflight preflight-commits conflict-markers personal-data inventory-check example-status-check commit-tests hooks-install preflight-hook-on preflight-hook-off
 
 PREFLIGHT_BASE ?= origin/main
-PREFLIGHT_STEPS := test verify inventory-check example-status-check readme_check commit-tests preflight-commits conflict-markers
+PREFLIGHT_STEPS := test verify inventory-check example-status-check readme_check commit-tests preflight-commits conflict-markers personal-data
 
 preflight: ## Run the CI checks locally and report every failure (PREFLIGHT_BASE=origin/main)
 	@fail=""; \
@@ -130,9 +130,14 @@ conflict-markers: ## Check the files changed since PREFLIGHT_BASE for merge-conf
 	@git rev-parse --verify --quiet "$(PREFLIGHT_BASE)^{commit}" >/dev/null || { echo "[conflict-markers] $(PREFLIGHT_BASE) not found. Run: git fetch origin"; exit 2; }
 	@git diff --name-only --diff-filter=AMR -z "$(PREFLIGHT_BASE)...HEAD" | xargs -0 -r python3 scripts/security/check_conflict_markers.py
 
-commit-tests: ## Run the commit-message, conflict-marker and action-pin checker tests and the action-pin check (same as the commit-message-check workflow)
+personal-data: ## Check the files changed since PREFLIGHT_BASE for contact details and home-folder paths (same as the commit-message-check workflow)
+	@git rev-parse --verify --quiet "$(PREFLIGHT_BASE)^{commit}" >/dev/null || { echo "[personal-data] $(PREFLIGHT_BASE) not found. Run: git fetch origin"; exit 2; }
+	@git diff --name-only --diff-filter=AMR -z "$(PREFLIGHT_BASE)...HEAD" | xargs -0 -r python3 scripts/security/check_personal_data.py
+
+commit-tests: ## Run the commit-message, conflict-marker, personal-data and action-pin checker tests and the action-pin check (same as the commit-message-check workflow)
 	@python3 -m unittest discover -s tests/commit_message_check
 	@python3 scripts/security/test_check_conflict_markers.py
+	@python3 scripts/security/test_check_personal_data.py
 	@python3 scripts/security/test_check_action_pins.py
 	@python3 scripts/security/check_action_pins.py .github tools/ci-templates tools/repo-templates
 
