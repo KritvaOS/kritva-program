@@ -15,7 +15,7 @@
 | Architecture | [v2/SYSTEM_ARCHITECTURE.md](v2/SYSTEM_ARCHITECTURE.md) and [v2/PLATFORM_ARCHITECTURE.md](v2/PLATFORM_ARCHITECTURE.md) (both SKELETON: no architecture is asserted yet) |
 | Milestones | [v2/planning/V2_MILESTONE_PLAN.md](v2/planning/V2_MILESTONE_PLAN.md) (PROPOSED targets, not approved delivery commitments) |
 | Tasks | [v2/tracking/baseline.json](v2/tracking/baseline.json) (baselined) and [v2/tracking/planning_inventory.json](v2/tracking/planning_inventory.json) (planning only) |
-| Acceptance Criteria | [v2/planning/ACCEPTANCE_STANDARD.md](v2/planning/ACCEPTANCE_STANDARD.md) (PROPOSED) |
+| Acceptance Criteria | Acceptance standard, APPROVED and controlling: authoritative copy [`common/acceptance/ACCEPTANCE_STANDARD.md`](https://github.com/KritvaOS/kritva-standard/blob/main/common/acceptance/ACCEPTANCE_STANDARD.md) in `KritvaOS/kritva-standard`; [v2/planning/ACCEPTANCE_STANDARD.md](v2/planning/ACCEPTANCE_STANDARD.md) is an old copy kept until cleanup |
 | Status Reporting | [v2/tracking/STATUS_VIEW.md](v2/tracking/STATUS_VIEW.md) (generated snapshot) and [schema/status.schema.json](schema/status.schema.json) |
 | License | [LICENSE](LICENSE) (Apache-2.0; D-074) |
 
@@ -114,7 +114,7 @@ Planning is not acceptance. Proposed milestones, newly drafted tasks, finished i
 | [Makefile](Makefile) | Program helpers: `pr_open`, `pr_watch`, `pr_land`, `sync`, `test`, `regen`, `verify`, `pr_check`, `ship`, `merge`, `readme_check` (`make help` lists them) | INPUT | yes, with tests |
 | [v2/](v2/) | Program documents: plan, scope, roadmap, gates, risks, decisions, reviews | MIXED: each document has its own label (section 7) | per document |
 | [v2/tracking/](v2/tracking/) | Baseline, approvals and gate closures (INPUT: the JSON files); the status view and `consolidated_status.json` (GENERATED) | MIXED: INPUT and GENERATED, per file | see section 17 |
-| [v2/planning/](v2/planning/) | Repository pipeline, milestones and decision records (INPUT: the JSON files); V2_MILESTONE_PLAN, V2_REPO_PLAN, PENDING_* (GENERATED); ACCEPTANCE_STANDARD (AUTHORITATIVE, PROPOSED) and a pointer to the README standard, which now lives in `KritvaOS/kritva-standard` (D-066) | MIXED: INPUT, GENERATED and AUTHORITATIVE, per file | see section 17 |
+| [v2/planning/](v2/planning/) | Repository pipeline, milestones and decision records (INPUT: the JSON files); V2_MILESTONE_PLAN, V2_REPO_PLAN, PENDING_* (GENERATED); ACCEPTANCE_STANDARD (old copy of the APPROVED standard, whose authoritative copy is in `KritvaOS/kritva-standard`) and a pointer to the README standard, which now lives in `KritvaOS/kritva-standard` (D-066) | MIXED: INPUT, GENERATED and AUTHORITATIVE, per file | see section 17 |
 | [sources/](sources/) | Copies of each repository's `status/status.json`, provenance in `MANIFEST.json` | SNAPSHOT | no: refresh |
 | [status/](status/) | This repository's own status report (workstream CI_DEV_INFRA) | INPUT | via its generator |
 | [schema/](schema/) | `status.schema.json`, the status report schema (version 2.0) | AUTHORITATIVE | owner decision |
@@ -138,7 +138,7 @@ Planning is not acceptance. Proposed milestones, newly drafted tasks, finished i
 | [v2/tracking/baseline.json](v2/tracking/baseline.json) | INPUT, frozen baseline | Approved tasks and weights |
 | [v2/tracking/approvals.json](v2/tracking/approvals.json) | EVIDENCE, append-only | Review and acceptance records |
 | [v2/GATE_REGISTER.md](v2/GATE_REGISTER.md) | AUTHORITATIVE | Gates, entry and exit criteria, required evidence |
-| [v2/planning/ACCEPTANCE_STANDARD.md](v2/planning/ACCEPTANCE_STANDARD.md) | AUTHORITATIVE role, PROPOSED | Definition of done, test gates, commit format, tags. Section 4 (commit text) is enforced in every repository (D-053, D-061, D-070); the standard as a whole is still PROPOSED (PD-005) |
+| [v2/planning/ACCEPTANCE_STANDARD.md](v2/planning/ACCEPTANCE_STANDARD.md) | REFERENCE: old copy, not updated; the authoritative copy is in `KritvaOS/kritva-standard` | Definition of done, test gates, commit format, tags. The standard is APPROVED (PD-005 and PD-006 by D-080, PD-007 by D-047, PD-010 by D-053) and is the controlling engineering governance and acceptance document; the Engineering Contract stays DRAFT with no independent normative effect until the Owner approves it (Owner decision Q-OD-01, 2026-12-19). Section 4 (commit text) is enforced in every repository (D-053, D-061, D-070) |
 | [v2/REPOSITORY_BASELINE.md](v2/REPOSITORY_BASELINE.md) | REFERENCE | Reconciliation of repositories against evidence |
 | [v2/REQUIREMENT_TRACEABILITY.md](v2/REQUIREMENT_TRACEABILITY.md) | REFERENCE | Requirement to task traceability |
 | [v2/tracking/ONBOARDING.md](v2/tracking/ONBOARDING.md) | REFERENCE | How a repository starts reporting |
