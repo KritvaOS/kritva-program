@@ -12,7 +12,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 - Execution reported complete: 67/70 tasks (repo-reported; not acceptance)
 - Credited tasks: 67/70; blocked by open gates: 0 (none)
 - Evidence coverage: 67/70 tasks with approved, verified evidence; 67 with the CI run confirmed against GitHub (policy: required for credit)
-- Release readiness: NOT_READY (open release gates: none; uncredited tasks: 3)
+- Program-level release readiness, evaluated 2026-12-15T08:47:22Z: NOT_READY (open release gates: none; uncredited baseline tasks: 3). Not a repository's or a deliverable's readiness
 - Schedule: NOT TRACKED here. Effort and capability are owner estimates in their own section, separate from progress
 - Evidence classes of credited tasks: MILESTONE 44, OWN 22, RERUN 1
 - Later-commit evidence: 44 of 67 credited task(s) rest on later-commit evidence (a CI run on a later commit than the task's own, which it was accepted as of; that run did not test the task's own commit); 23 on a run on the task's own commit; 0 with no task commit recorded. Commit IDs are compared, not their order; the commits are listed per task in STATUS_DETAIL.md (Tasks).

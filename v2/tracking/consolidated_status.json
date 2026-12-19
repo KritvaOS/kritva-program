@@ -1510,7 +1510,10 @@
       "tasks_total": 70
     },
     "release_readiness": {
+      "definition": "READY when no program gate with a RELEASE blocking effect is OPEN and every baseline task is credited; otherwise NOT_READY. Program-level only: not a repository's or a deliverable's readiness.",
+      "evaluated_at": "2026-12-15T08:47:22Z",
       "open_release_gates": [],
+      "scope": "program",
       "state": "NOT_READY",
       "uncredited_tasks": 3
     }
