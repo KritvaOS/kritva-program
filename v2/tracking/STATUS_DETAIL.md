@@ -340,6 +340,20 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 | Accepted engineering progress | 96.18% (277/288 weight) | Frozen baseline v20: only the 70 baselined tasks (completed Foundation work and V2 baseline tasks). Approval- and CI-evidence-credited. Baselined tasks only; the whole-program figure including approved plan scope is in STATUS_VIEW.md |
 | Program phase (P0-P8) | P1 STUDIO (P0 closed, D-118; later milestones started under recorded waivers; P6 on HOLD) | Manual status in v2/tracking/STATUS.md, as of 2026-12-06; it may lag this report and is not derived from the engineering baseline |
 
+## Deliverable kind (Q-OD-03, option 2a)
+
+What each baseline task delivers, from its own acceptance criteria (record < specification < software < integration < hardware). It is separate from execution, evidence, acceptance, credit and release readiness, and none of them reads it. Source: `v2/tracking/deliverable_kinds.json`.
+
+| Kind | Tasks |
+|---|---|
+| record | 9 |
+| specification | 14 |
+| software | 45 |
+| integration | 2 |
+| hardware | 0 |
+
+Waiting for the Owner's review (3): KRP-ENG-001, PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02. Provisional (2): PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02. A provisional kind approves neither acceptance criteria nor task scope.
+
 
 ## Plan tasks by milestone and repository
 

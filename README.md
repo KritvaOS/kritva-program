@@ -137,6 +137,7 @@ Planning is not acceptance. Proposed milestones, newly drafted tasks, finished i
 | [v2/DECISIONS.md](v2/DECISIONS.md) | AUTHORITATIVE, append-only | What was decided and why (D-001 onward) |
 | [v2/tracking/baseline.json](v2/tracking/baseline.json) | INPUT, frozen baseline | Approved tasks and weights |
 | [v2/tracking/approvals.json](v2/tracking/approvals.json) | EVIDENCE, append-only | Review and acceptance records |
+| [v2/tracking/deliverable_kinds.json](v2/tracking/deliverable_kinds.json) | INPUT (schema `schema/deliverable_kinds.schema.json`) | Deliverable kind of each baseline task (record, specification, software, integration, hardware; Owner decision Q-OD-03, 2a). Never read for credit, acceptance or readiness |
 | [v2/GATE_REGISTER.md](v2/GATE_REGISTER.md) | AUTHORITATIVE | Gates, entry and exit criteria, required evidence |
 | [v2/planning/ACCEPTANCE_STANDARD.md](v2/planning/ACCEPTANCE_STANDARD.md) | REFERENCE: old copy, not updated; the authoritative copy is in `KritvaOS/kritva-standard` | Definition of done, test gates, commit format, tags. The standard is APPROVED (PD-005 and PD-006 by D-080, PD-007 by D-047, PD-010 by D-053) and is the controlling engineering governance and acceptance document; the Engineering Contract stays DRAFT with no independent normative effect until the Owner approves it (Owner decision Q-OD-01, 2026-12-19). Section 4 (commit text) is enforced in every repository (D-053, D-061, D-070) |
 | [v2/REPOSITORY_BASELINE.md](v2/REPOSITORY_BASELINE.md) | REFERENCE | Reconciliation of repositories against evidence |

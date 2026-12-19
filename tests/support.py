@@ -37,6 +37,8 @@ def make_root(d, approve=True, real=False):
     (r / "v2/tracking/approvals.json").write_text(json.dumps({"authorized_approvers": ["Dinesh"], "approvals": []}))
     # fixtures use their own baseline, so the repo's demo mappings (which name real baseline tasks) must not apply
     (r / "v2/tracking/demo_register.json").write_text(json.dumps({"schema_version": 1, "demos": []}))
+    # ... and the deliverable kinds (Q-OD-03, 2a) name every real baseline task, so they do not apply either
+    (r / "v2/tracking/deliverable_kinds.json").unlink(missing_ok=True)
     bdir, v0 = r / "v2/tracking/baselines", r / "v2/tracking/baselines/baseline_v0.json"
     if v0.exists():
         shutil.copy(v0, r / "v2/tracking/baseline.json")

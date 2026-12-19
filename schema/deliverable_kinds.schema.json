@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/KritvaOS/kritva-program/schema/deliverable_kinds.schema.json",
+  "title": "Deliverable kind per baseline task (Owner decision Q-OD-03, option 2a)",
+  "description": "One value per baseline task: the highest level its own acceptance criteria require. Separate from execution, evidence, acceptance, credit and release readiness.",
+  "type": "object",
+  "required": ["decision", "baseline_version", "kinds", "tasks"],
+  "properties": {
+    "_note": {"type": "string"},
+    "decision": {"type": "string"},
+    "baseline_version": {"type": "integer"},
+    "kinds": {"const": ["record", "specification", "software", "integration", "hardware"]},
+    "definitions": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "record": {"type": "string"},
+        "specification": {"type": "string"},
+        "software": {"type": "string"},
+        "integration": {"type": "string"},
+        "hardware": {"type": "string"}
+      }
+    },
+    "tasks": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["kind", "basis", "owner_review"],
+        "additionalProperties": false,
+        "properties": {
+          "kind": {"enum": ["record", "specification", "software", "integration", "hardware"]},
+          "basis": {"type": "string", "minLength": 1},
+          "owner_review": {"type": "boolean"},
+          "question": {"type": "string", "minLength": 1},
+          "owner_decision": {"type": "string", "minLength": 1},
+          "provisional": {"type": "boolean"}
+        },
+        "if": {"properties": {"owner_review": {"const": true}}},
+        "then": {"required": ["question"]}
+      }
+    }
+  },
+  "additionalProperties": false
+}
