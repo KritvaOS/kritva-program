@@ -1,5 +1,6 @@
 """Tests for pinned fetch (fake `gh`) and append-only history of tools/consolidate_status.py."""
 import base64
+import datetime
 import json
 import os
 import stat
@@ -111,6 +112,17 @@ class History(unittest.TestCase):
     def files(self, r, sub):
         d = r / "v2/history" / sub
         return sorted(p.name for p in d.glob("*.json")) if d.exists() else []
+
+    def test_a_later_run_on_the_same_data_is_unchanged(self):
+        # release readiness carries its evaluation time; a later run on the same data must not append a snapshot
+        with tempfile.TemporaryDirectory() as d:
+            r = self.setup(d)
+            t1 = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
+            t2 = t1 + datetime.timedelta(minutes=1)
+            iso = lambda t: t.strftime("%Y-%m-%dT%H:%M:%SZ")  # noqa: E731
+            self.assertIn("S0001 appended", self.snap(r, "--now", iso(t1)).stderr)
+            self.assertIn("unchanged", self.snap(r, "--now", iso(t2)).stderr)
+            self.assertEqual(self.files(r, "snapshots"), ["S0001.json"])
 
     def test_snapshot_chain_unchanged_and_tamper(self):
         with tempfile.TemporaryDirectory() as d:

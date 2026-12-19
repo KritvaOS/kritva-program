@@ -722,6 +722,9 @@ class Integration(unittest.TestCase):
             c1 = self.status_json()
         finally:
             (self.r / "v2/DECISIONS.md").write_text(orig, encoding="utf-8")
+        # release_readiness.evaluated_at is the generation time of each run, not credit: leave it out of the comparison
+        for c in (c0, c1):
+            c["measures"]["release_readiness"].pop("evaluated_at", None)
         for k in ("progress", "tasks", "errors", "by_workstream", "by_milestone", "gates", "measures"):
             self.assertEqual(c0[k], c1[k], k)
         self.assertEqual(c0["status_facts"], c1["status_facts"])
