@@ -73,3 +73,36 @@ SPDX-License-Identifier: Apache-2.0
 - The decision package it approves is the Q-OD-04 decision brief of 2026-12-19, prepared by Claude (advisory only).
 - It changes no pin by itself. Implementation follows in staged pull requests, each for Owner review; the first changes no gitlink or dependency.
 - It does not change the Engineering Contract or its identity pin, any baseline, approval or acceptance record, or D-190, D-201 and approvals A904 to A907.
+
+## Owner acceptance of the implementation (2026-12-19), in the Owner's words
+
+The Owner accepted the implementation report on 2026-12-19. This records that acceptance, which changes nothing in D-235 above.
+
+> **OWNER ACCEPTANCE — Q-OD-04 IMPLEMENTATION REPORT**
+>
+> I accept the Q-OD-04 Implementation Report dated 2026-12-19 as technically satisfactory.
+>
+> The implementation and evidence presented are accepted, subject to the remaining PR merges and verification steps documented in the report.
+>
+> Please proceed with the following:
+>
+> 1. Record this Owner acceptance in kritva-audit and kritva-program.
+> 2. Preserve the approved integration pins and historical acceptance evidence.
+> 3. Continue the documented PR merge sequence.
+> 4. Complete the outstanding DCO sign-offs through my own Git identity.
+> 5. Revalidate Community #85 against main before enabling blocking enforcement.
+> 6. After #85 merges, prepare the required-check configuration for my separate approval.
+> 7. Update findings only when their individual acceptance conditions are satisfied.
+> 8. Do not mark findings Verified without the required verification evidence.
+>
+> Do not merge PRs or change repository settings on my behalf.
+>
+> No redesign or expansion of Q-OD-04 scope is authorized by this acceptance.
+
+State when recorded:
+
+- **kritvaos-community:** `integration/manifest.json` and its enforced check are on `main`, with integration set IS-001 unchanged: Core `e437d810add6` (SHA-only), Sense v0.2.0 `543f5743d6ff` and Motion v0.1.0 `4e072fd085d6`.
+- **The check on `main`:** it reports 0 discrepancies.
+- **Unchanged:** no approved pin moved, and D-190, D-201 and approvals A904 to A907 are as they were.
+- **Still open:** the kritva-sense pinning pull request, the kritvaos-community toolchain exceptions register, and the required-check setting, which waits for the Owner's separate approval.
+- **Not an acceptance of any baseline task:** this acceptance accepts the implementation report only.
