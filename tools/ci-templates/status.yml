@@ -6,11 +6,11 @@ permissions:
   contents: read
 jobs:
   status-validate:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
-        with: {python-version: "3.12"}
+        with: {python-version: "3.12.16"}
       - name: tests (credit gating, baseline freeze, fetch, history, SHA resolver)
         run: python3 -m unittest discover -s tests -p "test_*.py"
       - name: status-generated-check
@@ -24,7 +24,7 @@ jobs:
   # Phase 2 (private repos): uncomment after a read-only GitHub App / fine-grained token exists as a secret.
   # reconcile:
   #   if: github.event_name == 'workflow_dispatch'
-  #   runs-on: ubuntu-latest
+  #   runs-on: ubuntu-26.04
   #   steps:
   #     - uses: actions/checkout@v5
   #     - run: python3 tools/consolidate_status.py --fetch --strict --snapshot
