@@ -1107,6 +1107,15 @@ def render(c):
 
 # ---- append-only history -------------------------------------------------------------------------
 
+def history_measures(m):
+    """The measures a history snapshot records: release_readiness.evaluated_at is left out, because it is the generation
+    time, so two runs on the same committed data must compare as unchanged."""
+    out = dict(m)
+    if isinstance(out.get("release_readiness"), dict):
+        out["release_readiness"] = {k: v for k, v in out["release_readiness"].items() if k != "evaluated_at"}
+    return out
+
+
 def snapshot_hash(rec):
     return sha256_text(canonical({k: v for k, v in rec.items() if k != "snapshot_hash"}))
 
@@ -1153,7 +1162,7 @@ def write_history(root, c, base, cfg, meta, ok_required, reasons, now, script_pa
                     for w in c["workstreams"] if w["id"] in {s["workstream_id"] for s in cfg["sources"]}],
         "accepted": [{"task_id": t["task_id"], "weight": t["weight"]} for t in c["tasks"] if t["credit"]],
         "gates": [{"gate_id": g["gate_id"], "status": g["status"]} for g in c["gates"]],
-        "progress": c["progress"], "measures": c["measures"],
+        "progress": c["progress"], "measures": history_measures(c["measures"]),
     }
     if prev and all(prev.get(k) == v for k, v in body.items()):
         return f"unchanged since {prior[-1].stem}; no snapshot written"
