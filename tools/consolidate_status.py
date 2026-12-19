@@ -69,6 +69,7 @@ try:
 except ImportError:  # the public program carries no effort estimates
     effort = None
 import readiness  # noqa: E402  (display-only; never read by compute())
+import deliverable_kind  # noqa: E402  (display-only; never read by compute(), credit or readiness)
 import planning  # noqa: E402  (display-only; never read by compute())
 import dashboard  # noqa: E402  (display-only; never read by compute())
 import plan_register  # noqa: E402  (display-only; never read by compute())
@@ -1079,6 +1080,15 @@ def render(c):
         if c[key]:
             L += ["", f"## {title}", ""] + [f"- {x}" for x in c[key]]
     L += ["", "## Measures (never blended)", "", *measures_table(c)]
+    dk = c.get("deliverable_kind")
+    if dk:
+        L += ["", "## Deliverable kind (Q-OD-03, option 2a)", "",
+              "What each baseline task delivers, from its own acceptance criteria (record < specification < software < integration < hardware). "
+              "It is separate from execution, evidence, acceptance, credit and release readiness, and none of them reads it. "
+              f"Source: `{deliverable_kind.FILE}`.", "",
+              "| Kind | Tasks |", "|---|---|",
+              *[f"| {k} | {n} |" for k, n in dk["counts"].items()], "",
+              f"Waiting for the Owner's review ({len(dk['owner_review'])}): " + (", ".join(dk["owner_review"]) or "none") + "."]
     L += dashboard.detail_extra_lines(c, c.get("phase_sequence") or [])
     L = _with_section(L, demo_register.detail_lines(c))
     return "\n".join(L).rstrip("\n") + "\n"
@@ -1415,6 +1425,14 @@ def main():
         if not rerrs:
             c["readiness"] = readiness.summary(rdoc)
             c["readiness_doc"] = rdoc
+    dpath = root / deliverable_kind.FILE
+    if dpath.exists():
+        ddoc = json.loads(dpath.read_text(encoding="utf-8"))
+        derrs = deliverable_kind.validate(ddoc, [t["id"] for t in base["tasks"]])
+        errors += [f"deliverable_kinds.json: {x}" for x in derrs]
+        c["errors"] = sorted(errors)
+        if not derrs:
+            c["deliverable_kind"] = deliverable_kind.summary(ddoc)
     plan_files = {}
     if (root / planning.PLAN / "milestones.json").exists():
         pdata = planning.load(root)

@@ -1,0 +1,412 @@
+{
+  "_note": "Deliverable kind per baseline task (Owner decision Q-OD-03, option 2a, 2026-12-19). One value per task: the highest level the task's own acceptance criteria require. Kept separate from execution, acceptance, credit and readiness: no tool reads it for any of those. Entries with owner_review true are proposals that wait for the Owner's review; the paths in basis are relative to the task's repository.",
+  "decision": "Q-OD-03 option 2a (Owner, 2026-12-19)",
+  "baseline_version": 20,
+  "kinds": [
+    "record",
+    "specification",
+    "software",
+    "integration",
+    "hardware"
+  ],
+  "definitions": {
+    "record": "governance or planning documents; no normative technical content",
+    "specification": "a normative contract, schema or standard accepted on specification-level evidence, with no executed implementation tests required",
+    "software": "implementation in one repository, accepted with executed automated tests",
+    "integration": "behaviour across two or more repositories, tested together at pinned versions",
+    "hardware": "behaviour on physical devices"
+  },
+  "tasks": {
+    "KF-CORE-R10-001": {
+      "kind": "specification",
+      "basis": "core R10-001/ACCEPTANCE_CRITERIA.md:11-14,24-25: header inventory and stability classes; gate runs check_api_inventory.py --self-test and CTests",
+      "owner_review": true,
+      "question": "G2 (normative document plus a document-audit script with --self-test run in CTest/CI; do those self-tests make it software?); also record vs specification, because it is an inventory"
+    },
+    "KF-CORE-R10-002": {
+      "kind": "specification",
+      "basis": "core R10-002/TASK.md:5,13-15; AC:16 generic 'tests pass': COMPATIBILITY_POLICY.md, no header/src change",
+      "owner_review": true,
+      "question": "G2 (normative document plus a document-audit script with --self-test run in CTest/CI; do those self-tests make it software?)"
+    },
+    "KF-CORE-R10-003": {
+      "kind": "specification",
+      "basis": "core R10-003/ACCEPTANCE_CRITERIA.md:7,39-40: ABI_POLICY.md, no ABI mechanism",
+      "owner_review": true,
+      "question": "G2 (normative document plus a document-audit script with --self-test run in CTest/CI; do those self-tests make it software?)"
+    },
+    "KF-CORE-R10-004": {
+      "kind": "specification",
+      "basis": "core R10-004/ACCEPTANCE_CRITERIA.md:7,39-40: VERSIONING_POLICY.md",
+      "owner_review": true,
+      "question": "G2 (normative document plus a document-audit script with --self-test run in CTest/CI; do those self-tests make it software?)"
+    },
+    "KF-CORE-R10-005": {
+      "kind": "specification",
+      "basis": "core R10-005/ACCEPTANCE_CRITERIA.md:7,39-40: DEPRECATION_POLICY.md, register empty",
+      "owner_review": true,
+      "question": "G2 (normative document plus a document-audit script with --self-test run in CTest/CI; do those self-tests make it software?)"
+    },
+    "KF-CORE-R10-006": {
+      "kind": "software",
+      "basis": "core R10-006/ACCEPTANCE_CRITERIA.md:7,16: test(core) boundary harness; compatibility/negative tests pass",
+      "owner_review": false
+    },
+    "KF-CORE-R10-007": {
+      "kind": "software",
+      "basis": "core R10-007/ACCEPTANCE_CRITERIA.md:7,16: installed-package find_package test matrix",
+      "owner_review": false
+    },
+    "KF-CORE-R10-008": {
+      "kind": "specification",
+      "basis": "core R10-008/TASK.md:5,11-16: documentation, security records and audit only; AC:16 generic",
+      "owner_review": true,
+      "question": "G2 (normative document plus a document-audit script with --self-test run in CTest/CI; do those self-tests make it software?); record is also possible, because the security review is a report"
+    },
+    "KF-CORE-R10-009": {
+      "kind": "software",
+      "basis": "core R10-009/ACCEPTANCE_CRITERIA.md:7,16,18: release candidate; full build/test/sanitizer validation",
+      "owner_review": false
+    },
+    "I2-001": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I2/I2-001/ACCEPTANCE_CRITERIA.md:10,14: unit and integration tests PASS",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I2-002": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I2/I2-002/ACCEPTANCE_CRITERIA.md:10,14: unit and integration tests PASS",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I2-003": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I2/I2-003/ACCEPTANCE_CRITERIA.md:10,14: unit and integration tests PASS",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I2-004": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I2/I2-004/ACCEPTANCE_CRITERIA.md:10,14: unit and integration tests PASS",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I2-005": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I2/I2-005/ACCEPTANCE_CRITERIA.md:10,14: unit and integration tests PASS",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I2-006": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I2/I2-006/ACCEPTANCE_CRITERIA.md:10,14: unit and integration tests PASS",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I3-001": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I3/I3-001/ACCEPTANCE_CRITERIA.md:17,20: executed tests PASS",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I3-002": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I3/I3-002/ACCEPTANCE_CRITERIA.md:16: executed tests PASS",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I3-003": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I3/I3-003/ACCEPTANCE_CRITERIA.md:14: executed tests PASS",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I3-004": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I3/I3-004/ACCEPTANCE_CRITERIA.md:16: executed tests PASS",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I3-005": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I3/I3-005/ACCEPTANCE_CRITERIA.md:16,28: executed tests PASS (mock, no physical hardware)",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I3-006": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I3/I3-006/ACCEPTANCE_CRITERIA.md:16: executed tests PASS",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I3-007": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I3/I3-007/ACCEPTANCE_CRITERIA.md:17,20: executed tests PASS",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I4-001": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I4/I4-001/ACCEPTANCE_CRITERIA.md:6: unit/integration/sanity tests pass (protocol contract with code, spec-consistency test)",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I4-002": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I4/I4-002/ACCEPTANCE_CRITERIA.md:6: unit/integration/sanity tests pass",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I4-003": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I4/I4-003/ACCEPTANCE_CRITERIA.md:6: unit/integration/sanity tests pass",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I4-004": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I4/I4-004/ACCEPTANCE_CRITERIA.md:6: unit/integration/sanity tests pass",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I4-005": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I4/I4-005/ACCEPTANCE_CRITERIA.md:6: unit/integration/sanity tests pass",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I4-006": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I4/I4-006/ACCEPTANCE_CRITERIA.md:6: unit/integration/sanity tests pass",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I4-007": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I4/I4-007/ACCEPTANCE_CRITERIA.md:6: unit/integration/sanity tests pass",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "I4-008": {
+      "kind": "software",
+      "basis": "community planning/milestones/KOS-I4/I4-008/ACCEPTANCE_CRITERIA.md:6: unit/integration/sanity tests pass (simulation only)",
+      "owner_review": true,
+      "question": "G1 (Core is a git submodule pinned at kritva-core-r1.0 and its tests run in this task's required regression; software or integration?)"
+    },
+    "KRP-ENG-001": {
+      "kind": "software",
+      "basis": "program DECISIONS.md:24 (D-022) and approvals.json:6978 (A439): CI enforcement tooling; accepted on a compliance report",
+      "owner_review": true,
+      "question": "no written acceptance criteria; could be software (CI tooling in the program repo), integration (enforced across 7 repos) or record (accepted on a compliance report)"
+    },
+    "KOS-SENSE-001": {
+      "kind": "specification",
+      "basis": "sense ACCEPTANCE_CRITERIA.md:19-23,46; tasks/KOS-SENSE-001/TASK.md:10-11: contract + schema; AC-002/004/005 name validation, fault-path and regression tests",
+      "owner_review": true,
+      "question": "G4 (criteria's Verified-by column names executed tests that a later task's code supplies, the gap D-225 closed for SKILL-001; specification or software?)"
+    },
+    "KOS-SENSE-002": {
+      "kind": "software",
+      "basis": "sense ACCEPTANCE_CRITERIA.md:31-35: reference validator, make test-unit",
+      "owner_review": false
+    },
+    "KOS-SENSE-003": {
+      "kind": "software",
+      "basis": "sense tasks/KOS-SENSE-003/ACCEPTANCE_CRITERIA.md:11-15: make test-unit",
+      "owner_review": false
+    },
+    "KOS-SENSE-004": {
+      "kind": "software",
+      "basis": "sense tasks/KOS-SENSE-004/ACCEPTANCE_CRITERIA.md:9-15: make test-unit",
+      "owner_review": false
+    },
+    "KOS-SENSE-005": {
+      "kind": "software",
+      "basis": "sense tasks/KOS-SENSE-005/ACCEPTANCE_CRITERIA.md:9-15: stream contract + validator, make test-unit",
+      "owner_review": false
+    },
+    "KOS-SENSE-006": {
+      "kind": "software",
+      "basis": "sense tasks/KOS-SENSE-006/ACCEPTANCE_CRITERIA.md:10-15: harness, make test-unit",
+      "owner_review": false
+    },
+    "KOS-SENSE-007": {
+      "kind": "software",
+      "basis": "sense tasks/KOS-SENSE-007/ACCEPTANCE_CRITERIA.md:9-12: build/install/smoke tests",
+      "owner_review": false
+    },
+    "KOS-SENSE-008": {
+      "kind": "software",
+      "basis": "sense tasks/KOS-SENSE-008/ACCEPTANCE_CRITERIA.md:10,15: security tests in tests/security/",
+      "owner_review": false
+    },
+    "KOS-SENSE-009": {
+      "kind": "software",
+      "basis": "sense tasks/KOS-SENSE-009/ACCEPTANCE_CRITERIA.md:10-15,19: in-repo integration gate, synthetic only",
+      "owner_review": false
+    },
+    "KOS-SENSE-010": {
+      "kind": "software",
+      "basis": "sense tasks/KOS-SENSE-010/ACCEPTANCE_CRITERIA.md:10-15: regression gate tests",
+      "owner_review": false
+    },
+    "KOS-MOTION-001": {
+      "kind": "specification",
+      "basis": "motion tasks/KOS-MOTION-001/TASK.md:9,31,41: contract verified by review and schema validation; ACCEPTANCE_CRITERIA.md:19-21 name tests",
+      "owner_review": true,
+      "question": "G4 (criteria's Verified-by column names executed tests that a later task's code supplies, the gap D-225 closed for SKILL-001; specification or software?)"
+    },
+    "KOS-MOTION-002": {
+      "kind": "software",
+      "basis": "motion ACCEPTANCE_CRITERIA.md:27,35-36: reference validator, make test-unit",
+      "owner_review": false
+    },
+    "KOS-MOTION-003": {
+      "kind": "software",
+      "basis": "motion ACCEPTANCE_CRITERIA.md:41,45-50: lifecycle engine, unit tests",
+      "owner_review": false
+    },
+    "KOS-MOTION-004": {
+      "kind": "software",
+      "basis": "motion ACCEPTANCE_CRITERIA.md:69,78: in-repo integration and regression gates (simulator S1)",
+      "owner_review": false
+    },
+    "KOS-MOTION-005": {
+      "kind": "software",
+      "basis": "motion ACCEPTANCE_CRITERIA.md:55,59-64: stores, unit tests",
+      "owner_review": false
+    },
+    "KRP-M0-001": {
+      "kind": "specification",
+      "basis": "program v2/planning/M0_TASK_DEFINITIONS.md:32: plan, registry, status schema approved; consolidate_status --check in CI",
+      "owner_review": true,
+      "question": "the plan and registry are records, but the status schema is normative; specification or record?"
+    },
+    "KRP-M0-002": {
+      "kind": "software",
+      "basis": "program M0_TASK_DEFINITIONS.md:33: automated validation runs in CI and fails the build on error",
+      "owner_review": true,
+      "question": "the deliverable is validation tooling over planning records; software, or record because only records are validated?"
+    },
+    "KRP-M0-003": {
+      "kind": "record",
+      "basis": "program M0_TASK_DEFINITIONS.md:34: documented approval/decision procedure, sample shown end to end",
+      "owner_review": false
+    },
+    "KRP-M0-004": {
+      "kind": "software",
+      "basis": "program M0_TASK_DEFINITIONS.md:35: CI enforcement; a PR breaking each rule shown to fail",
+      "owner_review": false
+    },
+    "KF-CORE-M0-001": {
+      "kind": "specification",
+      "basis": "core KF-CORE-M0-001/ACCEPTANCE_CRITERIA.md:7-10: approved contract, pin file, pin-check workflow",
+      "owner_review": true,
+      "question": "G2 (normative document plus a document-audit script with --self-test run in CTest/CI; do those self-tests make it software?); also record vs specification, because it is a process contract, not a product interface"
+    },
+    "KOS-SENSE-M0-001": {
+      "kind": "record",
+      "basis": "sense planning/reviews/REV-004-GOVERNANCE-BASELINE.md:16-21; program M0_TASK_DEFINITIONS.md:49: governance files, checks, status",
+      "owner_review": false
+    },
+    "KOS-MIND-M0-001": {
+      "kind": "record",
+      "basis": "mind planning/reviews/REV-006-GOVERNANCE-BASELINE.md:16-21; M0_TASK_DEFINITIONS.md:49",
+      "owner_review": false
+    },
+    "KOS-MOTION-M0-001": {
+      "kind": "record",
+      "basis": "motion planning/reviews/REV-005-GOVERNANCE-BASELINE.md:16-21; M0_TASK_DEFINITIONS.md:49",
+      "owner_review": false
+    },
+    "KOS-SKILL-M0-001": {
+      "kind": "record",
+      "basis": "skill planning/reviews/REV-007-GOVERNANCE-BASELINE.md:16-21; M0_TASK_DEFINITIONS.md:49",
+      "owner_review": false
+    },
+    "KOS-MIND-001": {
+      "kind": "specification",
+      "basis": "mind ACCEPTANCE_CRITERIA.md:26,30,46; tasks/KOS-MIND-001/TASK.md:58 (validator out of scope); COMPLETION_RECORD.md:120 cites test_determinism.py",
+      "owner_review": true,
+      "question": "G4 (criteria's Verified-by column names executed tests that a later task's code supplies, the gap D-225 closed for SKILL-001; specification or software?)"
+    },
+    "KOS-SDK-001": {
+      "kind": "specification",
+      "basis": "sdk V2-M1-SDK-001/tasks/KOS-SDK-001/ACCEPTANCE_CRITERIA.md:5-16: architecture and public API design, owner approval",
+      "owner_review": true,
+      "question": "G5 (architecture/design document: normative (specification) or planning (record)?)"
+    },
+    "KOS-SDK-002": {
+      "kind": "software",
+      "basis": "sdk V2-M2-SDK-001/tasks/KOS-SDK-002/ACCEPTANCE_CRITERIA.md:5,7-9: clean install, import, extras and build tests",
+      "owner_review": false
+    },
+    "KOS-SDK-003": {
+      "kind": "integration",
+      "basis": "sdk V2-M2-SDK-001/tasks/KOS-SDK-003/ACCEPTANCE_CRITERIA.md:12: cross-validation tests run pinned kritva-sense as oracles",
+      "owner_review": true,
+      "question": "G6 (required cross-validation tests run pinned kritva-sense code as an oracle; integration or software?)"
+    },
+    "KOS-SDK-005": {
+      "kind": "integration",
+      "basis": "sdk V2-M3-SDK-001/tasks/KOS-SDK-005/ACCEPTANCE_CRITERIA.md:12-13: identical results to the pinned kritva-sense reference",
+      "owner_review": true,
+      "question": "G6 (required cross-validation tests run pinned kritva-sense code as an oracle; integration or software?)"
+    },
+    "KRP-ENG-002": {
+      "kind": "software",
+      "basis": "program DECISIONS.md:160 (D-178): validator with tests; tests, --check and make preflight pass",
+      "owner_review": false
+    },
+    "PROPOSED-NEW-COMMUNITY-002": {
+      "kind": "record",
+      "basis": "community planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-002/ACCEPTANCE_CRITERIA.md:7-13,22: documentation only, describes others' contracts",
+      "owner_review": true,
+      "question": "G5 (architecture/design document: normative (specification) or planning (record)?)"
+    },
+    "PROPOSED-NEW-COMMUNITY-018-01": {
+      "kind": "software",
+      "basis": "community planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/ACCEPTANCE_CRITERIA.md:25-26: schema/consistency check plus unit tests in CI",
+      "owner_review": true,
+      "question": "criteria are PROPOSED, not approved (file line 3); the kind is provisional"
+    },
+    "PROPOSED-NEW-COMMUNITY-018-02": {
+      "kind": "software",
+      "basis": "community planning/audits/COMMUNITY_V2_M1_ALIGNMENT_AUDIT_v1.0.md:235-240 (candidate only); V2-M1/TASKS.md:9 'has no criteria'",
+      "owner_review": true,
+      "question": "no acceptance criteria exist; candidate audit criteria describe a pin checker with tests"
+    },
+    "KOS-SKILL-001": {
+      "kind": "specification",
+      "basis": "skill tasks/KOS-SKILL-001/ACCEPTANCE_CRITERIA_v2.md:4-10; program DECISIONS.md:214-215 (D-225, D-226)",
+      "owner_review": false
+    },
+    "KOS-STUDIO-001": {
+      "kind": "record",
+      "basis": "studio planning/tasks/KOS-STUDIO-001/ACCEPTANCE_CRITERIA.md:7-13: scope, proposed architecture, plan; no implementation",
+      "owner_review": true,
+      "question": "G5 (architecture/design document: normative (specification) or planning (record)?)"
+    },
+    "KOS-SIM-001": {
+      "kind": "record",
+      "basis": "sim planning/TASKS.md:36-41: inventory of assets and ownership",
+      "owner_review": false
+    },
+    "KOS-SIM-002": {
+      "kind": "specification",
+      "basis": "sim planning/TASKS.md:49-55: versioned schema, examples; no tests required",
+      "owner_review": false
+    },
+    "KOS-SIM-003": {
+      "kind": "specification",
+      "basis": "sim planning/TASKS.md:61-68: interface/manifest contract, examples",
+      "owner_review": false
+    },
+    "KOS-SIM-004": {
+      "kind": "software",
+      "basis": "sim planning/TASKS.md:74-81: executable conformance tests, deterministic",
+      "owner_review": false
+    }
+  }
+}
