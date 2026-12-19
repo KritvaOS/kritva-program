@@ -79,6 +79,8 @@ class RepositorySnapshot(unittest.TestCase):
         self.assertIn("Program-level only: " + snap["program"]["release_state"], row)
         self.assertIn("evaluated " + DATA["generated_at"], row)
         self.assertIn("not this repository's or any deliverable's readiness", row)
+        # The condition is labelled as READY's definition, so a NOT_READY row can't read as if it were met.
+        self.assertIn("(READY means no open program release gate and every baseline task credited)", row)
 
     def test_older_snapshot_without_the_new_fields_falls_back_to_generated_at(self):
         snap = copy.deepcopy(next(iter(pub.build_all(DATA).values())))

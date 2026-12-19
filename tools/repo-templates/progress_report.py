@@ -179,7 +179,7 @@ def render(snap):
           + " | the program's CI run verification |",
           f"| Acceptance | {fmt(t['accepted'])} / {fmt(t['total'])} weight (bar above) | kritva-program approvals |",
           f"| Release readiness | Program-level only: {p['release_state']}, evaluated {p.get('release_evaluated_at') or p['generated_at']} "
-          "(no open program release gate and every baseline task credited). It is not this repository's or any deliverable's "
+          "(READY means no open program release gate and every baseline task credited). It is not this repository's or any deliverable's "
           "readiness, and this progress figure is not readiness | program gates |", "",
           "Reported execution is not acceptance, and a bar is not release readiness. Refresh this file by running "
           "`tools/publish_repo_progress.py` in kritva-program and merging the resulting pull request here.", ""]
