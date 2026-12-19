@@ -22,7 +22,7 @@ permissions:
 jobs:
   self-test:
     if: github.event_name == 'pull_request'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
@@ -30,7 +30,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
         with:
-          python-version: "3.12"
+          python-version: "3.12.16"
       - name: Install pip-audit (hash-pinned)
         run: python3 -m pip install --require-hashes --no-deps -r scripts/supply_chain/requirements-audit.txt
       - name: Check the pip-audit install
@@ -40,7 +40,7 @@ jobs:
 
   audit:
     if: github.event_name != 'pull_request'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
@@ -48,7 +48,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
         with:
-          python-version: "3.12"
+          python-version: "3.12.16"
       - name: Install pip-audit (hash-pinned)
         run: python3 -m pip install --require-hashes --no-deps -r scripts/supply_chain/requirements-audit.txt
       - name: Test the audit script
