@@ -16,7 +16,7 @@ from pathlib import Path
 
 FILE = "v2/tracking/deliverable_kinds.json"
 KINDS = ("record", "specification", "software", "integration", "hardware")
-_TASK_KEYS = {"kind", "basis", "owner_review", "question"}
+_TASK_KEYS = {"kind", "basis", "owner_review", "question", "owner_decision", "provisional"}
 
 
 def validate(doc, baseline_ids):
@@ -46,6 +46,12 @@ def validate(doc, baseline_ids):
             errs.append(f"{tid}: owner_review must be true or false")
         elif e["owner_review"] and not (isinstance(e.get("question"), str) and e["question"].strip()):
             errs.append(f"{tid}: owner_review is true but no question is given")
+        if "owner_decision" in e and not (isinstance(e["owner_decision"], str) and e["owner_decision"].strip()):
+            errs.append(f"{tid}: owner_decision must be a non-empty string")
+        if "provisional" in e and not isinstance(e["provisional"], bool):
+            errs.append(f"{tid}: provisional must be true or false")
+        if e.get("provisional") and not e.get("owner_review"):
+            errs.append(f"{tid}: a provisional kind keeps owner_review true until its criteria are approved")
         extra = set(e) - _TASK_KEYS
         if extra:
             errs.append(f"{tid}: unknown keys {sorted(extra)}")
@@ -58,6 +64,7 @@ def summary(doc):
     return {"decision": doc.get("decision"),
             "counts": {k: sum(1 for e in tasks.values() if e["kind"] == k) for k in KINDS},
             "owner_review": sorted(t for t, e in tasks.items() if e["owner_review"]),
+            "provisional": sorted(t for t, e in tasks.items() if e.get("provisional")),
             "by_task": {t: e["kind"] for t, e in sorted(tasks.items())}}
 
 

@@ -1097,7 +1097,9 @@ def render(c):
               f"Source: `{deliverable_kind.FILE}`.", "",
               "| Kind | Tasks |", "|---|---|",
               *[f"| {k} | {n} |" for k, n in dk["counts"].items()], "",
-              f"Waiting for the Owner's review ({len(dk['owner_review'])}): " + (", ".join(dk["owner_review"]) or "none") + "."]
+              f"Waiting for the Owner's review ({len(dk['owner_review'])}): " + (", ".join(dk["owner_review"]) or "none") + ". "
+              f"Provisional ({len(dk.get('provisional', []))}): " + (", ".join(dk.get("provisional", [])) or "none")
+              + ". A provisional kind approves neither acceptance criteria nor task scope."]
     L += dashboard.detail_extra_lines(c, c.get("phase_sequence") or [])
     L = _with_section(L, demo_register.detail_lines(c))
     return "\n".join(L).rstrip("\n") + "\n"

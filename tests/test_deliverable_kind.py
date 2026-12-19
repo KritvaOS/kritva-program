@@ -48,6 +48,33 @@ class CommittedFile(unittest.TestCase):
                 self.assertTrue(e.get("question"), tid)
 
 
+class OwnerDecisions(unittest.TestCase):
+    """The Owner's answers of 2026-12-19 to the ten deliverable-kind questions."""
+
+    def test_counts_after_the_owner_decisions(self):
+        counts = dk.summary(DOC)["counts"]
+        self.assertEqual(counts, {"record": 9, "specification": 14, "software": 45, "integration": 2, "hardware": 0})
+
+    def test_decided_kinds(self):
+        want = {"KF-CORE-R10-008": "record", "KF-CORE-M0-001": "specification", "KOS-SDK-001": "specification",
+                "KOS-STUDIO-001": "record", "PROPOSED-NEW-COMMUNITY-002": "record", "KOS-SDK-003": "integration",
+                "KOS-SDK-005": "integration", "KRP-ENG-001": "software", "KRP-M0-001": "specification",
+                "KRP-M0-002": "software", "KOS-SENSE-001": "specification", "KOS-MOTION-001": "specification",
+                "KOS-MIND-001": "specification", "I2-001": "software", "I4-008": "software"}
+        for tid, kind in want.items():
+            self.assertEqual(DOC["tasks"][tid]["kind"], kind, tid)
+
+    def test_only_missing_or_unapproved_criteria_stay_flagged(self):
+        self.assertEqual(dk.summary(DOC)["owner_review"],
+                         ["KRP-ENG-001", "PROPOSED-NEW-COMMUNITY-018-01", "PROPOSED-NEW-COMMUNITY-018-02"])
+
+    def test_provisional_kinds(self):
+        self.assertEqual(dk.summary(DOC)["provisional"], ["PROPOSED-NEW-COMMUNITY-018-01", "PROPOSED-NEW-COMMUNITY-018-02"])
+
+    def test_every_answered_task_records_the_decision(self):
+        self.assertEqual(sum(1 for e in DOC["tasks"].values() if e.get("owner_decision")), 41)
+
+
 class Validation(unittest.TestCase):
     def test_a_missing_task_is_an_error(self):
         d = copy.deepcopy(DOC)
@@ -78,6 +105,11 @@ class Validation(unittest.TestCase):
         d = copy.deepcopy(DOC)
         d["tasks"]["KOS-SKILL-001"]["credit"] = True
         self.assertTrue(any("unknown keys ['credit']" in e for e in dk.validate(d, IDS)))
+
+    def test_provisional_without_review_is_an_error(self):
+        d = copy.deepcopy(DOC)
+        d["tasks"]["PROPOSED-NEW-COMMUNITY-018-01"]["owner_review"] = False
+        self.assertTrue(any("provisional kind keeps owner_review true" in e for e in dk.validate(d, IDS)))
 
     def test_kinds_out_of_order_are_rejected(self):
         d = copy.deepcopy(DOC)

@@ -346,13 +346,13 @@ What each baseline task delivers, from its own acceptance criteria (record < spe
 
 | Kind | Tasks |
 |---|---|
-| record | 8 |
-| specification | 15 |
+| record | 9 |
+| specification | 14 |
 | software | 45 |
 | integration | 2 |
 | hardware | 0 |
 
-Waiting for the Owner's review (41): I2-001, I2-002, I2-003, I2-004, I2-005, I2-006, I3-001, I3-002, I3-003, I3-004, I3-005, I3-006, I3-007, I4-001, I4-002, I4-003, I4-004, I4-005, I4-006, I4-007, I4-008, KF-CORE-M0-001, KF-CORE-R10-001, KF-CORE-R10-002, KF-CORE-R10-003, KF-CORE-R10-004, KF-CORE-R10-005, KF-CORE-R10-008, KOS-MIND-001, KOS-MOTION-001, KOS-SDK-001, KOS-SDK-003, KOS-SDK-005, KOS-SENSE-001, KOS-STUDIO-001, KRP-ENG-001, KRP-M0-001, KRP-M0-002, PROPOSED-NEW-COMMUNITY-002, PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02.
+Waiting for the Owner's review (3): KRP-ENG-001, PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02. Provisional (2): PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02. A provisional kind approves neither acceptance criteria nor task scope.
 
 
 ## Plan tasks by milestone and repository

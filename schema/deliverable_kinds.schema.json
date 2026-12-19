@@ -31,7 +31,9 @@
           "kind": {"enum": ["record", "specification", "software", "integration", "hardware"]},
           "basis": {"type": "string", "minLength": 1},
           "owner_review": {"type": "boolean"},
-          "question": {"type": "string", "minLength": 1}
+          "question": {"type": "string", "minLength": 1},
+          "owner_decision": {"type": "string", "minLength": 1},
+          "provisional": {"type": "boolean"}
         },
         "if": {"properties": {"owner_review": {"const": true}}},
         "then": {"required": ["question"]}
