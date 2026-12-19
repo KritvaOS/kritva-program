@@ -225,7 +225,7 @@ Regression tests live in [tests/](tests/); a defect fixed in a tool gets a test 
 ## 14. Git Workflow and Change Control
 
 - Changes go through a pull request. Required checks and approval roles are in [V2_REPO_PLAN.md](v2/planning/V2_REPO_PLAN.md).
-- **Commit text** (adopted and enforced in this repository, D-053; every other repository adopted it under D-061 and D-070 (PD-019 is closed); [ACCEPTANCE_STANDARD](v2/planning/ACCEPTANCE_STANDARD.md) section 4 is PROPOSED): header `type(scope): summary [optional TASK-ID]` of at most 90 characters; types feat, fix, docs, refactor, test, build, ci, chore, perf, revert, security; then one footer line `Task: ID` or `Tasks: ID, ID`; `Tasks: None (reason)` only on docs or chore commits. AI session trailers and claude.ai session links are rejected.
+- **Commit text** (adopted and enforced in this repository, D-053; every other repository adopted it under D-061 and D-070 (PD-019 is closed); section 4 of the APPROVED acceptance standard, authoritative copy in `KritvaOS/kritva-standard`; old copy [ACCEPTANCE_STANDARD](v2/planning/ACCEPTANCE_STANDARD.md)): header `type(scope): summary [optional TASK-ID]` of at most 90 characters; types feat, fix, docs, refactor, test, build, ci, chore, perf, revert, security; then one footer line `Task: ID` or `Tasks: ID, ID`; `Tasks: None (reason)` only on docs or chore commits. AI session trailers and claude.ai session links are rejected.
 - **Merge method:** merge commit (D-053).
 - **Releases:** annotated SemVer tags created only after the approved merge. A tag is evidence, not milestone closure.
 - **PR text:** [.github/PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md).
