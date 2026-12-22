@@ -240,7 +240,7 @@ class Pipeline(unittest.TestCase):
         run = lambda *a: subprocess.run([sys.executable, str(ROOT / "scripts/pipeline/manifest.py"), *a], capture_output=True, text=True)
         self.assertEqual(run("validate").returncode, 0)
         self.assertEqual(run("order").stdout.split()[0], "kritva-program")
-        self.assertEqual(run("checks", "kritva-program").stdout.split(), ["status", "secret-scan", "commit-message-check", "pr-acceptance-gate", "unit-tests", "tag-policy-check"])
+        self.assertEqual(run("checks", "kritva-program").stdout.split(), ["status-validate", "secret-scan", "commit-message-check", "pr-acceptance-gate", "unit-tests", "tag-policy-check"])
         self.assertEqual(run("info", "nope").returncode, 2)
         self.assertEqual(run("tag-ok", "kritva-core", "v1.0.0").returncode, 0)
         self.assertEqual(run("tag-ok", "kritva-core", "1.0").returncode, 1)
@@ -434,10 +434,30 @@ class VerifyChecks(unittest.TestCase):
         self.assertTrue(self.M.verify_checks(["status"], None, checks[:1])[0])
         self.assertFalse(self.M.verify_checks(["status"], None, None)[0])
 
+    def test_job_named_check_is_not_met_by_its_workflow_name(self):
+        # The manifest records the exact check names the rulesets require (job names), not workflow names.
+        matrix_only = {"statusCheckRollup": [{"workflowName": "package-build", "name": "package-build (3.12.16)", "conclusion": "SUCCESS"}]}
+        self.assertFalse(self.M.verify_checks(["package-build-all"], matrix_only, None)[0])
+        with_job = {"statusCheckRollup": matrix_only["statusCheckRollup"] + [{"workflowName": "package-build", "name": "package-build-all", "conclusion": "SUCCESS"}]}
+        self.assertTrue(self.M.verify_checks(["package-build-all"], with_job, None)[0])
+        self.assertFalse(self.M.verify_checks(["status-validate"], {"statusCheckRollup": [{"workflowName": "status", "conclusion": "SUCCESS"}]}, None)[0])
+
+    def test_manifest_rows_name_ruleset_checks_not_workflows(self):
+        m = json.loads((ROOT / "v2/planning/repo-pipeline.json").read_text(encoding="utf-8"))
+        rows = {r["repo_id"]: r["required_github_checks"] for r in m["repositories"]}
+        workflow_names = {"status", "package-build", "Kritva Core CI", "KritvaOS CI", "Source Header Check", "Status Report Check", "integration-manifest"}
+        for repo, checks in rows.items():
+            self.assertFalse(workflow_names & set(checks), repo)
+        self.assertIn("package-build-all", rows["kritva-sdk"])
+        self.assertIn("status-validate", rows["kritva-program"])
+        self.assertIn("kritva-core-test", rows["kritva-core"])
+        self.assertIn("Integration manifest", rows["kritvaos-community"])
+        self.assertFalse(workflow_names & set(m["known_github_checks"]))
+
     def test_cli(self):
         with tempfile.TemporaryDirectory() as t:
             f = Path(t) / "r.json"
-            f.write_text(json.dumps({"statusCheckRollup": [{"workflowName": w, "conclusion": "SUCCESS"} for w in ("status", "secret-scan", "commit-message-check", "pr-acceptance-gate", "unit-tests", "tag-policy-check")]}))
+            f.write_text(json.dumps({"statusCheckRollup": [{"workflowName": w, "name": j, "conclusion": "SUCCESS"} for w, j in (("status", "status-validate"), ("secret-scan", "secret-scan"), ("commit-message-check", "commit-message-check"), ("pr-acceptance-gate", "pr-acceptance-gate"), ("unit-tests", "unit-tests"), ("tag-policy-check", "tag-policy-check"))]}))
             run = lambda: subprocess.run([sys.executable, str(ROOT / "scripts/pipeline/manifest.py"), "verify-checks", "kritva-program", "--manifest",
                                           str(ROOT / "v2/planning/repo-pipeline.json"), "--rollup", str(f)], capture_output=True, text=True)
             self.assertEqual(run().returncode, 0)
