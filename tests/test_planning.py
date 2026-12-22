@@ -240,7 +240,7 @@ class Pipeline(unittest.TestCase):
         run = lambda *a: subprocess.run([sys.executable, str(ROOT / "scripts/pipeline/manifest.py"), *a], capture_output=True, text=True)
         self.assertEqual(run("validate").returncode, 0)
         self.assertEqual(run("order").stdout.split()[0], "kritva-program")
-        self.assertEqual(run("checks", "kritva-program").stdout.split(), ["status", "secret-scan", "commit-message-check"])
+        self.assertEqual(run("checks", "kritva-program").stdout.split(), ["status", "secret-scan", "commit-message-check", "pr-acceptance-gate", "unit-tests", "tag-policy-check"])
         self.assertEqual(run("info", "nope").returncode, 2)
         self.assertEqual(run("tag-ok", "kritva-core", "v1.0.0").returncode, 0)
         self.assertEqual(run("tag-ok", "kritva-core", "1.0").returncode, 1)
@@ -266,7 +266,7 @@ class ShipScript(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             r = subprocess.run([sys.executable, str(ROOT / "scripts/pipeline/manifest.py"), "checks", "kritva-sense",
                                 "--manifest", str(ROOT / "v2/planning/repo-pipeline.json")], capture_output=True, text=True, cwd=t)
-            self.assertEqual(r.stdout.split(), ["secret-scan", "commit-message-check", "pr-acceptance-gate", "unit-tests", "readme-check"])
+            self.assertEqual(r.stdout.split(), ["secret-scan", "commit-message-check", "pr-acceptance-gate", "unit-tests", "readme-check", "progress-check"])
 
 
 class Queues(unittest.TestCase):
@@ -437,7 +437,7 @@ class VerifyChecks(unittest.TestCase):
     def test_cli(self):
         with tempfile.TemporaryDirectory() as t:
             f = Path(t) / "r.json"
-            f.write_text(json.dumps({"statusCheckRollup": [{"workflowName": w, "conclusion": "SUCCESS"} for w in ("status", "secret-scan", "commit-message-check")]}))
+            f.write_text(json.dumps({"statusCheckRollup": [{"workflowName": w, "conclusion": "SUCCESS"} for w in ("status", "secret-scan", "commit-message-check", "pr-acceptance-gate", "unit-tests", "tag-policy-check")]}))
             run = lambda: subprocess.run([sys.executable, str(ROOT / "scripts/pipeline/manifest.py"), "verify-checks", "kritva-program", "--manifest",
                                           str(ROOT / "v2/planning/repo-pipeline.json"), "--rollup", str(f)], capture_output=True, text=True)
             self.assertEqual(run().returncode, 0)
