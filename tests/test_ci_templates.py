@@ -166,3 +166,28 @@ class Templates(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class GateFileMatchesManifest(unittest.TestCase):
+    """.github/kritva-gate.json is the export of this repository's manifest row (install_ci.sh writes it with
+    `pr_gate.py export`), so it names the exact check names the main ruleset requires (D-237)."""
+
+    def test_gate_file_is_the_manifest_export(self):
+        r = subprocess.run([sys.executable, str(ROOT / "scripts/pipeline/pr_gate.py"), "export", "--manifest", str(MANIFEST_PATH),
+                            "--repo", "kritva-program"], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertEqual(r.stdout, (ROOT / ".github/kritva-gate.json").read_text(encoding="utf-8"))
+
+    def test_remote_rules_wait_for_the_exact_checks(self):
+        gate = json.loads((ROOT / ".github/kritva-gate.json").read_text(encoding="utf-8"))
+        self.assertEqual(gate["required_github_checks"],
+                         ["status-validate", "secret-scan", "commit-message-check", "pr-acceptance-gate", "unit-tests", "tag-policy-check"])
+        sha = "a" * 40
+        runs = [("status", "status-validate")] + [(w, w) for w in gate["required_github_checks"][1:]]
+        pr = {"author": "someone", "head_sha": sha, "reviews": [],
+              "checks": [{"workflow": w, "job": j, "state": "SUCCESS"} for w, j in runs]}
+        r06 = [r for r in G.remote_rules(gate, MANIFEST, pr) if r["rule"] == "R06"]
+        self.assertTrue(r06 and all(r["level"] == "PASS" for r in r06), r06)
+        pr["checks"][0] = {"workflow": "status", "state": "SUCCESS"}  # the workflow name alone no longer satisfies status-validate
+        r06 = [r for r in G.remote_rules(gate, MANIFEST, pr) if r["rule"] == "R06"]
+        self.assertTrue(any(r["level"] == "FAIL" and "status-validate" in r["message"] for r in r06), r06)

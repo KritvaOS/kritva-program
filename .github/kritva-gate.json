@@ -23,9 +23,12 @@
     "PROGRAM_OWNER"
   ],
   "required_github_checks": [
-    "status",
+    "status-validate",
     "secret-scan",
-    "commit-message-check"
+    "commit-message-check",
+    "pr-acceptance-gate",
+    "unit-tests",
+    "tag-policy-check"
   ],
   "task_prefix": "KRP-ENG",
   "task_registry": {
