@@ -23,7 +23,7 @@ Owner instruction (Dinesh, chat, 2026-11-07): the proposed plan is treated as ow
 
 Interim review: approvals are owner-held under D-047 and are not independent. Weights are planning anchors, not effort. Ranges are point +-1 unless widened (KOS-MIND-005, KOS-MIND-007 and PROPOSED-NEW-SKILL-003 are wider).
 
-Out of scope, aligned separately: kritva-enterprise_program, kritva-raas, all mechanical and actuator work (V2-M6 on HOLD).
+Out of scope, aligned separately: kritva-enterprise-program, kritva-raas, all mechanical and actuator work (V2-M6 on HOLD).
 
 Source commits when this was prepared (local main, equal to GitHub main): kritva-program 4a35519870b44e83c5cffb4e53e630f11434ec51; kritva-core 9fe6aa65303cae1bfe8a9d428f0dc0b32e649073; kritvaos-community a4d4fbfaaddb684bae971f2081f5ca5f678d9be5; kritva-sense ddf95185341656bea5f26b2f9196838321853852; kritva-motion cc4503f0b43a3c4e43ed69daf8b557806c28d377; kritva-mind 8cc33291919ce5599d60351d0cf181ea19cdf0ff; kritva-skill c17192001f6c672819589857e8644ad21573d8d8.
 

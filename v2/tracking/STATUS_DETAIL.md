@@ -459,7 +459,7 @@ V2 baseline weight 179 (171 accepted). Approved plan 51 rows, 256 [199-317] (14 
 | Sim | 0 | 0 [0-0] |
 | Total | 51 | 256 [199-317] |
 
-V2-M6 (physical validation) is on HOLD and excluded. Mechanical, actuator, kritva-enterprise_program and kritva-raas work are outside this plan.
+V2-M6 (physical validation) is on HOLD and excluded. Mechanical, actuator, kritva-enterprise-program and kritva-raas work are outside this plan.
 
 ## Accepted engineering progress by workstream
 
