@@ -35,7 +35,7 @@ All of these must hold. Missing any one means no credit, and the status view sho
 
 1. In the owning repository, merge the PR that completes the task. CI must be green on the merge commit.
 2. In `kritva-program`, add the task's row to `v2/tracking/evidence_map_proposal.json` (commit, task commit, CI run ID and URL, workflow, result).
-3. Refresh the reports: `python3 tools/refresh_sources.py`. It requires each report's `source.commit` to be an ancestor of that repository's `main`; if it refuses, update the report's source commit first and merge that.
+3. Refresh the reports by hand (D-244): `python3 tools/refresh_sources.py`. It requires each report's `source.commit` to be an ancestor of that repository's `main`; if it refuses, update the report's source commit first and merge that.
 4. Dry run: `python3 tools/record_approvals.py --tasks <IDs>`. Read the review flags it prints (`MILESTONE`, `RERUN`).
 5. Record: `python3 tools/record_approvals.py --tasks <IDs> --approver Dinesh --reason "<what you checked>" --approve`. The reason states that the acceptance criteria were met on the evidence commit, not only that CI was green.
 6. Regenerate and verify: `python3 tools/consolidate_status.py`, then `--check` and `--verify-runs`.
