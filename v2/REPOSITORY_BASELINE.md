@@ -1,7 +1,8 @@
 # Repository Baseline
 
 **Owner of:** existing repositories, branch/tag/commit evidence, implementation state and authoritative source locations.
-**Status:** TEMPLATE — **not yet reconciled.** No repository facts have been verified. Fill only from actual GitHub/repo inspection.
+**Status:** RETIRED. Retired by D-245 (2026-12-24): this document is no longer maintained and is not authoritative. It is kept unchanged below as a record. Repository facts come from each repository's status report, copied into `sources/`, and from the consolidated status views in [tracking/](tracking/).
+**Status before retirement:** TEMPLATE — **not yet reconciled.** No repository facts have been verified. Fill only from actual GitHub/repo inspection.
 
 ## Reconciliation procedure
 

@@ -1,0 +1,29 @@
+name: kept-documents
+
+# No kept program document directly under v2/ is a skeleton or a template or says TBD; retired documents (D-245)
+# are skipped (audit finding KCI-PROG-04). Reads files only and writes nothing. Not a required check.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  kept-documents:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12.16"
+      - name: Test the check
+        run: python3 -m unittest tests.test_check_kept_documents -v
+      - name: Check kept documents
+        run: python3 tools/check_kept_documents.py

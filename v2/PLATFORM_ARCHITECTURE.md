@@ -1,7 +1,8 @@
 # Platform Architecture
 
 **Owner of:** platform decomposition and software/hardware deployment boundaries.
-**Status:** SKELETON — complete after [SYSTEM_ARCHITECTURE.md](SYSTEM_ARCHITECTURE.md) and repository reconciliation.
+**Status:** RETIRED. Retired by D-245 (2026-12-24): this document is no longer maintained and is not authoritative. It is kept unchanged below as a record. No program-level platform architecture replaces it here; each engineering repository keeps its own architecture document.
+**Status before retirement:** SKELETON — complete after [SYSTEM_ARCHITECTURE.md](SYSTEM_ARCHITECTURE.md) and repository reconciliation.
 
 ## Scope
 
