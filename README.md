@@ -151,7 +151,7 @@ Planning is not acceptance. Proposed milestones, newly drafted tasks, finished i
 ## 9. Status Reporting and Consolidation
 
 1. **Repositories report facts.** Each repository's generator writes `status/status.json` (schema 2.0): per task, `execution`, `git_sync`, `readiness` and `evidence`. A report carries facts only: it never contains review, acceptance, approval or program credit. [v2/tracking/ONBOARDING.md](v2/tracking/ONBOARDING.md) describes how a repository joins.
-2. **Snapshots.** `sources/` holds committed copies of each repository's status. They change when the public record is republished from the private program record, not by a workflow in this repository (D-075); a human reviews and merges.
+2. **Snapshots.** `sources/` holds committed copies of each repository's status. They are refreshed by hand in this repository with `python3 tools/refresh_sources.py` and change only through a pull request that a human reviews and the owner merges (D-244, which replaces D-075). No workflow writes them; the weekly `source-freshness` check only reports their age (D-238).
 3. **Consolidation.** `tools/consolidate_status.py` validates every report against the baseline and approvals and computes progress. Stale, missing or unverified inputs earn no credit and are never silently passed.
 4. **Generated views.** [STATUS_VIEW.md](v2/tracking/STATUS_VIEW.md) is the short summary (owner actions and blockers, changes since the last snapshot, the measures, progress by workstream, readiness, dated milestones, data quality). [STATUS_DETAIL.md](v2/tracking/STATUS_DETAIL.md) holds the full tables.
 
@@ -250,7 +250,7 @@ This repository is not released as a product. Program baselines are frozen versi
 |---|---|---|---|
 | [consolidated_status.json](v2/tracking/consolidated_status.json), [STATUS_VIEW.md](v2/tracking/STATUS_VIEW.md), [STATUS_DETAIL.md](v2/tracking/STATUS_DETAIL.md) | GENERATED | `tools/consolidate_status.py` | editing the inputs, then regenerating |
 | [V2_MILESTONE_PLAN.md](v2/planning/V2_MILESTONE_PLAN.md), [V2_REPO_PLAN.md](v2/planning/V2_REPO_PLAN.md), [PENDING_DECISIONS.md](v2/planning/PENDING_DECISIONS.md), [PENDING_REVIEWS.md](v2/planning/PENDING_REVIEWS.md) | GENERATED | `tools/planning.py` from `v2/planning/*.json` | editing the JSON, then regenerating |
-| [sources/](sources/) | SNAPSHOT | republishing the public record (D-075) | republishing from the private program record |
+| [sources/](sources/) | SNAPSHOT | `tools/refresh_sources.py`, run by hand (D-244) | an owner-merged pull request with the refreshed copies |
 
 Editing a generated view is not changing the baseline, and editing a snapshot is not new evidence from the engineering repository.
 
