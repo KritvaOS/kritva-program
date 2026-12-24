@@ -5,7 +5,7 @@ A cited ID is any D-nnn in a tracked file (git ls-files). It is accounted for wh
   - v2/DECISIONS.md has a row for it (a table line starting "| D-nnn"), or
   - it is named in the withheld-IDs sentence of v2/DECISIONS.md, the one that says the decisions "concern private
     records" (single IDs and D-aaa..D-bbb ranges are read from that sentence; this tool names none itself), or
-  - every file that cites it is under tests/ (test fixtures such as D-900 and D-999 are placeholders, not decisions).
+  - every file that cites it is under tests/ (IDs used only by test fixtures are placeholders, not decisions).
 Anything else is a dangling ID, reported with the files that cite it.
 
 This is audit finding KCI-PROG-02's check: the withheld list already exists, so the check only stops new dangling
