@@ -125,7 +125,7 @@ Planning is not acceptance. Proposed milestones, newly drafted tasks, finished i
 | [scripts/supply_chain/](scripts/supply_chain/) | `supply_chain_audit.py`, the weekly supply-chain report over the public repositories, and the hash-pinned pip-audit install it uses | INPUT | yes, with tests |
 | [scripts/template_drift/](scripts/template_drift/) | `check_template_drift.py`: each downstream copy of a shared tool equals its template here or declares a local variant ([tools/repo-templates/README.md](tools/repo-templates/README.md)) | INPUT | yes, with tests |
 | [tests/](tests/) | Unit tests for the tools | EVIDENCE | extend with changes |
-| [.github/](.github/) | Workflows (`commit-message-check`, `pr-acceptance-gate`, `readme-check`, `secret-scan`, `source-freshness`, `status`, `supply-chain-audit`, `tag-policy-check`, `template-drift`, `unit-tests`), PR template, PR gate config `kritva-gate.json` and CODEOWNERS | AUTHORITATIVE | owner review |
+| [.github/](.github/) | Workflows (`commit-message-check`, `decision-ids`, `pr-acceptance-gate`, `readme-check`, `secret-scan`, `source-freshness`, `status`, `supply-chain-audit`, `tag-policy-check`, `template-drift`, `unit-tests`), PR template, PR gate config `kritva-gate.json` and CODEOWNERS | AUTHORITATIVE | owner review |
 
 ## 7. Program-of-Record Documents
 
@@ -220,6 +220,7 @@ make merge REPO=kritva-sense PR=7                                    # merge a P
 | Secrets | `secret-scan` workflow | yes |
 | Known advisories and unpinned installs in the public repositories | `python3 scripts/supply_chain/supply_chain_audit.py` (needs pip-audit and npm) | yes (`supply-chain-audit`, weekly and manual; report only, not a required check) |
 | Age of the committed copies in `sources/` against the manifest's stale limit, and whether each public repository has moved since | `python3 tools/check_source_freshness.py --remote` (reads anonymously, writes nothing) | yes (`source-freshness`, weekly and manual; report only, not a required check; refreshing stays manual with `tools/refresh_sources.py`) |
+| Every decision ID cited in a tracked file has a row in `v2/DECISIONS.md` or is named in its withheld-IDs sentence; IDs cited only under `tests/` are test placeholders | `python3 tools/check_decision_ids.py` (reads tracked files, writes nothing) | yes (`decision-ids`, on pull requests and pushes to `main`; not a required check) |
 | Downstream copies of shared tools match their templates | `python3 scripts/template_drift/check_template_drift.py` | yes (`template-drift`, on template changes, weekly and manual; known drift is reported, new drift fails; not a required check) |
 
 Regression tests live in [tests/](tests/); a defect fixed in a tool gets a test there. This repository has no hardware, so there is no hardware validation. A check that is not run in CI is listed as such.
