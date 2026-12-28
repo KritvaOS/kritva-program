@@ -148,7 +148,7 @@
       "depends_on": [
         "V2-M5"
       ],
-      "outcome": "Physical Lab Agent and robot work. On HOLD: mechanical scope is not reopened (D-003), so no date is proposed.",
+      "outcome": "Physical Lab Agent and robot work. On HOLD: physical mechanical scope is not reopened (D-003; D-244 reopens Rev6 digital design only), so no date is proposed.",
       "exit_conditions": [
         "Explicit reopening decision recorded in DECISIONS.md",
         "Approved mechanical and safety scope with an evidence-based estimate",

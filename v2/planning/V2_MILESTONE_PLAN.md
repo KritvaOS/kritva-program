@@ -16,7 +16,7 @@ This is a planning layer. It is not the frozen baseline: it adds no tasks, weigh
 | V2-M3 | P3 CONTROL PLANE | 2027-04-15 | APPROVED | V2-M2 | Control Plane lifecycle, job and run state, artifact references, authorisation boundaries and API contracts pass integration tests. |
 | V2-M4 | P4 DEVELOPER EXPERIENCE & ECOSYSTEM | 2027-05-31 | APPROVED | V2-M3 | The Studio workflow model and a reproducible Studio sample-project workflow are defined and demonstrable, and the Studio CLI and the SDK Python developer API, with SDK examples, documentation and clean-environment tests, are available to a developer. |
 | V2-M5 | P5 EXECUTION | 2027-07-16 | APPROVED | V2-M3 | Jobs execute through the defined runtime and control path against simulated labs and robots; results and failures are observable and reproducible. |
-| V2-M6 | P6 LAB & ROBOT | NO DATE (HOLD) | HOLD | V2-M5 | Physical Lab Agent and robot work. On HOLD: mechanical scope is not reopened (D-003), so no date is proposed. |
+| V2-M6 | P6 LAB & ROBOT | NO DATE (HOLD) | HOLD | V2-M5 | Physical Lab Agent and robot work. On HOLD: physical mechanical scope is not reopened (D-003; D-244 reopens Rev6 digital design only), so no date is proposed. |
 | V2-M7 | P7 LIVE & RESULTS | 2027-09-15 | APPROVED | V2-M4, V2-M5 | Live service and result flow validated in the available environment (software scope only); physical-robot claims remain gated on V2-M6. |
 | V2-M8 | P8 PRODUCTION | 2027-10-14 | APPROVED | V2-M7 | Production-readiness evidence, security disposition, release and recovery procedures, operational documentation and accepted residual risks are reviewed. |
 
