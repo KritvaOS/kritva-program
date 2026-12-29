@@ -12,7 +12,7 @@
 | Lifecycle Status | ACTIVE |
 | Repository Owner | Dinesh (owner) |
 | Security Owner | Dinesh ([SECURITY.md](SECURITY.md), D-032) |
-| Architecture | [v2/SYSTEM_ARCHITECTURE.md](v2/SYSTEM_ARCHITECTURE.md) and [v2/PLATFORM_ARCHITECTURE.md](v2/PLATFORM_ARCHITECTURE.md) (both SKELETON: no architecture is asserted yet) |
+| Architecture | [v2/SYSTEM_ARCHITECTURE.md](v2/SYSTEM_ARCHITECTURE.md) and [v2/PLATFORM_ARCHITECTURE.md](v2/PLATFORM_ARCHITECTURE.md) (both retired by D-245 and kept as records: no program-level architecture is asserted) |
 | Milestones | [v2/planning/V2_MILESTONE_PLAN.md](v2/planning/V2_MILESTONE_PLAN.md) (PROPOSED targets, not approved delivery commitments) |
 | Tasks | [v2/tracking/baseline.json](v2/tracking/baseline.json) (baselined) and [v2/tracking/planning_inventory.json](v2/tracking/planning_inventory.json) (planning only) |
 | Acceptance Criteria | Acceptance standard, APPROVED and controlling: authoritative copy [`common/acceptance/ACCEPTANCE_STANDARD.md`](https://github.com/KritvaOS/kritva-standard/blob/main/common/acceptance/ACCEPTANCE_STANDARD.md) in `KritvaOS/kritva-standard`; [v2/planning/ACCEPTANCE_STANDARD.md](v2/planning/ACCEPTANCE_STANDARD.md) is an old copy kept until cleanup |
@@ -84,7 +84,7 @@ Two kinds of relationship are kept apart. An **implementation dependency** is on
 | Layer | Responsibility | Where |
 |---|---|---|
 | Program plan (DRAFT) | Goals, scope, phases, governance | [v2/PROGRAM_PLAN.md](v2/PROGRAM_PLAN.md) |
-| System and platform architecture (SKELETON) | Component names only; relationships and interfaces are not documented yet | [SYSTEM_ARCHITECTURE](v2/SYSTEM_ARCHITECTURE.md), [PLATFORM_ARCHITECTURE](v2/PLATFORM_ARCHITECTURE.md), [PRODUCT_SCOPE](v2/PRODUCT_SCOPE.md) |
+| System and platform architecture (retired, D-245) | Component names only; relationships and interfaces are not documented yet | [SYSTEM_ARCHITECTURE](v2/SYSTEM_ARCHITECTURE.md), [PLATFORM_ARCHITECTURE](v2/PLATFORM_ARCHITECTURE.md), [PRODUCT_SCOPE](v2/PRODUCT_SCOPE.md) |
 | Baseline and approvals | Approved tasks, weights and acceptance records | [v2/tracking/](v2/tracking/) |
 | Evidence | Committed snapshots of repository status | [sources/](sources/) |
 | Status computation | Validation and consolidated progress | [tools/](tools/) |
@@ -125,7 +125,7 @@ Planning is not acceptance. Proposed milestones, newly drafted tasks, finished i
 | [scripts/supply_chain/](scripts/supply_chain/) | `supply_chain_audit.py`, the weekly supply-chain report over the public repositories, and the hash-pinned pip-audit install it uses | INPUT | yes, with tests |
 | [scripts/template_drift/](scripts/template_drift/) | `check_template_drift.py`: each downstream copy of a shared tool equals its template here or declares a local variant ([tools/repo-templates/README.md](tools/repo-templates/README.md)) | INPUT | yes, with tests |
 | [tests/](tests/) | Unit tests for the tools | EVIDENCE | extend with changes |
-| [.github/](.github/) | Workflows (`commit-message-check`, `decision-ids`, `pr-acceptance-gate`, `readme-check`, `secret-scan`, `source-freshness`, `status`, `supply-chain-audit`, `tag-policy-check`, `template-drift`, `unit-tests`), PR template, PR gate config `kritva-gate.json` and CODEOWNERS | AUTHORITATIVE | owner review |
+| [.github/](.github/) | Workflows (`commit-message-check`, `decision-ids`, `kept-documents`, `pr-acceptance-gate`, `readme-check`, `secret-scan`, `source-freshness`, `status`, `supply-chain-audit`, `tag-policy-check`, `template-drift`, `unit-tests`), PR template, PR gate config `kritva-gate.json` and CODEOWNERS | AUTHORITATIVE | owner review |
 
 ## 7. Program-of-Record Documents
 
@@ -133,15 +133,15 @@ Planning is not acceptance. Proposed milestones, newly drafted tasks, finished i
 |---|---|---|
 | [v2/README.md](v2/README.md) | REFERENCE | Program dashboard and planning document index (not an alternative source of architecture) |
 | [v2/PROGRAM_PLAN.md](v2/PROGRAM_PLAN.md) | AUTHORITATIVE, DRAFT | Scope, phases, operating model |
-| [v2/ROADMAP.md](v2/ROADMAP.md) | AUTHORITATIVE; phase dates not approved | Phase order and forecast rules |
+| [v2/ROADMAP.md](v2/ROADMAP.md) | RETIRED (D-245); kept as a record | Earlier phase order and forecast rules; the frozen phase names are in PROGRAM_PLAN.md |
 | [v2/DECISIONS.md](v2/DECISIONS.md) | AUTHORITATIVE, append-only | What was decided and why (D-001 onward) |
 | [v2/tracking/baseline.json](v2/tracking/baseline.json) | INPUT, frozen baseline | Approved tasks and weights |
 | [v2/tracking/approvals.json](v2/tracking/approvals.json) | EVIDENCE, append-only | Review and acceptance records |
 | [v2/tracking/deliverable_kinds.json](v2/tracking/deliverable_kinds.json) | INPUT (schema `schema/deliverable_kinds.schema.json`) | Deliverable kind of each baseline task (record, specification, software, integration, hardware; Owner decision Q-OD-03, 2a). Never read for credit, acceptance or readiness |
-| [v2/GATE_REGISTER.md](v2/GATE_REGISTER.md) | AUTHORITATIVE | Gates, entry and exit criteria, required evidence |
+| [v2/GATE_REGISTER.md](v2/GATE_REGISTER.md) | RETIRED (D-245); kept as a record | Earlier phase gates, never approved |
 | [v2/planning/ACCEPTANCE_STANDARD.md](v2/planning/ACCEPTANCE_STANDARD.md) | REFERENCE: old copy, not updated; the authoritative copy is in `KritvaOS/kritva-standard` | Definition of done, test gates, commit format, tags. The standard is APPROVED (PD-005 and PD-006 by D-080, PD-007 by D-047, PD-010 by D-053) and is the controlling engineering governance and acceptance document; the Engineering Contract stays DRAFT with no independent normative effect until the Owner approves it (Owner decision Q-OD-01, 2026-12-19). Section 4 (commit text) is enforced in every repository (D-053, D-061, D-070) |
-| [v2/REPOSITORY_BASELINE.md](v2/REPOSITORY_BASELINE.md) | REFERENCE | Reconciliation of repositories against evidence |
-| [v2/REQUIREMENT_TRACEABILITY.md](v2/REQUIREMENT_TRACEABILITY.md) | REFERENCE | Requirement to task traceability |
+| [v2/REPOSITORY_BASELINE.md](v2/REPOSITORY_BASELINE.md) | RETIRED (D-245); kept as a record | Unfilled reconciliation template |
+| [v2/REQUIREMENT_TRACEABILITY.md](v2/REQUIREMENT_TRACEABILITY.md) | RETIRED (D-245); kept as a record | Unfilled requirement traceability |
 | [v2/tracking/ONBOARDING.md](v2/tracking/ONBOARDING.md) | REFERENCE | How a repository starts reporting |
 
 ## 8. Workstream Dependencies and Critical Path
@@ -171,7 +171,7 @@ None of these is a delivery date and they are not averaged into a health figure.
 
 ## 11. Gates, Risks and Decisions
 
-Open safety and release gates give zero credit to the tasks in their scope: [GATE_REGISTER.md](v2/GATE_REGISTER.md) and [gate_closures.json](v2/tracking/gate_closures.json). Risks: [RISK_REGISTER.md](v2/RISK_REGISTER.md). Decisions: [DECISIONS.md](v2/DECISIONS.md). Independent reviews: [v2/reviews/](v2/reviews/).
+Open safety and release gates give zero credit to the tasks in their scope: [baseline.json](v2/tracking/baseline.json) and [gate_closures.json](v2/tracking/gate_closures.json). The phase gate register and the risk register are retired and kept as records (D-245). Decisions: [DECISIONS.md](v2/DECISIONS.md). Independent reviews: [v2/reviews/](v2/reviews/).
 
 ## 12. Toolchain and Development Workflow
 
@@ -221,6 +221,7 @@ make merge REPO=kritva-sense PR=7                                    # merge a P
 | Known advisories and unpinned installs in the public repositories | `python3 scripts/supply_chain/supply_chain_audit.py` (needs pip-audit and npm) | yes (`supply-chain-audit`, weekly and manual; report only, not a required check) |
 | Age of the committed copies in `sources/` against the manifest's stale limit, and whether each public repository has moved since | `python3 tools/check_source_freshness.py --remote` (reads anonymously, writes nothing) | yes (`source-freshness`, weekly and manual; report only, not a required check; refreshing stays manual with `tools/refresh_sources.py`) |
 | Every decision ID cited in a tracked file has a row in `v2/DECISIONS.md` or is named in its withheld-IDs sentence; IDs cited only under `tests/` are test placeholders | `python3 tools/check_decision_ids.py` (reads tracked files, writes nothing) | yes (`decision-ids`, on pull requests and pushes to `main`; not a required check) |
+| No kept document directly under `v2/` is a skeleton or a template or still has to-be-decided placeholders; retired documents (D-245) are skipped, and the known exceptions in the tool are reported, not failed | `python3 tools/check_kept_documents.py` (reads files, writes nothing) | yes (`kept-documents`, on pull requests and pushes to `main`; not a required check) |
 | Downstream copies of shared tools match their templates | `python3 scripts/template_drift/check_template_drift.py` | yes (`template-drift`, on template changes, weekly and manual; known drift is reported, new drift fails; not a required check) |
 
 Regression tests live in [tests/](tests/); a defect fixed in a tool gets a test there. This repository has no hardware, so there is no hardware validation. A check that is not run in CI is listed as such.

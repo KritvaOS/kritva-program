@@ -1,7 +1,8 @@
 # Roadmap
 
 **Owner of:** phase and milestone sequence, planned dates, checkpoints and target outcomes.
-**Status:** DRAFT — phase sequence is frozen. Owner-approved planning dates were first recorded under D-076; the V2-M1 target of 2026-11-30 was withdrawn as not credible (D-159) and the owner approved a dependency-aware reforecast under D-160 (PD-022): V2-M1 2026-12-31, V2-M2 2027-02-15, V2-M3 2027-04-15, V2-M4 2027-05-31, V2-M5 2027-07-16, V2-M7 2027-09-15 and V2-M8 2027-10-14, with the horizon extended to 2027-10-14. These are planning dates, not capacity-derived and not commitments; V2-M6 stays on HOLD.
+**Status:** RETIRED. Retired by D-245 (2026-12-24): this document is no longer maintained and is not authoritative. It is kept unchanged below as a record. The frozen phase names stay in [PROGRAM_PLAN.md](PROGRAM_PLAN.md) section 3 (D-002); planning dates, where approved, are in [planning/milestones.json](planning/milestones.json). Phase baseline dates are not approved.
+**Status before retirement:** DRAFT — phase sequence is frozen. Owner-approved planning dates were first recorded under D-076; the V2-M1 target of 2026-11-30 was withdrawn as not credible (D-159) and the owner approved a dependency-aware reforecast under D-160 (PD-022): V2-M1 2026-12-31, V2-M2 2027-02-15, V2-M3 2027-04-15, V2-M4 2027-05-31, V2-M5 2027-07-16, V2-M7 2027-09-15 and V2-M8 2027-10-14, with the horizon extended to 2027-10-14. These are planning dates, not capacity-derived and not commitments; V2-M6 stays on HOLD.
 
 ## Phase sequence
 

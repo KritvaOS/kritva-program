@@ -1,7 +1,8 @@
 # Gate Register
 
 **Owner of:** phase and milestone entry/exit criteria, evidence, approval and open blockers.
-**Status:** DRAFT — P0/P1 gates defined; later gates defined when those phases are planned.
+**Status:** RETIRED. Retired by D-245 (2026-12-24): this document is no longer maintained and is not authoritative. It is kept unchanged below as a record. The phase gates P0 to P8 below were never approved and are not defined anywhere else. The gates that affect credit are in [tracking/baseline.json](tracking/baseline.json) and [tracking/gate_closures.json](tracking/gate_closures.json).
+**Status before retirement:** DRAFT — P0/P1 gates defined; later gates defined when those phases are planned.
 
 ## P0 FOUNDATION
 

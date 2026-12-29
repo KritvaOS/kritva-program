@@ -1,7 +1,8 @@
 # Risk Register
 
 **Owner of:** program risks, impact, likelihood, mitigation, owner and disposition.
-**Status:** DRAFT — initial risks derived from the planning discussion. Owners and scores TBD.
+**Status:** RETIRED. Retired by D-245 (2026-12-24): this document is no longer maintained and is not authoritative. It is kept unchanged below as a record. No risk register replaces it here; the risks below have no owners or scores and are not tracked.
+**Status before retirement:** DRAFT — initial risks derived from the planning discussion. Owners and scores TBD.
 
 Scale: Likelihood and Impact = Low / Medium / High.
 
