@@ -1,7 +1,8 @@
 # Workstream Status
 
 **Owner of:** consolidated status of each product and engineering workstream.
-**Status:** DRAFT — statuses below are from the planning discussion and are *UNVERIFIED* until reconciled in [REPOSITORY_BASELINE.md](REPOSITORY_BASELINE.md).
+**Status:** RETIRED. Retired by D-248 (2026-12-29): this document is no longer maintained and is not authoritative. It is kept unchanged below as a record. Current status per repository and milestone is generated into [tracking/STATUS_VIEW.md](tracking/STATUS_VIEW.md) and [tracking/STATUS_DETAIL.md](tracking/STATUS_DETAIL.md); the workstream roster is [tracking/workstreams.json](tracking/workstreams.json).
+**Status before retirement:** DRAFT — statuses below are from the planning discussion and are *UNVERIFIED* until reconciled in [REPOSITORY_BASELINE.md](REPOSITORY_BASELINE.md).
 
 Status fields follow the model in [PROGRAM_PLAN.md](PROGRAM_PLAN.md) §6. "Posture" is the program decision; "Evidence" must link to repository commits/tags/tests.
 

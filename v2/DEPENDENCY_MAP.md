@@ -23,4 +23,4 @@ Cross-workstream interface dependencies (Sense ↔ Motion ↔ Skill ↔ Mind ↔
 
 ## Rule
 
-This file owns relationships only. Schedule-controlling subset → [CRITICAL_PATH.md](CRITICAL_PATH.md). Status → [WORKSTREAM_STATUS.md](WORKSTREAM_STATUS.md).
+This file owns relationships only. Schedule-controlling subset → [CRITICAL_PATH.md](CRITICAL_PATH.md). Status → [tracking/STATUS_VIEW.md](tracking/STATUS_VIEW.md) (generated; [WORKSTREAM_STATUS.md](WORKSTREAM_STATUS.md) is retired, D-248).

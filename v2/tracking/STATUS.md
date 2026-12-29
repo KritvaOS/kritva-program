@@ -1,13 +1,13 @@
 # Program Status
 
 **Owner of:** detailed current status — accepted progress, schedule variance, blockers, dependencies, decisions needed, next actions, evidence.
-**As of:** 2026-12-06 · **Status:** CURRENT (owner-maintained phase status; figures are a snapshot of STATUS_VIEW.md)
+**As of:** 2026-12-29 · **Status:** CURRENT (owner-maintained phase status; figures are a snapshot of STATUS_VIEW.md)
 
 ## Summary
 
 | Item | Value |
 |---|---|
-| Current phase | P1 STUDIO (P0 closed, D-118; later milestones started under recorded waivers; P6 on HOLD) |
+| Current phase | P2 BUILD & ARTIFACT (P0 closed, D-118; P1 closed 2026-12-07 through its approved completion record; later milestones started under recorded waivers; P6 on HOLD; D-248) |
 | Repository state | Baseline v18 approved; status views are generated into STATUS_VIEW.md and STATUS_DETAIL.md |
 | Accepted progress | see STATUS_VIEW.md (figures are generated there and deliberately not copied here, so they cannot drift) |
 | Schedule | Owner-approved planning dates per milestone (reforecast D-160, horizon 2027-10-14); not commitments |

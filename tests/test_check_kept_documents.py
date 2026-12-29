@@ -2,6 +2,7 @@
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
@@ -43,8 +44,15 @@ class TestMain(unittest.TestCase):
         self.assertEqual(C.main(["--root", str(repo({"A.md": "**Status:** SKELETON\n"}))]), 1)
 
     def test_known_documents_do_not_fail(self):
-        name = next(iter(C.KNOWN))
-        self.assertEqual(C.main(["--root", str(repo({name: "**Status:** DRAFT\n| TBD |\n"}))]), 0)
+        with mock.patch.dict(C.KNOWN, {"K.md": "reason"}):
+            self.assertEqual(C.main(["--root", str(repo({"K.md": "**Status:** DRAFT\n| TBD |\n"}))]), 0)
+
+    def test_known_list_is_empty(self):
+        self.assertEqual(C.KNOWN, {})
+
+    def test_retired_workstream_status_is_skipped(self):
+        text = "**Status:** RETIRED. Retired by D-248.\n**Status before retirement:** DRAFT\n| TBD |\n"
+        self.assertEqual(C.main(["--root", str(repo({"WORKSTREAM_STATUS.md": text}))]), 0)
 
     def test_files_below_v2_are_not_checked(self):
         d = repo({"A.md": "**Status:** DRAFT\n"})

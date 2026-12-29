@@ -20,7 +20,7 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Program phase status (manual; separate scope from the engineering baseline)
 
-Source v2/tracking/STATUS.md, as of 2026-12-06. Accepted progress there: see STATUS_VIEW.md (figures are generated there and deliberately not copied here, so they cannot drift). The engineering baseline (Core R1.0, Community I2-I4) is historical engineering work; it does not by itself complete any program phase. Phase completion is recorded in the phase status source above.
+Source v2/tracking/STATUS.md, as of 2026-12-29. Accepted progress there: see STATUS_VIEW.md (figures are generated there and deliberately not copied here, so they cannot drift). The engineering baseline (Core R1.0, Community I2-I4) is historical engineering work; it does not by itself complete any program phase. Phase completion is recorded in the phase status source above.
 
 | Phase | Name | Execution | Review | Acceptance | Accepted progress |
 |---|---|---|---|---|---|
@@ -338,7 +338,7 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 | Measure | Value | Scope and basis |
 |---|---|---|
 | Accepted engineering progress | 96.18% (277/288 weight) | Frozen baseline v20: only the 70 baselined tasks (completed Foundation work and V2 baseline tasks). Approval- and CI-evidence-credited. Baselined tasks only; the whole-program figure including approved plan scope is in STATUS_VIEW.md |
-| Program phase (P0-P8) | P1 STUDIO (P0 closed, D-118; later milestones started under recorded waivers; P6 on HOLD) | Manual status in v2/tracking/STATUS.md, as of 2026-12-06; it may lag this report and is not derived from the engineering baseline |
+| Program phase (P0-P8) | P2 BUILD & ARTIFACT (P0 closed, D-118; P1 closed 2026-12-07 through its approved completion record; later milestones started under recorded waivers; P6 on HOLD; D-248) | Manual status in v2/tracking/STATUS.md, as of 2026-12-29; it may lag this report and is not derived from the engineering baseline |
 
 ## Deliverable kind (Q-OD-03, option 2a)
 

@@ -44,7 +44,7 @@ Phase scope beyond the names above is intentionally left to each phase's own pla
 
 ## 5. Governance
 
-- Every phase and milestone has entry/exit criteria in [GATE_REGISTER.md](GATE_REGISTER.md).
+- Each phase milestone's exit conditions are in [planning/V2_MILESTONE_PLAN.md](planning/V2_MILESTONE_PLAN.md), generated from `planning/milestones.json`; [GATE_REGISTER.md](GATE_REGISTER.md) is retired (D-245) and its phase gates were never approved.
 - Decisions are recorded in [DECISIONS.md](DECISIONS.md).
 - Scope changes preserve the previous baseline so progress cannot improve by silently removing tasks.
 - A milestone closes only through its `COMPLETION_RECORD.md`.
