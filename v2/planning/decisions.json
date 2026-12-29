@@ -926,7 +926,6 @@
       "blocking": false,
       "blocks": [],
       "evidence_refs": [
-        "D-248",
         "https://github.com/KritvaOS/kritva-program/pull/348",
         "https://github.com/KritvaOS/kritva-program/commit/252c5a959c2b171adb3a026ceec2a96c61d7bf14"
       ],
