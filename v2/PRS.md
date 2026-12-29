@@ -1,7 +1,8 @@
 # Product Requirements (PRS)
 
 **Owner of:** product requirements and acceptance expectations.
-**Status:** SKELETON — requirements have not yet been written or approved. No requirement is invented here.
+**Status:** RETIRED. Retired by D-245 (2026-12-24): this document is no longer maintained and is not authoritative. It is kept unchanged below as a record. No product requirements document replaces it here; task acceptance criteria live in each repository and in the milestone plan ([planning/V2_MILESTONE_PLAN.md](planning/V2_MILESTONE_PLAN.md)).
+**Status before retirement:** SKELETON — requirements have not yet been written or approved. No requirement is invented here.
 
 ## Conventions
 

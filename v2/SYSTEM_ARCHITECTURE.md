@@ -1,7 +1,8 @@
 # System Architecture
 
 **Owner of:** system-level components, boundaries and interactions.
-**Status:** SKELETON — to be completed during P0 FOUNDATION from reconciled repository evidence. No architecture is asserted beyond what the planning discussion established.
+**Status:** RETIRED. Retired by D-245 (2026-12-24): this document is no longer maintained and is not authoritative. It is kept unchanged below as a record. No program-level architecture replaces it here; each engineering repository keeps its own architecture document.
+**Status before retirement:** SKELETON — to be completed during P0 FOUNDATION from reconciled repository evidence. No architecture is asserted beyond what the planning discussion established.
 
 ## 1. Known components (names only, from planning discussion)
 
