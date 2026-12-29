@@ -270,4 +270,4 @@ See section 3 for the list and [DEPENDENCY_MAP](v2/DEPENDENCY_MAP.md) for the re
 
 ## 20. License
 
-Licensed under the Apache License, Version 2.0. Copyright (c) 2026 Kritvaos. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+Licensed under the Apache License, Version 2.0. Copyright (c) 2026 Kritva Robotics Private Limited. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
