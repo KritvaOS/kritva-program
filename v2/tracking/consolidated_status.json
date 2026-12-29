@@ -3236,8 +3236,8 @@
   },
   "program_status": {
     "accepted_progress": "see STATUS_VIEW.md (figures are generated there and deliberately not copied here, so they cannot drift)",
-    "as_of": "2026-12-06",
-    "current_phase": "P1 STUDIO (P0 closed, D-118; later milestones started under recorded waivers; P6 on HOLD)",
+    "as_of": "2026-12-29",
+    "current_phase": "P2 BUILD & ARTIFACT (P0 closed, D-118; P1 closed 2026-12-07 through its approved completion record; later milestones started under recorded waivers; P6 on HOLD; D-248)",
     "phases": [
       {
         "acceptance": "CLOSED (D-118)",

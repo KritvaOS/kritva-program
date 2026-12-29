@@ -21,10 +21,9 @@ MARKERS = re.compile(r"\b(SKELETON|TBD)\b")
 # Records, not plans: the decision log quotes these words when it records a decision about them.
 RECORDS = {"DECISIONS.md"}
 
-# Kept documents that still say TBD and that the Owner's choice of 2026-12-24 (D-245) did not cover.
-KNOWN = {
-    "WORKSTREAM_STATUS.md": "planning-discussion statuses marked UNVERIFIED; not in the set D-245 retired",
-}
+# Kept documents that still say TBD and that no decision has retired yet, each with its reason. Empty since
+# D-248 retired WORKSTREAM_STATUS.md, the last entry; the list only shrinks.
+KNOWN = {}
 
 
 def status(text):

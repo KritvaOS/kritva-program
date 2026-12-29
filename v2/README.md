@@ -8,7 +8,7 @@ Executive view only. Detail lives in the linked authoritative documents; do not 
 
 | Item | Value |
 |---|---|
-| Current phase | P0 FOUNDATION (planning baseline) |
+| Current phase | Not repeated here: the milestone table and the next milestone are in the generated [tracking/STATUS_VIEW.md](tracking/STATUS_VIEW.md), and the owner-maintained phase is in [tracking/STATUS.md](tracking/STATUS.md) (D-248) |
 | Overall health | Not yet assessed — baseline reconciliation pending |
 | Accepted progress | Not yet baselined (see [tracking/STATUS.md](tracking/STATUS.md)) |
 | Mechanical work | **HOLD**, lifted for the actuator workstreams by D-052 (machine-readable flags pending owner regeneration) |
@@ -38,7 +38,7 @@ Executive view only. Detail lives in the linked authoritative documents; do not 
 | [PRS.md](PRS.md) | RETIRED (D-245), kept as a record. Product requirements and acceptance expectations |
 | [SYSTEM_ARCHITECTURE.md](SYSTEM_ARCHITECTURE.md) | RETIRED (D-245), kept as a record. System-level components and interactions |
 | [PLATFORM_ARCHITECTURE.md](PLATFORM_ARCHITECTURE.md) | RETIRED (D-245), kept as a record. Platform decomposition, deployment boundaries |
-| [WORKSTREAM_STATUS.md](WORKSTREAM_STATUS.md) | Consolidated workstream status |
+| [WORKSTREAM_STATUS.md](WORKSTREAM_STATUS.md) | RETIRED (D-248), kept as a record. Consolidated workstream status; current status per repository is in the generated [tracking/STATUS_VIEW.md](tracking/STATUS_VIEW.md) |
 | [ROADMAP.md](ROADMAP.md) | RETIRED (D-245), kept as a record. Phase/milestone sequence and dates |
 | [DEPENDENCY_MAP.md](DEPENDENCY_MAP.md) | Provider/consumer dependencies |
 | [CRITICAL_PATH.md](CRITICAL_PATH.md) | Schedule-controlling chain |
