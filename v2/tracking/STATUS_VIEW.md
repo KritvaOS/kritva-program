@@ -2,7 +2,7 @@
 
 # Kritva Program Status (generated)
 
-Snapshot generated 2026-12-28T03:00:00Z from committed data. Baseline v20 (APPROVED). Validation: 0 error(s), 34 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
+Snapshot generated 2026-12-29T06:03:57Z from committed data. Baseline v20 (APPROVED). Validation: 0 error(s), 35 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
 
 Views are snapshots of the records, not approvals, schedule commitments or forecasts. Progress is one weight-based figure; estimated effort and repository readiness are reported separately and are not mixed into it.
 
@@ -11,13 +11,13 @@ Views are snapshots of the records, not approvals, schedule commitments or forec
 | Schedule health | Program progress | Active baseline progress | Next milestone |
 |---|---|---|---|
 | **GREEN** | **50.9%** | **96.18%** | **M2 BUILD & ARTIFACT: 60.6%** |
-| no evaluated condition fired | 277 / 544 weight, 67 / 121 tasks | 277 / 288 baselined weight | Target 2027-02-15, 49 day(s) left |
+| no evaluated condition fired | 277 / 544 weight, 67 / 121 tasks | 277 / 288 baselined weight | Target 2027-02-15, 48 day(s) left |
 
 ## Period highlights
 
 - **Since the last recorded snapshot:** Accepted weight +0 (277 to 277), total scope +10 (534 to 544), share -1.0 points (51.9% to 50.9%); tasks accepted +0 (67 to 67). The share fell because total scope grew faster than accepted weight, not because accepted work was lost. Compared with the snapshot generated 2026-12-10T02:37:15Z.
 - **Next:** M2 has 11 open task(s) (1 IN_PROGRESS, 10 NOT_STARTED). Task list under Open work below.
-- **Risks:** no milestone is AMBER or RED under the evaluated rules. 4 milestone(s) started before a predecessor closed under recorded waivers (a sequence flag, not scored as risk); 16 workstream(s) have no status source.
+- **Risks:** no milestone is AMBER or RED under the evaluated rules. 4 milestone(s) started before a predecessor closed under recorded waivers (a sequence flag, not scored as risk); 17 workstream(s) have no status source.
 
 ## Program progress at a glance
 
@@ -48,13 +48,13 @@ Accepted weight over total weight (completed foundation, V2 baseline and approve
 | Foundation (PRE_V2) | Completed before V2 | done | n/a | CLOSED | n/a | n/a | `███████████████████░` | 106 / 109 | 97.2% | 31 / 32 |
 | M0 | FOUNDATION | 2026-11-08 | closed | CLOSED | OK | GREEN | `████████████████████` | 32 / 32 | 100.0% | 9 / 9 |
 | M1 | STUDIO (Studio scope and capability contracts; no Studio code) | 2026-12-31 | closed | CLOSED | OK | GREEN | `████████████████░░░░` | 32 / 40 | 80.0% | 7 / 9 |
-| M2 | BUILD & ARTIFACT | 2027-02-15 | 49 | IN_PROGRESS | OK | GREEN | `████████████░░░░░░░░` | 77 / 127 | 60.6% | 14 / 25 |
-| M3 | CONTROL PLANE | 2027-04-15 | 108 | IN_PROGRESS | WAIVED | GREEN | `█░░░░░░░░░░░░░░░░░░░` | 5 / 77 | 6.5% | 1 / 15 |
-| M4 | DEVELOPER EXPERIENCE & ECOSYSTEM | 2027-05-31 | 154 | NOT_STARTED | OK | GREEN | `░░░░░░░░░░░░░░░░░░░░` | 0 / 18 | 0.0% | 0 / 4 |
-| M5 | EXECUTION | 2027-07-16 | 200 | IN_PROGRESS | WAIVED | GREEN | `██░░░░░░░░░░░░░░░░░░` | 5 / 63 | 7.9% | 1 / 12 |
+| M2 | BUILD & ARTIFACT | 2027-02-15 | 48 | IN_PROGRESS | OK | GREEN | `████████████░░░░░░░░` | 77 / 127 | 60.6% | 14 / 25 |
+| M3 | CONTROL PLANE | 2027-04-15 | 107 | IN_PROGRESS | WAIVED | GREEN | `█░░░░░░░░░░░░░░░░░░░` | 5 / 77 | 6.5% | 1 / 15 |
+| M4 | DEVELOPER EXPERIENCE & ECOSYSTEM | 2027-05-31 | 153 | NOT_STARTED | OK | GREEN | `░░░░░░░░░░░░░░░░░░░░` | 0 / 18 | 0.0% | 0 / 4 |
+| M5 | EXECUTION | 2027-07-16 | 199 | IN_PROGRESS | WAIVED | GREEN | `██░░░░░░░░░░░░░░░░░░` | 5 / 63 | 7.9% | 1 / 12 |
 | M6 | LAB & ROBOT | HOLD | n/a | HOLD | n/a | HOLD | HOLD (excluded) | n/a | n/a | n/a |
-| M7 | LIVE & RESULTS | 2027-09-15 | 261 | IN_PROGRESS | WAIVED | GREEN | `███████░░░░░░░░░░░░░` | 9 / 26 | 34.6% | 2 / 6 |
-| M8 | PRODUCTION | 2027-10-14 | 290 | IN_PROGRESS | WAIVED | GREEN | `████░░░░░░░░░░░░░░░░` | 11 / 52 | 21.2% | 2 / 9 |
+| M7 | LIVE & RESULTS | 2027-09-15 | 260 | IN_PROGRESS | WAIVED | GREEN | `███████░░░░░░░░░░░░░` | 9 / 26 | 34.6% | 2 / 6 |
+| M8 | PRODUCTION | 2027-10-14 | 289 | IN_PROGRESS | WAIVED | GREEN | `████░░░░░░░░░░░░░░░░` | 11 / 52 | 21.2% | 2 / 9 |
 | **Total** | | | | | | | `██████████░░░░░░░░░░` | **277 / 544** | **50.9%** | **67 / 121** |
 
 Target dates are the owner-approved planning dates; they are not commitments or forecasts. Rule (D-112): a milestone may not start until the milestones it depends on are closed. Closure needs a recorded completion record; closed so far: M0, M1. Execution IN_PROGRESS means accepted weight or an in-progress plan task. Existing out-of-sequence work is grandfathered by waivers (M3 before M2 closed: D-161; M5 before M3 closed: D-112; M7 before M4, M5 closed: D-112; M8 before M7 closed: D-112); a new start without a waiver is a validation error. A waiver is a sequence flag, not a schedule risk.
@@ -144,7 +144,7 @@ Community I3/I4 software implementation credit is included in Foundation (PRE_V2
 | Check | Value |
 |---|---|
 | Validation errors | 0 |
-| Warnings | 34 (16 workstreams with no status source) |
+| Warnings | 35 (17 workstreams with no status source) |
 | Source freshness | STALE 10 |
 
 Details: [STATUS_DETAIL.md](STATUS_DETAIL.md).

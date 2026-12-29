@@ -87,7 +87,7 @@
       "id": "MECHANICAL",
       "name": "Mechanical",
       "repo": null,
-      "hold": true
+      "hold": false
     },
     {
       "id": "DEVICE_ENDPOINT",
@@ -164,6 +164,16 @@
       "id": "ACT_L",
       "name": "Actuator L (mechanical)",
       "repo": "KritvaOS/kritva-actuator-l",
+      "kind": "EXECUTION_WORKSTREAM",
+      "effort_owner": false,
+      "rolls_up_to": [
+        "MECHANICAL"
+      ]
+    },
+    {
+      "id": "ROB_MECH",
+      "name": "Robot mechanical (kritva-mechanical)",
+      "repo": "KritvaOS/kritva-mechanical",
       "kind": "EXECUTION_WORKSTREAM",
       "effort_owner": false,
       "rolls_up_to": [
