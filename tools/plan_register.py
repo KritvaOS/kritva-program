@@ -193,7 +193,7 @@ def view_lines(c):
     for k, v in s["by_repo"].items():
         L.append(f"| {k} | {v['rows']} | {v['point']} [{v['low']}-{v['high']}] |")
     L.append(f"| Total | {s['rows']} | {s['point']} [{s['low']}-{s['high']}] |")
-    L += ["", "V2-M6 (physical validation) is on HOLD and excluded. Mechanical, actuator, kritva-enterprise_program and kritva-raas work are outside this plan.", ""]
+    L += ["", "V2-M6 (physical validation) is on HOLD and excluded. Mechanical, actuator, kritva-enterprise-program and kritva-raas work are outside this plan.", ""]
     return L
 
 
