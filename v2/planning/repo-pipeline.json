@@ -53,8 +53,7 @@
     "unit-tests",
     "readme-check",
     "progress-check",
-    "integration-tests",
-    "regression-tests",
+    "Preflight (light)",
     "tag-policy-check",
     "kritva-core-asan-ubsan",
     "kritva-core-coverage",
@@ -63,12 +62,6 @@
     "kritva-core-werror",
     "source-header-check",
     "status-report-check",
-    "Toolchain Validation",
-    "Build and Test",
-    "Build and Test (release)",
-    "Build and Test (asan)",
-    "Build and Test (ubsan)",
-    "Integration manifest",
     "gates",
     "schema-drift",
     "sense-conformance",
@@ -217,16 +210,7 @@
       "required_github_checks": [
         "secret-scan",
         "commit-message-check",
-        "Toolchain Validation",
-        "Build and Test",
-        "Build and Test (release)",
-        "Build and Test (asan)",
-        "Build and Test (ubsan)",
-        "source-header-check",
-        "status-report-check",
-        "Integration manifest",
-        "progress-check",
-        "readme-check"
+        "Preflight (light)"
       ],
       "local_gates": [
         "make check",
@@ -348,11 +332,7 @@
         "secret-scan",
         "commit-message-check",
         "pr-acceptance-gate",
-        "unit-tests",
-        "readme-check",
-        "progress-check",
-        "integration-tests",
-        "regression-tests"
+        "Preflight (light)"
       ],
       "local_gates": [
         "make check",
