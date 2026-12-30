@@ -445,13 +445,14 @@ class VerifyChecks(unittest.TestCase):
     def test_manifest_rows_name_ruleset_checks_not_workflows(self):
         m = json.loads((ROOT / "v2/planning/repo-pipeline.json").read_text(encoding="utf-8"))
         rows = {r["repo_id"]: r["required_github_checks"] for r in m["repositories"]}
-        workflow_names = {"status", "package-build", "Kritva Core CI", "KritvaOS CI", "Source Header Check", "Status Report Check", "integration-manifest"}
+        workflow_names = {"status", "package-build", "Kritva Core CI", "KritvaOS CI", "Source Header Check", "Status Report Check", "integration-manifest", "Preflight"}
         for repo, checks in rows.items():
             self.assertFalse(workflow_names & set(checks), repo)
         self.assertIn("package-build-all", rows["kritva-sdk"])
         self.assertIn("status-validate", rows["kritva-program"])
         self.assertIn("kritva-core-test", rows["kritva-core"])
-        self.assertIn("Integration manifest", rows["kritvaos-community"])
+        for repo, checks in (("kritva-motion", ["pr-acceptance-gate"]), ("kritvaos-community", [])):  # D-250
+            self.assertEqual(rows[repo], ["secret-scan", "commit-message-check", *checks, "Preflight (light)"])
         self.assertFalse(workflow_names & set(m["known_github_checks"]))
 
     def test_cli(self):
