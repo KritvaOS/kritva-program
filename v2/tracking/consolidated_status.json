@@ -1588,7 +1588,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-12-29T06:03:57Z",
+  "generated_at": "2026-12-30T13:10:51Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 70,
@@ -1602,7 +1602,7 @@
     },
     "release_readiness": {
       "definition": "READY when no program gate with a RELEASE blocking effect is OPEN and every baseline task is credited; otherwise NOT_READY. Program-level only: not a repository's or a deliverable's readiness.",
-      "evaluated_at": "2026-12-29T06:03:57Z",
+      "evaluated_at": "2026-12-30T13:10:51Z",
       "open_release_gates": [],
       "scope": "program",
       "state": "NOT_READY",
@@ -3300,16 +3300,21 @@
       "repository": "KritvaOS/kritva-connect",
       "tasks": 10,
       "workstream_id": "CONNECT"
+    },
+    {
+      "repository": "KritvaOS/kritva-mechanical",
+      "tasks": 54,
+      "workstream_id": "ROB_MECH"
     }
   ],
   "require_run_verification": true,
   "schedule": {
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "milestones": [
       {
         "accepted": 32,
         "blocking_decisions": [],
-        "days_left": -51,
+        "days_left": -52,
         "execution": "CLOSED",
         "health": "GREEN",
         "milestone": "M0",
@@ -3327,7 +3332,7 @@
       {
         "accepted": 32,
         "blocking_decisions": [],
-        "days_left": 2,
+        "days_left": 1,
         "execution": "CLOSED",
         "health": "GREEN",
         "milestone": "M1",
@@ -3345,7 +3350,7 @@
       {
         "accepted": 77,
         "blocking_decisions": [],
-        "days_left": 48,
+        "days_left": 47,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M2",
@@ -3361,7 +3366,7 @@
       {
         "accepted": 5,
         "blocking_decisions": [],
-        "days_left": 107,
+        "days_left": 106,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M3",
@@ -3381,7 +3386,7 @@
       {
         "accepted": 0,
         "blocking_decisions": [],
-        "days_left": 153,
+        "days_left": 152,
         "execution": "NOT_STARTED",
         "health": "GREEN",
         "milestone": "M4",
@@ -3399,7 +3404,7 @@
       {
         "accepted": 5,
         "blocking_decisions": [],
-        "days_left": 199,
+        "days_left": 198,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M5",
@@ -3440,7 +3445,7 @@
       {
         "accepted": 9,
         "blocking_decisions": [],
-        "days_left": 260,
+        "days_left": 259,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M7",
@@ -3461,7 +3466,7 @@
       {
         "accepted": 11,
         "blocking_decisions": [],
-        "days_left": 289,
+        "days_left": 288,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M8",
@@ -3592,7 +3597,7 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 459,
+        "age_hours": 490,
         "ahead_by": 24,
         "changed_files": [
           "scripts/security/__pycache__/check_commit_format.cpython-313.pyc",
@@ -3625,7 +3630,7 @@
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 459,
+        "age_hours": 490,
         "ahead_by": 4,
         "changed_files": [
           "planning/MILESTONE.md",
@@ -3646,7 +3651,7 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 459,
+        "age_hours": 490,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3663,7 +3668,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 459,
+        "age_hours": 490,
         "ahead_by": 6,
         "changed_files": [
           "status/README.md",
@@ -3683,7 +3688,7 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 459,
+        "age_hours": 490,
         "ahead_by": 4,
         "changed_files": [
           "planning/MILESTONE.md",
@@ -3702,7 +3707,7 @@
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 459,
+        "age_hours": 490,
         "ahead_by": 8,
         "changed_files": [
           "planning/CHANGELOG.md",
@@ -3732,7 +3737,7 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 459,
+        "age_hours": 490,
         "ahead_by": 4,
         "changed_files": [
           "README.md",
@@ -3752,7 +3757,7 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 459,
+        "age_hours": 490,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3769,7 +3774,7 @@
         "workstream_id": "SIM"
       },
       {
-        "age_hours": 459,
+        "age_hours": 490,
         "ahead_by": 2,
         "changed_files": [
           "planning/TASKS.md",
@@ -3788,7 +3793,7 @@
         "workstream_id": "SKILL"
       },
       {
-        "age_hours": 459,
+        "age_hours": 490,
         "ahead_by": 2,
         "changed_files": [
           "README.md",

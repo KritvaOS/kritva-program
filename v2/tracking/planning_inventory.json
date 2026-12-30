@@ -620,6 +620,349 @@
           "status_authority": "Studio owner (Dinesh); the source labels the task PROPOSED; not a program approval"
         }
       ]
+    },
+    {
+      "repository": "KritvaOS/kritva-mechanical",
+      "workstream_id": "ROB_MECH",
+      "mapping_status": "REGISTERED",
+      "source_workstream_label": "ROB_MECH",
+      "classification": "PLANNING_ONLY",
+      "credit_eligible": false,
+      "rollup_targets": [
+        "MECHANICAL"
+      ],
+      "source": {
+        "repo": "KritvaOS/kritva-mechanical",
+        "commit": "caa1996cd33d80fa0082951db66323262299002a",
+        "path": "planning/TASKS.md",
+        "sha256": "7f707fdd6dcd0f3d56f2afd367ecde5e49f2c7b35cba907a3d5ac9ecad0dc6e1"
+      },
+      "tasks": [
+        {
+          "task_id": "ROB-MECH-001",
+          "title": "Prepare the registration proposal for the mechanical workstream, task prefix and ROB- naming for kritva-program",
+          "recorded_status": "NOT_RECORDED",
+          "status_authority": "Mechanical owner (Dinesh); the source labels the task IMPLEMENTED; not a program acceptance"
+        },
+        {
+          "task_id": "ROB-MECH-002",
+          "title": "Add repository governance files: AGENTS.md, SECURITY.md, CONTRIBUTING.md, .github/CODEOWNERS, .github/PULL_REQUEST_TEMPLATE.md",
+          "recorded_status": "NOT_RECORDED",
+          "status_authority": "Mechanical owner (Dinesh); the source labels the task IMPLEMENTED; not a program acceptance"
+        },
+        {
+          "task_id": "ROB-MECH-003",
+          "title": "Add CI workflows secret-scan and commit-message-check",
+          "recorded_status": "NOT_RECORDED",
+          "status_authority": "Mechanical owner (Dinesh); the source labels the task IMPLEMENTED; not a program acceptance"
+        },
+        {
+          "task_id": "ROB-MECH-004",
+          "title": "Add a Makefile exposing the standard gate targets, each unimplemented one exiting with code 3 NOT_IMPLEMENTED",
+          "recorded_status": "NOT_RECORDED",
+          "status_authority": "Mechanical owner (Dinesh); the source labels the task IMPLEMENTED; not a program acceptance"
+        },
+        {
+          "task_id": "ROB-MECH-005",
+          "title": "Generate status/status.json (schema 2.0) from this register and validate it",
+          "recorded_status": "NOT_RECORDED",
+          "status_authority": "Mechanical owner (Dinesh); the source labels the task IMPLEMENTED; not a program acceptance"
+        },
+        {
+          "task_id": "ROB-MECH-006",
+          "title": "Register the status source in kritva-program and run the source refresh and consolidation check",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-007",
+          "title": "Define the ROB-A0 configuration and numeric targets",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-008",
+          "title": "Write mechanical requirements with stable IDs, units, verification methods and program traceability",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-009",
+          "title": "Define load cases with inputs, sources and result checks",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-010",
+          "title": "Inventory actuator inputs (S, M, L, embedded) and label the maturity of each value",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-011",
+          "title": "Draft robot-to-actuator interface control document v0.1",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-012",
+          "title": "Create the initial risk and dependency register",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-013",
+          "title": "ROB-M0 review and completion record",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-014",
+          "title": "Write the frame, torso, limb and joint architecture",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-015",
+          "title": "Joint axis and load-path study",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-016",
+          "title": "Mass budget and centre-of-mass target",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-017",
+          "title": "Interface definitions v1.0 candidate, agreed with the actuator repositories",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-018",
+          "title": "Wiring and service-access envelopes (space reservation only)",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-019",
+          "title": "Prepare the CAD tool, file format, revision and artifact-storage convention for owner decision",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-020",
+          "title": "Create the CAD skeleton (reference geometry only)",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-021",
+          "title": "ROB-M1 review and completion record",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-022",
+          "title": "Part and assembly CAD",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-023",
+          "title": "Drawings with tolerances",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-024",
+          "title": "Bill of materials with unique part identifiers",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-025",
+          "title": "Engineering calculations covering every load case",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-026",
+          "title": "Mass properties report and interference and clearance check",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-027",
+          "title": "ROB-M2 design review and completion record",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-028",
+          "title": "Manufacturing package and process selection",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-029",
+          "title": "Procurement list and supplier options",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-030",
+          "title": "Inspection plan with instruments, accuracy and acceptance limits",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-031",
+          "title": "Assembly procedure draft",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-032",
+          "title": "Fabrication authorisation request for the owner",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-033",
+          "title": "ROB-M3 review and completion record",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-034",
+          "title": "Receiving inspection of parts",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-035",
+          "title": "Assemble the authorised prototype",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-036",
+          "title": "As-built record and deviation register",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-037",
+          "title": "Mechanical integration fit with the actuators",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-038",
+          "title": "ROB-M4 review and completion record",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-039",
+          "title": "Test plan, procedures and controlled fixture",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-040",
+          "title": "Execute mechanical tests and record results per revision",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-041",
+          "title": "Defect closure",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-042",
+          "title": "Independent acceptance and ROB-M5 completion record",
+          "recorded_status": "BLOCKED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-043",
+          "title": "Establish the feasibility study baseline documentation package",
+          "recorded_status": "NOT_RECORDED",
+          "status_authority": "Mechanical owner (Dinesh); the source labels the task IMPLEMENTED; not a program acceptance"
+        },
+        {
+          "task_id": "ROB-MECH-044",
+          "title": "Complete INTERN-01 concept feasibility assessments (DA-01, QR-02, DA-04, QR-04)",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-045",
+          "title": "Complete INTERN-02 concept feasibility assessments (QR-01, DA-02, DA-03, QR-05)",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-046",
+          "title": "Complete INTERN-03 concept feasibility assessments (DA-05, QR-03, DA-06, QR-06)",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-047",
+          "title": "Complete the CP2 architecture review",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-048",
+          "title": "Complete the CP3 engineering review",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-049",
+          "title": "Complete the CP4 final feasibility review",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-050",
+          "title": "Complete the comparative design, actuator and cost assessments",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-051",
+          "title": "Prepare the final feasibility recommendation and shortlist",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-052",
+          "title": "Record the owner decision on any CAD or BOM follow-up",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-053",
+          "title": "Correct the Rev6 mechanical assemblies (DA-01, DA-04, QR-02, QR-04)",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-054",
+          "title": "Correct the Rev6 KMECH-CIB-16 signal board design",
+          "recorded_status": "NOT_STARTED",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        }
+      ]
     }
   ]
 }
