@@ -6,13 +6,13 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-28T03:00:00Z (freshness of sources is judged at this time)
+- Generated at: 2026-12-29T06:03:57Z (freshness of sources is judged at this time)
 - Baseline version: 20 (APPROVED)
 - Accepted engineering progress (active baseline only): 96.18% (277/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
 - Execution reported complete: 67/70 tasks (repo-reported; not acceptance)
 - Credited tasks: 67/70; blocked by open gates: 0 (none)
 - Evidence coverage: 67/70 tasks with approved, verified evidence; 67 with the CI run confirmed against GitHub (policy: required for credit)
-- Program-level release readiness, evaluated 2026-12-28T03:00:00Z: NOT_READY (open release gates: none; uncredited baseline tasks: 3). Not a repository's or a deliverable's readiness
+- Program-level release readiness, evaluated 2026-12-29T06:03:57Z: NOT_READY (open release gates: none; uncredited baseline tasks: 3). Not a repository's or a deliverable's readiness
 - Schedule: NOT TRACKED here. Effort and capability are owner estimates in their own section, separate from progress
 - Evidence classes of credited tasks: MILESTONE 44, OWN 22, RERUN 1
 - Later-commit evidence: 44 of 67 credited task(s) rest on later-commit evidence (a CI run on a later commit than the task's own, which it was accepted as of; that run did not test the task's own commit); 23 on a run on the task's own commit; 0 with no task commit recorded. Commit IDs are compared, not their order; the commits are listed per task in STATUS_DETAIL.md (Tasks).
@@ -34,20 +34,20 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-28T03:00:00Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-29T06:03:57Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | STALE | 2026-12-10T02:35:06Z (432h ago) | 718b874 | 3e5439f | 24 commit(s) | OTHER FILES (review): scripts/security/__pycache__/check_commit_format.cpython-313.pyc, sources/CI_DEV_INFRA.json, sources/MANIFEST.json, sources/SKILL.json, sources/STUDIO.json |
-| COMMUNITY | STALE | 2026-12-10T02:35:06Z (432h ago) | 5439917 | 775cce2 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/ACCEPTANCE_CRITERIA.md, planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/TASK.md, planning/milestones/V2-M1/TASKS.md, status/status.json |
-| CORE | STALE | 2026-12-10T02:35:06Z (432h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
-| MIND | STALE | 2026-12-10T02:35:06Z (432h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
-| MOTION | STALE | 2026-12-10T02:35:06Z (432h ago) | 5fd4d15 | f48cce9 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/TASKS.md, status/status.json |
-| SDK | STALE | 2026-12-10T02:35:06Z (432h ago) | 3c85112 | 6191dcb | 8 commit(s) | OTHER FILES (review): planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, planning/TASKS.md, planning/milestones/V2-M4-SDK-001/MILESTONE.md |
-| SENSE | STALE | 2026-12-10T02:35:06Z (432h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
-| SIM | STALE | 2026-12-10T02:35:06Z (432h ago) | 1c43e66 | f38e29e | 2 commit(s) | STATUS_ONLY |
-| SKILL | STALE | 2026-12-10T02:35:06Z (432h ago) | 54ac9fa | 3d974a4 | 2 commit(s) | OTHER FILES (review): planning/TASKS.md, status/README.md, status/status.json |
-| STUDIO | STALE | 2026-12-10T02:35:06Z (432h ago) | b46ff9f | 9b38cf9 | 2 commit(s) | OTHER FILES (review): README.md, planning/FOLLOW_UPS.md, status/README.md, status/status.json, status/status.schema.json |
+| CI_DEV_INFRA | STALE | 2026-12-10T02:35:06Z (459h ago) | 718b874 | 3e5439f | 24 commit(s) | OTHER FILES (review): scripts/security/__pycache__/check_commit_format.cpython-313.pyc, sources/CI_DEV_INFRA.json, sources/MANIFEST.json, sources/SKILL.json, sources/STUDIO.json |
+| COMMUNITY | STALE | 2026-12-10T02:35:06Z (459h ago) | 5439917 | 775cce2 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/ACCEPTANCE_CRITERIA.md, planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/TASK.md, planning/milestones/V2-M1/TASKS.md, status/status.json |
+| CORE | STALE | 2026-12-10T02:35:06Z (459h ago) | 42253f9 | 44b00c0 | 2 commit(s) | STATUS_ONLY |
+| MIND | STALE | 2026-12-10T02:35:06Z (459h ago) | f716064 | dfabe33 | 6 commit(s) | STATUS_ONLY |
+| MOTION | STALE | 2026-12-10T02:35:06Z (459h ago) | 5fd4d15 | f48cce9 | 4 commit(s) | OTHER FILES (review): planning/MILESTONE.md, planning/TASKS.md, status/status.json |
+| SDK | STALE | 2026-12-10T02:35:06Z (459h ago) | 3c85112 | 6191dcb | 8 commit(s) | OTHER FILES (review): planning/CHANGELOG.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, planning/TASKS.md, planning/milestones/V2-M4-SDK-001/MILESTONE.md |
+| SENSE | STALE | 2026-12-10T02:35:06Z (459h ago) | 44ab5e1 | f33b67b | 4 commit(s) | OTHER FILES (review): README.md, planning/MILESTONE.md, planning/MILESTONE_STATUS.md, status/status.json |
+| SIM | STALE | 2026-12-10T02:35:06Z (459h ago) | 1c43e66 | f38e29e | 2 commit(s) | STATUS_ONLY |
+| SKILL | STALE | 2026-12-10T02:35:06Z (459h ago) | 54ac9fa | 3d974a4 | 2 commit(s) | OTHER FILES (review): planning/TASKS.md, status/README.md, status/status.json |
+| STUDIO | STALE | 2026-12-10T02:35:06Z (459h ago) | b46ff9f | 9b38cf9 | 2 commit(s) | OTHER FILES (review): README.md, planning/FOLLOW_UPS.md, status/README.md, status/status.json, status/status.schema.json |
 
 ## Workstreams
 
@@ -76,6 +76,7 @@ BASELINED means approved baseline tasks exist. NOT BASELINED is neither zero pro
 | MIND | KritvaOS/kritva-mind | BASELINED (2 tasks) | OK | 2 | dfabe33 |
 | MOTION | KritvaOS/kritva-motion | BASELINED (6 tasks) | OK | 6 | f48cce9 |
 | NEXUS_EDGE | UNVERIFIED | NOT BASELINED | UNVERIFIED | 0 | ------- |
+| ROB_MECH | KritvaOS/kritva-mechanical | NOT BASELINED | UNVERIFIED | 0 | ------- |
 | SDK | KritvaOS/kritva-sdk | BASELINED (4 tasks) | OK | 4 | 6191dcb |
 | SENSE | KritvaOS/kritva-sense | BASELINED (11 tasks) | OK | 11 | f33b67b |
 | SIM | KritvaOS/kritva-sim | BASELINED (4 tasks) | OK | 4 | f38e29e |
@@ -324,6 +325,7 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 - NEXUS_EDGE: no status source (UNVERIFIED)
 - PROPOSED-NEW-COMMUNITY-018-01: not reported by COMMUNITY (no credit)
 - PROPOSED-NEW-COMMUNITY-018-02: not reported by COMMUNITY (no credit)
+- ROB_MECH: no status source (UNVERIFIED)
 - SDK: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
 - SENSE: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
 - SIM: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)
@@ -423,9 +425,9 @@ Open items derived from the program records. Owners and due dates appear only wh
 
 ## What changed
 
-Compared with the snapshot generated 2026-12-10T02:37:15Z (recorded 2026-12-13T17:32:20Z). The record is replaced only when a tracked fact changes.
+Compared with the snapshot generated 2026-12-28T03:00:00Z (recorded 2026-12-29T06:03:57Z). The record is replaced only when a tracked fact changes.
 
-- Warnings: 24 -> 34
+- Warnings: 34 -> 35
 
 ## Approved plan by milestone and repository (owner-approved; no credit; not the baseline)
 
@@ -515,12 +517,12 @@ Order only. Start and end dates, durations and percent complete are TBD in [v2/R
 | Measure | Value |
 |---|---|
 | Validation errors | 0 |
-| Warnings | 34 |
-| Workstreams registered / baselined | 26 / 10 |
-| Workstreams with no status source (UNVERIFIED) | 16 |
+| Warnings | 35 |
+| Workstreams registered / baselined | 27 / 10 |
+| Workstreams with no status source (UNVERIFIED) | 17 |
 | Source freshness | STALE 10 |
 
-No status source, so no evidence and no credit (not zero progress): ACTUATION_CONTROLS, ACT_EMB, ACT_INT, ACT_L, ACT_M, ACT_S, CONNECT, CONTROL_PLANE, CONTROL_PLANE_API, DEVICE_ENDPOINT, EDUCATION_APPLICATIONS, ELECTRICAL_POWER, INTEGRATION_SOFTWARE_VALIDATION, MANUFACTURING_FLEET, MECHANICAL, NEXUS_EDGE.
+No status source, so no evidence and no credit (not zero progress): ACTUATION_CONTROLS, ACT_EMB, ACT_INT, ACT_L, ACT_M, ACT_S, CONNECT, CONTROL_PLANE, CONTROL_PLANE_API, DEVICE_ENDPOINT, EDUCATION_APPLICATIONS, ELECTRICAL_POWER, INTEGRATION_SOFTWARE_VALIDATION, MANUFACTURING_FLEET, MECHANICAL, NEXUS_EDGE, ROB_MECH.
 
 Other warnings:
 

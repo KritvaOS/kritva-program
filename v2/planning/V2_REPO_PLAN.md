@@ -36,6 +36,7 @@ Merge method: **merge** (decision PD-010 is pending). Releases use annotated Sem
 | 14 | kritva-actuator-l (HOLD) | mechanical | kritva-actuator | REPO_CODE_OWNER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make docs-check | V2-M6 |
 | 15 | kritva-actuator-m (HOLD) | mechanical | kritva-actuator | REPO_CODE_OWNER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make docs-check | V2-M6 |
 | 16 | kritva-actuator-s (HOLD) | mechanical | kritva-actuator | REPO_CODE_OWNER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make docs-check | V2-M6 |
+| 17 | kritva-mechanical | mechanical | kritva-core, kritva-motion, kritva-actuator | REPO_CODE_OWNER, ARCHITECTURE_REVIEWER, SAFETY_REVIEWER | secret-scan, commit-message-check | make check, make docs-check |  |
 
 ## Repository registry
 
@@ -57,6 +58,7 @@ Merge method: **merge** (decision PD-010 is pending). Releases use annotated Sem
 | kritva-actuator-l | ACTL | ACT_L | ACT-L | no (planning only) |
 | kritva-actuator-m | ACTM | ACT_M | ACT-M | no (planning only) |
 | kritva-actuator-s | ACTS | ACT_S | ACT-S | no (planning only) |
+| kritva-mechanical | MECH | ROB_MECH | ROB-MECH | no (planning only) |
 
 ## Per-repository milestones
 
@@ -158,3 +160,5 @@ Merge method: **merge** (decision PD-010 is pending). Releases use annotated Sem
 ### kritva-actuator-s
 
 - V2-M6-ACTS-001 (no date, HOLD, ON_HOLD): On HOLD: S variant mechanical design not scheduled.
+
+### kritva-mechanical

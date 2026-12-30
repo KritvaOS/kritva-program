@@ -905,6 +905,33 @@
       "supersedes": [],
       "approval_ref": "D-208",
       "source": "Owner approval by merging the registration PR (D-208), 2026-12-07"
+    },
+    {
+      "record_id": "PD-037",
+      "record_type": "DECISION",
+      "title": "Approve activity-gated reopening of MECHANICAL and register ROB_MECH",
+      "status": "ACCEPTED",
+      "created_at": "2026-12-29",
+      "owner": "Dinesh",
+      "decision_authority": "Dinesh",
+      "due_date": null,
+      "scope": {
+        "phase_ids": [],
+        "repo_ids": [
+          "kritva-program",
+          "kritva-mechanical"
+        ]
+      },
+      "required_action": "Resolved by D-249: lift the blanket MECHANICAL workstream HOLD for the digital and analytical engineering activities in section 2 of v2/planning/MECHANICAL_WORKSTREAM_REOPENING_PROPOSAL.md; retain the activity-specific approvals and V2-M6 HOLD; register ROB_MECH as a child execution workstream rolling up to MECHANICAL; register KritvaOS/kritva-mechanical with code MECH and task prefix ROB-MECH as PLANNING_ONLY, with no baseline weights or credit. Repository task-inventory pinning and local registration-document reconciliation remain a follow-up PR. No task is thereby authorized for fabrication, procurement, assembly, energization, physical testing or deployment.",
+      "blocking": false,
+      "blocks": [],
+      "evidence_refs": [
+        "https://github.com/KritvaOS/kritva-program/pull/348",
+        "https://github.com/KritvaOS/kritva-program/commit/252c5a959c2b171adb3a026ceec2a96c61d7bf14"
+      ],
+      "supersedes": [],
+      "approval_ref": "D-249",
+      "source": "Dinesh Owner approval in chat, 2026-12-29"
     }
   ]
 }
