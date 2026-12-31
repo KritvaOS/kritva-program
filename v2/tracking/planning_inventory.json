@@ -633,9 +633,9 @@
       ],
       "source": {
         "repo": "KritvaOS/kritva-mechanical",
-        "commit": "51c2d4b4084fe25098ef81dc9bc48952b9fa44b9",
+        "commit": "c55cf6873eeeed3aeebe14aa2df5cbd0c286a8e5",
         "path": "planning/TASKS.md",
-        "sha256": "ac07836b4238ae74667eca877289428a93d5a96715c04ab6b9f7a2763f9481ea"
+        "sha256": "040a7fb006dfe1aad72037a2abd74a13eab904b85b0e887104efb95a18435df4"
       },
       "tasks": [
         {
@@ -953,13 +953,13 @@
         {
           "task_id": "ROB-MECH-053",
           "title": "Correct the Rev6 mechanical assemblies (DA-01, DA-04, QR-02, QR-04)",
-          "recorded_status": "NOT_STARTED",
+          "recorded_status": "IN_PROGRESS",
           "status_authority": "Mechanical owner (Dinesh); not a program approval"
         },
         {
           "task_id": "ROB-MECH-054",
           "title": "Correct the Rev6 KMECH-CIB-16 signal board design",
-          "recorded_status": "NOT_STARTED",
+          "recorded_status": "IN_PROGRESS",
           "status_authority": "Mechanical owner (Dinesh); not a program approval"
         }
       ]

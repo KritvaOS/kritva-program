@@ -6,13 +6,13 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-31T05:19:33Z (freshness of sources is judged at this time)
+- Generated at: 2026-12-31T11:54:39Z (freshness of sources is judged at this time)
 - Baseline version: 20 (APPROVED)
 - Accepted engineering progress (active baseline only): 97.22% (280/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
 - Execution reported complete: 68/70 tasks (repo-reported; not acceptance)
 - Credited tasks: 68/70; blocked by open gates: 0 (none)
 - Evidence coverage: 68/70 tasks with approved, verified evidence; 68 with the CI run confirmed against GitHub (policy: required for credit)
-- Program-level release readiness, evaluated 2026-12-31T05:19:33Z: NOT_READY (open release gates: none; uncredited baseline tasks: 2). Not a repository's or a deliverable's readiness
+- Program-level release readiness, evaluated 2026-12-31T11:54:39Z: NOT_READY (open release gates: none; uncredited baseline tasks: 2). Not a repository's or a deliverable's readiness
 - Schedule: NOT TRACKED here. Effort and capability are owner estimates in their own section, separate from progress
 - Evidence classes of credited tasks: MILESTONE 44, OWN 23, RERUN 1
 - Later-commit evidence: 45 of 68 credited task(s) rest on later-commit evidence (a CI run on a later commit than the task's own, which it was accepted as of; that run did not test the task's own commit); 23 on a run on the task's own commit; 0 with no task commit recorded. Commit IDs are compared, not their order; the commits are listed per task in STATUS_DETAIL.md (Tasks).
@@ -34,20 +34,20 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-31T05:19:33Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-31T11:54:39Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | FRESH | 2026-12-31T02:51:49Z (2h ago) | 3887763 | 990d26b | 4 commit(s) | OTHER FILES (review): status/README.md, status/status.json, v2/DECISIONS.md |
-| COMMUNITY | FRESH | 2026-12-31T02:51:49Z (2h ago) | 985713b | 6aca7c0 | 2 commit(s) | STATUS_ONLY |
-| CORE | FRESH | 2026-12-31T02:51:49Z (2h ago) | 7694c60 | e3d7dd1 | 2 commit(s) | STATUS_ONLY |
-| MIND | FRESH | 2026-12-31T02:51:49Z (2h ago) | 2f6bfb1 | 928e330 | 2 commit(s) | STATUS_ONLY |
-| MOTION | FRESH | 2026-12-31T02:51:49Z (2h ago) | 90b6839 | 94a46a9 | 2 commit(s) | STATUS_ONLY |
-| SDK | FRESH | 2026-12-31T02:51:49Z (2h ago) | 4163393 | f1a23f7 | 2 commit(s) | STATUS_ONLY |
-| SENSE | FRESH | 2026-12-31T02:51:49Z (2h ago) | 55eb975 | 48ca0c9 | 2 commit(s) | OTHER FILES (review): planning/TASKS.md, status/status.json, tests/status/test_status_report.py |
-| SIM | FRESH | 2026-12-31T02:51:49Z (2h ago) | f6a605f | abc12e4 | 2 commit(s) | STATUS_ONLY |
-| SKILL | FRESH | 2026-12-31T02:51:49Z (2h ago) | 3f8bc30 | 9738304 | 2 commit(s) | STATUS_ONLY |
-| STUDIO | FRESH | 2026-12-31T02:51:49Z (2h ago) | b8527ef | fee8c62 | 2 commit(s) | STATUS_ONLY |
+| CI_DEV_INFRA | FRESH | 2026-12-31T02:51:49Z (9h ago) | 3887763 | 990d26b | 4 commit(s) | OTHER FILES (review): status/README.md, status/status.json, v2/DECISIONS.md |
+| COMMUNITY | FRESH | 2026-12-31T02:51:49Z (9h ago) | 985713b | 6aca7c0 | 2 commit(s) | STATUS_ONLY |
+| CORE | FRESH | 2026-12-31T02:51:49Z (9h ago) | 7694c60 | e3d7dd1 | 2 commit(s) | STATUS_ONLY |
+| MIND | FRESH | 2026-12-31T02:51:49Z (9h ago) | 2f6bfb1 | 928e330 | 2 commit(s) | STATUS_ONLY |
+| MOTION | FRESH | 2026-12-31T02:51:49Z (9h ago) | 90b6839 | 94a46a9 | 2 commit(s) | STATUS_ONLY |
+| SDK | FRESH | 2026-12-31T02:51:49Z (9h ago) | 4163393 | f1a23f7 | 2 commit(s) | STATUS_ONLY |
+| SENSE | FRESH | 2026-12-31T02:51:49Z (9h ago) | 55eb975 | 48ca0c9 | 2 commit(s) | OTHER FILES (review): planning/TASKS.md, status/status.json, tests/status/test_status_report.py |
+| SIM | FRESH | 2026-12-31T02:51:49Z (9h ago) | f6a605f | abc12e4 | 2 commit(s) | STATUS_ONLY |
+| SKILL | FRESH | 2026-12-31T02:51:49Z (9h ago) | 3f8bc30 | 9738304 | 2 commit(s) | STATUS_ONLY |
+| STUDIO | FRESH | 2026-12-31T02:51:49Z (9h ago) | b8527ef | fee8c62 | 2 commit(s) | STATUS_ONLY |
 
 ## Workstreams
 

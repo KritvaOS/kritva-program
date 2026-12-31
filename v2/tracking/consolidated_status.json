@@ -1590,7 +1590,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-12-31T05:19:33Z",
+  "generated_at": "2026-12-31T11:54:39Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 70,
@@ -1604,7 +1604,7 @@
     },
     "release_readiness": {
       "definition": "READY when no program gate with a RELEASE blocking effect is OPEN and every baseline task is credited; otherwise NOT_READY. Program-level only: not a repository's or a deliverable's readiness.",
-      "evaluated_at": "2026-12-31T05:19:33Z",
+      "evaluated_at": "2026-12-31T11:54:39Z",
       "open_release_gates": [],
       "scope": "program",
       "state": "NOT_READY",
@@ -3599,7 +3599,7 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 2,
+        "age_hours": 9,
         "ahead_by": 4,
         "changed_files": [
           "status/README.md",
@@ -3618,7 +3618,7 @@
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 2,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3635,7 +3635,7 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 2,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3652,7 +3652,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 2,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3669,7 +3669,7 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 2,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3686,7 +3686,7 @@
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 2,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3703,7 +3703,7 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 2,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "planning/TASKS.md",
@@ -3722,7 +3722,7 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 2,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3739,7 +3739,7 @@
         "workstream_id": "SIM"
       },
       {
-        "age_hours": 2,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3756,7 +3756,7 @@
         "workstream_id": "SKILL"
       },
       {
-        "age_hours": 2,
+        "age_hours": 9,
         "ahead_by": 2,
         "changed_files": [
           "status/README.md",
