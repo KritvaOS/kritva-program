@@ -633,9 +633,9 @@
       ],
       "source": {
         "repo": "KritvaOS/kritva-mechanical",
-        "commit": "caa1996cd33d80fa0082951db66323262299002a",
+        "commit": "51c2d4b4084fe25098ef81dc9bc48952b9fa44b9",
         "path": "planning/TASKS.md",
-        "sha256": "7f707fdd6dcd0f3d56f2afd367ecde5e49f2c7b35cba907a3d5ac9ecad0dc6e1"
+        "sha256": "ac07836b4238ae74667eca877289428a93d5a96715c04ab6b9f7a2763f9481ea"
       },
       "tasks": [
         {
