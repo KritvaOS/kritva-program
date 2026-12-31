@@ -12,7 +12,7 @@
 #   --go         actually do it (default is a dry run)
 #   --admin      merge with `gh pr merge --admin` (uses your ruleset bypass; needed while you are
 #                the only Code Owner and cannot approve your own PR)
-#   --base DIR   folder holding the repo clones      (default /home/dinesha/workarea/kritvaos)
+#   --base DIR   folder holding the repo clones      (default $HOME/workarea/kritvaos)
 #   --patches D  folder with <repo>/*.patch          (default /tmp/gov4/out4)
 #   --branch N   branch name                         (default chore/governance-wording)
 #   --repos "…"  space-separated repo list           (default: all nine, or the manifest order)
@@ -29,7 +29,7 @@
 
 set -u
 GO=0; ADMIN=0
-BASE=/home/dinesha/workarea/kritvaos
+BASE="$HOME/workarea/kritvaos"
 PATCHES=/tmp/gov4/out4
 BRANCH=chore/governance-wording
 MANIFEST=""; BODY="Governance wording and AGENTS.md (D-040). See v2/DECISIONS.md in kritva-program."; TAG=""; MILESTONE=""; REPOS_SET=0

@@ -35,7 +35,7 @@ Closing M0 does not award weighted credit. The 10 M0 plan tasks (34 weight, see 
 
 ### kritvaos-community (KOS-COMMUNITY-M0-001, weight 2; PD-017)
 
-- Exists: SECURITY.md with the contact dinesh@kritvaos.in and GitHub private vulnerability reporting. The Security Owner states the route was tested on 18 October 2026 (D-068); that is an owner statement, not verified from the repository.
+- Exists: SECURITY.md with a contact email address and GitHub private vulnerability reporting. The Security Owner states the route was tested on 18 October 2026 (D-068); that is an owner statement, not verified from the repository.
 - Left: PD-017, a recorded test email to the Security Owner's mailbox so the readiness check `security_policy` can move from OPEN to ATTESTED; then the task evidence (date and who received it) is written down.
 
 ### kritva-core (KF-CORE-M0-001, weight 5; PD-015 decided)
