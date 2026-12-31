@@ -6,13 +6,13 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-31T02:52:02Z (freshness of sources is judged at this time)
+- Generated at: 2026-12-31T03:01:23Z (freshness of sources is judged at this time)
 - Baseline version: 20 (APPROVED)
 - Accepted engineering progress (active baseline only): 97.22% (280/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
 - Execution reported complete: 68/70 tasks (repo-reported; not acceptance)
 - Credited tasks: 68/70; blocked by open gates: 0 (none)
 - Evidence coverage: 68/70 tasks with approved, verified evidence; 68 with the CI run confirmed against GitHub (policy: required for credit)
-- Program-level release readiness, evaluated 2026-12-31T02:52:02Z: NOT_READY (open release gates: none; uncredited baseline tasks: 2). Not a repository's or a deliverable's readiness
+- Program-level release readiness, evaluated 2026-12-31T03:01:23Z: NOT_READY (open release gates: none; uncredited baseline tasks: 2). Not a repository's or a deliverable's readiness
 - Schedule: NOT TRACKED here. Effort and capability are owner estimates in their own section, separate from progress
 - Evidence classes of credited tasks: MILESTONE 44, OWN 23, RERUN 1
 - Later-commit evidence: 45 of 68 credited task(s) rest on later-commit evidence (a CI run on a later commit than the task's own, which it was accepted as of; that run did not test the task's own commit); 23 on a run on the task's own commit; 0 with no task commit recorded. Commit IDs are compared, not their order; the commits are listed per task in STATUS_DETAIL.md (Tasks).
@@ -34,7 +34,7 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-31T02:52:02Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2026-12-31T03:01:23Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
