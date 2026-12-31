@@ -11,7 +11,7 @@ set -u
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(cd "$HERE/../.." && pwd)"
 MANIFEST="$ROOT/v2/planning/repo-pipeline.json"
-BASE=/home/dinesha/workarea/kritvaos; REPO=""; PR=""; ADMIN=1; DRY=0; ORG=KritvaOS
+BASE="$HOME/workarea/kritvaos"; REPO=""; PR=""; ADMIN=1; DRY=0; ORG=KritvaOS
 while [ $# -gt 0 ]; do
   case "$1" in
     --repo) REPO=$2; shift;; --pr) PR=$2; shift;; --base) BASE=$2; shift;; --no-admin) ADMIN=0;; --dry) DRY=1;;
