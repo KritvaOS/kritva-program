@@ -35,9 +35,9 @@
       "weighted": true
     },
     "KRP-ENG": {
-      "accepted_weight": 5,
-      "complete": 1,
-      "credited": 1,
+      "accepted_weight": 8,
+      "complete": 2,
+      "credited": 2,
       "tasks": 2,
       "weight": 8,
       "weighted": true
@@ -237,9 +237,9 @@
   },
   "by_phase": {
     "UNMAPPED": {
-      "accepted_weight": 277,
-      "complete": 67,
-      "credited": 67,
+      "accepted_weight": 280,
+      "complete": 68,
+      "credited": 68,
       "tasks": 70,
       "weight": 288,
       "weighted": true
@@ -247,9 +247,9 @@
   },
   "by_workstream": {
     "CI_DEV_INFRA": {
-      "accepted_weight": 20,
-      "complete": 5,
-      "credited": 5,
+      "accepted_weight": 23,
+      "complete": 6,
+      "credited": 6,
       "tasks": 6,
       "weight": 23,
       "weighted": true
@@ -329,14 +329,16 @@
   },
   "changes": {
     "items": [
-      "Warnings: 34 -> 35"
+      "Accepted progress: 277/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 280/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
+      "Credited tasks: added KRP-ENG-001",
+      "Warnings: 35 -> 22"
     ],
-    "recorded_at": "2026-12-29T06:03:57Z",
-    "since": "2026-12-28T03:00:00Z"
+    "recorded_at": "2026-12-31T02:52:02Z",
+    "since": "2026-12-29T06:03:57Z"
   },
   "consolidated_facts": {
-    "accepted": 277,
-    "tasks_accepted": 67,
+    "accepted": 280,
+    "tasks_accepted": 68,
     "tasks_total": 121,
     "total": 544
   },
@@ -588,8 +590,8 @@
         "state": "CURRENT"
       },
       "KRP-ENG-001": {
-        "reason": "changed inside the task's scope, or unknown, since the report",
-        "state": "AFFECTED"
+        "reason": "nothing in the task's scope changed since the report",
+        "state": "CURRENT"
       },
       "KRP-ENG-002": {
         "reason": "nothing in the task's scope changed since the report",
@@ -616,12 +618,12 @@
         "state": "CURRENT"
       },
       "PROPOSED-NEW-COMMUNITY-018-01": {
-        "reason": "changed inside the task's scope, or unknown, since the report",
-        "state": "AFFECTED"
+        "reason": "the owning workstream's report does not list this task",
+        "state": "NOT_IN_REPORT"
       },
       "PROPOSED-NEW-COMMUNITY-018-02": {
-        "reason": "changed inside the task's scope, or unknown, since the report",
-        "state": "AFFECTED"
+        "reason": "the owning workstream's report does not list this task",
+        "state": "NOT_IN_REPORT"
       }
     }
   },
@@ -1490,7 +1492,7 @@
   },
   "errors": [],
   "evidence_health": [
-    "KRP-ENG-001, PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02: no current report from the owning workstream"
+    "PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02: no current report from the owning workstream"
   ],
   "gates": [
     {
@@ -1588,25 +1590,25 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-12-30T13:10:51Z",
+  "generated_at": "2026-12-31T03:01:23Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 70,
-      "tasks_with_github_verified_run": 67,
-      "tasks_with_verified_evidence": 67
+      "tasks_with_github_verified_run": 68,
+      "tasks_with_verified_evidence": 68
     },
     "execution_complete": {
       "note": "reported by repos; not acceptance",
-      "tasks_complete": 67,
+      "tasks_complete": 68,
       "tasks_total": 70
     },
     "release_readiness": {
       "definition": "READY when no program gate with a RELEASE blocking effect is OPEN and every baseline task is credited; otherwise NOT_READY. Program-level only: not a repository's or a deliverable's readiness.",
-      "evaluated_at": "2026-12-30T13:10:51Z",
+      "evaluated_at": "2026-12-31T03:01:23Z",
       "open_release_gates": [],
       "scope": "program",
       "state": "NOT_READY",
-      "uncredited_tasks": 3
+      "uncredited_tasks": 2
     }
   },
   "milestone_alignment": [
@@ -1659,10 +1661,10 @@
       "workstream": "COMMUNITY"
     },
     {
-      "accepted_weight": 5,
+      "accepted_weight": 8,
       "class": "PRE_V2",
       "closure": "-",
-      "credited": 1,
+      "credited": 2,
       "milestone": "KRP-ENG",
       "program_milestone": "-",
       "status": "-",
@@ -2287,14 +2289,14 @@
     "from": {
       "accepted": 277,
       "tasks_accepted": 67,
-      "tasks_total": 119,
-      "total": 534
+      "tasks_total": 121,
+      "total": 544
     },
-    "recorded_at": "2026-12-13T17:32:20Z",
-    "since": "2026-12-10T02:37:15Z",
+    "recorded_at": "2026-12-31T02:52:02Z",
+    "since": "2026-12-29T06:03:57Z",
     "to": {
-      "accepted": 277,
-      "tasks_accepted": 67,
+      "accepted": 280,
+      "tasks_accepted": 68,
       "tasks_total": 121,
       "total": 544
     }
@@ -3267,8 +3269,8 @@
     "source": "v2/tracking/STATUS.md"
   },
   "progress": {
-    "accepted_progress_pct": 96.18,
-    "basis": "277/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)"
+    "accepted_progress_pct": 97.22,
+    "basis": "280/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)"
   },
   "registered_no_weight": [
     {
@@ -3309,12 +3311,12 @@
   ],
   "require_run_verification": true,
   "schedule": {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "milestones": [
       {
         "accepted": 32,
         "blocking_decisions": [],
-        "days_left": -52,
+        "days_left": -53,
         "execution": "CLOSED",
         "health": "GREEN",
         "milestone": "M0",
@@ -3332,7 +3334,7 @@
       {
         "accepted": 32,
         "blocking_decisions": [],
-        "days_left": 1,
+        "days_left": 0,
         "execution": "CLOSED",
         "health": "GREEN",
         "milestone": "M1",
@@ -3350,7 +3352,7 @@
       {
         "accepted": 77,
         "blocking_decisions": [],
-        "days_left": 47,
+        "days_left": 46,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M2",
@@ -3366,7 +3368,7 @@
       {
         "accepted": 5,
         "blocking_decisions": [],
-        "days_left": 106,
+        "days_left": 105,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M3",
@@ -3386,7 +3388,7 @@
       {
         "accepted": 0,
         "blocking_decisions": [],
-        "days_left": 152,
+        "days_left": 151,
         "execution": "NOT_STARTED",
         "health": "GREEN",
         "milestone": "M4",
@@ -3404,7 +3406,7 @@
       {
         "accepted": 5,
         "blocking_decisions": [],
-        "days_left": 198,
+        "days_left": 197,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M5",
@@ -3445,7 +3447,7 @@
       {
         "accepted": 9,
         "blocking_decisions": [],
-        "days_left": 259,
+        "days_left": 258,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M7",
@@ -3466,7 +3468,7 @@
       {
         "accepted": 11,
         "blocking_decisions": [],
-        "days_left": 288,
+        "days_left": 287,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M8",
@@ -3597,221 +3599,178 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 490,
-        "ahead_by": 24,
+        "age_hours": 0,
+        "ahead_by": 4,
         "changed_files": [
-          "scripts/security/__pycache__/check_commit_format.cpython-313.pyc",
-          "sources/CI_DEV_INFRA.json",
-          "sources/MANIFEST.json",
-          "sources/SKILL.json",
-          "sources/STUDIO.json",
           "status/README.md",
           "status/status.json",
-          "v2/DECISIONS.md",
-          "v2/planning/task_scopes.json",
-          "v2/proposals/D003_SCOPE_CLARIFICATION.md",
-          "v2/tracking/STATUS_DETAIL.md",
-          "v2/tracking/STATUS_VIEW.md",
-          "v2/tracking/approvals.json",
-          "v2/tracking/consolidated_status.json",
-          "v2/tracking/evidence_map_proposal.json",
-          "v2/tracking/run_verification.json",
-          "v2/tracking/sources.json"
+          "v2/DECISIONS.md"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:35:06Z",
-        "fetched_head": "718b874e433277ccbc1bee14e263116229e4ee6c",
-        "freshness": "STALE",
+        "fetched_at": "2026-12-31T02:51:49Z",
+        "fetched_head": "38877634b5e030e5bcd91e2f9237a17a4538d986",
+        "freshness": "FRESH",
         "gap_kind": "OTHER_FILES",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-program",
-        "report_source_commit": "3e5439f56533bd7aa1704a789a58ef6eb01bd4ee",
+        "report_source_commit": "990d26b2bdef45cd1e8d00496666db1cc350585a",
         "status_only": false,
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 490,
-        "ahead_by": 4,
-        "changed_files": [
-          "planning/MILESTONE.md",
-          "planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/ACCEPTANCE_CRITERIA.md",
-          "planning/milestones/V2-M1/PROPOSED-NEW-COMMUNITY-018-01/TASK.md",
-          "planning/milestones/V2-M1/TASKS.md",
-          "status/status.json"
-        ],
-        "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:35:06Z",
-        "fetched_head": "54399173d880ae39ed4406f00119b8d7f13f1c50",
-        "freshness": "STALE",
-        "gap_kind": "OTHER_FILES",
-        "relation": "AHEAD",
-        "repo": "KritvaOS/kritvaos-community",
-        "report_source_commit": "775cce2edc4e17551872637e263e7d6e54e6b5aa",
-        "status_only": false,
-        "workstream_id": "COMMUNITY"
-      },
-      {
-        "age_hours": 490,
+        "age_hours": 0,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:35:06Z",
-        "fetched_head": "42253f9d9a81dd0823d383895d3c3f34d9a236bd",
-        "freshness": "STALE",
+        "fetched_at": "2026-12-31T02:51:49Z",
+        "fetched_head": "985713b387e2597d39b67c21cf270ca5f98d5c0a",
+        "freshness": "FRESH",
+        "gap_kind": "STATUS_ONLY",
+        "relation": "AHEAD",
+        "repo": "KritvaOS/kritvaos-community",
+        "report_source_commit": "6aca7c0e2d100e62bc8967ebec279cd51f99b1ae",
+        "status_only": true,
+        "workstream_id": "COMMUNITY"
+      },
+      {
+        "age_hours": 0,
+        "ahead_by": 2,
+        "changed_files": [
+          "status/status.json"
+        ],
+        "fetch_state": "FETCHED",
+        "fetched_at": "2026-12-31T02:51:49Z",
+        "fetched_head": "7694c60876907e70b42da8ec17f716061a1dd205",
+        "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-core",
-        "report_source_commit": "44b00c02e061c61c3c4d4593ab067f193c9c3cfe",
+        "report_source_commit": "e3d7dd1c94a555ac6ecd755995ba1048cb9b216d",
         "status_only": true,
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 490,
-        "ahead_by": 6,
+        "age_hours": 0,
+        "ahead_by": 2,
         "changed_files": [
-          "status/README.md",
-          "status/STATUS.md",
-          "status/program_snapshot.json",
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:35:06Z",
-        "fetched_head": "f7160641b1096f4eb529b4f850ff2ad2bd1c132e",
-        "freshness": "STALE",
+        "fetched_at": "2026-12-31T02:51:49Z",
+        "fetched_head": "2f6bfb1633854ad0ed3127e6a5819ef548b7206f",
+        "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-mind",
-        "report_source_commit": "dfabe337b7954c0fcb03aeec7fac230bb2f3439d",
+        "report_source_commit": "928e330985c3c1ae0aefaa0b0ad8dbd7fbbe01b9",
         "status_only": true,
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 490,
-        "ahead_by": 4,
+        "age_hours": 0,
+        "ahead_by": 2,
         "changed_files": [
-          "planning/MILESTONE.md",
-          "planning/TASKS.md",
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:35:06Z",
-        "fetched_head": "5fd4d15c38e2b926325b7f972415c7eb851c5001",
-        "freshness": "STALE",
-        "gap_kind": "OTHER_FILES",
+        "fetched_at": "2026-12-31T02:51:49Z",
+        "fetched_head": "90b6839383930e7b183b4913f7f2f4dc3821d155",
+        "freshness": "FRESH",
+        "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-motion",
-        "report_source_commit": "f48cce9117fd8913b2f5d3b269ec03dc6cd3d5ce",
-        "status_only": false,
+        "report_source_commit": "94a46a95822d6bc327ca1cd94e3f35285cacc5bf",
+        "status_only": true,
         "workstream_id": "MOTION"
       },
       {
-        "age_hours": 490,
-        "ahead_by": 8,
+        "age_hours": 0,
+        "ahead_by": 2,
         "changed_files": [
-          "planning/CHANGELOG.md",
-          "planning/MILESTONE.md",
-          "planning/MILESTONE_STATUS.md",
-          "planning/TASKS.md",
-          "planning/milestones/V2-M4-SDK-001/MILESTONE.md",
-          "planning/milestones/V2-M4-SDK-001/tasks/KOS-SDK-010/ACCEPTANCE_CRITERIA.md",
-          "planning/milestones/V2-M4-SDK-001/tasks/KOS-SDK-010/TASK.md",
-          "planning/milestones/V2-M4-SDK-001/tasks/KOS-SDK-011/ACCEPTANCE_CRITERIA.md",
-          "planning/milestones/V2-M4-SDK-001/tasks/KOS-SDK-011/TASK.md",
-          "planning/milestones/V2-M5-SDK-001/MILESTONE.md",
-          "planning/milestones/V2-M5-SDK-001/tasks/KOS-SDK-006/ACCEPTANCE_CRITERIA.md",
-          "planning/milestones/V2-M5-SDK-001/tasks/KOS-SDK-006/TASK.md",
-          "status/README.md",
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:35:06Z",
-        "fetched_head": "3c85112a37138fc1f6b639977b1d50938d6702bd",
-        "freshness": "STALE",
-        "gap_kind": "OTHER_FILES",
+        "fetched_at": "2026-12-31T02:51:49Z",
+        "fetched_head": "4163393008bfa62fab04697e4bdee37ab24f487b",
+        "freshness": "FRESH",
+        "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-sdk",
-        "report_source_commit": "6191dcbef0c0b717ba86e719098a2fa657677aa7",
-        "status_only": false,
+        "report_source_commit": "f1a23f781aa83a33aaa2a90bd3b8482aa2433ffe",
+        "status_only": true,
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 490,
-        "ahead_by": 4,
+        "age_hours": 0,
+        "ahead_by": 2,
         "changed_files": [
-          "README.md",
-          "planning/MILESTONE.md",
-          "planning/MILESTONE_STATUS.md",
-          "status/status.json"
+          "planning/TASKS.md",
+          "status/status.json",
+          "tests/status/test_status_report.py"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:35:06Z",
-        "fetched_head": "44ab5e12d6f082fcc8858f4c7959fe8129f19a31",
-        "freshness": "STALE",
+        "fetched_at": "2026-12-31T02:51:49Z",
+        "fetched_head": "55eb9756997234cef364cb46e0f05fb9f3e8e369",
+        "freshness": "FRESH",
         "gap_kind": "OTHER_FILES",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-sense",
-        "report_source_commit": "f33b67b4cfcd6525cd74caa6accd1232a77d7bc0",
+        "report_source_commit": "48ca0c93cd56a023766e99d1bea3bb9b1fa94168",
         "status_only": false,
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 490,
+        "age_hours": 0,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:35:06Z",
-        "fetched_head": "1c43e66a2ef32a1b490f523411139dfabff10cb5",
-        "freshness": "STALE",
+        "fetched_at": "2026-12-31T02:51:49Z",
+        "fetched_head": "f6a605f911385ec51755e71a1efcdc5c44a4e0f8",
+        "freshness": "FRESH",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-sim",
-        "report_source_commit": "f38e29eeceb275ed09f2d07903e56159a74f7911",
+        "report_source_commit": "abc12e4783bee70031b8a7ee299b9747245fdbe5",
         "status_only": true,
         "workstream_id": "SIM"
       },
       {
-        "age_hours": 490,
+        "age_hours": 0,
         "ahead_by": 2,
         "changed_files": [
-          "planning/TASKS.md",
+          "status/status.json"
+        ],
+        "fetch_state": "FETCHED",
+        "fetched_at": "2026-12-31T02:51:49Z",
+        "fetched_head": "3f8bc3099d7e520e83d973f027725fb2f1b95ad0",
+        "freshness": "FRESH",
+        "gap_kind": "STATUS_ONLY",
+        "relation": "AHEAD",
+        "repo": "KritvaOS/kritva-skill",
+        "report_source_commit": "9738304c7185c8e355266d06c072e01ed5ed874b",
+        "status_only": true,
+        "workstream_id": "SKILL"
+      },
+      {
+        "age_hours": 0,
+        "ahead_by": 2,
+        "changed_files": [
           "status/README.md",
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:35:06Z",
-        "fetched_head": "54ac9fa0d08f83cd29205ac53ad4577af04590d3",
-        "freshness": "STALE",
-        "gap_kind": "OTHER_FILES",
-        "relation": "AHEAD",
-        "repo": "KritvaOS/kritva-skill",
-        "report_source_commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
-        "status_only": false,
-        "workstream_id": "SKILL"
-      },
-      {
-        "age_hours": 490,
-        "ahead_by": 2,
-        "changed_files": [
-          "README.md",
-          "planning/FOLLOW_UPS.md",
-          "status/README.md",
-          "status/status.json",
-          "status/status.schema.json",
-          "status/status.schema.json.sha256"
-        ],
-        "fetch_state": "FETCHED",
-        "fetched_at": "2026-12-10T02:35:06Z",
-        "fetched_head": "b46ff9f6a1ffd1acfe2d95e04882878e082ea5d3",
-        "freshness": "STALE",
-        "gap_kind": "OTHER_FILES",
+        "fetched_at": "2026-12-31T02:51:49Z",
+        "fetched_head": "b8527ef7567ec1bbc4acb394a9e69f86e9937f7b",
+        "freshness": "FRESH",
+        "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-studio",
-        "report_source_commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
-        "status_only": false,
+        "report_source_commit": "fee8c628b79842061c631c6c94e77f665ac9d6c0",
+        "status_only": true,
         "workstream_id": "STUDIO"
       }
     ],
@@ -3881,6 +3840,7 @@
       "KOS-SKILL-001",
       "KOS-SKILL-M0-001",
       "KOS-STUDIO-001",
+      "KRP-ENG-001",
       "KRP-ENG-002",
       "KRP-M0-001",
       "KRP-M0-002",
@@ -3898,10 +3858,10 @@
     },
     "pending_decisions": 1,
     "pending_reviews": 0,
-    "progress": "277/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
-    "progress_pct": 96.18,
+    "progress": "280/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
+    "progress_pct": 97.22,
     "readiness": {},
-    "warnings": 35
+    "warnings": 22
   },
   "tasks": [
     {
@@ -3915,7 +3875,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I2",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -3945,7 +3905,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I2",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -3975,7 +3935,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I2",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4005,7 +3965,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I2",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4035,7 +3995,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I2",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4065,7 +4025,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I2",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4095,7 +4055,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I3",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4125,7 +4085,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I3",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4155,7 +4115,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I3",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4185,7 +4145,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I3",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4215,7 +4175,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I3",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4245,7 +4205,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I3",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4275,7 +4235,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I3",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4305,7 +4265,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I4",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4335,7 +4295,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I4",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4365,7 +4325,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I4",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4395,7 +4355,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I4",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4425,7 +4385,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I4",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4455,7 +4415,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I4",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4485,7 +4445,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I4",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4515,7 +4475,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KOS-I4",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4545,7 +4505,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "V2-M0-CORE-001",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4575,7 +4535,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KF-CORE-R10",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4605,7 +4565,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KF-CORE-R10",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4635,7 +4595,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KF-CORE-R10",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4665,7 +4625,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KF-CORE-R10",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4695,7 +4655,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KF-CORE-R10",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4725,7 +4685,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KF-CORE-R10",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4755,7 +4715,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KF-CORE-R10",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4785,7 +4745,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KF-CORE-R10",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -4815,7 +4775,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "KF-CORE-R10",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -5718,7 +5678,7 @@
       "git_sync": "SYNCED",
       "milestone_id": "V2-M1-STUDIO-001",
       "phase": null,
-      "readiness": "IMPLEMENTABLE",
+      "readiness": "PLANNABLE",
       "reported_evidence": {
         "class": "OWN",
         "commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
@@ -5735,25 +5695,31 @@
       "workstream_id": "STUDIO"
     },
     {
-      "acceptance": "NOT_RUN",
+      "acceptance": "PASS",
       "blocked_by": [],
-      "credit": false,
-      "credit_reason": "no current report from the owning workstream",
-      "evidence_class": null,
-      "evidence_commit": null,
-      "evidence_run": null,
-      "evidence_state": "NO_REPORT",
-      "evidence_verified": false,
-      "execution": null,
-      "git_sync": null,
+      "credit": true,
+      "credit_reason": "weight 3 x approval A898 (PASS, APPROVED) on commit 0b0f180 with PASS evidence",
+      "evidence_class": "OWN",
+      "evidence_commit": "LATER_COMMIT",
+      "evidence_run": "42479226279",
+      "evidence_state": "VERIFIED",
+      "evidence_verified": true,
+      "execution": "COMPLETE",
+      "git_sync": "SYNCED",
       "milestone_id": "KRP-ENG",
       "phase": null,
-      "readiness": null,
-      "reported_evidence": null,
-      "run_verified": null,
-      "task_commit": null,
+      "readiness": "IMPLEMENTABLE",
+      "reported_evidence": {
+        "class": "OWN",
+        "commit": "0b0f18004de12820a5440f3bedfd2b031d3d6acd",
+        "github_verified": true,
+        "run": "42479226279",
+        "task_commit": "befdc8dbbbb4bbc25f36d1e5527b2665f5d33ae3"
+      },
+      "run_verified": true,
+      "task_commit": "befdc8dbbbb4bbc25f36d1e5527b2665f5d33ae3",
       "task_id": "KRP-ENG-001",
-      "tested_commit": null,
+      "tested_commit": "0b0f18004de12820a5440f3bedfd2b031d3d6acd",
       "title": "Establish and enforce the Kritva repository engineering contract",
       "weight": 3,
       "workstream_id": "CI_DEV_INFRA"
@@ -5919,7 +5885,7 @@
       "evidence_state": "VERIFIED",
       "evidence_verified": true,
       "execution": "COMPLETE",
-      "git_sync": "NOT_COMMITTED",
+      "git_sync": "SYNCED",
       "milestone_id": "V2-M1-COMMUNITY-001",
       "phase": null,
       "readiness": "IMPLEMENTABLE",
@@ -6078,32 +6044,19 @@
     "ACT_L: no status source (UNVERIFIED)",
     "ACT_M: no status source (UNVERIFIED)",
     "ACT_S: no status source (UNVERIFIED)",
-    "CI_DEV_INFRA: 1 task(s) changed since the report and earn no credit until it is refreshed: KRP-ENG-001",
-    "CI_DEV_INFRA: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
-    "COMMUNITY: 2 task(s) changed since the report and earn no credit until it is refreshed: PROPOSED-NEW-COMMUNITY-018-01, PROPOSED-NEW-COMMUNITY-018-02",
-    "COMMUNITY: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
     "CONNECT: no status source (UNVERIFIED)",
     "CONTROL_PLANE: no status source (UNVERIFIED)",
     "CONTROL_PLANE_API: no status source (UNVERIFIED)",
-    "CORE: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
     "DEVICE_ENDPOINT: no status source (UNVERIFIED)",
     "EDUCATION_APPLICATIONS: no status source (UNVERIFIED)",
     "ELECTRICAL_POWER: no status source (UNVERIFIED)",
     "INTEGRATION_SOFTWARE_VALIDATION: no status source (UNVERIFIED)",
-    "KRP-ENG-001: not reported by CI_DEV_INFRA (no credit)",
     "MANUFACTURING_FLEET: no status source (UNVERIFIED)",
     "MECHANICAL: no status source (UNVERIFIED)",
-    "MIND: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
-    "MOTION: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
     "NEXUS_EDGE: no status source (UNVERIFIED)",
     "PROPOSED-NEW-COMMUNITY-018-01: not reported by COMMUNITY (no credit)",
     "PROPOSED-NEW-COMMUNITY-018-02: not reported by COMMUNITY (no credit)",
     "ROB_MECH: no status source (UNVERIFIED)",
-    "SDK: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
-    "SENSE: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
-    "SIM: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
-    "SKILL: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
-    "STUDIO: the manifest was fetched more than 72h ago; run tools/refresh_sources.py (commit-gap results are as of that fetch)",
     "gate GATE-KOS-CI-001: closure C011 reviewed 8256ba3, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)",
     "gate GATE-KOS-I3-SAFETY: closure C014 reviewed b62cc2e, but none of the 7 approved in-scope task(s) rest on it (e.g. I3-001 on 8256ba3); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)",
     "gate GATE-KOS-I4-SAFETY: closure C015 reviewed b62cc2e, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)"
@@ -6152,14 +6105,14 @@
       "tasks_reported": 0
     },
     {
-      "commit": "3e5439f56533bd7aa1704a789a58ef6eb01bd4ee",
+      "commit": "990d26b2bdef45cd1e8d00496666db1cc350585a",
       "id": "CI_DEV_INFRA",
       "repo": "KritvaOS/kritva-program",
       "source_state": "OK",
       "tasks_reported": 6
     },
     {
-      "commit": "775cce2edc4e17551872637e263e7d6e54e6b5aa",
+      "commit": "6aca7c0e2d100e62bc8967ebec279cd51f99b1ae",
       "id": "COMMUNITY",
       "repo": "KritvaOS/kritvaos-community",
       "source_state": "OK",
@@ -6187,7 +6140,7 @@
       "tasks_reported": 0
     },
     {
-      "commit": "44b00c02e061c61c3c4d4593ab067f193c9c3cfe",
+      "commit": "e3d7dd1c94a555ac6ecd755995ba1048cb9b216d",
       "id": "CORE",
       "repo": "KritvaOS/kritva-core",
       "source_state": "OK",
@@ -6236,14 +6189,14 @@
       "tasks_reported": 0
     },
     {
-      "commit": "dfabe337b7954c0fcb03aeec7fac230bb2f3439d",
+      "commit": "928e330985c3c1ae0aefaa0b0ad8dbd7fbbe01b9",
       "id": "MIND",
       "repo": "KritvaOS/kritva-mind",
       "source_state": "OK",
       "tasks_reported": 2
     },
     {
-      "commit": "f48cce9117fd8913b2f5d3b269ec03dc6cd3d5ce",
+      "commit": "94a46a95822d6bc327ca1cd94e3f35285cacc5bf",
       "id": "MOTION",
       "repo": "KritvaOS/kritva-motion",
       "source_state": "OK",
@@ -6264,35 +6217,35 @@
       "tasks_reported": 0
     },
     {
-      "commit": "6191dcbef0c0b717ba86e719098a2fa657677aa7",
+      "commit": "f1a23f781aa83a33aaa2a90bd3b8482aa2433ffe",
       "id": "SDK",
       "repo": "KritvaOS/kritva-sdk",
       "source_state": "OK",
       "tasks_reported": 4
     },
     {
-      "commit": "f33b67b4cfcd6525cd74caa6accd1232a77d7bc0",
+      "commit": "48ca0c93cd56a023766e99d1bea3bb9b1fa94168",
       "id": "SENSE",
       "repo": "KritvaOS/kritva-sense",
       "source_state": "OK",
       "tasks_reported": 11
     },
     {
-      "commit": "f38e29eeceb275ed09f2d07903e56159a74f7911",
+      "commit": "abc12e4783bee70031b8a7ee299b9747245fdbe5",
       "id": "SIM",
       "repo": "KritvaOS/kritva-sim",
       "source_state": "OK",
       "tasks_reported": 4
     },
     {
-      "commit": "3d974a4dd3d5138ccafac0b0816ae1dd2a6e3084",
+      "commit": "9738304c7185c8e355266d06c072e01ed5ed874b",
       "id": "SKILL",
       "repo": "KritvaOS/kritva-skill",
       "source_state": "OK",
       "tasks_reported": 2
     },
     {
-      "commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
+      "commit": "fee8c628b79842061c631c6c94e77f665ac9d6c0",
       "id": "STUDIO",
       "repo": "KritvaOS/kritva-studio",
       "source_state": "OK",
