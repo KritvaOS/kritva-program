@@ -4,7 +4,7 @@
   "repo": "KritvaOS/kritva-studio",
   "source": {
     "branch": "main",
-    "commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
+    "commit": "fee8c628b79842061c631c6c94e77f665ac9d6c0",
     "tag": null
   },
   "tasks": [
@@ -12,7 +12,7 @@
       "task_id": "KOS-STUDIO-001",
       "execution": "COMPLETE",
       "git_sync": "SYNCED",
-      "readiness": "IMPLEMENTABLE",
+      "readiness": "PLANNABLE",
       "evidence": [
         {
           "type": "software",
@@ -26,7 +26,7 @@
         {
           "type": "software",
           "uri": "https://github.com/KritvaOS/kritva-studio/actions/runs/48123947490",
-          "description": "planning-check: PASS on main commit 9b38cf9 (Merge pull request #17, KOS-STUDIO-001 evidence package): planning records, task statuses and their program pins",
+          "description": "planning-check: PASS on main commit 9b38cf9 (Merge pull request #17, KOS-STUDIO-001 evidence package): planning records and task statuses",
           "commit": "9b38cf973a5310e7a60ebdaeca11a1a37659ceb1",
           "ci_run": "https://github.com/KritvaOS/kritva-studio/actions/runs/48123947490",
           "report_sha256": null,
@@ -53,5 +53,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-09T16:45:07Z"
+  "updated_at": "2026-12-30T05:45:23Z"
 }
