@@ -54,6 +54,11 @@
       "workstream_id": "SIM",
       "repo": "KritvaOS/kritva-sim",
       "ref": "main"
+    },
+    {
+      "workstream_id": "ROB_MECH",
+      "repo": "KritvaOS/kritva-mechanical",
+      "ref": "main"
     }
   ],
   "require_run_verification": true

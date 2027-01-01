@@ -1,0 +1,391 @@
+{
+  "schema_version": "2.0",
+  "workstream_id": "ROB_MECH",
+  "repo": "KritvaOS/kritva-mechanical",
+  "source": {
+    "branch": null,
+    "commit": "8a050ae6a24141b3a2387eca6057f239baa71b03",
+    "tag": null
+  },
+  "tasks": [
+    {
+      "task_id": "ROB-MECH-001",
+      "execution": "IN_PROGRESS",
+      "git_sync": "SYNCED",
+      "readiness": "IMPLEMENTABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-002",
+      "execution": "IN_PROGRESS",
+      "git_sync": "SYNCED",
+      "readiness": "IMPLEMENTABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-003",
+      "execution": "IN_PROGRESS",
+      "git_sync": "SYNCED",
+      "readiness": "IMPLEMENTABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-004",
+      "execution": "IN_PROGRESS",
+      "git_sync": "SYNCED",
+      "readiness": "IMPLEMENTABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-005",
+      "execution": "IN_PROGRESS",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "IMPLEMENTABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-006",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "IMPLEMENTABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-007",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "IMPLEMENTABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-008",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-009",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-010",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-011",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-012",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-013",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-014",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-015",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-016",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-017",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-018",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-019",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-020",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-021",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-022",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-023",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-024",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-025",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-026",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-027",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-028",
+      "execution": "BLOCKED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "HARDWARE-BLOCKED",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-029",
+      "execution": "BLOCKED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "HARDWARE-BLOCKED",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-030",
+      "execution": "BLOCKED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "HARDWARE-BLOCKED",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-031",
+      "execution": "BLOCKED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "HARDWARE-BLOCKED",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-032",
+      "execution": "BLOCKED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "HARDWARE-BLOCKED",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-033",
+      "execution": "BLOCKED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "HARDWARE-BLOCKED",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-034",
+      "execution": "BLOCKED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "HARDWARE-BLOCKED",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-035",
+      "execution": "BLOCKED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "HARDWARE-BLOCKED",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-036",
+      "execution": "BLOCKED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "HARDWARE-BLOCKED",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-037",
+      "execution": "BLOCKED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "HARDWARE-BLOCKED",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-038",
+      "execution": "BLOCKED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "HARDWARE-BLOCKED",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-039",
+      "execution": "BLOCKED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "HARDWARE-BLOCKED",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-040",
+      "execution": "BLOCKED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "HARDWARE-BLOCKED",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-041",
+      "execution": "BLOCKED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "HARDWARE-BLOCKED",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-042",
+      "execution": "BLOCKED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "HARDWARE-BLOCKED",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-043",
+      "execution": "IN_PROGRESS",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "IMPLEMENTABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-044",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "IMPLEMENTABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-045",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "IMPLEMENTABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-046",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "IMPLEMENTABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-047",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-048",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-049",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-050",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-051",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-052",
+      "execution": "NOT_STARTED",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "PLANNABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-053",
+      "execution": "IN_PROGRESS",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "IMPLEMENTABLE",
+      "evidence": []
+    },
+    {
+      "task_id": "ROB-MECH-054",
+      "execution": "IN_PROGRESS",
+      "git_sync": "NOT_COMMITTED",
+      "readiness": "IMPLEMENTABLE",
+      "evidence": []
+    }
+  ],
+  "updated_at": "2027-01-01T05:52:53Z"
+}

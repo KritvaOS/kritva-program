@@ -6,13 +6,13 @@ The executive summary is [STATUS_VIEW.md](STATUS_VIEW.md). This file holds the f
 
 ## Summary
 
-- Generated at: 2026-12-31T03:01:23Z (freshness of sources is judged at this time)
+- Generated at: 2027-01-01T06:46:45Z (freshness of sources is judged at this time)
 - Baseline version: 20 (APPROVED)
 - Accepted engineering progress (active baseline only): 97.22% (280/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)); consolidated program progress including approved plan scope is in STATUS_VIEW.md
 - Execution reported complete: 68/70 tasks (repo-reported; not acceptance)
 - Credited tasks: 68/70; blocked by open gates: 0 (none)
 - Evidence coverage: 68/70 tasks with approved, verified evidence; 68 with the CI run confirmed against GitHub (policy: required for credit)
-- Program-level release readiness, evaluated 2026-12-31T03:01:23Z: NOT_READY (open release gates: none; uncredited baseline tasks: 2). Not a repository's or a deliverable's readiness
+- Program-level release readiness, evaluated 2027-01-01T06:46:45Z: NOT_READY (open release gates: none; uncredited baseline tasks: 2). Not a repository's or a deliverable's readiness
 - Schedule: NOT TRACKED here. Effort and capability are owner estimates in their own section, separate from progress
 - Evidence classes of credited tasks: MILESTONE 44, OWN 23, RERUN 1
 - Later-commit evidence: 45 of 68 credited task(s) rest on later-commit evidence (a CI run on a later commit than the task's own, which it was accepted as of; that run did not test the task's own commit); 23 on a run on the task's own commit; 0 with no task commit recorded. Commit IDs are compared, not their order; the commits are listed per task in STATUS_DETAIL.md (Tasks).
@@ -34,20 +34,21 @@ Commit-gap rule (D-164): a status report never expires on age. A task earns no c
 
 ## Source freshness
 
-Judged at 2026-12-31T03:01:23Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
+Judged at 2027-01-01T06:46:45Z. FRESH up to 24h since the last successful fetch, WARN up to 72h, STALE beyond. A report can only name the commit before the one that contains it, so a gap that touches only the status path or the repo's own status generator (STATUS_ONLY, STATUS_TOOLING) is expected and is not a staleness signal.
 
 | Workstream | Freshness | Fetched | Fetched head | Report inspected | Gap | Gap touches |
 |---|---|---|---|---|---|---|
-| CI_DEV_INFRA | FRESH | 2026-12-31T02:51:49Z (0h ago) | 3887763 | 990d26b | 4 commit(s) | OTHER FILES (review): status/README.md, status/status.json, v2/DECISIONS.md |
-| COMMUNITY | FRESH | 2026-12-31T02:51:49Z (0h ago) | 985713b | 6aca7c0 | 2 commit(s) | STATUS_ONLY |
-| CORE | FRESH | 2026-12-31T02:51:49Z (0h ago) | 7694c60 | e3d7dd1 | 2 commit(s) | STATUS_ONLY |
-| MIND | FRESH | 2026-12-31T02:51:49Z (0h ago) | 2f6bfb1 | 928e330 | 2 commit(s) | STATUS_ONLY |
-| MOTION | FRESH | 2026-12-31T02:51:49Z (0h ago) | 90b6839 | 94a46a9 | 2 commit(s) | STATUS_ONLY |
-| SDK | FRESH | 2026-12-31T02:51:49Z (0h ago) | 4163393 | f1a23f7 | 2 commit(s) | STATUS_ONLY |
-| SENSE | FRESH | 2026-12-31T02:51:49Z (0h ago) | 55eb975 | 48ca0c9 | 2 commit(s) | OTHER FILES (review): planning/TASKS.md, status/status.json, tests/status/test_status_report.py |
-| SIM | FRESH | 2026-12-31T02:51:49Z (0h ago) | f6a605f | abc12e4 | 2 commit(s) | STATUS_ONLY |
-| SKILL | FRESH | 2026-12-31T02:51:49Z (0h ago) | 3f8bc30 | 9738304 | 2 commit(s) | STATUS_ONLY |
-| STUDIO | FRESH | 2026-12-31T02:51:49Z (0h ago) | b8527ef | fee8c62 | 2 commit(s) | STATUS_ONLY |
+| CI_DEV_INFRA | WARN | 2026-12-31T02:51:49Z (27h ago) | 3887763 | 990d26b | 4 commit(s) | OTHER FILES (review): status/README.md, status/status.json, v2/DECISIONS.md |
+| COMMUNITY | WARN | 2026-12-31T02:51:49Z (27h ago) | 985713b | 6aca7c0 | 2 commit(s) | STATUS_ONLY |
+| CORE | WARN | 2026-12-31T02:51:49Z (27h ago) | 7694c60 | e3d7dd1 | 2 commit(s) | STATUS_ONLY |
+| MIND | WARN | 2026-12-31T02:51:49Z (27h ago) | 2f6bfb1 | 928e330 | 2 commit(s) | STATUS_ONLY |
+| MOTION | WARN | 2026-12-31T02:51:49Z (27h ago) | 90b6839 | 94a46a9 | 2 commit(s) | STATUS_ONLY |
+| ROB_MECH | FRESH | 2027-01-01T06:27:51Z (0h ago) | 4971b9e | 8a050ae | 1 commit(s) | OTHER FILES (review): .github/workflows/commit-message-check.yml, scripts/status/gen_status.py, status/status.json |
+| SDK | WARN | 2026-12-31T02:51:49Z (27h ago) | 4163393 | f1a23f7 | 2 commit(s) | STATUS_ONLY |
+| SENSE | WARN | 2026-12-31T02:51:49Z (27h ago) | 55eb975 | 48ca0c9 | 2 commit(s) | OTHER FILES (review): planning/TASKS.md, status/status.json, tests/status/test_status_report.py |
+| SIM | WARN | 2026-12-31T02:51:49Z (27h ago) | f6a605f | abc12e4 | 2 commit(s) | STATUS_ONLY |
+| SKILL | WARN | 2026-12-31T02:51:49Z (27h ago) | 3f8bc30 | 9738304 | 2 commit(s) | STATUS_ONLY |
+| STUDIO | WARN | 2026-12-31T02:51:49Z (27h ago) | b8527ef | fee8c62 | 2 commit(s) | STATUS_ONLY |
 
 ## Workstreams
 
@@ -76,7 +77,7 @@ BASELINED means approved baseline tasks exist. NOT BASELINED is neither zero pro
 | MIND | KritvaOS/kritva-mind | BASELINED (2 tasks) | OK | 2 | 928e330 |
 | MOTION | KritvaOS/kritva-motion | BASELINED (6 tasks) | OK | 6 | 94a46a9 |
 | NEXUS_EDGE | UNVERIFIED | NOT BASELINED | UNVERIFIED | 0 | ------- |
-| ROB_MECH | KritvaOS/kritva-mechanical | NOT BASELINED | UNVERIFIED | 0 | ------- |
+| ROB_MECH | KritvaOS/kritva-mechanical | NOT BASELINED | OK | 54 | 8a050ae |
 | SDK | KritvaOS/kritva-sdk | BASELINED (4 tasks) | OK | 4 | f1a23f7 |
 | SENSE | KritvaOS/kritva-sense | BASELINED (11 tasks) | OK | 11 | 48ca0c9 |
 | SIM | KritvaOS/kritva-sim | BASELINED (4 tasks) | OK | 4 | abc12e4 |
@@ -317,7 +318,6 @@ The frozen baseline records each gate's state at approval. A closure is a separa
 - NEXUS_EDGE: no status source (UNVERIFIED)
 - PROPOSED-NEW-COMMUNITY-018-01: not reported by COMMUNITY (no credit)
 - PROPOSED-NEW-COMMUNITY-018-02: not reported by COMMUNITY (no credit)
-- ROB_MECH: no status source (UNVERIFIED)
 - gate GATE-KOS-CI-001: closure C011 reviewed 8256ba3, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)
 - gate GATE-KOS-I3-SAFETY: closure C014 reviewed b62cc2e, but none of the 7 approved in-scope task(s) rest on it (e.g. I3-001 on 8256ba3); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)
 - gate GATE-KOS-I4-SAFETY: closure C015 reviewed b62cc2e, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)
@@ -412,11 +412,9 @@ Open items derived from the program records. Owners and due dates appear only wh
 
 ## What changed
 
-Compared with the snapshot generated 2026-12-29T06:03:57Z (recorded 2026-12-31T02:52:02Z). The record is replaced only when a tracked fact changes.
+Compared with the snapshot generated 2027-01-01T06:27:15Z (recorded 2027-01-01T06:27:51Z). The record is replaced only when a tracked fact changes.
 
-- Accepted progress: 277/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 280/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)
-- Credited tasks: added KRP-ENG-001
-- Warnings: 35 -> 22
+- Warnings: 22 -> 21
 
 ## Approved plan by milestone and repository (owner-approved; no credit; not the baseline)
 
@@ -506,12 +504,12 @@ Order only. Start and end dates, durations and percent complete are TBD in [v2/R
 | Measure | Value |
 |---|---|
 | Validation errors | 0 |
-| Warnings | 22 |
+| Warnings | 21 |
 | Workstreams registered / baselined | 27 / 10 |
-| Workstreams with no status source (UNVERIFIED) | 17 |
-| Source freshness | FRESH 10 |
+| Workstreams with no status source (UNVERIFIED) | 16 |
+| Source freshness | FRESH 1, WARN 10 |
 
-No status source, so no evidence and no credit (not zero progress): ACTUATION_CONTROLS, ACT_EMB, ACT_INT, ACT_L, ACT_M, ACT_S, CONNECT, CONTROL_PLANE, CONTROL_PLANE_API, DEVICE_ENDPOINT, EDUCATION_APPLICATIONS, ELECTRICAL_POWER, INTEGRATION_SOFTWARE_VALIDATION, MANUFACTURING_FLEET, MECHANICAL, NEXUS_EDGE, ROB_MECH.
+No status source, so no evidence and no credit (not zero progress): ACTUATION_CONTROLS, ACT_EMB, ACT_INT, ACT_L, ACT_M, ACT_S, CONNECT, CONTROL_PLANE, CONTROL_PLANE_API, DEVICE_ENDPOINT, EDUCATION_APPLICATIONS, ELECTRICAL_POWER, INTEGRATION_SOFTWARE_VALIDATION, MANUFACTURING_FLEET, MECHANICAL, NEXUS_EDGE.
 
 Other warnings:
 
