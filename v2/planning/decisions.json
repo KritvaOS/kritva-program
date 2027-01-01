@@ -35,7 +35,7 @@
     {
       "record_id": "PD-002",
       "record_type": "DECISION",
-      "title": "Define P6 LAB & ROBOT physical reopening criteria",
+      "title": "Define P6 LAB & ROBOT reopening criteria",
       "status": "PROPOSED",
       "created_at": "2026-10-18",
       "owner": null,
@@ -53,7 +53,7 @@
           "kritva-actuator-l"
         ]
       },
-      "required_action": "D-255 clarifies robot-level digital engineering (CAD, calculations and simulation) and does not resolve this item. Define who may authorize lab entry and physical robot/actuator integration, required mechanical and safety readiness evidence, and whether P7/P8 physical acceptance depends on V2-M6.",
+      "required_action": "Say who can reopen mechanical work, what safety and mechanical readiness evidence is required, and whether P7 and P8 physical acceptance depend on V2-M6.",
       "blocking": true,
       "blocks": [
         "V2-M6"
