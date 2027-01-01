@@ -267,7 +267,21 @@ def read_dir(path):
     return found
 
 
-def validate_report(doc, reg, base_tasks):
+def planning_only_tasks(root):
+    """workstream_id -> task IDs registered in the planning inventory as PLANNING_ONLY with no credit eligibility.
+
+    A report may list these although they are not in the baseline. They get no weight, approval or credit, because
+    every credit calculation walks the baseline."""
+    path = Path(root) / TRACK / "planning_inventory.json"
+    out = {}
+    for g in load_json(path).get("groups", []) if path.exists() else []:
+        if (g.get("mapping_status") == "REGISTERED" and g.get("classification") == "PLANNING_ONLY"
+                and g.get("credit_eligible") is False):
+            out.setdefault(g["workstream_id"], set()).update(t["task_id"] for t in g.get("tasks", []))
+    return out
+
+
+def validate_report(doc, reg, base_tasks, planned=None):
     """Validate one repo report (schema 2.0). Returns list of errors."""
     e = []
     if set(doc) - TOP_KEYS:
@@ -299,7 +313,7 @@ def validate_report(doc, reg, base_tasks):
             e.append(f"{tag}: duplicate task_id")
         seen.add(tid)
         bt = base_tasks.get(tid)
-        if base_tasks and bt is None:
+        if base_tasks and bt is None and tid not in (planned or {}).get(ws_id, ()):
             e.append(f"{tag}: task_id not in approved baseline")
         elif bt and bt["workstream_id"] != ws_id:
             e.append(f"{tag}: owned by {bt['workstream_id']} in baseline")
@@ -1334,6 +1348,7 @@ def main():
     warnings += closure_commit_warnings(gates, base_tasks, effective)
 
     reports, out_ws, claimed, all_valid = {}, [], {}, {}
+    planned = planning_only_tasks(root)
     cg_rows = None
     for ws_id in sorted(reg):
         w = reg[ws_id]
@@ -1345,7 +1360,7 @@ def main():
         entry = {"id": ws_id, "repo": w.get("repo"), "source_state": "UNVERIFIED", "commit": "-" * 7, "tasks_reported": 0}
         if ws_id in found:
             origin, doc = found[ws_id]
-            errs = validate_report(doc, reg, base_tasks)
+            errs = validate_report(doc, reg, base_tasks, planned)
             if errs:
                 errors += [f"{origin}: {x}" for x in errs]
                 entry["source_state"] = "INVALID"

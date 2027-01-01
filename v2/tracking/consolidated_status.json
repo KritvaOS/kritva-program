@@ -329,12 +329,10 @@
   },
   "changes": {
     "items": [
-      "Accepted progress: 277/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit) -> 280/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
-      "Credited tasks: added KRP-ENG-001",
-      "Warnings: 35 -> 22"
+      "Warnings: 22 -> 21"
     ],
-    "recorded_at": "2026-12-31T02:52:02Z",
-    "since": "2026-12-29T06:03:57Z"
+    "recorded_at": "2027-01-01T06:27:51Z",
+    "since": "2027-01-01T06:27:15Z"
   },
   "consolidated_facts": {
     "accepted": 280,
@@ -1590,7 +1588,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2026-12-31T03:01:23Z",
+  "generated_at": "2027-01-01T06:27:51Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 70,
@@ -1604,7 +1602,7 @@
     },
     "release_readiness": {
       "definition": "READY when no program gate with a RELEASE blocking effect is OPEN and every baseline task is credited; otherwise NOT_READY. Program-level only: not a repository's or a deliverable's readiness.",
-      "evaluated_at": "2026-12-31T03:01:23Z",
+      "evaluated_at": "2027-01-01T06:27:51Z",
       "open_release_gates": [],
       "scope": "program",
       "state": "NOT_READY",
@@ -3311,12 +3309,12 @@
   ],
   "require_run_verification": true,
   "schedule": {
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "milestones": [
       {
         "accepted": 32,
         "blocking_decisions": [],
-        "days_left": -53,
+        "days_left": -54,
         "execution": "CLOSED",
         "health": "GREEN",
         "milestone": "M0",
@@ -3334,7 +3332,7 @@
       {
         "accepted": 32,
         "blocking_decisions": [],
-        "days_left": 0,
+        "days_left": -1,
         "execution": "CLOSED",
         "health": "GREEN",
         "milestone": "M1",
@@ -3352,7 +3350,7 @@
       {
         "accepted": 77,
         "blocking_decisions": [],
-        "days_left": 46,
+        "days_left": 45,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M2",
@@ -3368,7 +3366,7 @@
       {
         "accepted": 5,
         "blocking_decisions": [],
-        "days_left": 105,
+        "days_left": 104,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M3",
@@ -3388,7 +3386,7 @@
       {
         "accepted": 0,
         "blocking_decisions": [],
-        "days_left": 151,
+        "days_left": 150,
         "execution": "NOT_STARTED",
         "health": "GREEN",
         "milestone": "M4",
@@ -3406,7 +3404,7 @@
       {
         "accepted": 5,
         "blocking_decisions": [],
-        "days_left": 197,
+        "days_left": 196,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M5",
@@ -3447,7 +3445,7 @@
       {
         "accepted": 9,
         "blocking_decisions": [],
-        "days_left": 258,
+        "days_left": 257,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M7",
@@ -3468,7 +3466,7 @@
       {
         "accepted": 11,
         "blocking_decisions": [],
-        "days_left": 287,
+        "days_left": 286,
         "execution": "IN_PROGRESS",
         "health": "GREEN",
         "milestone": "M8",
@@ -3599,7 +3597,7 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 0,
+        "age_hours": 27,
         "ahead_by": 4,
         "changed_files": [
           "status/README.md",
@@ -3609,7 +3607,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-12-31T02:51:49Z",
         "fetched_head": "38877634b5e030e5bcd91e2f9237a17a4538d986",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "OTHER_FILES",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-program",
@@ -3618,7 +3616,7 @@
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 0,
+        "age_hours": 27,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3626,7 +3624,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-12-31T02:51:49Z",
         "fetched_head": "985713b387e2597d39b67c21cf270ca5f98d5c0a",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritvaos-community",
@@ -3635,7 +3633,7 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 0,
+        "age_hours": 27,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3643,7 +3641,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-12-31T02:51:49Z",
         "fetched_head": "7694c60876907e70b42da8ec17f716061a1dd205",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-core",
@@ -3652,7 +3650,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 0,
+        "age_hours": 27,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3660,7 +3658,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-12-31T02:51:49Z",
         "fetched_head": "2f6bfb1633854ad0ed3127e6a5819ef548b7206f",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-mind",
@@ -3669,7 +3667,7 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 0,
+        "age_hours": 27,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3677,7 +3675,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-12-31T02:51:49Z",
         "fetched_head": "90b6839383930e7b183b4913f7f2f4dc3821d155",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-motion",
@@ -3687,6 +3685,25 @@
       },
       {
         "age_hours": 0,
+        "ahead_by": 1,
+        "changed_files": [
+          ".github/workflows/commit-message-check.yml",
+          "scripts/status/gen_status.py",
+          "status/status.json"
+        ],
+        "fetch_state": "FETCHED",
+        "fetched_at": "2027-01-01T06:27:51Z",
+        "fetched_head": "4971b9e396d1e2a50756fb8bf740c346c69aeb40",
+        "freshness": "FRESH",
+        "gap_kind": "OTHER_FILES",
+        "relation": "AHEAD",
+        "repo": "KritvaOS/kritva-mechanical",
+        "report_source_commit": "8a050ae6a24141b3a2387eca6057f239baa71b03",
+        "status_only": false,
+        "workstream_id": "ROB_MECH"
+      },
+      {
+        "age_hours": 27,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3694,7 +3711,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-12-31T02:51:49Z",
         "fetched_head": "4163393008bfa62fab04697e4bdee37ab24f487b",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-sdk",
@@ -3703,7 +3720,7 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 0,
+        "age_hours": 27,
         "ahead_by": 2,
         "changed_files": [
           "planning/TASKS.md",
@@ -3713,7 +3730,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-12-31T02:51:49Z",
         "fetched_head": "55eb9756997234cef364cb46e0f05fb9f3e8e369",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "OTHER_FILES",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-sense",
@@ -3722,7 +3739,7 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 0,
+        "age_hours": 27,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3730,7 +3747,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-12-31T02:51:49Z",
         "fetched_head": "f6a605f911385ec51755e71a1efcdc5c44a4e0f8",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-sim",
@@ -3739,7 +3756,7 @@
         "workstream_id": "SIM"
       },
       {
-        "age_hours": 0,
+        "age_hours": 27,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3747,7 +3764,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-12-31T02:51:49Z",
         "fetched_head": "3f8bc3099d7e520e83d973f027725fb2f1b95ad0",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-skill",
@@ -3756,7 +3773,7 @@
         "workstream_id": "SKILL"
       },
       {
-        "age_hours": 0,
+        "age_hours": 27,
         "ahead_by": 2,
         "changed_files": [
           "status/README.md",
@@ -3765,7 +3782,7 @@
         "fetch_state": "FETCHED",
         "fetched_at": "2026-12-31T02:51:49Z",
         "fetched_head": "b8527ef7567ec1bbc4acb394a9e69f86e9937f7b",
-        "freshness": "FRESH",
+        "freshness": "WARN",
         "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-studio",
@@ -3861,7 +3878,7 @@
     "progress": "280/288 weight (WAIVED, FAIL, stale, gated or missing earn no credit)",
     "progress_pct": 97.22,
     "readiness": {},
-    "warnings": 22
+    "warnings": 21
   },
   "tasks": [
     {
@@ -6056,7 +6073,6 @@
     "NEXUS_EDGE: no status source (UNVERIFIED)",
     "PROPOSED-NEW-COMMUNITY-018-01: not reported by COMMUNITY (no credit)",
     "PROPOSED-NEW-COMMUNITY-018-02: not reported by COMMUNITY (no credit)",
-    "ROB_MECH: no status source (UNVERIFIED)",
     "gate GATE-KOS-CI-001: closure C011 reviewed 8256ba3, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)",
     "gate GATE-KOS-I3-SAFETY: closure C014 reviewed b62cc2e, but none of the 7 approved in-scope task(s) rest on it (e.g. I3-001 on 8256ba3); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)",
     "gate GATE-KOS-I4-SAFETY: closure C015 reviewed b62cc2e, but none of the 8 approved in-scope task(s) rest on it (e.g. I4-001 on d2f8936); the closure and the task approvals are not tied to the same commit (advisory; no credit effect)"
@@ -6210,11 +6226,11 @@
       "tasks_reported": 0
     },
     {
-      "commit": "-------",
+      "commit": "8a050ae6a24141b3a2387eca6057f239baa71b03",
       "id": "ROB_MECH",
       "repo": "KritvaOS/kritva-mechanical",
-      "source_state": "UNVERIFIED",
-      "tasks_reported": 0
+      "source_state": "OK",
+      "tasks_reported": 54
     },
     {
       "commit": "f1a23f781aa83a33aaa2a90bd3b8482aa2433ffe",
