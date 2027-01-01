@@ -1588,7 +1588,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2027-01-01T06:46:45Z",
+  "generated_at": "2027-01-01T07:04:23Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 70,
@@ -1602,7 +1602,7 @@
     },
     "release_readiness": {
       "definition": "READY when no program gate with a RELEASE blocking effect is OPEN and every baseline task is credited; otherwise NOT_READY. Program-level only: not a repository's or a deliverable's readiness.",
-      "evaluated_at": "2027-01-01T06:46:45Z",
+      "evaluated_at": "2027-01-01T07:04:23Z",
       "open_release_gates": [],
       "scope": "program",
       "state": "NOT_READY",
@@ -3597,7 +3597,7 @@
   "source_freshness": {
     "rows": [
       {
-        "age_hours": 27,
+        "age_hours": 28,
         "ahead_by": 4,
         "changed_files": [
           "status/README.md",
@@ -3616,7 +3616,7 @@
         "workstream_id": "CI_DEV_INFRA"
       },
       {
-        "age_hours": 27,
+        "age_hours": 28,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3633,7 +3633,7 @@
         "workstream_id": "COMMUNITY"
       },
       {
-        "age_hours": 27,
+        "age_hours": 28,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3650,7 +3650,7 @@
         "workstream_id": "CORE"
       },
       {
-        "age_hours": 27,
+        "age_hours": 28,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3667,7 +3667,7 @@
         "workstream_id": "MIND"
       },
       {
-        "age_hours": 27,
+        "age_hours": 28,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3687,23 +3687,21 @@
         "age_hours": 0,
         "ahead_by": 1,
         "changed_files": [
-          ".github/workflows/commit-message-check.yml",
-          "scripts/status/gen_status.py",
           "status/status.json"
         ],
         "fetch_state": "FETCHED",
-        "fetched_at": "2027-01-01T06:27:51Z",
-        "fetched_head": "4971b9e396d1e2a50756fb8bf740c346c69aeb40",
+        "fetched_at": "2027-01-01T07:04:17Z",
+        "fetched_head": "316ea70dfa9aa0734625bc0cab407b1911f13264",
         "freshness": "FRESH",
-        "gap_kind": "OTHER_FILES",
+        "gap_kind": "STATUS_ONLY",
         "relation": "AHEAD",
         "repo": "KritvaOS/kritva-mechanical",
-        "report_source_commit": "8a050ae6a24141b3a2387eca6057f239baa71b03",
-        "status_only": false,
+        "report_source_commit": "c59889dd209ef4438d7d3e726f2d296434a00120",
+        "status_only": true,
         "workstream_id": "ROB_MECH"
       },
       {
-        "age_hours": 27,
+        "age_hours": 28,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3720,7 +3718,7 @@
         "workstream_id": "SDK"
       },
       {
-        "age_hours": 27,
+        "age_hours": 28,
         "ahead_by": 2,
         "changed_files": [
           "planning/TASKS.md",
@@ -3739,7 +3737,7 @@
         "workstream_id": "SENSE"
       },
       {
-        "age_hours": 27,
+        "age_hours": 28,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3756,7 +3754,7 @@
         "workstream_id": "SIM"
       },
       {
-        "age_hours": 27,
+        "age_hours": 28,
         "ahead_by": 2,
         "changed_files": [
           "status/status.json"
@@ -3773,7 +3771,7 @@
         "workstream_id": "SKILL"
       },
       {
-        "age_hours": 27,
+        "age_hours": 28,
         "ahead_by": 2,
         "changed_files": [
           "status/README.md",
@@ -6226,7 +6224,7 @@
       "tasks_reported": 0
     },
     {
-      "commit": "8a050ae6a24141b3a2387eca6057f239baa71b03",
+      "commit": "c59889dd209ef4438d7d3e726f2d296434a00120",
       "id": "ROB_MECH",
       "repo": "KritvaOS/kritva-mechanical",
       "source_state": "OK",

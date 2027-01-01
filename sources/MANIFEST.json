@@ -151,14 +151,12 @@
     "ROB_MECH": {
       "ahead_by": 1,
       "changed_files": [
-        ".github/workflows/commit-message-check.yml",
-        "scripts/status/gen_status.py",
         "status/status.json"
       ],
       "changed_files_truncated": false,
-      "fetched_at": "2027-01-01T06:27:51Z",
-      "fetched_head": "4971b9e396d1e2a50756fb8bf740c346c69aeb40",
-      "gap_kind": "OTHER_FILES",
+      "fetched_at": "2027-01-01T07:04:17Z",
+      "fetched_head": "316ea70dfa9aa0734625bc0cab407b1911f13264",
+      "gap_kind": "STATUS_ONLY",
       "impact": {
         "affected": {},
         "basis": "task_scopes",
@@ -169,14 +167,14 @@
           "UNKNOWN": 0
         }
       },
-      "last_attempt_at": "2027-01-01T06:27:51Z",
+      "last_attempt_at": "2027-01-01T07:04:17Z",
       "ref": "main",
       "relation": "AHEAD",
       "repo": "KritvaOS/kritva-mechanical",
-      "report_source_commit": "8a050ae6a24141b3a2387eca6057f239baa71b03",
-      "report_updated_at": "2027-01-01T05:52:53Z",
+      "report_source_commit": "c59889dd209ef4438d7d3e726f2d296434a00120",
+      "report_updated_at": "2027-01-01T06:59:03Z",
       "state": "FETCHED",
-      "status_only": false,
+      "status_only": true,
       "tasks": 54
     },
     "SDK": {
