@@ -8,4 +8,4 @@ Generated from structured records only (status, owner, due date and blocking sta
 
 | ID | Decision needed | Status | Blocking | Blocks | Scope | Owner | Due | Required action |
 |---|---|---|---|---|---|---|---|---|
-| PD-002 | Define P6 LAB & ROBOT physical reopening criteria | PROPOSED | yes | V2-M6 | kritva-actuator, kritva-actuator-embedded, kritva-actuator-s, kritva-actuator-m, kritva-actuator-l, V2-M6 | UNASSIGNED | NO_DUE_DATE_RECORDED | D-255 clarifies robot-level digital engineering (CAD, calculations and simulation) and does not resolve this item. Define who may authorize lab entry and physical robot/actuator integration, required mechanical and safety readiness evidence, and whether P7/P8 physical acceptance depends on V2-M6. |
+| PD-002 | Define P6 LAB & ROBOT reopening criteria | PROPOSED | yes | V2-M6 | kritva-actuator, kritva-actuator-embedded, kritva-actuator-s, kritva-actuator-m, kritva-actuator-l, V2-M6 | UNASSIGNED | NO_DUE_DATE_RECORDED | Say who can reopen mechanical work, what safety and mechanical readiness evidence is required, and whether P7 and P8 physical acceptance depend on V2-M6. |
