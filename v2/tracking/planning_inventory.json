@@ -633,9 +633,9 @@
       ],
       "source": {
         "repo": "KritvaOS/kritva-mechanical",
-        "commit": "8a050ae6a24141b3a2387eca6057f239baa71b03",
+        "commit": "c59889dd209ef4438d7d3e726f2d296434a00120",
         "path": "planning/TASKS.md",
-        "sha256": "35770aa381c213afa03c09daba31f9c734052e079e55aa4bbd3d3a67ec254c74"
+        "sha256": "f466a15711bb63eb6ce476aeda4feb303ba54f7c47b004c0f649da9a9291c50c"
       },
       "tasks": [
         {
@@ -671,8 +671,8 @@
         {
           "task_id": "ROB-MECH-006",
           "title": "Register the status source in kritva-program and run the source refresh and consolidation check",
-          "recorded_status": "NOT_STARTED",
-          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+          "recorded_status": "NOT_RECORDED",
+          "status_authority": "Mechanical owner (Dinesh); the source labels the task IMPLEMENTED; not a program acceptance"
         },
         {
           "task_id": "ROB-MECH-007",
