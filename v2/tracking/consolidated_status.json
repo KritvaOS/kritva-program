@@ -1588,7 +1588,7 @@
       "title": "KOS-CI-001 Release/ASan/UBSan CI"
     }
   ],
-  "generated_at": "2027-01-01T06:27:51Z",
+  "generated_at": "2027-01-01T06:46:45Z",
   "measures": {
     "evidence_coverage": {
       "tasks_total": 70,
@@ -1602,7 +1602,7 @@
     },
     "release_readiness": {
       "definition": "READY when no program gate with a RELEASE blocking effect is OPEN and every baseline task is credited; otherwise NOT_READY. Program-level only: not a repository's or a deliverable's readiness.",
-      "evaluated_at": "2027-01-01T06:27:51Z",
+      "evaluated_at": "2027-01-01T06:46:45Z",
       "open_release_gates": [],
       "scope": "program",
       "state": "NOT_READY",
