@@ -148,9 +148,9 @@
       "depends_on": [
         "V2-M5"
       ],
-      "outcome": "Physical Lab Agent and robot execution remain on HOLD. D-255 permits robot-level digital mechanical engineering (CAD, calculations and simulation) but does not authorize lab entry, physical integration, energization, physical testing or deployment; no date is proposed.",
+      "outcome": "Physical Lab Agent and robot work. On HOLD: physical mechanical scope is not reopened (D-003; D-244 reopens Rev6 digital design only), so no date is proposed.",
       "exit_conditions": [
-        "Separate explicit authorization for physical lab and robot execution recorded in DECISIONS.md; D-255 digital engineering authorization alone does not satisfy this condition",
+        "Explicit reopening decision recorded in DECISIONS.md",
         "Approved mechanical and safety scope with an evidence-based estimate",
         "Independent safety review path defined (D-025)"
       ],
