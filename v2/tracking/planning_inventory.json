@@ -633,9 +633,9 @@
       ],
       "source": {
         "repo": "KritvaOS/kritva-mechanical",
-        "commit": "c59889dd209ef4438d7d3e726f2d296434a00120",
+        "commit": "1ee50097d1e49078010ae1534884aff25903e87f",
         "path": "planning/TASKS.md",
-        "sha256": "f466a15711bb63eb6ce476aeda4feb303ba54f7c47b004c0f649da9a9291c50c"
+        "sha256": "978773c387f5d3d25d93ee221ebacbfe9bc7ab641e52f84ba97cf239b50f7eda"
       },
       "tasks": [
         {
@@ -899,19 +899,19 @@
         {
           "task_id": "ROB-MECH-044",
           "title": "Complete INTERN-01 concept feasibility assessments (DA-01, QR-02, DA-04, QR-04)",
-          "recorded_status": "NOT_STARTED",
+          "recorded_status": "IN_PROGRESS",
           "status_authority": "Mechanical owner (Dinesh); not a program approval"
         },
         {
           "task_id": "ROB-MECH-045",
           "title": "Complete INTERN-02 concept feasibility assessments (QR-01, DA-02, DA-03, QR-05)",
-          "recorded_status": "NOT_STARTED",
+          "recorded_status": "IN_PROGRESS",
           "status_authority": "Mechanical owner (Dinesh); not a program approval"
         },
         {
           "task_id": "ROB-MECH-046",
           "title": "Complete INTERN-03 concept feasibility assessments (DA-05, QR-03, DA-06, QR-06)",
-          "recorded_status": "NOT_STARTED",
+          "recorded_status": "IN_PROGRESS",
           "status_authority": "Mechanical owner (Dinesh); not a program approval"
         },
         {
@@ -953,13 +953,19 @@
         {
           "task_id": "ROB-MECH-053",
           "title": "Correct the Rev6 mechanical assemblies (DA-01, DA-04, QR-02, QR-04)",
-          "recorded_status": "NOT_STARTED",
+          "recorded_status": "IN_PROGRESS",
           "status_authority": "Mechanical owner (Dinesh); not a program approval"
         },
         {
           "task_id": "ROB-MECH-054",
           "title": "Correct the Rev6 KMECH-CIB-16 signal board design",
-          "recorded_status": "NOT_STARTED",
+          "recorded_status": "IN_PROGRESS",
+          "status_authority": "Mechanical owner (Dinesh); not a program approval"
+        },
+        {
+          "task_id": "ROB-MECH-055",
+          "title": "Record the preliminary Rev6 package (DA-01, DA-04, QR-02, QR-04 and KMECH-CIB-16) as study evidence",
+          "recorded_status": "IN_PROGRESS",
           "status_authority": "Mechanical owner (Dinesh); not a program approval"
         }
       ]
