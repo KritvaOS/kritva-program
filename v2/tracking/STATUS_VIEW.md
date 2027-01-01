@@ -2,7 +2,7 @@
 
 # Kritva Program Status (generated)
 
-Snapshot generated 2027-01-01T07:04:23Z from committed data. Baseline v20 (APPROVED). Validation: 0 error(s), 21 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
+Snapshot generated 2027-01-01T11:32:10Z from committed data. Baseline v20 (APPROVED). Validation: 0 error(s), 21 warning(s) (see Data health). Full tables: [STATUS_DETAIL.md](STATUS_DETAIL.md).
 
 Views are snapshots of the records, not approvals, schedule commitments or forecasts. Progress is one weight-based figure; estimated effort and repository readiness are reported separately and are not mixed into it.
 
@@ -91,7 +91,7 @@ Task and weight totals combine completed Foundation (PRE_V2) work, V2 baseline t
 | Sim | 4 / 4 | 18 / 18 | `████████████████████` 100.0% |
 | **Total** | **68 / 121** | **280 / 544** | `██████████░░░░░░░░░░` **51.5%** |
 
-Registered in the planning inventory with no plan-register rows yet: kritva-actuator (7 planning tasks), kritva-actuator-embedded (10 planning tasks), kritva-actuator-l (8 planning tasks), kritva-actuator-m (8 planning tasks), kritva-actuator-s (8 planning tasks), kritva-connect (10 planning tasks), kritva-mechanical (54 planning tasks). They are NOT BASELINED and UNVERIFIED, carry no weight and no credit, and are not part of the totals above; see STATUS_DETAIL.md.
+Registered in the planning inventory with no plan-register rows yet: kritva-actuator (7 planning tasks), kritva-actuator-embedded (10 planning tasks), kritva-actuator-l (8 planning tasks), kritva-actuator-m (8 planning tasks), kritva-actuator-s (8 planning tasks), kritva-connect (10 planning tasks), kritva-mechanical (55 planning tasks). They are NOT BASELINED and UNVERIFIED, carry no weight and no credit, and are not part of the totals above; see STATUS_DETAIL.md.
 
 ## Work by repository and milestone
 
